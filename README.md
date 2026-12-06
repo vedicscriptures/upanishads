@@ -49,7 +49,20 @@ This repository holds the Sanskrit texts used by the [Vedic Scriptures Upanishad
 | 5 | 7 | [53](https://vedicscriptures.github.io/upanishads/prashna/53/)–59 |
 | 6 | 8 | [60](https://vedicscriptures.github.io/upanishads/prashna/60/)–[67](https://vedicscriptures.github.io/upanishads/prashna/67/) |
 
-The [catalog](catalog.json) sets the API's reading order. All four works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
+## Mundaka Upanishad
+
+[Mundaka](texts/mundaka.json) contains 64 numbered Sanskrit mantras in three mundakas, each with two khandas. The [reader](https://vedicscriptures.github.io/docs/upanishads/mundaka/) links to the start of each khanda. The [work endpoint](https://vedicscriptures.github.io/upanishads/mundaka/) gives the divisions, invocations and closing formula. Each mantra has a continuous `number` alongside its `mundaka`, `khanda` and `number_in_khanda`. For example, [record 49](https://vedicscriptures.github.io/upanishads/mundaka/49/) is 3.1.6, beginning “सत्यमेव जयते”.
+
+| Mundaka and khanda | Mantras | API records |
+| --- | ---: | --- |
+| 1.1 | 9 | [1](https://vedicscriptures.github.io/upanishads/mundaka/1/)–9 |
+| 1.2 | 13 | [10](https://vedicscriptures.github.io/upanishads/mundaka/10/)–22 |
+| 2.1 | 10 | [23](https://vedicscriptures.github.io/upanishads/mundaka/23/)–32 |
+| 2.2 | 11 | [33](https://vedicscriptures.github.io/upanishads/mundaka/33/)–43 |
+| 3.1 | 10 | [44](https://vedicscriptures.github.io/upanishads/mundaka/44/)–53 |
+| 3.2 | 11 | [54](https://vedicscriptures.github.io/upanishads/mundaka/54/)–[64](https://vedicscriptures.github.io/upanishads/mundaka/64/) |
+
+The [catalog](catalog.json) sets the API's reading order. All five works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
 
 ## Source and license
 
@@ -61,4 +74,6 @@ The Katha transcription is credited to Sanskrit Wikisource contributors under [C
 
 The Prashna text follows the Sanskrit Wikisource contributors’ transcription in [प्रश्न उपनिषद्, revision 400463](https://sa.wikisource.org/w/index.php?oldid=400463), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [catalogue](https://sa.wikisource.org/w/index.php?oldid=418102) gives its Atharvaveda affiliation. The JSON preserves the spelling and punctuation, trims line-edge whitespace, separates both invocations and uses the six Sanskrit colophons to identify question boundaries. The paragraph between 3.3 and 3.5 has no printed number. The API assigns it [record 33](https://vedicscriptures.github.io/upanishads/prashna/33/) and local number 4, corroborated by [प्रश्नोपनिषद्भाष्यम्, revision 119150](https://sa.wikisource.org/w/index.php?oldid=119150). Its text retains the original ending.
 
-Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_prashna.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py` and `scripts/import_katha.py`. Website builds read the checked-in JSON.
+The Mundaka transcription is by Sanskrit Wikisource contributors and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The text follows [मुण्डकोपनिषद्, revision 415828](https://sa.wikisource.org/w/index.php?oldid=415828). Its closing formula identifies the Atharvaveda affiliation. The JSON keeps the printed three-part numbers, spelling and punctuation, trims line-edge whitespace and separates the surrounding invocations and final colophon. Both stanzas printed under 2.2.7 appear together in [record 39](https://vedicscriptures.github.io/upanishads/mundaka/39/). The opening invocation includes its salutation, and the closing invocation follows the abbreviated form in this edition.
+
+Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_mundaka.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py` and `scripts/import_prashna.py`. Website builds read the checked-in JSON.
