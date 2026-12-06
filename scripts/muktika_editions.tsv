@@ -1,0 +1,120 @@
+position	id	title	name	veda	part	page	revision	first_line	last_line
+10	brihadaranyaka	Brihadaranyaka	बृहदारण्यकोपनिषत्	Shukla Yajurveda	Adhyaya 1	बृहदारण्यक उपनिषद् 1a	308886	27	760
+10	brihadaranyaka	Brihadaranyaka	बृहदारण्यकोपनिषत्	Shukla Yajurveda	Adhyaya 2	बृहदारण्यक उपनिषद् 2p	308061	28	534
+10	brihadaranyaka	Brihadaranyaka	बृहदारण्यकोपनिषत्	Shukla Yajurveda	Adhyaya 3	बृहदारण्यक उपनिषद् 3p	311982	28	719
+10	brihadaranyaka	Brihadaranyaka	बृहदारण्यकोपनिषत्	Shukla Yajurveda	Adhyaya 4	बृहदारण्यक उपनिषद् 4p	324841	28	790
+10	brihadaranyaka	Brihadaranyaka	बृहदारण्यकोपनिषत्	Shukla Yajurveda	Adhyaya 5	बृहदारण्यक उपनिषद् 5p	324627	26	316
+10	brihadaranyaka	Brihadaranyaka	बृहदारण्यकोपनिषत्	Shukla Yajurveda	Adhyaya 6	बृहदारण्यक उपनिषद् 6p	300812	20	637
+11	brahma	Brahma	ब्रह्मोपनिषद्	Krishna Yajurveda		ब्रह्मोपनिषद्	328449	7	85
+12	kaivalya	Kaivalya	कैवल्योपनिषद्	Krishna Yajurveda		कैवल्योपनिषद्	407195	4	116
+13	jabala	Jabala	जाबालोपनिषत्	Shukla Yajurveda		जाबालोपनिषत् (यजुर्वेदः)	100821	4	50
+14	shvetashvatara	Shvetashvatara	श्वेताश्वतरोपनिषत्	Krishna Yajurveda	Adhyaya 1	श्वेताश्वतरोपनिषत्/प्रथमः अध्यायः	95888	10	72
+14	shvetashvatara	Shvetashvatara	श्वेताश्वतरोपनिषत्	Krishna Yajurveda	Adhyaya 2	श्वेताश्वतरोपनिषत्/द्वितीयः अध्यायः	41460	4	69
+14	shvetashvatara	Shvetashvatara	श्वेताश्वतरोपनिषत्	Krishna Yajurveda	Adhyaya 3	श्वेताश्वतरोपनिषत्/तृतीयः अध्यायः	145853	4	85
+14	shvetashvatara	Shvetashvatara	श्वेताश्वतरोपनिषत्	Krishna Yajurveda	Adhyaya 4	श्वेताश्वतरोपनिषत्/चतुर्थः अध्यायः	41458	4	89
+14	shvetashvatara	Shvetashvatara	श्वेताश्वतरोपनिषत्	Krishna Yajurveda	Adhyaya 5	श्वेताश्वतरोपनिषत्/पञ्चमः अध्यायः	41457	4	57
+14	shvetashvatara	Shvetashvatara	श्वेताश्वतरोपनिषत्	Krishna Yajurveda	Adhyaya 6	श्वेताश्वतरोपनिषत्/षष्ठः अध्यायः	41456	4	93
+15	hamsa	Hamsa	हंसोपनिषद्	Shukla Yajurveda		हंसोपनिषद्	409755	4	78
+16	aruneya	Aruneya	आरुणेयोपनिषद्	Samaveda		आरुणेयोपनिषद्	37759	5	28
+17	garbha	Garbha	गर्भोपनिषद्	Krishna Yajurveda		गर्भोपनिषद्	37849	4	31
+18	narayana	Narayana	नारायणाथर्वशिरौपनिषत्	Krishna Yajurveda		ईशादिविंशोत्तरशतोपनिषदः/उपनिषद‌-११-२०	142388	186	196
+19	paramahamsa	Paramahamsa	परमहंसोपनिषद्	Shukla Yajurveda		परमहंसोपनिषद्	37944	2	24
+20	amritabindu	Amritabindu	अमृतबिन्दूपनिषद्	Krishna Yajurveda		अमृतबिन्दूपनिषद्	408674	4	82
+21	amritanada	Amritanada	अमृतनादोपनिषत्	Krishna Yajurveda		अमृतनादोपनिषत्	230001	6	94
+22	atharvashiras	Atharvashiras	अथर्वशिरउपनिषद्	Atharvaveda		अथर्वशिरउपनिषद्	328213	4	68
+23	atharvashikha	Atharvashikha	अथर्वशिखउपनिषद्	Atharvaveda		अथर्वशिखउपनिषद्	230009	8	36
+24	maitrayani	Maitrayani	मैत्रायण्युपनिषत्	Samaveda		मैत्रायण्युपनिषत्	58143	7	940
+25	kaushitaki-brahmana	Kaushitaki Brahmana	कौषीतकिब्राह्मणोपनिषत्	Samaveda		कौषीतकिब्राह्मणोपनिषत्	155878	4	124
+26	brihajjabala	Brihajjabala	बृहज्जाबालोपनिषत्	Atharvaveda		बृहज्जाबालोपनिषत्	321619	6	649
+27	nrisimha-tapani	Nrisimha Tapani	नृसिंहतापन्युपनिषत्	Atharvaveda	Purva	नृसिंहतापनी उपनिषद्-1	369108	4	232
+27	nrisimha-tapani	Nrisimha Tapani	नृसिंहतापन्युपनिषत्	Atharvaveda	Uttara	नृसिंहोत्तरतापनीयोपनिषद	369115	3	23
+28	kalagnirudra	Kalagnirudra	कालाग्निरुद्रोपनिषत्	Krishna Yajurveda		कालाग्निरुद्रोपनिषत्	58155	5	43
+29	maitreyi	Maitreyi	मैत्रेय्युपनिषत्	Samaveda		मैत्रेय्युपनिषत्	65653	5	314
+30	subala	Subala	सुबालोपनिषत्	Shukla Yajurveda		सुबालोपनिषत्	334288	4	193
+31	kshurika	Kshurika	क्षुरिकोपनिषत्	Krishna Yajurveda		क्षुरिकोपनिषत्	58161	5	113
+32	mantrika	Mantrika	मान्त्रिकोपनिषत्	Shukla Yajurveda		मान्त्रिकोपनिषत्	58163	4	74
+33	sarvasara	Sarvasara	सर्वसारोपनिषत्	Krishna Yajurveda		सर्वसारोपनिषत्	58165	4	75
+34	niralamba	Niralamba	निरालम्बोपनिषत्	Shukla Yajurveda		निरालम्बोपनिषत्	58167	2	139
+35	shuka-rahasya	Shuka Rahasya	शुकरहस्योपनिषत्	Krishna Yajurveda		शुकरहस्योपनिषत्	58169	4	176
+36	vajrasuchika	Vajrasuchika	वज्रसूच्युपनिषत्	Samaveda		वज्रसूच्युपनिषत्	398307	5	43
+37	tejobindu	Tejobindu	तेजोबिन्दूपनिषद्	Krishna Yajurveda		तेजोबिन्दूपनिषद्	418579	4	1898
+38	nadabindu	Nadabindu	नादबिन्दूपनिषत्	Rigveda		नादबिन्दूपनिषत्	58178	4	236
+39	dhyanabindu	Dhyanabindu	ध्यानबिन्दूपनिषत्	Krishna Yajurveda		ध्यानबिन्दूपनिषत्	330628	3	237
+40	brahmavidya	Brahmavidya	ब्रह्मविद्योपनिषत्	Krishna Yajurveda		ब्रह्मविद्योपनिषत्	58182	3	229
+41	yogatattva	Yogatattva	योगतत्त्वोपनिषत्	Krishna Yajurveda		योगतत्त्वोपनिषत्	404678	2	441
+42	atmabodha	Atmabodha	आत्मबोधोपनिषत्	Samaveda		आत्मबोधोपनिषत्	230213	4	133
+43	narada-parivrajaka	Narada Parivrajaka	नारदपरिव्राजकोपनिषत्	Atharvaveda		नारदपरिव्राजकोपनिषत्	316012	3	1053
+44	trishikhi-brahmana	Trishikhi Brahmana	त्रिशिखिब्राह्मणोपनिषत्	Shukla Yajurveda		त्रिशिखिब्राह्मणोपनिषत्	404681	3	367
+45	sita	Sita	सीतोपनिषत्	Atharvaveda		सीतोपनिषत्	58190	5	121
+46	yoga-chudamani	Yoga Chudamani	योगचूडामण्युपनिषत्	Samaveda		योगचूडामण्युपनिषत्	404679	3	374
+47	nirvana	Nirvana	निर्वाणोपनिषत्	Rigveda		निर्वाणोपनिषत्	58194	4	70
+48	mandala-brahmana	Mandala Brahmana	मण्डलब्राह्मणोपनिषत्	Shukla Yajurveda		मण्डलब्राह्मणोपनिषत्	415193	2	237
+49	dakshinamurti	Dakshinamurti	दक्षिणामूर्त्युपनिषत्	Krishna Yajurveda		दक्षिणामूर्त्युपनिषत्	58198	5	166
+50	sharabha	Sharabha	शरभोपनिषत्	Atharvaveda		शरभोपनिषत्	400744	6	185
+51	skanda	Skanda	स्कन्दोपनिषत्	Krishna Yajurveda		स्कन्दोपनिषत्	100461	11	53
+52	tripadvibhuti-mahanarayana	Tripadvibhuti Mahanarayana	त्रिपाद्विभूतिमहानारायणोपनिषत्	Atharvaveda		त्रिपाद्विभूतिमहानारायणोपनिषत्	207959	4	42
+53	advayataraka	Advayataraka	अद्वयतारकोपनिषत्	Shukla Yajurveda		ईशादिविंशोत्तरशतोपनिषदः/उपनिषद‌-५१-६०	200639	155	157
+54	rama-rahasya	Rama Rahasya	रामरहस्योपनिषत्	Atharvaveda		रामरहस्योपनिषत्	408336	4	571
+55	rama-tapani	Rama Tapani	रामतापिन्युपनिषत्	Atharvaveda		रामतापिन्युपनिषत्	409976	4	753
+56	vasudeva	Vasudeva	वासुदेवोपनिषत्	Samaveda		वासुदेवोपनिषत्	161291	4	83
+57	mudgala	Mudgala	मुद्गलोपनिषत्	Samaveda		मुद्गलोपनिषत्	100468	2	184
+58	shandilya	Shandilya	शाण्डिल्योपनिषत्	Atharvaveda		शाण्डिल्योपनिषत्	415393	4	104
+59	paingala	Paingala	पैङ्गलोपनिषत्	Shukla Yajurveda		पैङ्गलोपनिषत्	242174	5	27
+60	bhikshuka	Bhikshuka	भिक्षुकोपनिषत्	Shukla Yajurveda		भिक्षुकोपनिषत्	100471	4	46
+61	maha	Maha	महोपनिषत्	Samaveda		महोपनिषत्	103864	5	1703
+62	shariraka	Shariraka	शारीरकोपनिषत्	Krishna Yajurveda		शारीरकोपनिषत्	100477	5	75
+63	yoga-shikha	Yoga Shikha	योगशिखोपनिषत्	Krishna Yajurveda		योगशिखोपनिषत्	404675	3	799
+64	turiyatita-avadhuta	Turiyatita Avadhuta	तुरीयातीतोपनिषत्	Shukla Yajurveda		तुरीयातीतोपनिषत्	100479	6	55
+65	sannyasa	Sannyasa	संन्यासोपनिषत्	Samaveda		संन्यासोपनिषत्	403273	4	429
+66	paramahamsa-parivrajaka	Paramahamsa Parivrajaka	परमहंसपरिव्राजकोपनिषत्	Atharvaveda		परमहंसपरिव्राजकोपनिषत्	100826	6	162
+67	akshamalika	Akshamalika	अक्षमालिकोपनिषत्	Rigveda		अक्षमालिकोपनिषत्	100747	5	145
+68	avyakta	Avyakta	अव्यक्तोपनिषत्	Samaveda		अव्यक्तोपनिषत्	100748	6	138
+69	ekakshara	Ekakshara	एकाक्षरोपनिषत्	Krishna Yajurveda		एकाक्षरोपनिषत्	400462	6	40
+70	annapurna	Annapurna	अन्नपूर्णोपनिषत्	Atharvaveda		अन्नपूर्णोपनिषत्	399924	7	1076
+71	surya	Surya	सूर्योपनिषत्	Samaveda		सूर्योपनिषत्	100751	7	83
+72	akshi	Akshi	अक्ष्युपनिषत्	Krishna Yajurveda		अक्ष्युपनिषत्	100752	6	186
+73	adhyatma	Adhyatma	अध्यात्मोपनिषत्	Shukla Yajurveda		अध्यात्मोपनिषत्	334287	5	223
+74	kundika	Kundika	कुण्डिकोपनिषत्	Samaveda		कुण्डिकोपनिषत्	100754	5	123
+75	savitri	Savitri	सावित्र्युपनिषत्	Samaveda		सावित्र्युपनिषत्	418204	2	95
+76	atma	Atma	आत्मोपनिषत्	Samaveda		आत्मोपनिषत्	100756	6	127
+77	pashupatabrahma	Pashupatabrahma	पाशुपतब्रह्मोपनिषत्	Atharvaveda		पाशुपतब्रह्मोपनिषत्	140502	5	213
+78	parabrahma	Parabrahma	परब्रह्मोपनिषत्	Atharvaveda		परब्रह्मोपनिषत्	100758	5	129
+79	avadhuta	Avadhuta	अवधूतोपनिषत्	Krishna Yajurveda		अवधूतोपनिषत्	100759	5	131
+80	tripura-tapini	Tripura Tapini	त्रिपुरातापिन्युपनिषत्	Atharvaveda		त्रिपुरातापिन्युपनिषत्	267045	6	395
+81	devi	Devi	देव्युपनिषत्	Atharvaveda		देव्युपनिषत्	100761	8	148
+82	tripura	Tripura	त्रिपुरोपनिषत्	Rigveda		त्रिपुरोपनिषत्	330035	4	76
+83	katharudra	Katharudra	कठरुद्रोपनिषत्	Krishna Yajurveda		कठरुद्रोपनिषत्	100763	6	176
+84	bhavana	Bhavana	भावोपनिषत्	Atharvaveda		भावोपनिषत्	413300	6	100
+85	rudra-hridaya	Rudra Hridaya	रुद्रहृदयोपनिषत्	Krishna Yajurveda		रुद्रहृदयोपनिषत्	100765	5	173
+86	yoga-kundalini	Yoga Kundalini	योगकुण्डल्युपनिषत्	Krishna Yajurveda		योगकुण्डल्युपनिषत्	404680	5	376
+87	bhasma-jabala	Bhasma Jabala	भस्मजाबालोपनिषत्	Atharvaveda		भस्मजाबालोपनिषत्	100767	6	244
+88	rudraksha-jabala	Rudraksha Jabala	रुद्राक्षजाबालोपनिषत्	Samaveda		रुद्राक्षजाबालोपनिषत्	100768	4	187
+89	ganapati	Ganapati	गणपत्यथर्वशीर्षोपनिषत्	Atharvaveda		गणपत्यथर्वशीर्षोपनिषत्	100769	6	94
+90	darshana	Darshana	दर्शनोपनिषत्	Samaveda	Khanda 1	जाबालदर्शनोपनिषत्/खण्डः १	398071	29	90
+90	darshana	Darshana	दर्शनोपनिषत्	Samaveda	Khanda 2	जाबालदर्शनोपनिषत्/खण्डः २	398052	29	61
+90	darshana	Darshana	दर्शनोपनिषत्	Samaveda	Khanda 3	जाबालदर्शनोपनिषत्/खण्डः ३	398054	29	60
+90	darshana	Darshana	दर्शनोपनिषत्	Samaveda	Khanda 4	जाबालदर्शनोपनिषत्/खण्डः ४	398070	29	155
+90	darshana	Darshana	दर्शनोपनिषत्	Samaveda	Khanda 5	जाबालदर्शनोपनिषत्/खण्डः ५	398058	29	58
+90	darshana	Darshana	दर्शनोपनिषत्	Samaveda	Khanda 6	जाबालदर्शनोपनिषत्/खण्डः ६	398060	29	132
+90	darshana	Darshana	दर्शनोपनिषत्	Samaveda	Khanda 7	जाबालदर्शनोपनिषत्/खण्डः ७	398062	29	58
+90	darshana	Darshana	दर्शनोपनिषत्	Samaveda	Khanda 8	जाबालदर्शनोपनिषत्/खण्डः ८	398064	29	49
+90	darshana	Darshana	दर्शनोपनिषत्	Samaveda	Khanda 9	जाबालदर्शनोपनिषत्/खण्डः ९	398066	25	38
+90	darshana	Darshana	दर्शनोपनिषत्	Samaveda	Khanda 10	जाबालदर्शनोपनिषत्/खण्डः १०	398068	29	62
+91	tarasara	Tarasara	तारसारोपनिषत्	Shukla Yajurveda		तारसारोपनिषत्	100770	6	105
+92	mahavakya	Mahavakya	महावाक्योपनिषत्	Atharvaveda		महावाक्योपनिषत्	100771	4	48
+93	panchabrahma	Panchabrahma	पञ्चब्रह्मोपनिषत्	Krishna Yajurveda		पञ्चब्रह्मोपनिषत्	100772	5	135
+94	pranagnihotra	Pranagnihotra	प्राणाग्निहोत्रोपनिषत्	Krishna Yajurveda		प्राणाग्निहोत्रोपनिषत्	164412	5	113
+95	gopala-tapani	Gopala Tapani	गोपालतापिन्युपनिषत्	Atharvaveda		गोपालतापिन्युपनिषत्	100774	6	457
+96	krishna	Krishna	कृष्णोपनिषत्	Atharvaveda		कृष्णोपनिषत्	351795	5	180
+97	yajnavalkya	Yajnavalkya	याज्ञवल्क्योपनिषत्	Shukla Yajurveda		याज्ञवल्क्योपनिषत्	230217	4	136
+98	varaha	Varaha	वराहोपनिषत्	Krishna Yajurveda		वराहोपनिषत्	351123	4	867
+99	shatyayaniya	Shatyayaniya	शाट्यायनीयोपनिषत्	Shukla Yajurveda		शाट्यायनीयोपनिषत्	100778	5	187
+100	hayagriva	Hayagriva	हयग्रीवोपनिषत्	Atharvaveda		हयग्रीवोपनिषत्	100779	7	119
+101	dattatreya	Dattatreya	दत्तात्रेयोपनिषत्	Atharvaveda		दत्तात्रेयोपनिषत्	37914	2	96
+102	garuda	Garuda	गरुडोपनिषत्	Atharvaveda		गरुडोपनिषत्	100780	5	191
+103	kali-santarana	Kali Santarana	कलिसन्तरणोपनिषत्	Krishna Yajurveda		कलिसन्तरणोपनिषत्	348185	5	49
+104	jabali	Jabali	जाबाल्युपनिषत्	Samaveda		ईशादिविंशोत्तरशतोपनिषदः/उपनिषद‌-१०१-११०	142397	741	747
+105	saubhagyalakshmi	Saubhagyalakshmi	सौभाग्यलक्ष्म्युपनिषत्	Rigveda		सौभाग्यलक्ष्म्युपनिषत्	362783	4	183
+106	sarasvati-rahasya	Sarasvati Rahasya	सरस्वतीरहस्योपनिषत्	Krishna Yajurveda		सरस्वतीरहस्योपनिषत्	403764	6	273
+107	bahvricha	Bahvricha	बह्वृचोपनिषत्	Rigveda		बह्वृचोपनिषत्	100784	8	98
+108	muktika	Muktika	मुक्तिकोपनिषत्	Shukla Yajurveda		मुक्तिकोपनिषत्	333651	4	482

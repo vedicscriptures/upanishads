@@ -2,6 +2,8 @@
 
 This repository holds the Sanskrit texts used by the [Vedic Scriptures Upanishads API](https://vedicscriptures.github.io/upanishads/). Each JSON file in `texts/` names its edition, language, source and license.
 
+The collection contains all **108 Upanishads in Muktika order**, with **8,328 API records**. The [online library](https://vedicscriptures.github.io/docs/upanishads/) has a reader for every work. The [catalogue endpoint](https://vedicscriptures.github.io/upanishads/) lists stable identifiers and counts. See the [edition table for positions 10–108](#editions-for-catalogue-positions-10108) for record counts and pinned sources.
+
 ## Isha Upanishad
 
 [The dataset](texts/isha.json) contains the 18 numbered mantras of the Isha Upanishad, with the source’s Devanagari punctuation and numbering. The opening and closing invocations are available separately in the work metadata.
@@ -109,7 +111,121 @@ Record 493 contains “तत्त्वमसि श्वेतकेतो�
 
 Local numbers follow reading order within the khanda. At [2.3.1 (record 112)](https://vedicscriptures.github.io/upanishads/chandogya/112/) and [6.6.5 (record 480)](https://vedicscriptures.github.io/upanishads/chandogya/480/), the transcription prints ४ and ६ respectively. Both records preserve the printed marker in the Sanskrit text and expose it as `printed_number`.
 
-The [catalog](catalog.json) sets the API's reading order. All nine works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
+The [catalog](catalog.json) sets the Muktika reading order. Download the full collection from the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
+
+## Brihadaranyaka Upanishad
+
+The [reader](https://vedicscriptures.github.io/docs/upanishads/brihadaranyaka/) presents the plain Vajasaneyi edition listed in the [Wikisource index](https://sa.wikisource.org/w/index.php?oldid=315568). Its six adhyayas contain 80, 66, 99, 92, 30 and 75 passages across 47 brahmanas. Each record has a continuous number, an adhyaya, a brahmana and local numbers. At 3.9 the edition goes from printed number 27 to 29. The API preserves the printed markers and adds `printed_number` where it differs from the position in reading order. The work metadata includes the opening invocation and the closing Vajasaneyi colophon. Record 37 contains “असतो मा” at 1.3.28. [Open record 37 in the playground](https://vedicscriptures.github.io/?resource=upanishads/brihadaranyaka/37#playground).
+
+## Editions for catalogue positions 10–108
+
+All editions in the table are Devanagari transcriptions by Sanskrit Wikisource contributors. Their JSON adaptations use [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each source link identifies the exact revision. The Veda labels and catalogue positions follow the [108-work index, revision 418102](https://sa.wikisource.org/w/index.php?oldid=418102). Colophons retain the wording of the chosen editions, including any differences in attribution.
+
+The API numbers records in reading order. Brihadaranyaka follows its three-part printed references, and Shvetashvatara follows 113 numbered mantras across six chapters. For the other new works, a *passage* follows a source paragraph or a printed verse ending. Unnumbered prose, invocations, section headings and closing formulas can occupy records. `mantra_count` gives the number of API records. `record_unit` and `numbering_note` describe how to interpret them. Nrisimha Tapani includes both Purva and Uttara, and Darshana includes all ten khandas.
+
+Narayana, Advayataraka and Jabali use their named sections in the Wikisource anthology *Ishadi-vimshottara-shatopanishadah*. Its [index](https://sa.wikisource.org/w/index.php?oldid=100437) identifies the transcription as OCR requiring proofreading. The import removes page markers and website formatting, preserves source spellings and printed numbers, and adds API numbering. Some source pages contain nonstandard transliteration, variant readings and typesetting artifacts. The [edition manifest](scripts/muktika_editions.tsv) records the page, revision and source-line bounds used for every new work. The Jabali entry follows the Pippalada–Jabali text. Tripadvibhuti Mahanarayana follows the Atharvaveda work of that title.
+
+| No. | Upanishad | Veda | API records | Wikisource revisions |
+| ---: | --- | --- | ---: | --- |
+| 10 | [Brihadaranyaka](texts/brihadaranyaka.json) | Shukla Yajurveda | 442 | [308886](https://sa.wikisource.org/w/index.php?oldid=308886), [308061](https://sa.wikisource.org/w/index.php?oldid=308061), [311982](https://sa.wikisource.org/w/index.php?oldid=311982), [324841](https://sa.wikisource.org/w/index.php?oldid=324841), [324627](https://sa.wikisource.org/w/index.php?oldid=324627), [300812](https://sa.wikisource.org/w/index.php?oldid=300812) |
+| 11 | [Brahma](texts/brahma.json) | Krishna Yajurveda | 6 | [328449](https://sa.wikisource.org/w/index.php?oldid=328449) |
+| 12 | [Kaivalya](texts/kaivalya.json) | Krishna Yajurveda | 31 | [407195](https://sa.wikisource.org/w/index.php?oldid=407195) |
+| 13 | [Jabala](texts/jabala.json) | Shukla Yajurveda | 15 | [100821](https://sa.wikisource.org/w/index.php?oldid=100821) |
+| 14 | [Shvetashvatara](texts/shvetashvatara.json) | Krishna Yajurveda | 113 | [95888](https://sa.wikisource.org/w/index.php?oldid=95888), [41460](https://sa.wikisource.org/w/index.php?oldid=41460), [145853](https://sa.wikisource.org/w/index.php?oldid=145853), [41458](https://sa.wikisource.org/w/index.php?oldid=41458), [41457](https://sa.wikisource.org/w/index.php?oldid=41457), [41456](https://sa.wikisource.org/w/index.php?oldid=41456) |
+| 15 | [Hamsa](texts/hamsa.json) | Shukla Yajurveda | 24 | [409755](https://sa.wikisource.org/w/index.php?oldid=409755) |
+| 16 | [Aruneya](texts/aruneya.json) | Samaveda | 8 | [37759](https://sa.wikisource.org/w/index.php?oldid=37759) |
+| 17 | [Garbha](texts/garbha.json) | Krishna Yajurveda | 9 | [37849](https://sa.wikisource.org/w/index.php?oldid=37849) |
+| 18 | [Narayana](texts/narayana.json) | Krishna Yajurveda | 6 | [142388](https://sa.wikisource.org/w/index.php?oldid=142388) |
+| 19 | [Paramahamsa](texts/paramahamsa.json) | Shukla Yajurveda | 7 | [37944](https://sa.wikisource.org/w/index.php?oldid=37944) |
+| 20 | [Amritabindu](texts/amritabindu.json) | Krishna Yajurveda | 24 | [408674](https://sa.wikisource.org/w/index.php?oldid=408674) |
+| 21 | [Amritanada](texts/amritanada.json) | Krishna Yajurveda | 42 | [230001](https://sa.wikisource.org/w/index.php?oldid=230001) |
+| 22 | [Atharvashiras](texts/atharvashiras.json) | Atharvaveda | 43 | [328213](https://sa.wikisource.org/w/index.php?oldid=328213) |
+| 23 | [Atharvashikha](texts/atharvashikha.json) | Atharvaveda | 5 | [230009](https://sa.wikisource.org/w/index.php?oldid=230009) |
+| 24 | [Maitrayani](texts/maitrayani.json) | Samaveda | 104 | [58143](https://sa.wikisource.org/w/index.php?oldid=58143) |
+| 25 | [Kaushitaki Brahmana](texts/kaushitaki-brahmana.json) | Samaveda | 57 | [155878](https://sa.wikisource.org/w/index.php?oldid=155878) |
+| 26 | [Brihajjabala](texts/brihajjabala.json) | Atharvaveda | 155 | [321619](https://sa.wikisource.org/w/index.php?oldid=321619) |
+| 27 | [Nrisimha Tapani](texts/nrisimha-tapani.json) | Atharvaveda | 125 | [369108](https://sa.wikisource.org/w/index.php?oldid=369108), [369115](https://sa.wikisource.org/w/index.php?oldid=369115) |
+| 28 | [Kalagnirudra](texts/kalagnirudra.json) | Krishna Yajurveda | 13 | [58155](https://sa.wikisource.org/w/index.php?oldid=58155) |
+| 29 | [Maitreyi](texts/maitreyi.json) | Samaveda | 80 | [65653](https://sa.wikisource.org/w/index.php?oldid=65653) |
+| 30 | [Subala](texts/subala.json) | Shukla Yajurveda | 86 | [334288](https://sa.wikisource.org/w/index.php?oldid=334288) |
+| 31 | [Kshurika](texts/kshurika.json) | Krishna Yajurveda | 28 | [58161](https://sa.wikisource.org/w/index.php?oldid=58161) |
+| 32 | [Mantrika](texts/mantrika.json) | Shukla Yajurveda | 22 | [58163](https://sa.wikisource.org/w/index.php?oldid=58163) |
+| 33 | [Sarvasara](texts/sarvasara.json) | Krishna Yajurveda | 24 | [58165](https://sa.wikisource.org/w/index.php?oldid=58165) |
+| 34 | [Niralamba](texts/niralamba.json) | Shukla Yajurveda | 44 | [58167](https://sa.wikisource.org/w/index.php?oldid=58167) |
+| 35 | [Shuka Rahasya](texts/shuka-rahasya.json) | Krishna Yajurveda | 60 | [58169](https://sa.wikisource.org/w/index.php?oldid=58169) |
+| 36 | [Vajrasuchika](texts/vajrasuchika.json) | Samaveda | 13 | [398307](https://sa.wikisource.org/w/index.php?oldid=398307) |
+| 37 | [Tejobindu](texts/tejobindu.json) | Krishna Yajurveda | 479 | [418579](https://sa.wikisource.org/w/index.php?oldid=418579) |
+| 38 | [Nadabindu](texts/nadabindu.json) | Rigveda | 59 | [58178](https://sa.wikisource.org/w/index.php?oldid=58178) |
+| 39 | [Dhyanabindu](texts/dhyanabindu.json) | Krishna Yajurveda | 121 | [330628](https://sa.wikisource.org/w/index.php?oldid=330628) |
+| 40 | [Brahmavidya](texts/brahmavidya.json) | Krishna Yajurveda | 112 | [58182](https://sa.wikisource.org/w/index.php?oldid=58182) |
+| 41 | [Yogatattva](texts/yogatattva.json) | Krishna Yajurveda | 147 | [404678](https://sa.wikisource.org/w/index.php?oldid=404678) |
+| 42 | [Atmabodha](texts/atmabodha.json) | Samaveda | 44 | [230213](https://sa.wikisource.org/w/index.php?oldid=230213) |
+| 43 | [Narada Parivrajaka](texts/narada-parivrajaka.json) | Atharvaveda | 246 | [316012](https://sa.wikisource.org/w/index.php?oldid=316012) |
+| 44 | [Trishikhi Brahmana](texts/trishikhi-brahmana.json) | Shukla Yajurveda | 180 | [404681](https://sa.wikisource.org/w/index.php?oldid=404681) |
+| 45 | [Sita](texts/sita.json) | Atharvaveda | 39 | [58190](https://sa.wikisource.org/w/index.php?oldid=58190) |
+| 46 | [Yoga Chudamani](texts/yoga-chudamani.json) | Samaveda | 124 | [404679](https://sa.wikisource.org/w/index.php?oldid=404679) |
+| 47 | [Nirvana](texts/nirvana.json) | Rigveda | 11 | [58194](https://sa.wikisource.org/w/index.php?oldid=58194) |
+| 48 | [Mandala Brahmana](texts/mandala-brahmana.json) | Shukla Yajurveda | 97 | [415193](https://sa.wikisource.org/w/index.php?oldid=415193) |
+| 49 | [Dakshinamurti](texts/dakshinamurti.json) | Krishna Yajurveda | 36 | [58198](https://sa.wikisource.org/w/index.php?oldid=58198) |
+| 50 | [Sharabha](texts/sharabha.json) | Atharvaveda | 37 | [400744](https://sa.wikisource.org/w/index.php?oldid=400744) |
+| 51 | [Skanda](texts/skanda.json) | Krishna Yajurveda | 19 | [100461](https://sa.wikisource.org/w/index.php?oldid=100461) |
+| 52 | [Tripadvibhuti Mahanarayana](texts/tripadvibhuti-mahanarayana.json) | Atharvaveda | 18 | [207959](https://sa.wikisource.org/w/index.php?oldid=207959) |
+| 53 | [Advayataraka](texts/advayataraka.json) | Shukla Yajurveda | 2 | [200639](https://sa.wikisource.org/w/index.php?oldid=200639) |
+| 54 | [Rama Rahasya](texts/rama-rahasya.json) | Atharvaveda | 156 | [408336](https://sa.wikisource.org/w/index.php?oldid=408336) |
+| 55 | [Rama Tapani](texts/rama-tapani.json) | Atharvaveda | 247 | [409976](https://sa.wikisource.org/w/index.php?oldid=409976) |
+| 56 | [Vasudeva](texts/vasudeva.json) | Samaveda | 3 | [161291](https://sa.wikisource.org/w/index.php?oldid=161291) |
+| 57 | [Mudgala](texts/mudgala.json) | Samaveda | 38 | [100468](https://sa.wikisource.org/w/index.php?oldid=100468) |
+| 58 | [Shandilya](texts/shandilya.json) | Atharvaveda | 83 | [415393](https://sa.wikisource.org/w/index.php?oldid=415393) |
+| 59 | [Paingala](texts/paingala.json) | Shukla Yajurveda | 32 | [242174](https://sa.wikisource.org/w/index.php?oldid=242174) |
+| 60 | [Bhikshuka](texts/bhikshuka.json) | Shukla Yajurveda | 1 | [100471](https://sa.wikisource.org/w/index.php?oldid=100471) |
+| 61 | [Maha](texts/maha.json) | Samaveda | 548 | [103864](https://sa.wikisource.org/w/index.php?oldid=103864) |
+| 62 | [Shariraka](texts/shariraka.json) | Krishna Yajurveda | 13 | [100477](https://sa.wikisource.org/w/index.php?oldid=100477) |
+| 63 | [Yoga Shikha](texts/yoga-shikha.json) | Krishna Yajurveda | 396 | [404675](https://sa.wikisource.org/w/index.php?oldid=404675) |
+| 64 | [Turiyatita Avadhuta](texts/turiyatita-avadhuta.json) | Shukla Yajurveda | 3 | [100479](https://sa.wikisource.org/w/index.php?oldid=100479) |
+| 65 | [Sannyasa](texts/sannyasa.json) | Samaveda | 111 | [403273](https://sa.wikisource.org/w/index.php?oldid=403273) |
+| 66 | [Paramahamsa Parivrajaka](texts/paramahamsa-parivrajaka.json) | Atharvaveda | 1 | [100826](https://sa.wikisource.org/w/index.php?oldid=100826) |
+| 67 | [Akshamalika](texts/akshamalika.json) | Rigveda | 4 | [100747](https://sa.wikisource.org/w/index.php?oldid=100747) |
+| 68 | [Avyakta](texts/avyakta.json) | Samaveda | 8 | [100748](https://sa.wikisource.org/w/index.php?oldid=100748) |
+| 69 | [Ekakshara](texts/ekakshara.json) | Krishna Yajurveda | 15 | [400462](https://sa.wikisource.org/w/index.php?oldid=400462) |
+| 70 | [Annapurna](texts/annapurna.json) | Atharvaveda | 347 | [399924](https://sa.wikisource.org/w/index.php?oldid=399924) |
+| 71 | [Surya](texts/surya.json) | Samaveda | 7 | [100751](https://sa.wikisource.org/w/index.php?oldid=100751) |
+| 72 | [Akshi](texts/akshi.json) | Krishna Yajurveda | 52 | [100752](https://sa.wikisource.org/w/index.php?oldid=100752) |
+| 73 | [Adhyatma](texts/adhyatma.json) | Shukla Yajurveda | 74 | [334287](https://sa.wikisource.org/w/index.php?oldid=334287) |
+| 74 | [Kundika](texts/kundika.json) | Samaveda | 34 | [100754](https://sa.wikisource.org/w/index.php?oldid=100754) |
+| 75 | [Savitri](texts/savitri.json) | Samaveda | 22 | [418204](https://sa.wikisource.org/w/index.php?oldid=418204) |
+| 76 | [Atma](texts/atma.json) | Samaveda | 33 | [100756](https://sa.wikisource.org/w/index.php?oldid=100756) |
+| 77 | [Pashupatabrahma](texts/pashupatabrahma.json) | Atharvaveda | 51 | [140502](https://sa.wikisource.org/w/index.php?oldid=140502) |
+| 78 | [Parabrahma](texts/parabrahma.json) | Atharvaveda | 18 | [100758](https://sa.wikisource.org/w/index.php?oldid=100758) |
+| 79 | [Avadhuta](texts/avadhuta.json) | Krishna Yajurveda | 36 | [100759](https://sa.wikisource.org/w/index.php?oldid=100759) |
+| 80 | [Tripura Tapini](texts/tripura-tapini.json) | Atharvaveda | 32 | [267045](https://sa.wikisource.org/w/index.php?oldid=267045) |
+| 81 | [Devi](texts/devi.json) | Atharvaveda | 36 | [100761](https://sa.wikisource.org/w/index.php?oldid=100761) |
+| 82 | [Tripura](texts/tripura.json) | Rigveda | 19 | [330035](https://sa.wikisource.org/w/index.php?oldid=330035) |
+| 83 | [Katharudra](texts/katharudra.json) | Krishna Yajurveda | 49 | [100763](https://sa.wikisource.org/w/index.php?oldid=100763) |
+| 84 | [Bhavana](texts/bhavana.json) | Atharvaveda | 39 | [413300](https://sa.wikisource.org/w/index.php?oldid=413300) |
+| 85 | [Rudra Hridaya](texts/rudra-hridaya.json) | Krishna Yajurveda | 54 | [100765](https://sa.wikisource.org/w/index.php?oldid=100765) |
+| 86 | [Yoga Kundalini](texts/yoga-kundalini.json) | Krishna Yajurveda | 177 | [404680](https://sa.wikisource.org/w/index.php?oldid=404680) |
+| 87 | [Bhasma Jabala](texts/bhasma-jabala.json) | Atharvaveda | 5 | [100767](https://sa.wikisource.org/w/index.php?oldid=100767) |
+| 88 | [Rudraksha Jabala](texts/rudraksha-jabala.json) | Samaveda | 47 | [100768](https://sa.wikisource.org/w/index.php?oldid=100768) |
+| 89 | [Ganapati](texts/ganapati.json) | Atharvaveda | 20 | [100769](https://sa.wikisource.org/w/index.php?oldid=100769) |
+| 90 | [Darshana](texts/darshana.json) | Samaveda | 243 | [398071](https://sa.wikisource.org/w/index.php?oldid=398071), [398052](https://sa.wikisource.org/w/index.php?oldid=398052), [398054](https://sa.wikisource.org/w/index.php?oldid=398054), [398070](https://sa.wikisource.org/w/index.php?oldid=398070), [398058](https://sa.wikisource.org/w/index.php?oldid=398058), [398060](https://sa.wikisource.org/w/index.php?oldid=398060), [398062](https://sa.wikisource.org/w/index.php?oldid=398062), [398064](https://sa.wikisource.org/w/index.php?oldid=398064), [398066](https://sa.wikisource.org/w/index.php?oldid=398066), [398068](https://sa.wikisource.org/w/index.php?oldid=398068) |
+| 91 | [Tarasara](texts/tarasara.json) | Shukla Yajurveda | 19 | [100770](https://sa.wikisource.org/w/index.php?oldid=100770) |
+| 92 | [Mahavakya](texts/mahavakya.json) | Atharvaveda | 3 | [100771](https://sa.wikisource.org/w/index.php?oldid=100771) |
+| 93 | [Panchabrahma](texts/panchabrahma.json) | Krishna Yajurveda | 42 | [100772](https://sa.wikisource.org/w/index.php?oldid=100772) |
+| 94 | [Pranagnihotra](texts/pranagnihotra.json) | Krishna Yajurveda | 16 | [164412](https://sa.wikisource.org/w/index.php?oldid=164412) |
+| 95 | [Gopala Tapani](texts/gopala-tapani.json) | Atharvaveda | 108 | [100774](https://sa.wikisource.org/w/index.php?oldid=100774) |
+| 96 | [Krishna](texts/krishna.json) | Atharvaveda | 58 | [351795](https://sa.wikisource.org/w/index.php?oldid=351795) |
+| 97 | [Yajnavalkya](texts/yajnavalkya.json) | Shukla Yajurveda | 36 | [230217](https://sa.wikisource.org/w/index.php?oldid=230217) |
+| 98 | [Varaha](texts/varaha.json) | Krishna Yajurveda | 269 | [351123](https://sa.wikisource.org/w/index.php?oldid=351123) |
+| 99 | [Shatyayaniya](texts/shatyayaniya.json) | Shukla Yajurveda | 45 | [100778](https://sa.wikisource.org/w/index.php?oldid=100778) |
+| 100 | [Hayagriva](texts/hayagriva.json) | Atharvaveda | 17 | [100779](https://sa.wikisource.org/w/index.php?oldid=100779) |
+| 101 | [Dattatreya](texts/dattatreya.json) | Atharvaveda | 1 | [37914](https://sa.wikisource.org/w/index.php?oldid=37914) |
+| 102 | [Garuda](texts/garuda.json) | Atharvaveda | 37 | [100780](https://sa.wikisource.org/w/index.php?oldid=100780) |
+| 103 | [Kali Santarana](texts/kali-santarana.json) | Krishna Yajurveda | 10 | [348185](https://sa.wikisource.org/w/index.php?oldid=348185) |
+| 104 | [Jabali](texts/jabali.json) | Samaveda | 3 | [142397](https://sa.wikisource.org/w/index.php?oldid=142397) |
+| 105 | [Saubhagyalakshmi](texts/saubhagyalakshmi.json) | Rigveda | 32 | [362783](https://sa.wikisource.org/w/index.php?oldid=362783) |
+| 106 | [Sarasvati Rahasya](texts/sarasvati-rahasya.json) | Krishna Yajurveda | 57 | [403764](https://sa.wikisource.org/w/index.php?oldid=403764) |
+| 107 | [Bahvricha](texts/bahvricha.json) | Rigveda | 11 | [100784](https://sa.wikisource.org/w/index.php?oldid=100784) |
+| 108 | [Muktika](texts/muktika.json) | Shukla Yajurveda | 142 | [333651](https://sa.wikisource.org/w/index.php?oldid=333651) |
 
 ## Source and license
 
@@ -131,4 +247,6 @@ The Aitareya transcription follows [ऐतरेयोपनिषद्, revisi
 
 The Chandogya transcription is by Sanskrit Wikisource contributors, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [work index, revision 226101](https://sa.wikisource.org/w/index.php?oldid=226101), lists all eight chapters. The [chapter table](#chandogya-upanishad) links each exact revision. Its Samaveda affiliation follows the [Wikisource catalogue](https://sa.wikisource.org/w/index.php?oldid=418102). The import splits passages at printed numbers, including adjacent passages on the same line. It preserves Sanskrit link labels and punctuation, separates the surrounding prayers and colophon, trims outer whitespace and omits editorial notes, navigation and media.
 
-Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_chandogya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py`, `scripts/import_mundaka.py`, `scripts/import_mandukya.py`, `scripts/import_taittiriya.py` and `scripts/import_aitareya.py`. Website builds read the checked-in JSON.
+Catalogue positions 10–108 use the pinned editions in the [table above](#editions-for-catalogue-positions-10108). Run `python3 scripts/import_muktika.py` to reproduce all 99 works.
+
+For positions 1–9, run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_chandogya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py`, `scripts/import_mundaka.py`, `scripts/import_mandukya.py`, `scripts/import_taittiriya.py` and `scripts/import_aitareya.py`. Website builds read the checked-in JSON.
