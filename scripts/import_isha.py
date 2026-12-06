@@ -3,28 +3,15 @@
 import json
 import re
 from pathlib import Path
-from urllib.parse import urlencode
-from urllib.request import Request, urlopen
+from wikisource import read_revision
 
 
 REVISION = 37761
 
 
 def import_text():
-    query = urlencode({
-        "action": "query", "prop": "revisions", "revids": REVISION,
-        "rvprop": "ids|content", "rvslots": "main", "format": "json", "formatversion": 2,
-    })
-    request = Request("https://sa.wikisource.org/w/api.php?" + query, headers={
-        "User-Agent": "VedicScriptures-Upanishads (https://github.com/vedicscriptures/upanishads)"
-    })
-    with urlopen(request, timeout=30) as response:
-        page, = json.load(response)["query"]["pages"]
-    revision, = page["revisions"]
-    if revision["revid"] != REVISION or page["title"] != "ईशोपनिषत्":
-        raise ValueError("Unexpected source edition")
-
-    wikitext = revision["slots"]["main"]["content"]
+    title = "ईशोपनिषत्"
+    wikitext = read_revision(title, REVISION)
     pre = wikitext.split("<pre>", 1)[1].split("</pre>", 1)[0].strip()
     opening, body = pre.split("॥ अथ ईशोपनिषत् ॥")
     body, closing = body.split("॥ इति ईशोपनिषत् ॥")
@@ -38,7 +25,7 @@ def import_text():
         raise ValueError("This edition contains 18 numbered mantras")
 
     return {
-        "id": "isha", "title": "Isha Upanishad", "name": page["title"],
+        "id": "isha", "title": "Isha Upanishad", "name": title,
         "language": "sa", "veda": "Shukla Yajurveda", "mantra_count": len(mantras),
         "source": {
             "attribution": "Sanskrit Wikisource contributors, ईशोपनिषत्",
