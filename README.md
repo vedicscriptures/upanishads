@@ -90,7 +90,26 @@ This repository holds the Sanskrit texts used by the [Vedic Scriptures Upanishad
 
 Every record carries its continuous `number`, `adhyaya` and `number_in_adhyaya`. Chapter 1 also includes `khanda` and `number_in_khanda`. Record 32 contains “प्रज्ञानं ब्रह्म” in chapter 3, mantra 3. [Open it in the playground](https://vedicscriptures.github.io/?resource=upanishads/aitareya/32#playground).
 
-The [catalog](catalog.json) sets the API's reading order. All eight works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
+## Chandogya Upanishad
+
+[Chandogya](texts/chandogya.json) contains 631 numbered passages of the Samaveda in eight adhyayas and 154 khandas. Open a chapter in the [reader](https://vedicscriptures.github.io/docs/upanishads/chandogya/) to jump to a khanda. The [work endpoint](https://vedicscriptures.github.io/upanishads/chandogya/) gives the divisions, both invocations and the colophon. Each passage includes its continuous `number`, `adhyaya`, `number_in_adhyaya`, `khanda` and `number_in_khanda`.
+
+| Adhyaya | Khandas | Passages | API records | Wikisource revision |
+| ---: | ---: | ---: | --- | --- |
+| 1 | 13 | 104 | [1](https://vedicscriptures.github.io/upanishads/chandogya/1/)–104 | [409248](https://sa.wikisource.org/w/index.php?oldid=409248) |
+| 2 | 24 | 82 | [105](https://vedicscriptures.github.io/upanishads/chandogya/105/)–186 | [311182](https://sa.wikisource.org/w/index.php?oldid=311182) |
+| 3 | 19 | 95 | [187](https://vedicscriptures.github.io/upanishads/chandogya/187/)–281 | [369805](https://sa.wikisource.org/w/index.php?oldid=369805) |
+| 4 | 17 | 79 | [282](https://vedicscriptures.github.io/upanishads/chandogya/282/)–360 | [334286](https://sa.wikisource.org/w/index.php?oldid=334286) |
+| 5 | 24 | 89 | [361](https://vedicscriptures.github.io/upanishads/chandogya/361/)–449 | [223617](https://sa.wikisource.org/w/index.php?oldid=223617) |
+| 6 | 16 | 69 | [450](https://vedicscriptures.github.io/upanishads/chandogya/450/)–518 | [223618](https://sa.wikisource.org/w/index.php?oldid=223618) |
+| 7 | 26 | 51 | [519](https://vedicscriptures.github.io/upanishads/chandogya/519/)–569 | [223782](https://sa.wikisource.org/w/index.php?oldid=223782) |
+| 8 | 15 | 62 | [570](https://vedicscriptures.github.io/upanishads/chandogya/570/)–631 | [403509](https://sa.wikisource.org/w/index.php?oldid=403509) |
+
+Record 493 contains “तत्त्वमसि श्वेतकेतो” at 6.8.7. [Try it in the playground](https://vedicscriptures.github.io/?resource=upanishads/chandogya/493#playground).
+
+Local numbers follow reading order within the khanda. At [2.3.1 (record 112)](https://vedicscriptures.github.io/upanishads/chandogya/112/) and [6.6.5 (record 480)](https://vedicscriptures.github.io/upanishads/chandogya/480/), the transcription prints ४ and ६ respectively. Both records preserve the printed marker in the Sanskrit text and expose it as `printed_number`.
+
+The [catalog](catalog.json) sets the API's reading order. All nine works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
 
 ## Source and license
 
@@ -110,4 +129,6 @@ The Taittiriya text follows the three Sanskrit Wikisource revisions listed above
 
 The Aitareya transcription follows [ऐतरेयोपनिषद्, revision 230282](https://sa.wikisource.org/w/index.php?oldid=230282) by Sanskrit Wikisource contributors, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [Wikisource catalogue](https://sa.wikisource.org/w/index.php?oldid=418102) identifies its Rigveda affiliation. The JSON preserves Sanskrit wording, punctuation and printed numbers, separates the opening invocation and final colophon, trims outer paragraph whitespace and omits navigation and further-reading links. Continuous and chapter-local numbers are supplied alongside the source’s khanda-local numbers in chapter 1.
 
-Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_aitareya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py`, `scripts/import_mundaka.py`, `scripts/import_mandukya.py` and `scripts/import_taittiriya.py`. Website builds read the checked-in JSON.
+The Chandogya transcription is by Sanskrit Wikisource contributors, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [work index, revision 226101](https://sa.wikisource.org/w/index.php?oldid=226101), lists all eight chapters. The [chapter table](#chandogya-upanishad) links each exact revision. Its Samaveda affiliation follows the [Wikisource catalogue](https://sa.wikisource.org/w/index.php?oldid=418102). The import splits passages at printed numbers, including adjacent passages on the same line. It preserves Sanskrit link labels and punctuation, separates the surrounding prayers and colophon, trims outer whitespace and omits editorial notes, navigation and media.
+
+Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_chandogya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py`, `scripts/import_mundaka.py`, `scripts/import_mandukya.py`, `scripts/import_taittiriya.py` and `scripts/import_aitareya.py`. Website builds read the checked-in JSON.
