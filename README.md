@@ -123,7 +123,19 @@ All editions in the table are Devanagari transcriptions by Sanskrit Wikisource c
 
 The API numbers records in reading order. Brihadaranyaka follows its three-part printed references, and Shvetashvatara follows 113 numbered mantras across six chapters. For the other new works, a *passage* follows a source paragraph or a printed verse ending. Unnumbered prose, invocations, section headings and closing formulas can occupy records. `mantra_count` gives the number of API records. `record_unit` and `numbering_note` describe how to interpret them. Nrisimha Tapani includes both Purva and Uttara, and Darshana includes all ten khandas.
 
-Narayana, Advayataraka and Jabali use their named sections in the Wikisource anthology *Ishadi-vimshottara-shatopanishadah*. Its [index](https://sa.wikisource.org/w/index.php?oldid=100437) identifies the transcription as OCR requiring proofreading. The import removes page markers and website formatting, preserves source spellings and printed numbers, and adds API numbering. Some source pages contain nonstandard transliteration, variant readings and typesetting artifacts. The [edition manifest](scripts/muktika_editions.tsv) records the page, revision and source-line bounds used for every new work. The Jabali entry follows the Pippalada–Jabali text. Tripadvibhuti Mahanarayana follows the Atharvaveda work of that title.
+The edition manifest records the Wikisource revision and line range used for each work. Some editions contain nonstandard transliteration, variant readings and typesetting artifacts. The Jabali entry follows the Pippalada–Jabali dialogue. Tripadvibhuti Mahanarayana follows the Atharvaveda work of that title. [Edition manifest](scripts/muktika_editions.tsv)
+
+### Scan-checked anthology texts
+
+The Narayana, Advayataraka and Jabali passages were proofread against *ईशादिविंशोत्तरशतोपनिषदः*, fifth edition, edited by Narayana Ram Acharya and printed by Nirnaya Sagar Press in Bombay in 1948. The base OCR is credited to Sanskrit Wikisource contributors. The corrected transcriptions and JSON adaptations are licensed under CC BY-SA 4.0. [Printed title page](https://archive.org/details/120UpanishadSan/page/n1/mode/1up) · [Wikisource anthology](https://sa.wikisource.org/w/index.php?oldid=100437) · [License](https://creativecommons.org/licenses/by-sa/4.0/)
+
+| Work | Printed pages | API passages | Example correction |
+| --- | --- | ---: | --- |
+| Narayana | [151–152](https://archive.org/details/120UpanishadSan/page/n165/mode/1up) | 1–6 | निर्बिकल्पो → निर्विकल्पो |
+| Advayataraka | [384–386](https://archive.org/details/120UpanishadSan/page/n398/mode/1up) | 1–2 | विष्णुभुक्तो → विष्णुभक्तो |
+| Jabali | [627–628](https://archive.org/details/120UpanishadSan/page/n641/mode/1up) | 1–3 | प्रातःस्वनं → प्रातःसवनं |
+
+The importer rejoins words broken across printed lines, restores spacing and applies the recorded readings. Advayataraka passage 1 retains the printed परमगुपदेशेन (p. 385) and वेदेत्युपनित् (p. 386). The page references use the numbers printed in the book. The public passage numbers follow the existing API order. [Page-by-page corrections](scripts/anthology_corrections.tsv)
 
 | No. | Upanishad | Veda | API records | Wikisource revisions |
 | ---: | --- | --- | ---: | --- |

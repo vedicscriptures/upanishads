@@ -16,6 +16,10 @@ CATALOG_REVISION = 418102
 VERSE_END = re.compile(r"(?:॥|\|\|)\s*[०-९0-9]+(?:\s*[.।,/-]\s*[०-९0-9]+)*\s*(?:॥|\|\|)")
 BRIHAD_END = re.compile(r"([०-९]+)\s*[,\.]\s*([०-९]+)\s*[,.]\s*([०-९]+)\s*॥")
 LICENSE = "https://creativecommons.org/licenses/by-sa/4.0/"
+ANTHOLOGY_SCAN = "https://archive.org/details/120UpanishadSan"
+# Printed page range and zero-based BookReader leaf of the opening page.
+ANTHOLOGY_PAGES = {"narayana": (151, 152, 165), "advayataraka": (384, 386, 398),
+                   "jabali": (627, 628, 641)}
 
 
 def url(revision):
@@ -93,6 +97,26 @@ def brihadaranyaka(chapters):
     return records, divisions
 
 
+def proofread_anthology(slug, records):
+    """Apply readings collated against the 1948 printing after assigning stable passage IDs."""
+    for row in records:
+        # A double hyphen introduces a quotation. Single hyphens mark print line wraps.
+        text = row["text"].replace("--", "—").replace("-", "")
+        text = re.sub(r"\s*([।॥—])\s*", r" \1 ", text)
+        row["text"] = " ".join(text.split())
+
+    with (ROOT / "scripts" / "anthology_corrections.tsv").open(encoding="utf-8") as f:
+        for entry in csv.DictReader(f, delimiter="\t"):
+            if entry["work"] != slug:
+                continue
+            before, after = entry["ocr"], entry["print"]
+            matches = [row for row in records if before in row["text"]]
+            if len(matches) != 1 or matches[0]["text"].count(before) != 1:
+                raise ValueError(f"Ambiguous or missing OCR reading on p. {entry['printed_page']}: {before}")
+            row = matches[0]
+            row["text"] = row["text"].replace(before, after)
+
+
 def make_work(editions, read=read_revision):
     work = editions[0]
     pieces, sources, raw_pages = [], [], []
@@ -139,6 +163,15 @@ def make_work(editions, read=read_revision):
             if len(editions) > 1:
                 extra.setdefault("parts", []).append({"number": part, "name": edition["part"],
                                                      "first": first + 1, "last": len(records)})
+    changes = ("Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus "
+               "and page furniture, and assigned continuous passage numbers.")
+    if work["id"] in ANTHOLOGY_PAGES:
+        proofread_anthology(work["id"], records)
+        first, last, leaf = ANTHOLOGY_PAGES[work["id"]]
+        sources.append({"title": "ईशादिविंशोत्तरशतोपनिषदः", "editor": "Narayana Ram Acharya",
+                        "publisher": "Nirnaya Sagar Press, Bombay", "edition": 5, "year": 1948,
+                        "printed_pages": [first, last], "url": f"{ANTHOLOGY_SCAN}/page/n{leaf}/mode/1up"})
+        changes += " Proofread against the printed pages, joined words split at line endings and normalized spacing."
     for row in records:
         if not re.search(r"[अ-हॐ]", row["text"]) or re.search(r"https?://|\[\[|\]\]|<\w|\{\{", row["text"]):
             raise ValueError(f"Unprocessed content in {work['id']} record {row['number']}: {row['text'][:90]}")
@@ -150,8 +183,7 @@ def make_work(editions, read=read_revision):
         "numbering_note": note, **extra,
         "source": {"attribution": "Sanskrit Wikisource contributors", "url": sources[0]["url"],
                    "editions": sources, "catalog_url": url(CATALOG_REVISION), "license": "CC BY-SA 4.0",
-                   "license_url": LICENSE, "changes": "Selected the Sanskrit text, removed wiki markup, navigation, "
-                   "media, editorial apparatus and page furniture, and assigned continuous passage numbers."},
+                   "license_url": LICENSE, "changes": changes},
         "mantras": records,
     }
 
