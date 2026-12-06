@@ -66,7 +66,17 @@ This repository holds the Sanskrit texts used by the [Vedic Scriptures Upanishad
 
 [Mandukya](texts/mandukya.json) contains twelve Sanskrit mantras in one sequence. The [reader](https://vedicscriptures.github.io/docs/upanishads/mandukya/) and [work endpoint](https://vedicscriptures.github.io/upanishads/mandukya/) include the opening invocation and closing colophon. Use `/upanishads/mandukya/1/` through `/upanishads/mandukya/12/` for individual mantras. In the [playground](https://vedicscriptures.github.io/?resource=upanishads/mandukya/2#playground), select **Upanishads → Mantra → Mandukya Upanishad** and choose a number.
 
-The [catalog](catalog.json) sets the API's reading order. All six works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
+## Taittiriya Upanishad
+
+[Taittiriya](texts/taittiriya.json) has 31 anuvakas in three vallis. Each API record contains a complete anuvaka, its continuous `number`, its `valli` and its local `anuvaka` number. The shared `mantra_count` field counts anuvakas for this work. The [work endpoint](https://vedicscriptures.github.io/upanishads/taittiriya/) declares `record_unit` as `anuvaka`. The [reader](https://vedicscriptures.github.io/docs/upanishads/taittiriya/) links to each valli. [Try 2.1 in the playground](https://vedicscriptures.github.io/?resource=upanishads/taittiriya/13#playground).
+
+| Valli | Anuvakas | API records | Sanskrit Wikisource revision |
+| --- | ---: | --- | --- |
+| 1 · शिक्षावल्ली (Shiksha) | 12 | [1](https://vedicscriptures.github.io/upanishads/taittiriya/1/)–12 | [41419](https://sa.wikisource.org/w/index.php?oldid=41419) |
+| 2 · ब्रह्मानन्दवल्ली (Brahmananda) | 9 | [13](https://vedicscriptures.github.io/upanishads/taittiriya/13/)–21 | [41421](https://sa.wikisource.org/w/index.php?oldid=41421) |
+| 3 · भृगुवल्ली (Bhrigu) | 10 | [22](https://vedicscriptures.github.io/upanishads/taittiriya/22/)–[31](https://vedicscriptures.github.io/upanishads/taittiriya/31/) | [41420](https://sa.wikisource.org/w/index.php?oldid=41420) |
+
+The [catalog](catalog.json) sets the API's reading order. All seven works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
 
 ## Source and license
 
@@ -82,4 +92,6 @@ The Mundaka transcription is by Sanskrit Wikisource contributors and is licensed
 
 The Mandukya transcription is by Sanskrit Wikisource contributors and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [source page, माण्डुक्योपनिषत्, revision 414993](https://sa.wikisource.org/w/index.php?oldid=414993), spells the title माण्डूक्योपनिषत् in the text. The [Wikisource catalogue](https://sa.wikisource.org/w/index.php?oldid=418102) identifies the Atharvaveda affiliation. The JSON retains the Sanskrit, line breaks and printed numbers, including the salutation at the start of mantra 1. The unnumbered opening invocation and closing colophon are stored separately.
 
-Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_mandukya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py` and `scripts/import_mundaka.py`. Website builds read the checked-in JSON.
+The Taittiriya text follows the three Sanskrit Wikisource revisions listed above, credited to Sanskrit Wikisource contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [work index](https://sa.wikisource.org/w/index.php?oldid=41423) orders the vallis, and the [catalogue](https://sa.wikisource.org/w/index.php?oldid=418102) identifies the Krishna Yajurveda affiliation. These revisions present the Sanskrit text before later commentary additions. The JSON uses the anuvaka headings as boundaries, keeps the printed subdivisions, removes wiki formatting and trims line-edge whitespace. The first valli repeats its opening prayer as anuvaka 1. Both occurrences are retained. The second valli’s opening invocation, the final prayer and the colophon are stored separately from the numbered records.
+
+Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_taittiriya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py`, `scripts/import_mundaka.py` and `scripts/import_mandukya.py`. Website builds read the checked-in JSON.

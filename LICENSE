@@ -1,4 +1,4 @@
-The Isha, Kena, Katha, Prashna, Mundaka and Mandukya Upanishad transcriptions in texts/ and their JSON
+The Isha, Kena, Katha, Prashna, Mundaka, Mandukya and Taittiriya Upanishad transcriptions in texts/ and their JSON
 adaptations are licensed under Creative Commons Attribution-ShareAlike
 4.0 International. Attribution: Sanskrit Wikisource contributors.
 Isha source: https://sa.wikisource.org/w/index.php?oldid=37761
@@ -8,6 +8,8 @@ The six valli revisions are listed in texts/katha.json and README.md.
 Prashna source: https://sa.wikisource.org/w/index.php?oldid=400463
 Mundaka source: https://sa.wikisource.org/w/index.php?oldid=415828
 Mandukya source: https://sa.wikisource.org/w/index.php?oldid=414993
+Taittiriya index: https://sa.wikisource.org/w/index.php?oldid=41423
+The three valli revisions are listed in texts/taittiriya.json and README.md.
 See README.md and each work's source record for the editorial changes.
 License: https://creativecommons.org/licenses/by-sa/4.0/
 
