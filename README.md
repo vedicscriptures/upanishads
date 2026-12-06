@@ -62,7 +62,11 @@ This repository holds the Sanskrit texts used by the [Vedic Scriptures Upanishad
 | 3.1 | 10 | [44](https://vedicscriptures.github.io/upanishads/mundaka/44/)–53 |
 | 3.2 | 11 | [54](https://vedicscriptures.github.io/upanishads/mundaka/54/)–[64](https://vedicscriptures.github.io/upanishads/mundaka/64/) |
 
-The [catalog](catalog.json) sets the API's reading order. All five works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
+## Mandukya Upanishad
+
+[Mandukya](texts/mandukya.json) contains twelve Sanskrit mantras in one sequence. The [reader](https://vedicscriptures.github.io/docs/upanishads/mandukya/) and [work endpoint](https://vedicscriptures.github.io/upanishads/mandukya/) include the opening invocation and closing colophon. Use `/upanishads/mandukya/1/` through `/upanishads/mandukya/12/` for individual mantras. In the [playground](https://vedicscriptures.github.io/?resource=upanishads/mandukya/2#playground), select **Upanishads → Mantra → Mandukya Upanishad** and choose a number.
+
+The [catalog](catalog.json) sets the API's reading order. All six works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
 
 ## Source and license
 
@@ -76,4 +80,6 @@ The Prashna text follows the Sanskrit Wikisource contributors’ transcription i
 
 The Mundaka transcription is by Sanskrit Wikisource contributors and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The text follows [मुण्डकोपनिषद्, revision 415828](https://sa.wikisource.org/w/index.php?oldid=415828). Its closing formula identifies the Atharvaveda affiliation. The JSON keeps the printed three-part numbers, spelling and punctuation, trims line-edge whitespace and separates the surrounding invocations and final colophon. Both stanzas printed under 2.2.7 appear together in [record 39](https://vedicscriptures.github.io/upanishads/mundaka/39/). The opening invocation includes its salutation, and the closing invocation follows the abbreviated form in this edition.
 
-Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_mundaka.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py` and `scripts/import_prashna.py`. Website builds read the checked-in JSON.
+The Mandukya transcription is by Sanskrit Wikisource contributors and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [source page, माण्डुक्योपनिषत्, revision 414993](https://sa.wikisource.org/w/index.php?oldid=414993), spells the title माण्डूक्योपनिषत् in the text. The [Wikisource catalogue](https://sa.wikisource.org/w/index.php?oldid=418102) identifies the Atharvaveda affiliation. The JSON retains the Sanskrit, line breaks and printed numbers, including the salutation at the start of mantra 1. The unnumbered opening invocation and closing colophon are stored separately.
+
+Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_mandukya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py` and `scripts/import_mundaka.py`. Website builds read the checked-in JSON.
