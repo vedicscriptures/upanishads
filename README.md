@@ -36,7 +36,20 @@ This repository holds the Sanskrit texts used by the [Vedic Scriptures Upanishad
 | 2.2 | 87–101 | [403132](https://sa.wikisource.org/w/index.php?oldid=403132) |
 | 2.3 | 102–120 | [403133](https://sa.wikisource.org/w/index.php?oldid=403133) |
 
-The [catalog](catalog.json) sets the API's reading order. All three works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
+## Prashna Upanishad
+
+[Prashna](texts/prashna.json) contains 67 Sanskrit passages grouped into six questions. The [reader](https://vedicscriptures.github.io/docs/upanishads/prashna/) lets you jump to each question. The [work endpoint](https://vedicscriptures.github.io/upanishads/prashna/) gives the question names, counts and both invocations. Each passage has a continuous `number`, a question number (`prashna`) and a `number_in_prashna`.
+
+| Question | Passages | API records |
+| --- | ---: | --- |
+| 1 | 16 | [1](https://vedicscriptures.github.io/upanishads/prashna/1/)–16 |
+| 2 | 13 | [17](https://vedicscriptures.github.io/upanishads/prashna/17/)–29 |
+| 3 | 12 | [30](https://vedicscriptures.github.io/upanishads/prashna/30/)–41 |
+| 4 | 11 | [42](https://vedicscriptures.github.io/upanishads/prashna/42/)–52 |
+| 5 | 7 | [53](https://vedicscriptures.github.io/upanishads/prashna/53/)–59 |
+| 6 | 8 | [60](https://vedicscriptures.github.io/upanishads/prashna/60/)–[67](https://vedicscriptures.github.io/upanishads/prashna/67/) |
+
+The [catalog](catalog.json) sets the API's reading order. All four works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
 
 ## Source and license
 
@@ -46,4 +59,6 @@ The Kena transcription uses [केनोपनिषद्, revision 407400](ht
 
 The Katha transcription is credited to Sanskrit Wikisource contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The six pinned revisions above supply the text. For the first valli, revision 41260 preserves all 29 printed verse numbers. The JSON retains Sanskrit link labels and the numbered peace invocation and omits the first verse's commentary and the section colophons. The [work index](https://sa.wikisource.org/w/index.php?oldid=41373) identifies the two adhyayas and the [catalogue](https://sa.wikisource.org/wiki/उपनिषदः) gives the Krishna Yajurveda affiliation.
 
-Run `python3 scripts/import_isha.py`, `python3 scripts/import_kena.py` or `python3 scripts/import_katha.py` with Python 3.9 or later to reproduce the corresponding edition. Website builds read the checked-in JSON.
+The Prashna text follows the Sanskrit Wikisource contributors’ transcription in [प्रश्न उपनिषद्, revision 400463](https://sa.wikisource.org/w/index.php?oldid=400463), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [catalogue](https://sa.wikisource.org/w/index.php?oldid=418102) gives its Atharvaveda affiliation. The JSON preserves the spelling and punctuation, trims line-edge whitespace, separates both invocations and uses the six Sanskrit colophons to identify question boundaries. The paragraph between 3.3 and 3.5 has no printed number. The API assigns it [record 33](https://vedicscriptures.github.io/upanishads/prashna/33/) and local number 4, corroborated by [प्रश्नोपनिषद्भाष्यम्, revision 119150](https://sa.wikisource.org/w/index.php?oldid=119150). Its text retains the original ending.
+
+Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_prashna.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py` and `scripts/import_katha.py`. Website builds read the checked-in JSON.
