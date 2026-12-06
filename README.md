@@ -76,7 +76,21 @@ This repository holds the Sanskrit texts used by the [Vedic Scriptures Upanishad
 | 2 · ब्रह्मानन्दवल्ली (Brahmananda) | 9 | [13](https://vedicscriptures.github.io/upanishads/taittiriya/13/)–21 | [41421](https://sa.wikisource.org/w/index.php?oldid=41421) |
 | 3 · भृगुवल्ली (Bhrigu) | 10 | [22](https://vedicscriptures.github.io/upanishads/taittiriya/22/)–[31](https://vedicscriptures.github.io/upanishads/taittiriya/31/) | [41420](https://sa.wikisource.org/w/index.php?oldid=41420) |
 
-The [catalog](catalog.json) sets the API's reading order. All seven works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
+## Aitareya Upanishad
+
+[Aitareya](texts/aitareya.json) contains 33 Sanskrit mantras in three adhyayas. The [reader](https://vedicscriptures.github.io/docs/upanishads/aitareya/) links to the five divisions printed in this edition. The [work endpoint](https://vedicscriptures.github.io/upanishads/aitareya/) includes the chapter structure, opening invocation and closing colophon.
+
+| Adhyaya | Khanda in the source | Mantras | API records |
+| --- | --- | ---: | --- |
+| 1 | 1 | 4 | [1](https://vedicscriptures.github.io/upanishads/aitareya/1/)–4 |
+| 1 | 2 | 5 | [5](https://vedicscriptures.github.io/upanishads/aitareya/5/)–9 |
+| 1 | 3 | 14 | [10](https://vedicscriptures.github.io/upanishads/aitareya/10/)–23 |
+| 2 | — | 6 | [24](https://vedicscriptures.github.io/upanishads/aitareya/24/)–29 |
+| 3 | — | 4 | [30](https://vedicscriptures.github.io/upanishads/aitareya/30/)–[33](https://vedicscriptures.github.io/upanishads/aitareya/33/) |
+
+Every record carries its continuous `number`, `adhyaya` and `number_in_adhyaya`. Chapter 1 also includes `khanda` and `number_in_khanda`. Record 32 contains “प्रज्ञानं ब्रह्म” in chapter 3, mantra 3. [Open it in the playground](https://vedicscriptures.github.io/?resource=upanishads/aitareya/32#playground).
+
+The [catalog](catalog.json) sets the API's reading order. All eight works are available in the [Upanishads API Database on Kaggle](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database).
 
 ## Source and license
 
@@ -94,4 +108,6 @@ The Mandukya transcription is by Sanskrit Wikisource contributors and is license
 
 The Taittiriya text follows the three Sanskrit Wikisource revisions listed above, credited to Sanskrit Wikisource contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [work index](https://sa.wikisource.org/w/index.php?oldid=41423) orders the vallis, and the [catalogue](https://sa.wikisource.org/w/index.php?oldid=418102) identifies the Krishna Yajurveda affiliation. These revisions present the Sanskrit text before later commentary additions. The JSON uses the anuvaka headings as boundaries, keeps the printed subdivisions, removes wiki formatting and trims line-edge whitespace. The first valli repeats its opening prayer as anuvaka 1. Both occurrences are retained. The second valli’s opening invocation, the final prayer and the colophon are stored separately from the numbered records.
 
-Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_taittiriya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py`, `scripts/import_mundaka.py` and `scripts/import_mandukya.py`. Website builds read the checked-in JSON.
+The Aitareya transcription follows [ऐतरेयोपनिषद्, revision 230282](https://sa.wikisource.org/w/index.php?oldid=230282) by Sanskrit Wikisource contributors, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [Wikisource catalogue](https://sa.wikisource.org/w/index.php?oldid=418102) identifies its Rigveda affiliation. The JSON preserves Sanskrit wording, punctuation and printed numbers, separates the opening invocation and final colophon, trims outer paragraph whitespace and omits navigation and further-reading links. Continuous and chapter-local numbers are supplied alongside the source’s khanda-local numbers in chapter 1.
+
+Run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_aitareya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py`, `scripts/import_mundaka.py`, `scripts/import_mandukya.py` and `scripts/import_taittiriya.py`. Website builds read the checked-in JSON.
