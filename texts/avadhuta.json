@@ -20,7 +20,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -141,7 +141,7 @@
     },
     {
       "number": 30,
-      "text": "धन्योऽहं धन्योऽहं दुःखं सांसारिकं न वीक्षेऽद्य ।\nधन्योऽहं धन्योऽहं स्वस्याज्ञानं पलायितं क्wआपि ॥ २८॥"
+      "text": "धन्योऽहं धन्योऽहं दुःखं सांसारिकं न वीक्षेऽद्य ।\nधन्योऽहं धन्योऽहं स्वस्याज्ञानं पलायितं क्वापि ॥ २८॥"
     },
     {
       "number": 31,

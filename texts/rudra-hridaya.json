@@ -20,7 +20,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -101,7 +101,7 @@
     },
     {
       "number": 20,
-      "text": "रुद्रः सूर्य उमा च्हाया तस्मै तस्यै नमो नमः ।\nरुद्रः सोम उमा तारा तस्मै तस्यै नमो नमः ॥ १९॥"
+      "text": "रुद्रः सूर्य उमा छाया तस्मै तस्यै नमो नमः ।\nरुद्रः सोम उमा तारा तस्मै तस्यै नमो नमः ॥ १९॥"
     },
     {
       "number": 21,
@@ -141,7 +141,7 @@
     },
     {
       "number": 30,
-      "text": "सामवेदस्तथाथर्ववेदः शिक्षा मुनीश्वर ।\nकल्पो व्याकरणं चैव निरुक्तं च्हन्द एव च ॥ २९॥"
+      "text": "सामवेदस्तथाथर्ववेदः शिक्षा मुनीश्वर ।\nकल्पो व्याकरणं चैव निरुक्तं छन्द एव च ॥ २९॥"
     },
     {
       "number": 31,
@@ -165,7 +165,7 @@
     },
     {
       "number": 36,
-      "text": "ज्ञानेनैव हि संसारविनाशो नैव कर्मणा ।\nश्रोत्रियं ब्रह्मनिष्ठं स्वगुरुं गच्च्हेद्यथाविधि ॥ ३५॥"
+      "text": "ज्ञानेनैव हि संसारविनाशो नैव कर्मणा ।\nश्रोत्रियं ब्रह्मनिष्ठं स्वगुरुं गच्छेद्यथाविधि ॥ ३५॥"
     },
     {
       "number": 37,
@@ -173,7 +173,7 @@
     },
     {
       "number": 38,
-      "text": "च्हित्वाऽविद्यामहाग्रन्थिं शिवं गच्च्हेत्सनातनम् ।\nतदेतदमृतं सत्यं तद्बोद्धव्यं मुमुक्षिभिः ॥ ३७॥"
+      "text": "छित्त्वाऽविद्यामहाग्रन्थिं शिवं गच्छेत्सनातनम् ।\nतदेतदमृतं सत्यं तद्बोद्धव्यं मुमुक्षिभिः ॥ ३७॥"
     },
     {
       "number": 39,
@@ -229,7 +229,7 @@
     },
     {
       "number": 52,
-      "text": "आकाशमेकं संपूर्णं कुत्रचिन्नैव गच्च्हति ।\nतद्वत्स्वात्मपरिज्ञानी कुत्रचिन्नैव गच्च्हति ॥ ५१॥"
+      "text": "आकाशमेकं संपूर्णं कुत्रचिन्नैव गच्छति ।\nतद्वत्स्वात्मपरिज्ञानी कुत्रचिन्नैव गच्छति ॥ ५१॥"
     },
     {
       "number": 53,

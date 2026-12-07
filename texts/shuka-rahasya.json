@@ -20,7 +20,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "number": 3,
-      "text": "देवर्षयो ब्रह्माणं सम्पूज्य प्रणिपत्य पप्रचछुर्भगवन्नस्माकं रहस्योपनिषदं ब्रूहीति ॥ २ ॥"
+      "text": "देवर्षयो ब्रह्माणं सम्पूज्य प्रणिपत्य पप्रच्छुर्भगवन्नस्माकं रहस्योपनिषदं ब्रूहीति ॥ २ ॥"
     },
     {
       "number": 4,

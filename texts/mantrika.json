@@ -20,7 +20,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "number": 7,
-      "text": "पिबन्त्येनामविषयामविज्ञातां कुमारकाः ।\nएकस्तु पिबते देवः स्वच्च्हन्दोऽत्र वशानुगः ॥ ६॥"
+      "text": "पिबन्त्येनामविषयामविज्ञातां कुमारकाः ।\nएकस्तु पिबते देवः स्वच्छन्दोऽत्र वशानुगः ॥ ६॥"
     },
     {
       "number": 8,
@@ -69,7 +69,7 @@
     },
     {
       "number": 12,
-      "text": "सब्रह्मचारिवृत्तिश्च स्तम्भोऽथ फलितस्तथा ।\nअनड्वान्रोहितोच्च्हिष्टः पश्यन्तो बहुविस्तरम् ॥ ११॥"
+      "text": "सब्रह्मचारिवृत्तिश्च स्तम्भोऽथ फलितस्तथा ।\nअनड्वान्रोहितोच्छिष्टः पश्यन्तो बहुविस्तरम् ॥ ११॥"
     },
     {
       "number": 13,

@@ -127,7 +127,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -732,7 +732,7 @@
     },
     {
       "number": 151,
-      "text": "प्रस्वेदजनको यस्तु प्राणायामेषु सोऽधमः ।\nकंपनं मध्यमं विद्यादुत्थानं cओत्तमं विदुः ॥ १४॥"
+      "text": "प्रस्वेदजनको यस्तु प्राणायामेषु सोऽधमः ।\nकंपनं मध्यमं विद्यादुत्थानं चोत्तमं विदुः ॥ १४॥"
     },
     {
       "number": 152,
@@ -800,7 +800,7 @@
     },
     {
       "number": 168,
-      "text": "नेत्ररोगा विनश्यन्ति तथा श्रोत्रनिरोधनात् ।\nतथा वायुं समारोप्य धारयेच्च्हिरसि स्थितम् ॥ ३१॥"
+      "text": "नेत्ररोगा विनश्यन्ति तथा श्रोत्रनिरोधनात् ।\nतथा वायुं समारोप्य धारयेच्छिरसि स्थितम् ॥ ३१॥"
     },
     {
       "number": 169,
@@ -812,7 +812,7 @@
     },
     {
       "number": 171,
-      "text": "अङ्गुष्ठाभ्यां मुने श्रोत्रे तर्जनीभ्यां तु चक्शुषी ।\nनासापुटवधानाभ्यां प्रच्च्हाद्य करणानि वै ॥ ३४॥"
+      "text": "अङ्गुष्ठाभ्यां मुने श्रोत्रे तर्जनीभ्यां तु चक्शुषी ।\nनासापुटवधानाभ्यां प्रच्छाद्य करणानि वै ॥ ३४॥"
     },
     {
       "number": 172,
@@ -844,7 +844,7 @@
     },
     {
       "number": 179,
-      "text": "निरुध्य वायुना दीप्तो वह्निरूहति कुण्डलीम् ।\nपुनः सुषुम्नया वायुर्वह्निना सह गच्च्हति ॥ ४२॥"
+      "text": "निरुध्य वायुना दीप्तो वह्निरूहति कुण्डलीम् ।\nपुनः सुषुम्नया वायुर्वह्निना सह गच्छति ॥ ४२॥"
     },
     {
       "number": 180,
@@ -900,7 +900,7 @@
     },
     {
       "number": 193,
-      "text": "प्रत्याहारो भवेदेष ब्रह्मविद्भिः पुरोदितः ।\nयद्यच्च्हुद्धमशुद्धं वा करोत्यामरणान्तिकम् ॥ ३॥"
+      "text": "प्रत्याहारो भवेदेष ब्रह्मविद्भिः पुरोदितः ।\nयद्यच्छुद्धमशुद्धं वा करोत्यामरणान्तिकम् ॥ ३॥"
     },
     {
       "number": 194,

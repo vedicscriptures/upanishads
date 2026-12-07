@@ -20,7 +20,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -753,7 +753,7 @@
     },
     {
       "number": 183,
-      "text": "शिवशक्तिमयं मन्त्रं मूलाधारात्समुत्थितम् ।\nतस्य मन्त्रस्य वै ब्रह्मञ्च्ह्रोता वक्ता च दुर्लभः ॥ ५॥"
+      "text": "शिवशक्तिमयं मन्त्रं मूलाधारात्समुत्थितम् ।\nतस्य मन्त्रस्य वै ब्रह्मञ्छ्रोता वक्ता च दुर्लभः ॥ ५॥"
     },
     {
       "number": 184,
@@ -1077,7 +1077,7 @@
     },
     {
       "number": 264,
-      "text": "उड्यानाख्यं महापीठमुपरिष्टात्प्रतिष्ठितम् ।\nस्थानान्येतानि देहेऽस्मिञ्च्हक्तिरूपं प्रकाशते ॥ १२॥"
+      "text": "उड्यानाख्यं महापीठमुपरिष्टात्प्रतिष्ठितम् ।\nस्थानान्येतानि देहेऽस्मिञ्छक्तिरूपं प्रकाशते ॥ १२॥"
     },
     {
       "number": 265,
@@ -1209,7 +1209,7 @@
     },
     {
       "number": 297,
-      "text": "भिद्यते हृदयग्रन्थिश्च्हिद्यन्ते सर्वसंशयाः ।\nक्षीयन्ते चास्य कर्माणि तस्मिद्नृष्टे परावरे ॥ ४५॥"
+      "text": "भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः ।\nक्षीयन्ते चास्य कर्माणि तस्मिद्नृष्टे परावरे ॥ ४५॥"
     },
     {
       "number": 298,
@@ -1433,7 +1433,7 @@
     },
     {
       "number": 353,
-      "text": "सुषुम्नायां यदा योगी क्षणैकमपि तिष्टति ।\nसुषुम्नायां यदा योगी क्षणार्धमपि तिष्ठति ॥ ३८॥"
+      "text": "सुषुम्नायां यदा योगी क्षणैकमपि तिष्ठति ।\nसुषुम्नायां यदा योगी क्षणार्धमपि तिष्ठति ॥ ३८॥"
     },
     {
       "number": 354,

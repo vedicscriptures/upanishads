@@ -20,7 +20,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "number": 7,
-      "text": "पञ्चाशद्वर्णसंयुक्तं स्थितिरिच्च्हक्रियान्वितम् ।\nशक्तिरक्षणसंयुक्तं सर्वाघौघविनाशनम् ॥ ४॥"
+      "text": "पञ्चाशद्वर्णसंयुक्तं स्थितिरिच्छाक्रियान्वितम् ।\nशक्तिरक्षणसंयुक्तं सर्वाघौघविनाशनम् ॥ ४॥"
     },
     {
       "number": 8,

@@ -20,7 +20,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -61,7 +61,7 @@
     },
     {
       "number": 10,
-      "text": "तामसी दैत्यपक्ष्एषु माया त्रेधा ह्युदाहृता  ।\nअजेया वैष्णवी माया जप्येन च सुता पुरा  ॥ ५॥"
+      "text": "तामसी दैत्यपक्षेषु माया त्रेधा ह्युदाहृता  ।\nअजेया वैष्णवी माया जप्येन च सुता पुरा  ॥ ५॥"
     },
     {
       "number": 11,
@@ -177,7 +177,7 @@
     },
     {
       "number": 39,
-      "text": "तस्माच्छेषादेव सर्वाणि cअ भूतानि समुत्पद्यन्ते ।"
+      "text": "तस्माच्छेषादेव सर्वाणि च भूतानि समुत्पद्यन्ते ।"
     },
     {
       "number": 40,
@@ -225,7 +225,7 @@
     },
     {
       "number": 51,
-      "text": "तन्नाम संकीर्तयन् विष्णुसायुज्यं गच्च्हति ।"
+      "text": "तन्नाम संकीर्तयन् विष्णुसायुज्यं गच्छति ।"
     },
     {
       "number": 52,

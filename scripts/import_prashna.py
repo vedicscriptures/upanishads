@@ -4,6 +4,7 @@ import json
 import re
 from pathlib import Path
 
+from proofreading import apply_readings
 from wikisource import read_revision
 
 
@@ -45,6 +46,7 @@ def import_text():
     if not all(p.strip().startswith("ॐ भद्रं") and p.strip().endswith("ॐ शान्तिः शान्तिः शान्तिः ॥")
                for p in (opening, closing)):
         raise ValueError("Expected both unnumbered invocations")
+    apply_readings("prashna", mantras)
     return {
         "id": "prashna", "title": "Prashna Upanishad", "name": "प्रश्नोपनिषत्",
         "language": "sa", "veda": "Atharvaveda", "mantra_count": len(mantras),
@@ -56,7 +58,8 @@ def import_text():
             "numbering_reference": "https://sa.wikisource.org/w/index.php?oldid=119150",
             "changes": "Separated the invocations and passages at the six question colophons, "
                        "trimmed line-edge whitespace and added continuous and question-local numbers. "
-                       "The paragraph at 3.4 has no printed number in this edition.",
+                       "The paragraph at 3.4 has no printed number in this edition. "
+                       "Applied the passage readings documented in scripts/passage_corrections.tsv.",
         },
         "numbering_note": "Record 33 is question 3, mantra 4. Its paragraph has no printed number in this edition.",
         "opening_invocation": opening.strip(), "closing_invocation": closing,

@@ -20,7 +20,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -57,7 +57,7 @@
     },
     {
       "number": 9,
-      "text": "वेदान्ताः के रघुश्रेष्ठ वर्तन्ते कुत्र ते वद ।\nहनूमञ्च्हृणु वक्ष्यामि वेदान्तस्थितिमञ्जसा ॥ ८॥"
+      "text": "वेदान्ताः के रघुश्रेष्ठ वर्तन्ते कुत्र ते वद ।\nहनूमञ्छृणु वक्ष्यामि वेदान्तस्थितिमञ्जसा ॥ ८॥"
     },
     {
       "number": 10,
@@ -153,7 +153,7 @@
     },
     {
       "number": 33,
-      "text": "ईशकेनकठप्रश्नमुण्डमाण्डूक्यतित्तिरिः ।\nऐतरेयं च च्हान्दोग्यं बृहदारण्यकं तथा ॥ १.३०॥"
+      "text": "ईशकेनकठप्रश्नमुण्डमाण्डूक्यतित्तिरिः ।\nऐतरेयं च छान्दोग्यं बृहदारण्यकं तथा ॥ १.३०॥"
     },
     {
       "number": 34,
@@ -253,7 +253,7 @@
     },
     {
       "number": 58,
-      "text": "केनच्हान्दोग्यारुणिमैत्रायणिमैत्रेयीवज्रसूचिकायोगचूडामणि\nवासुदेवमहत्संन्यासाव्यक्तकुण्डिकासावित्रीरुद्राक्षजाबालदर्शन\nजाबालीनां सामवेदगतानां षोडशसंख्याकाना\nमुपनिषदानामाप्यायन्त्विति शान्तिः ॥ ४॥"
+      "text": "केनच्छान्दोग्यारुणिमैत्रायणिमैत्रेयीवज्रसूचिकायोगचूडामणि\nवासुदेवमहत्संन्यासाव्यक्तकुण्डिकासावित्रीरुद्राक्षजाबालदर्शन\nजाबालीनां सामवेदगतानां षोडशसंख्याकाना\nमुपनिषदानामाप्यायन्त्विति शान्तिः ॥ ४॥"
     },
     {
       "number": 59,

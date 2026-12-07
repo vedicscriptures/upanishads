@@ -8,6 +8,7 @@ from html import unescape
 from itertools import groupby
 from pathlib import Path
 
+from proofreading import apply_readings, corrections
 from wikisource import read_revision
 
 
@@ -172,6 +173,9 @@ def make_work(editions, read=read_revision):
                         "publisher": "Nirnaya Sagar Press, Bombay", "edition": 5, "year": 1948,
                         "printed_pages": [first, last], "url": f"{ANTHOLOGY_SCAN}/page/n{leaf}/mode/1up"})
         changes += " Proofread against the printed pages, joined words split at line endings and normalized spacing."
+    if work["id"] in corrections():
+        apply_readings(work["id"], records)
+        changes += " Applied the passage readings documented in scripts/passage_corrections.tsv."
     for row in records:
         if not re.search(r"[अ-हॐ]", row["text"]) or re.search(r"https?://|\[\[|\]\]|<\w|\{\{", row["text"]):
             raise ValueError(f"Unprocessed content in {work['id']} record {row['number']}: {row['text'][:90]}")

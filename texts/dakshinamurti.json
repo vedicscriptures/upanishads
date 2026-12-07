@@ -20,7 +20,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -93,7 +93,7 @@
     },
     {
       "number": 18,
-      "text": "वागीशाय तत: पश्र्चान्महाज्ञानपदं तत: ।\nदायिने पदमुच्चार्य मायिने नम उद्धरेत् ॥ १७ ॥"
+      "text": "वागीशाय ततः पश्चान्महाज्ञानपदं ततः ।\nदायिने पदमुच्चार्य मायिने नम उद्धरेत् ॥ १७ ॥"
     },
     {
       "number": 19,
@@ -161,7 +161,7 @@
     },
     {
       "number": 35,
-      "text": "इति दक्षिणामुर्त्युपनिषत्समाप्त: ॥"
+      "text": "इति दक्षिणामुर्त्युपनिषत्समाप्ता ॥"
     },
     {
       "number": 36,

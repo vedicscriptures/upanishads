@@ -20,7 +20,7 @@
     "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "number": 5,
-      "text": "तमुवाच हृषीकेशो वक्ष्यामि शृणु तत्त्वतः ।\nसर्वे जीवाः सुखैर्दु:खैर्मायाजालेन वेष्टिताः ॥ ४ ॥"
+      "text": "तमुवाच हृषीकेशो वक्ष्यामि शृणु तत्त्वतः ।\nसर्वे जीवाः सुखैर्दुःखैर्मायाजालेन वेष्टिताः ॥ ४ ॥"
     },
     {
       "number": 6,
@@ -341,7 +341,7 @@
     },
     {
       "number": 80,
-      "text": "सर्वव्यापारमुत्सृज्य योगनिष्टो भवेध्यति: ।\nअविस्मृत्य गुरोर्वाक्यमभ्यसेत्तदहर्निशम् ॥ ७९ ॥"
+      "text": "सर्वव्यापारमुत्सृज्य योगनिष्टो भवेध्यतिः ।\nअविस्मृत्य गुरोर्वाक्यमभ्यसेत्तदहर्निशम् ॥ ७९ ॥"
     },
     {
       "number": 81,
@@ -561,7 +561,7 @@
     },
     {
       "number": 135,
-      "text": "यः पिता स पुनः पुत्र: यः पुत्रः स पुनः पिता ।\nएवं संसारचक्रेण कूपचक्रेण घटा इव ॥ १३३ ॥"
+      "text": "यः पिता स पुनः पुत्रः यः पुत्रः स पुनः पिता ।\nएवं संसारचक्रेण कूपचक्रेण घटा इव ॥ १३३ ॥"
     },
     {
       "number": 136,
