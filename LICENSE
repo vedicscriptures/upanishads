@@ -4,16 +4,16 @@ adaptations are licensed under Creative Commons Attribution-ShareAlike
 Isha source: https://sa.wikisource.org/w/index.php?oldid=37761
 Kena source: https://sa.wikisource.org/w/index.php?oldid=407400
 Katha index: https://sa.wikisource.org/w/index.php?oldid=41373
-The six valli revisions are listed in texts/katha.json and README.md.
+The six valli revisions are listed in texts/katha.json.
 Prashna source: https://sa.wikisource.org/w/index.php?oldid=400463
 Mundaka source: https://sa.wikisource.org/w/index.php?oldid=415828
 Mandukya source: https://sa.wikisource.org/w/index.php?oldid=414993
 Taittiriya index: https://sa.wikisource.org/w/index.php?oldid=41423
-The three valli revisions are listed in texts/taittiriya.json and README.md.
+The three valli revisions are listed in texts/taittiriya.json.
 Aitareya source: https://sa.wikisource.org/w/index.php?oldid=230282
 Chandogya index: https://sa.wikisource.org/w/index.php?oldid=226101
-The eight chapter revisions are listed in texts/chandogya.json and README.md.
-For catalogue positions 10–108, README.md and scripts/muktika_editions.tsv identify each edition and revision.
+The eight chapter revisions are listed in texts/chandogya.json.
+For catalogue positions 10–108, scripts/muktika_editions.tsv identifies each edition and revision.
 See README.md and each work's source record for the editorial changes.
 License: https://creativecommons.org/licenses/by-sa/4.0/
 
