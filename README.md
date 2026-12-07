@@ -300,9 +300,9 @@ Releases queue in GitHub Actions. Rerun a failed run from its Actions page. A re
 
 **Chandogya.** The import splits passages at printed numbers, including adjacent passages on the same line. It preserves Sanskrit link labels and punctuation, separates the surrounding prayers and colophon, trims outer whitespace and omits editorial notes, navigation and media.
 
-Catalogue positions 10–108 use the catalogue entries in the [table above](#editions-for-catalogue-positions-10108). Run `python3 scripts/import_muktika.py` to reproduce all 99 works.
+The [edition table](#editions-for-catalogue-positions-10108) describes catalogue positions 10–108. Maintainers can regenerate these 99 works from this checkout with `python3 ../scaraper/scripts/import_muktika.py` and a sibling checkout of the private `scaraper` repository.
 
-For positions 1–9, run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_chandogya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py`, `scripts/import_mundaka.py`, `scripts/import_mandukya.py`, `scripts/import_taittiriya.py` and `scripts/import_aitareya.py`. Website builds read the checked-in JSON.
+For positions 1–9, run the corresponding work’s importer from the same private checkout, for example `python3 ../scaraper/scripts/import_isha.py`. Each importer uses the edition records and corrections maintained with the dataset. The website and tag-release workflow use the checked-in JSON.
 
 ## Regenerating IAST
 
