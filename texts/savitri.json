@@ -25,91 +25,113 @@
   "mantras": [
     {
       "number": 1,
-      "text": "सावित्र्युपनिषद्वेद्यचित्सावित्रपदोज्ज्वलम् ।\nप्रतियोगिविनिर्मुक्तं रामचन्द्रपदं भजे ॥"
+      "text": "सावित्र्युपनिषद्वेद्यचित्सावित्रपदोज्ज्वलम् ।\nप्रतियोगिविनिर्मुक्तं रामचन्द्रपदं भजे ॥",
+      "iast": "sāvitryupaniṣadvedyacitsāvitrapadojjvalam |\npratiyogivinirmuktaṃ rāmacandrapadaṃ bhaje ||"
     },
     {
       "number": 2,
-      "text": "सावित्र्यात्मा पाशुपतं परं ब्रह्मावधूतकम् ।\nत्रिपुरातपनं देवीत्रिपुरा कठभावना ॥"
+      "text": "सावित्र्यात्मा पाशुपतं परं ब्रह्मावधूतकम् ।\nत्रिपुरातपनं देवीत्रिपुरा कठभावना ॥",
+      "iast": "sāvitryātmā pāśupataṃ paraṃ brahmāvadhūtakam |\ntripurātapanaṃ devītripurā kaṭhabhāvanā ||"
     },
     {
       "number": 3,
-      "text": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो\nबलमिन्द्रियाणि च ।  सर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म\nनिराकुर्यां मा मा ब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणं\nमेऽस्तु ।  तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि\nसन्तु ॥"
+      "text": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो\nबलमिन्द्रियाणि च ।  सर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म\nनिराकुर्यां मा मा ब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणं\nमेऽस्तु ।  तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि\nसन्तु ॥",
+      "iast": "oṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ śrotramatho\nbalamindriyāṇi ca |  sarvāṇi sarvaṃ brahmopaniṣadaṃ māhaṃ brahma\nnirākuryāṃ mā mā brahma nirākarodanirākaraṇamastvanirākaraṇaṃ\nme'stu |  tadātmani nirate ya upaniṣatsu dharmāste mayi santu te mayi\nsantu ||"
     },
     {
       "number": 4,
-      "text": "ॐ शान्तिः शान्तिः शान्तिः ॥\nहरिः ॐ ॥"
+      "text": "ॐ शान्तिः शान्तिः शान्तिः ॥\nहरिः ॐ ॥",
+      "iast": "oṃ śāntiḥ śāntiḥ śāntiḥ ||\nhariḥ oṃ ||"
     },
     {
       "number": 5,
-      "text": "कः सविता का सावित्री अग्निरेव सविता पृथिवी सावित्री स\nयत्राग्निस्तत्पृथिवी यत्र वै पृथिवी तत्राग्निस्ते द्वे योनी\nतदेकं मिथुनम् ॥ १॥"
+      "text": "कः सविता का सावित्री अग्निरेव सविता पृथिवी सावित्री स\nयत्राग्निस्तत्पृथिवी यत्र वै पृथिवी तत्राग्निस्ते द्वे योनी\nतदेकं मिथुनम् ॥ १॥",
+      "iast": "kaḥ savitā kā sāvitrī agnireva savitā pṛthivī sāvitrī sa\nyatrāgnistatpṛthivī yatra vai pṛthivī tatrāgniste dve yonī\ntadekaṃ mithunam || 1||"
     },
     {
       "number": 6,
-      "text": "कः सविता का सवित्री वरुण एव सवितापः सावित्री स यत्र\nवरुणस्तदापो यत्र वा आपस्तद्वरुणस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ २॥"
+      "text": "कः सविता का सवित्री वरुण एव सवितापः सावित्री स यत्र\nवरुणस्तदापो यत्र वा आपस्तद्वरुणस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ २॥",
+      "iast": "kaḥ savitā kā savitrī varuṇa eva savitāpaḥ sāvitrī sa yatra\nvaruṇastadāpo yatra vā āpastadvaruṇaste dve yonistadekaṃ\nmithunam || 2||"
     },
     {
       "number": 7,
-      "text": "कः सविता का सावित्री वायुरेव सविताकाशः सावित्री स यत्र\nवायुस्तदाकाशो यत्र वा आकाशस्तद्वायुस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ ३॥"
+      "text": "कः सविता का सावित्री वायुरेव सविताकाशः सावित्री स यत्र\nवायुस्तदाकाशो यत्र वा आकाशस्तद्वायुस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ ३॥",
+      "iast": "kaḥ savitā kā sāvitrī vāyureva savitākāśaḥ sāvitrī sa yatra\nvāyustadākāśo yatra vā ākāśastadvāyuste dve yonistadekaṃ\nmithunam || 3||"
     },
     {
       "number": 8,
-      "text": "कः सविता का सावित्री यज्ञ एव सविता छन्दांसि सावित्री स\nयत्र यज्ञस्तत्र छन्दांसि यत्र वा छन्दांसि स यज्ञस्ते द्वे\nयोनिस्तदेकं मिथुनम् ॥ ४॥"
+      "text": "कः सविता का सावित्री यज्ञ एव सविता छन्दांसि सावित्री स\nयत्र यज्ञस्तत्र छन्दांसि यत्र वा छन्दांसि स यज्ञस्ते द्वे\nयोनिस्तदेकं मिथुनम् ॥ ४॥",
+      "iast": "kaḥ savitā kā sāvitrī yajña eva savitā chandāṃsi sāvitrī sa\nyatra yajñastatra chandāṃsi yatra vā chandāṃsi sa yajñaste dve\nyonistadekaṃ mithunam || 4||"
     },
     {
       "number": 9,
-      "text": "कः सविता का सावित्री स्तनयित्रुरेव सविता विद्युत्सावित्री स\nयत्र स्तनयित्रुस्तद्विद्युत् यत्र वा विद्युत्तत्र स्तनयित्रुस्ते द्वे\nयोनिस्तदेकं मिथुनम् ॥ ५॥"
+      "text": "कः सविता का सावित्री स्तनयित्रुरेव सविता विद्युत्सावित्री स\nयत्र स्तनयित्रुस्तद्विद्युत् यत्र वा विद्युत्तत्र स्तनयित्रुस्ते द्वे\nयोनिस्तदेकं मिथुनम् ॥ ५॥",
+      "iast": "kaḥ savitā kā sāvitrī stanayitrureva savitā vidyutsāvitrī sa\nyatra stanayitrustadvidyut yatra vā vidyuttatra stanayitruste dve\nyonistadekaṃ mithunam || 5||"
     },
     {
       "number": 10,
-      "text": "कः सविता का सावित्री आदित्य एव सविता द्यौः सावित्री स\nयत्रादित्यस्तद्द्यौर्यत्र वा द्यौस्तदादित्यस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ ६॥"
+      "text": "कः सविता का सावित्री आदित्य एव सविता द्यौः सावित्री स\nयत्रादित्यस्तद्द्यौर्यत्र वा द्यौस्तदादित्यस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ ६॥",
+      "iast": "kaḥ savitā kā sāvitrī āditya eva savitā dyauḥ sāvitrī sa\nyatrādityastaddyauryatra vā dyaustadādityaste dve yonistadekaṃ\nmithunam || 6||"
     },
     {
       "number": 11,
-      "text": "कः सविता का सावित्री चन्द्र एव सविता नक्षत्राणि सावित्री\nस यत्र चन्द्रस्तन्नक्षत्राणि यत्र वा नक्षत्राणे स चन्द्रमास्ते\nद्वे योनिस्तदेकं मिथुनम् ॥ ७॥"
+      "text": "कः सविता का सावित्री चन्द्र एव सविता नक्षत्राणि सावित्री\nस यत्र चन्द्रस्तन्नक्षत्राणि यत्र वा नक्षत्राणे स चन्द्रमास्ते\nद्वे योनिस्तदेकं मिथुनम् ॥ ७॥",
+      "iast": "kaḥ savitā kā sāvitrī candra eva savitā nakṣatrāṇi sāvitrī\nsa yatra candrastannakṣatrāṇi yatra vā nakṣatrāṇe sa candramāste\ndve yonistadekaṃ mithunam || 7||"
     },
     {
       "number": 12,
-      "text": "कः सविता का सावित्री मन एव सविता वाक् सावित्री स यत्र वा\nमनस्तद्वाक् यत्र वा वाक् तन्मनस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ ८॥"
+      "text": "कः सविता का सावित्री मन एव सविता वाक् सावित्री स यत्र वा\nमनस्तद्वाक् यत्र वा वाक् तन्मनस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ ८॥",
+      "iast": "kaḥ savitā kā sāvitrī mana eva savitā vāk sāvitrī sa yatra vā\nmanastadvāk yatra vā vāk tanmanaste dve yonistadekaṃ\nmithunam || 8||"
     },
     {
       "number": 13,
-      "text": "कः सविता का सावित्री पुरुष एव सविता स्त्री सावित्री स यत्र\nपुरुषस्तत्स्त्री यत्र वा स्त्री स पुरुषस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ ९॥"
+      "text": "कः सविता का सावित्री पुरुष एव सविता स्त्री सावित्री स यत्र\nपुरुषस्तत्स्त्री यत्र वा स्त्री स पुरुषस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ ९॥",
+      "iast": "kaḥ savitā kā sāvitrī puruṣa eva savitā strī sāvitrī sa yatra\npuruṣastatstrī yatra vā strī sa puruṣaste dve yonistadekaṃ\nmithunam || 9||"
     },
     {
       "number": 14,
-      "text": "सावित्र्याः पादत्रयम्\nतस्या एव (एष)  प्रथमः पादो भूस्तत्सवितुर्वरेण्यमित्यग्निर्वै\nवरेण्यमापो वरेण्यं चन्द्रमा वरेण्यम् ॥ १०॥"
+      "text": "सावित्र्याः पादत्रयम्\nतस्या एव (एष)  प्रथमः पादो भूस्तत्सवितुर्वरेण्यमित्यग्निर्वै\nवरेण्यमापो वरेण्यं चन्द्रमा वरेण्यम् ॥ १०॥",
+      "iast": "sāvitryāḥ pādatrayam\ntasyā eva (eṣa)  prathamaḥ pādo bhūstatsaviturvareṇyamityagnirvai\nvareṇyamāpo vareṇyaṃ candramā vareṇyam || 10||"
     },
     {
       "number": 15,
-      "text": "तस्या एव (एष)  द्वितीयः\nपादो भर्गमयोऽपि भुवो भर्गो देवस्य धीमहीत्यग्निर्वै भर्ग\nआदित्यो वै भर्गश्चन्द्रमा वै भर्गः ॥ ११॥"
+      "text": "तस्या एव (एष)  द्वितीयः\nपादो भर्गमयोऽपि भुवो भर्गो देवस्य धीमहीत्यग्निर्वै भर्ग\nआदित्यो वै भर्गश्चन्द्रमा वै भर्गः ॥ ११॥",
+      "iast": "tasyā eva (eṣa)  dvitīyaḥ\npādo bhargamayo'pi bhuvo bhargo devasya dhīmahītyagnirvai bharga\nādityo vai bhargaścandramā vai bhargaḥ || 11||"
     },
     {
       "number": 16,
-      "text": "तस्या एष तृतीयः पादः स्वर्धियो यो नः प्रचोदयादिति\nस्त्री चैव पुरुषश्च प्रजनयतः ॥ १२॥"
+      "text": "तस्या एष तृतीयः पादः स्वर्धियो यो नः प्रचोदयादिति\nस्त्री चैव पुरुषश्च प्रजनयतः ॥ १२॥",
+      "iast": "tasyā eṣa tṛtīyaḥ pādaḥ svardhiyo yo naḥ pracodayāditi\nstrī caiva puruṣaśca prajanayataḥ || 12||"
     },
     {
       "number": 17,
-      "text": "सावित्रीवेदनफलं पुनर्मृत्युञ्जयः\nयो वा एतां सावित्रीमेवं वेद स पुनर्मृत्युं जयति ॥ १३॥"
+      "text": "सावित्रीवेदनफलं पुनर्मृत्युञ्जयः\nयो वा एतां सावित्रीमेवं वेद स पुनर्मृत्युं जयति ॥ १३॥",
+      "iast": "sāvitrīvedanaphalaṃ punarmṛtyuñjayaḥ\nyo vā etāṃ sāvitrīmevaṃ veda sa punarmṛtyuṃ jayati || 13||"
     },
     {
       "number": 18,
-      "text": "बलातिबलयोर्विराट् पुरुष ऋषिः ।  गायत्री छन्दः ।\nगायत्री देवता ।  अकारोकारमकारा बीजाद्याः ।\nक्षुधाऽऽदिनिरसने विनियोगः ।  क्लामित्यादिषडङ्गम् (षडङ्गन्यासः) ।\nध्यानम् ।\nअमृतकरतलाग्रौ (तलार्द्रौ) सर्वसंजीवनाढ्या-\nवघहरणसुदक्षौ वेदसारे मयूखे ।\nप्रणवमयविकारौ भास्कराकारदेहौ\nसततमनूभवेऽहं तौ बलातिबलान्तौ ॥ (पाठान्तरम् बलाती)"
+      "text": "बलातिबलयोर्विराट् पुरुष ऋषिः ।  गायत्री छन्दः ।\nगायत्री देवता ।  अकारोकारमकारा बीजाद्याः ।\nक्षुधाऽऽदिनिरसने विनियोगः ।  क्लामित्यादिषडङ्गम् (षडङ्गन्यासः) ।\nध्यानम् ।\nअमृतकरतलाग्रौ (तलार्द्रौ) सर्वसंजीवनाढ्या-\nवघहरणसुदक्षौ वेदसारे मयूखे ।\nप्रणवमयविकारौ भास्कराकारदेहौ\nसततमनूभवेऽहं तौ बलातिबलान्तौ ॥ (पाठान्तरम् बलाती)",
+      "iast": "balātibalayorvirāṭ puruṣa ṛṣiḥ |  gāyatrī chandaḥ |\ngāyatrī devatā |  akārokāramakārā bījādyāḥ |\nkṣudhā''dinirasane viniyogaḥ |  klāmityādiṣaḍaṅgam (ṣaḍaṅganyāsaḥ) |\ndhyānam |\namṛtakaratalāgrau (talārdrau) sarvasaṃjīvanāḍhyā-\nvaghaharaṇasudakṣau vedasāre mayūkhe |\npraṇavamayavikārau bhāskarākāradehau\nsatatamanūbhave'haṃ tau balātibalāntau || (pāṭhāntaram balātī)"
     },
     {
       "number": 19,
-      "text": "ॐ ह्रीं बले महादेवि ह्रीं महाबले क्लीं\nचतुर्विधपुरुषार्थसिद्धिप्रदे तत्सवितुर्वरदात्मिके\nह्रीं वरेण्यं भर्गो देवस्य वरदात्मिके अतिबले सर्वदयामूर्ते\nबले सर्वक्षुच्छ्रमोपनाशिनि धीमहि धियो यो नो जाते प्रचुर्या\n(पाठान्तरम् बले सर्वक्षुद्भ्रमोपनाशिनि धीमहि धियो यो नो जाते प्रचुर्यः)\nया प्रचोदयादात्मिके प्रणवशिरस्कात्मिके हुं फट् स्वाहा ॥ १४॥"
+      "text": "ॐ ह्रीं बले महादेवि ह्रीं महाबले क्लीं\nचतुर्विधपुरुषार्थसिद्धिप्रदे तत्सवितुर्वरदात्मिके\nह्रीं वरेण्यं भर्गो देवस्य वरदात्मिके अतिबले सर्वदयामूर्ते\nबले सर्वक्षुच्छ्रमोपनाशिनि धीमहि धियो यो नो जाते प्रचुर्या\n(पाठान्तरम् बले सर्वक्षुद्भ्रमोपनाशिनि धीमहि धियो यो नो जाते प्रचुर्यः)\nया प्रचोदयादात्मिके प्रणवशिरस्कात्मिके हुं फट् स्वाहा ॥ १४॥",
+      "iast": "oṃ hrīṃ bale mahādevi hrīṃ mahābale klīṃ\ncaturvidhapuruṣārthasiddhiprade tatsaviturvaradātmike\nhrīṃ vareṇyaṃ bhargo devasya varadātmike atibale sarvadayāmūrte\nbale sarvakṣucchramopanāśini dhīmahi dhiyo yo no jāte pracuryā\n(pāṭhāntaram bale sarvakṣudbhramopanāśini dhīmahi dhiyo yo no jāte pracuryaḥ)\nyā pracodayādātmike praṇavaśiraskātmike huṃ phaṭ svāhā || 14||"
     },
     {
       "number": 20,
-      "text": "विद्याफलम्\nएवं विद्वान् कृतकृत्यो भवति सावित्र्या एव सलोकतां\nजयतीत्युपनिषत् ॥ १५॥"
+      "text": "विद्याफलम्\nएवं विद्वान् कृतकृत्यो भवति सावित्र्या एव सलोकतां\nजयतीत्युपनिषत् ॥ १५॥",
+      "iast": "vidyāphalam\nevaṃ vidvān kṛtakṛtyo bhavati sāvitryā eva salokatāṃ\njayatītyupaniṣat || 15||"
     },
     {
       "number": 21,
-      "text": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो\nबलमिन्द्रियाणि च ।  सर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म\nनिराकुर्यां मा मा ब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणं\nमेऽस्तु ।  तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि\nसन्तु ॥"
+      "text": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो\nबलमिन्द्रियाणि च ।  सर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म\nनिराकुर्यां मा मा ब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणं\nमेऽस्तु ।  तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि\nसन्तु ॥",
+      "iast": "oṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ śrotramatho\nbalamindriyāṇi ca |  sarvāṇi sarvaṃ brahmopaniṣadaṃ māhaṃ brahma\nnirākuryāṃ mā mā brahma nirākarodanirākaraṇamastvanirākaraṇaṃ\nme'stu |  tadātmani nirate ya upaniṣatsu dharmāste mayi santu te mayi\nsantu ||"
     },
     {
       "number": 22,
-      "text": "ॐ शान्तिः शान्तिः शान्तिः ॥\nहरिः ॐ तत्सत् ॥\nइति सावित्र्युपनिषत्समाप्ता ॥"
+      "text": "ॐ शान्तिः शान्तिः शान्तिः ॥\nहरिः ॐ तत्सत् ॥\nइति सावित्र्युपनिषत्समाप्ता ॥",
+      "iast": "oṃ śāntiḥ śāntiḥ śāntiḥ ||\nhariḥ oṃ tatsat ||\niti sāvitryupaniṣatsamāptā ||"
     }
   ]
 }

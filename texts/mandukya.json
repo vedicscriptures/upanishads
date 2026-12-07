@@ -18,51 +18,65 @@
   "mantras": [
     {
       "number": 1,
-      "text": "हरिः ओम् ।\nॐ इत्येतदक्षरमिदꣳ सर्वं तस्योपव्याख्यानं\nभूतं भवद् भविष्यदिति सर्वमोङ्कार एव\nयच्चान्यत् त्रिकालातीतं तदप्योङ्कार एव  ॥ १॥"
+      "text": "हरिः ओम् ।\nॐ इत्येतदक्षरमिदꣳ सर्वं तस्योपव्याख्यानं\nभूतं भवद् भविष्यदिति सर्वमोङ्कार एव\nयच्चान्यत् त्रिकालातीतं तदप्योङ्कार एव  ॥ १॥",
+      "iast": "hariḥ om |\noṃ ityetadakṣaramidam̐ sarvaṃ tasyopavyākhyānaṃ\nbhūtaṃ bhavad bhaviṣyaditi sarvamoṅkāra eva\nyaccānyat trikālātītaṃ tadapyoṅkāra eva  || 1||"
     },
     {
       "number": 2,
-      "text": "सर्वं ह्येतद् ब्रह्मायमात्मा ब्रह्म सोऽयमात्मा चतुष्पात् ॥ २॥"
+      "text": "सर्वं ह्येतद् ब्रह्मायमात्मा ब्रह्म सोऽयमात्मा चतुष्पात् ॥ २॥",
+      "iast": "sarvaṃ hyetad brahmāyamātmā brahma so'yamātmā catuṣpāt || 2||"
     },
     {
       "number": 3,
-      "text": "जागरितस्थानो बहिष्प्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः\nस्थूलभुग्वैश्वानरः प्रथमः पादः ॥ ३॥"
+      "text": "जागरितस्थानो बहिष्प्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः\nस्थूलभुग्वैश्वानरः प्रथमः पादः ॥ ३॥",
+      "iast": "jāgaritasthāno bahiṣprajñaḥ saptāṅga ekonaviṃśatimukhaḥ\nsthūlabhugvaiśvānaraḥ prathamaḥ pādaḥ || 3||"
     },
     {
       "number": 4,
-      "text": "स्वप्नस्थानोऽन्तःप्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः\nप्रविविक्तभुक्तैजसो द्वितीयः पादः ॥ ४॥"
+      "text": "स्वप्नस्थानोऽन्तःप्रज्ञः सप्ताङ्ग एकोनविंशतिमुखः\nप्रविविक्तभुक्तैजसो द्वितीयः पादः ॥ ४॥",
+      "iast": "svapnasthāno'ntaḥprajñaḥ saptāṅga ekonaviṃśatimukhaḥ\npraviviktabhuktaijaso dvitīyaḥ pādaḥ || 4||"
     },
     {
       "number": 5,
-      "text": "यत्र सुप्तो न कञ्चन कामं कामयते न कञ्चन स्वप्नं\nपश्यति तत् सुषुप्तम् । सुषुप्तस्थान एकीभूतः प्रज्ञानघन\nएवानन्दमयो ह्यानन्दभुक् चेतोमुखः प्राज्ञस्तृतीयः पादः ॥ ५॥"
+      "text": "यत्र सुप्तो न कञ्चन कामं कामयते न कञ्चन स्वप्नं\nपश्यति तत् सुषुप्तम् । सुषुप्तस्थान एकीभूतः प्रज्ञानघन\nएवानन्दमयो ह्यानन्दभुक् चेतोमुखः प्राज्ञस्तृतीयः पादः ॥ ५॥",
+      "iast": "yatra supto na kañcana kāmaṃ kāmayate na kañcana svapnaṃ\npaśyati tat suṣuptam | suṣuptasthāna ekībhūtaḥ prajñānaghana\nevānandamayo hyānandabhuk cetomukhaḥ prājñastṛtīyaḥ pādaḥ || 5||"
     },
     {
       "number": 6,
-      "text": "एष सर्वेश्वरः एष सर्वज्ञ एषोऽन्तर्याम्येष योनिः सर्वस्य\nप्रभवाप्ययौ हि भूतानाम् ॥ ६॥"
+      "text": "एष सर्वेश्वरः एष सर्वज्ञ एषोऽन्तर्याम्येष योनिः सर्वस्य\nप्रभवाप्ययौ हि भूतानाम् ॥ ६॥",
+      "iast": "eṣa sarveśvaraḥ eṣa sarvajña eṣo'ntaryāmyeṣa yoniḥ sarvasya\nprabhavāpyayau hi bhūtānām || 6||"
     },
     {
       "number": 7,
-      "text": "नान्तःप्रज्ञं न बहिष्प्रज्ञं नोभयतःप्रज्ञं न प्रज्ञानघनं\nन प्रज्ञं नाप्रज्ञम् । अदृष्टमव्यवहार्यमग्राह्यमलक्षणं\nअचिन्त्यमव्यपदेश्यमेकात्मप्रत्ययसारं प्रपञ्चोपशमं\nशान्तं शिवमद्वैतं चतुर्थं मन्यन्ते स आत्मा स विज्ञेयः ॥  ७॥"
+      "text": "नान्तःप्रज्ञं न बहिष्प्रज्ञं नोभयतःप्रज्ञं न प्रज्ञानघनं\nन प्रज्ञं नाप्रज्ञम् । अदृष्टमव्यवहार्यमग्राह्यमलक्षणं\nअचिन्त्यमव्यपदेश्यमेकात्मप्रत्ययसारं प्रपञ्चोपशमं\nशान्तं शिवमद्वैतं चतुर्थं मन्यन्ते स आत्मा स विज्ञेयः ॥  ७॥",
+      "iast": "nāntaḥprajñaṃ na bahiṣprajñaṃ nobhayataḥprajñaṃ na prajñānaghanaṃ\nna prajñaṃ nāprajñam | adṛṣṭamavyavahāryamagrāhyamalakṣaṇaṃ\nacintyamavyapadeśyamekātmapratyayasāraṃ prapañcopaśamaṃ\nśāntaṃ śivamadvaitaṃ caturthaṃ manyante sa ātmā sa vijñeyaḥ ||  7||"
     },
     {
       "number": 8,
-      "text": "सोऽयमात्माध्यक्षरमोङ्कारोऽधिमात्रं पादा मात्रा मात्राश्च पादा\nअकार उकारो मकार इति ॥ ८॥"
+      "text": "सोऽयमात्माध्यक्षरमोङ्कारोऽधिमात्रं पादा मात्रा मात्राश्च पादा\nअकार उकारो मकार इति ॥ ८॥",
+      "iast": "so'yamātmādhyakṣaramoṅkāro'dhimātraṃ pādā mātrā mātrāśca pādā\nakāra ukāro makāra iti || 8||"
     },
     {
       "number": 9,
-      "text": "जागरितस्थानो वैश्वानरोऽकारः प्रथमा मात्राऽऽप्तेरादिमत्त्वाद्\nवाऽऽप्नोति ह वै सर्वान् कामानादिश्च भवति य एवं वेद ॥ ९॥"
+      "text": "जागरितस्थानो वैश्वानरोऽकारः प्रथमा मात्राऽऽप्तेरादिमत्त्वाद्\nवाऽऽप्नोति ह वै सर्वान् कामानादिश्च भवति य एवं वेद ॥ ९॥",
+      "iast": "jāgaritasthāno vaiśvānaro'kāraḥ prathamā mātrā''pterādimattvād\nvā''pnoti ha vai sarvān kāmānādiśca bhavati ya evaṃ veda || 9||"
     },
     {
       "number": 10,
-      "text": "स्वप्नस्थानस्तैजस उकारो द्वितीया मात्रोत्कर्षात्\nउभयत्वाद्वोत्कर्षति ह वै ज्ञानसन्ततिं समानश्च भवति\nनास्याब्रह्मवित्कुले भवति य एवं वेद ॥ १०॥"
+      "text": "स्वप्नस्थानस्तैजस उकारो द्वितीया मात्रोत्कर्षात्\nउभयत्वाद्वोत्कर्षति ह वै ज्ञानसन्ततिं समानश्च भवति\nनास्याब्रह्मवित्कुले भवति य एवं वेद ॥ १०॥",
+      "iast": "svapnasthānastaijasa ukāro dvitīyā mātrotkarṣāt\nubhayatvādvotkarṣati ha vai jñānasantatiṃ samānaśca bhavati\nnāsyābrahmavitkule bhavati ya evaṃ veda || 10||"
     },
     {
       "number": 11,
-      "text": "सुषुप्तस्थानः प्राज्ञो मकारस्तृतीया मात्रा मितेरपीतेर्वा\nमिनोति ह वा इदं सर्वमपीतिश्च भवति य एवं वेद ॥ ११॥"
+      "text": "सुषुप्तस्थानः प्राज्ञो मकारस्तृतीया मात्रा मितेरपीतेर्वा\nमिनोति ह वा इदं सर्वमपीतिश्च भवति य एवं वेद ॥ ११॥",
+      "iast": "suṣuptasthānaḥ prājño makārastṛtīyā mātrā miterapītervā\nminoti ha vā idaṃ sarvamapītiśca bhavati ya evaṃ veda || 11||"
     },
     {
       "number": 12,
-      "text": "अमात्रश्चतुर्थोऽव्यवहार्यः प्रपञ्चोपशमः शिवोऽद्वैत\nएवमोङ्कार आत्मैव संविशत्यात्मनाऽऽत्मानं य एवं वेद ॥ १२॥"
+      "text": "अमात्रश्चतुर्थोऽव्यवहार्यः प्रपञ्चोपशमः शिवोऽद्वैत\nएवमोङ्कार आत्मैव संविशत्यात्मनाऽऽत्मानं य एवं वेद ॥ १२॥",
+      "iast": "amātraścaturtho'vyavahāryaḥ prapañcopaśamaḥ śivo'dvaita\nevamoṅkāra ātmaiva saṃviśatyātmanā''tmānaṃ ya evaṃ veda || 12||"
     }
-  ]
+  ],
+  "opening_invocation_iast": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devā bhadraṃ paśyemākṣabhiryajatrāḥ |\nsthirairaṅgaistuṣṭuvāṃsastanūbhirvyaśema devahitaṃ yadāyuḥ ||\n\noṃ śāntiḥ śāntiḥ śāntiḥ |",
+  "closing_formula_iast": "|| iti māṇḍūkyopaniṣat samāptā ||"
 }

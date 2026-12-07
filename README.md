@@ -1,5 +1,7 @@
 # Upanishads
 
+The [translation source index](TRANSLATION_SOURCES.md) links the API identifiers to Hindi editions and to individual English translations. Each numbered Sanskrit record has an `iast` field. Separate invocations and closing formulas carry a corresponding `_iast` field.
+
 This repository holds the Sanskrit texts used by the [Vedic Scriptures Upanishads API](https://vedicscriptures.github.io/upanishads/). Each JSON file in `texts/` names its edition, language, source and license.
 
 The collection contains all **108 Upanishads in Muktika order**, with **8,328 API records**. The [online library](https://vedicscriptures.github.io/docs/upanishads/) has a reader for every work. The [catalogue endpoint](https://vedicscriptures.github.io/upanishads/) lists stable identifiers and counts. See the [edition table for positions 10–108](#editions-for-catalogue-positions-10108) for record counts and pinned sources.
@@ -287,3 +289,7 @@ The Chandogya transcription is by Sanskrit Wikisource contributors, licensed und
 Catalogue positions 10–108 use the pinned editions in the [table above](#editions-for-catalogue-positions-10108). Run `python3 scripts/import_muktika.py` to reproduce all 99 works.
 
 For positions 1–9, run the import script for the corresponding edition with Python 3.9 or later, for example `python3 scripts/import_chandogya.py`. The other scripts are `scripts/import_isha.py`, `scripts/import_kena.py`, `scripts/import_katha.py`, `scripts/import_prashna.py`, `scripts/import_mundaka.py`, `scripts/import_mandukya.py`, `scripts/import_taittiriya.py` and `scripts/import_aitareya.py`. Website builds read the checked-in JSON.
+
+## Regenerating IAST
+
+The `iast` field gives the Roman reading of each numbered Sanskrit passage. After importing Sanskrit, run `python scripts/update_iast.py ../upanishads` from a sibling website checkout with `indic-transliteration==2.3.110` installed. Add `--check` to verify every field against its source. [Generator and conventions](https://github.com/vedicscriptures/vedicscriptures.github.io#languages-and-translation-editions)

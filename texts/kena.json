@@ -42,211 +42,248 @@
       "number": 1,
       "khanda": 1,
       "number_in_khanda": 1,
-      "text": "ॐ केनेषितं पतति प्रेषितं मनः\nकेन प्राणः प्रथमः प्रैति युक्तः ।\nकेनेषितां वाचमिमां वदन्ति\nचक्षुः श्रोत्रं क उ देवो युनक्ति ॥ १ ॥"
+      "text": "ॐ केनेषितं पतति प्रेषितं मनः\nकेन प्राणः प्रथमः प्रैति युक्तः ।\nकेनेषितां वाचमिमां वदन्ति\nचक्षुः श्रोत्रं क उ देवो युनक्ति ॥ १ ॥",
+      "iast": "oṃ keneṣitaṃ patati preṣitaṃ manaḥ\nkena prāṇaḥ prathamaḥ praiti yuktaḥ |\nkeneṣitāṃ vācamimāṃ vadanti\ncakṣuḥ śrotraṃ ka u devo yunakti || 1 ||"
     },
     {
       "number": 2,
       "khanda": 1,
       "number_in_khanda": 2,
-      "text": "श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं\nस उ प्राणस्य प्राणः चक्षुषश्चक्षुः |\nअतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ २ ॥"
+      "text": "श्रोत्रस्य श्रोत्रं मनसो मनो यद्वाचो ह वाचं\nस उ प्राणस्य प्राणः चक्षुषश्चक्षुः |\nअतिमुच्य धीराः प्रेत्यास्माल्लोकादमृता भवन्ति ॥ २ ॥",
+      "iast": "śrotrasya śrotraṃ manaso mano yadvāco ha vācaṃ\nsa u prāṇasya prāṇaḥ cakṣuṣaścakṣuḥ |\natimucya dhīrāḥ pretyāsmāllokādamṛtā bhavanti || 2 ||"
     },
     {
       "number": 3,
       "khanda": 1,
       "number_in_khanda": 3,
-      "text": "न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनः ।\nन विद्मो न विजानीमो यथैतदनुशिष्यात् ॥ ३ ॥"
+      "text": "न तत्र चक्षुर्गच्छति न वाग्गच्छति नो मनः ।\nन विद्मो न विजानीमो यथैतदनुशिष्यात् ॥ ३ ॥",
+      "iast": "na tatra cakṣurgacchati na vāggacchati no manaḥ |\nna vidmo na vijānīmo yathaitadanuśiṣyāt || 3 ||"
     },
     {
       "number": 4,
       "khanda": 1,
       "number_in_khanda": 4,
-      "text": "अन्यदेव तद्विदितादथो अविदितादधि ।\nइति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे ॥ ४ ॥"
+      "text": "अन्यदेव तद्विदितादथो अविदितादधि ।\nइति शुश्रुम पूर्वेषां ये नस्तद्व्याचचक्षिरे ॥ ४ ॥",
+      "iast": "anyadeva tadviditādatho aviditādadhi |\niti śuśruma pūrveṣāṃ ye nastadvyācacakṣire || 4 ||"
     },
     {
       "number": 5,
       "khanda": 1,
       "number_in_khanda": 5,
-      "text": "यद्वाचाऽनभ्युदितं येन वागभ्युद्यते ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ५ ॥"
+      "text": "यद्वाचाऽनभ्युदितं येन वागभ्युद्यते ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ५ ॥",
+      "iast": "yadvācā'nabhyuditaṃ yena vāgabhyudyate |\ntadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate || 5 ||"
     },
     {
       "number": 6,
       "khanda": 1,
       "number_in_khanda": 6,
-      "text": "यन्मनसा न मनुते येनाहुर्मनो मतम् ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ६ ॥"
+      "text": "यन्मनसा न मनुते येनाहुर्मनो मतम् ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ६ ॥",
+      "iast": "yanmanasā na manute yenāhurmano matam |\ntadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate || 6 ||"
     },
     {
       "number": 7,
       "khanda": 1,
       "number_in_khanda": 7,
-      "text": "यच्चक्षुषा न पश्यति येन चक्षूँषि पश्यति ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ७ ॥"
+      "text": "यच्चक्षुषा न पश्यति येन चक्षूँषि पश्यति ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ७ ॥",
+      "iast": "yaccakṣuṣā na paśyati yena cakṣūm̐ṣi paśyati |\ntadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate || 7 ||"
     },
     {
       "number": 8,
       "khanda": 1,
       "number_in_khanda": 8,
-      "text": "यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ८ ॥"
+      "text": "यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ८ ॥",
+      "iast": "yacchrotreṇa na śṛṇoti yena śrotramidaṃ śrutam |\ntadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate || 8 ||"
     },
     {
       "number": 9,
       "khanda": 1,
       "number_in_khanda": 9,
-      "text": "यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ९ ॥"
+      "text": "यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते ।\nतदेव ब्रह्म त्वं विद्धि नेदं यदिदमुपासते ॥ ९ ॥",
+      "iast": "yatprāṇena na prāṇiti yena prāṇaḥ praṇīyate |\ntadeva brahma tvaṃ viddhi nedaṃ yadidamupāsate || 9 ||"
     },
     {
       "number": 10,
       "khanda": 2,
       "number_in_khanda": 1,
-      "text": "यदि मन्यसे सुवेदेति दहरमेवापि\nनूनं त्वं वेत्थ ब्रह्मणो रूपम् ।\nयदस्य त्वं यदस्य देवेष्वथ नु\nमीमाँस्येमेव ते मन्ये विदितम् ॥ १ ॥"
+      "text": "यदि मन्यसे सुवेदेति दहरमेवापि\nनूनं त्वं वेत्थ ब्रह्मणो रूपम् ।\nयदस्य त्वं यदस्य देवेष्वथ नु\nमीमाँस्येमेव ते मन्ये विदितम् ॥ १ ॥",
+      "iast": "yadi manyase suvedeti daharamevāpi\nnūnaṃ tvaṃ vettha brahmaṇo rūpam |\nyadasya tvaṃ yadasya deveṣvatha nu\nmīmām̐syemeva te manye viditam || 1 ||"
     },
     {
       "number": 11,
       "khanda": 2,
       "number_in_khanda": 2,
-      "text": "नाहं मन्ये सुवेदेति नो न वेदेति वेद च ।\nयो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥ २ ॥"
+      "text": "नाहं मन्ये सुवेदेति नो न वेदेति वेद च ।\nयो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥ २ ॥",
+      "iast": "nāhaṃ manye suvedeti no na vedeti veda ca |\nyo nastadveda tadveda no na vedeti veda ca || 2 ||"
     },
     {
       "number": 12,
       "khanda": 2,
       "number_in_khanda": 3,
-      "text": "यस्यामतं तस्य मतं मतं यस्य न वेद सः ।\nअविज्ञातं विजानतां विज्ञातमविजानताम् ॥ ३ ॥"
+      "text": "यस्यामतं तस्य मतं मतं यस्य न वेद सः ।\nअविज्ञातं विजानतां विज्ञातमविजानताम् ॥ ३ ॥",
+      "iast": "yasyāmataṃ tasya mataṃ mataṃ yasya na veda saḥ |\navijñātaṃ vijānatāṃ vijñātamavijānatām || 3 ||"
     },
     {
       "number": 13,
       "khanda": 2,
       "number_in_khanda": 4,
-      "text": "प्रतिबोधविदितं मतममृतत्वं हि विन्दते ।\nआत्मना विन्दते वीर्यं विद्यया विन्दतेऽमृतम् ॥ ४ ॥"
+      "text": "प्रतिबोधविदितं मतममृतत्वं हि विन्दते ।\nआत्मना विन्दते वीर्यं विद्यया विन्दतेऽमृतम् ॥ ४ ॥",
+      "iast": "pratibodhaviditaṃ matamamṛtatvaṃ hi vindate |\nātmanā vindate vīryaṃ vidyayā vindate'mṛtam || 4 ||"
     },
     {
       "number": 14,
       "khanda": 2,
       "number_in_khanda": 5,
-      "text": "इह चेदवेदीदथ सत्यमस्ति\nन चेदिहावेदीन्महती विनष्टिः ।\nभूतेषु भूतेषु विचित्य धीराः\nप्रेत्यास्माल्लोकादमृता भवन्ति ॥ ५ ॥"
+      "text": "इह चेदवेदीदथ सत्यमस्ति\nन चेदिहावेदीन्महती विनष्टिः ।\nभूतेषु भूतेषु विचित्य धीराः\nप्रेत्यास्माल्लोकादमृता भवन्ति ॥ ५ ॥",
+      "iast": "iha cedavedīdatha satyamasti\nna cedihāvedīnmahatī vinaṣṭiḥ |\nbhūteṣu bhūteṣu vicitya dhīrāḥ\npretyāsmāllokādamṛtā bhavanti || 5 ||"
     },
     {
       "number": 15,
       "khanda": 3,
       "number_in_khanda": 1,
-      "text": "ब्रह्म ह देवेभ्यो विजिग्ये तस्य ह ब्रह्मणो\nविजये देवा अमहीयन्त ॥ १ ॥"
+      "text": "ब्रह्म ह देवेभ्यो विजिग्ये तस्य ह ब्रह्मणो\nविजये देवा अमहीयन्त ॥ १ ॥",
+      "iast": "brahma ha devebhyo vijigye tasya ha brahmaṇo\nvijaye devā amahīyanta || 1 ||"
     },
     {
       "number": 16,
       "khanda": 3,
       "number_in_khanda": 2,
-      "text": "त ऐक्षन्तास्माकमेवायं विजयोऽस्माकमेवायं महिमेति ।\nतद्धैषां विजज्ञौ तेभ्यो ह प्रादुर्बभूव तन्न व्यजानत\nकिमिदं यक्षमिति ॥ २ ॥"
+      "text": "त ऐक्षन्तास्माकमेवायं विजयोऽस्माकमेवायं महिमेति ।\nतद्धैषां विजज्ञौ तेभ्यो ह प्रादुर्बभूव तन्न व्यजानत\nकिमिदं यक्षमिति ॥ २ ॥",
+      "iast": "ta aikṣantāsmākamevāyaṃ vijayo'smākamevāyaṃ mahimeti |\ntaddhaiṣāṃ vijajñau tebhyo ha prādurbabhūva tanna vyajānata\nkimidaṃ yakṣamiti || 2 ||"
     },
     {
       "number": 17,
       "khanda": 3,
       "number_in_khanda": 3,
-      "text": "तेऽग्निमब्रुवन् जातवेद एतद्विजानीहि\nकिमिदं यक्षमिति तथेति ॥ ३ ॥"
+      "text": "तेऽग्निमब्रुवन् जातवेद एतद्विजानीहि\nकिमिदं यक्षमिति तथेति ॥ ३ ॥",
+      "iast": "te'gnimabruvan jātaveda etadvijānīhi\nkimidaṃ yakṣamiti tatheti || 3 ||"
     },
     {
       "number": 18,
       "khanda": 3,
       "number_in_khanda": 4,
-      "text": "तदभ्यद्रवत्तमभ्यवदत्कोऽसीत्यग्निर्वा\nअहमस्मीत्यब्रवीज्जातवेदा वा अहमस्मीति ॥ ४ ॥"
+      "text": "तदभ्यद्रवत्तमभ्यवदत्कोऽसीत्यग्निर्वा\nअहमस्मीत्यब्रवीज्जातवेदा वा अहमस्मीति ॥ ४ ॥",
+      "iast": "tadabhyadravattamabhyavadatko'sītyagnirvā\nahamasmītyabravījjātavedā vā ahamasmīti || 4 ||"
     },
     {
       "number": 19,
       "khanda": 3,
       "number_in_khanda": 5,
-      "text": "तस्मिँस्त्वयि किं वीर्यमित्यपीदँ सर्वं\nदहेयं यदिदं पृथिव्यामिति ॥ ५ ॥"
+      "text": "तस्मिँस्त्वयि किं वीर्यमित्यपीदँ सर्वं\nदहेयं यदिदं पृथिव्यामिति ॥ ५ ॥",
+      "iast": "tasmim̐stvayi kiṃ vīryamityapīdam̐ sarvaṃ\ndaheyaṃ yadidaṃ pṛthivyāmiti || 5 ||"
     },
     {
       "number": 20,
       "khanda": 3,
       "number_in_khanda": 6,
-      "text": "तस्मै तृणं निदधावेतद्दहेति ।\nतदुपप्रेयाय सर्वजवेन तन्न शशाक दग्धुं स तत एव\nनिववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ ६ ॥"
+      "text": "तस्मै तृणं निदधावेतद्दहेति ।\nतदुपप्रेयाय सर्वजवेन तन्न शशाक दग्धुं स तत एव\nनिववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ ६ ॥",
+      "iast": "tasmai tṛṇaṃ nidadhāvetaddaheti |\ntadupapreyāya sarvajavena tanna śaśāka dagdhuṃ sa tata eva\nnivavṛte naitadaśakaṃ vijñātuṃ yadetadyakṣamiti || 6 ||"
     },
     {
       "number": 21,
       "khanda": 3,
       "number_in_khanda": 7,
-      "text": "अथ वायुमब्रुवन्वायवेतद्विजानीहि\nकिमेतद्यक्षमिति तथेति ॥ ७ ॥"
+      "text": "अथ वायुमब्रुवन्वायवेतद्विजानीहि\nकिमेतद्यक्षमिति तथेति ॥ ७ ॥",
+      "iast": "atha vāyumabruvanvāyavetadvijānīhi\nkimetadyakṣamiti tatheti || 7 ||"
     },
     {
       "number": 22,
       "khanda": 3,
       "number_in_khanda": 8,
-      "text": "तदभ्यद्रवत्तमभ्यवदत्कोऽसीति वायुर्वा\nअहमस्मीत्यब्रवीन्मातरिश्वा वा अहमस्मीति ॥ ८ ॥"
+      "text": "तदभ्यद्रवत्तमभ्यवदत्कोऽसीति वायुर्वा\nअहमस्मीत्यब्रवीन्मातरिश्वा वा अहमस्मीति ॥ ८ ॥",
+      "iast": "tadabhyadravattamabhyavadatko'sīti vāyurvā\nahamasmītyabravīnmātariśvā vā ahamasmīti || 8 ||"
     },
     {
       "number": 23,
       "khanda": 3,
       "number_in_khanda": 9,
-      "text": "तस्मिँस्त्वयि किं वीर्यमित्यपीदँ\nसर्वमाददीय यदिदं पृथिव्यामिति ॥ ९ ॥"
+      "text": "तस्मिँस्त्वयि किं वीर्यमित्यपीदँ\nसर्वमाददीय यदिदं पृथिव्यामिति ॥ ९ ॥",
+      "iast": "tasmim̐stvayi kiṃ vīryamityapīdam̐\nsarvamādadīya yadidaṃ pṛthivyāmiti || 9 ||"
     },
     {
       "number": 24,
       "khanda": 3,
       "number_in_khanda": 10,
-      "text": "तस्मै तृणं निदधावेतदादत्स्वेति\nतदुपप्रेयाय सर्वजवेन तन्न शशाकादतुम् |\nस तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ १० ॥"
+      "text": "तस्मै तृणं निदधावेतदादत्स्वेति\nतदुपप्रेयाय सर्वजवेन तन्न शशाकादतुम् |\nस तत एव निववृते नैतदशकं विज्ञातुं यदेतद्यक्षमिति ॥ १० ॥",
+      "iast": "tasmai tṛṇaṃ nidadhāvetadādatsveti\ntadupapreyāya sarvajavena tanna śaśākādatum |\nsa tata eva nivavṛte naitadaśakaṃ vijñātuṃ yadetadyakṣamiti || 10 ||"
     },
     {
       "number": 25,
       "khanda": 3,
       "number_in_khanda": 11,
-      "text": "अथेन्द्रमब्रुवन्मघवन्नेतद्विजानीहि किमेतद्यक्षमिति तथेति\nतदभ्यद्रवत्तस्मात्तिरोदधे ॥ ११ ॥"
+      "text": "अथेन्द्रमब्रुवन्मघवन्नेतद्विजानीहि किमेतद्यक्षमिति तथेति\nतदभ्यद्रवत्तस्मात्तिरोदधे ॥ ११ ॥",
+      "iast": "athendramabruvanmaghavannetadvijānīhi kimetadyakṣamiti tatheti\ntadabhyadravattasmāttirodadhe || 11 ||"
     },
     {
       "number": 26,
       "khanda": 3,
       "number_in_khanda": 12,
-      "text": "स तस्मिन्नेवाकाशे स्त्रियमाजगाम बहुशोभमानामुमाँ\nहैमवतीं ताँहोवाच किमेतद्यक्षमिति ॥ १२ ॥"
+      "text": "स तस्मिन्नेवाकाशे स्त्रियमाजगाम बहुशोभमानामुमाँ\nहैमवतीं ताँहोवाच किमेतद्यक्षमिति ॥ १२ ॥",
+      "iast": "sa tasminnevākāśe striyamājagāma bahuśobhamānāmumām̐\nhaimavatīṃ tām̐hovāca kimetadyakṣamiti || 12 ||"
     },
     {
       "number": 27,
       "khanda": 4,
       "number_in_khanda": 1,
-      "text": "सा ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति\nततो हैव विदाञ्चकार ब्रह्मेति ॥ १ ॥"
+      "text": "सा ब्रह्मेति होवाच ब्रह्मणो वा एतद्विजये महीयध्वमिति\nततो हैव विदाञ्चकार ब्रह्मेति ॥ १ ॥",
+      "iast": "sā brahmeti hovāca brahmaṇo vā etadvijaye mahīyadhvamiti\ntato haiva vidāñcakāra brahmeti || 1 ||"
     },
     {
       "number": 28,
       "khanda": 4,
       "number_in_khanda": 2,
-      "text": "तस्माद्वा एते देवा अतितरामिवान्यान्देवान्यदग्निर्वायुरिन्द्रस्ते\nह्येनन्नेदिष्ठं पस्पर्शुस्ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ २ ॥"
+      "text": "तस्माद्वा एते देवा अतितरामिवान्यान्देवान्यदग्निर्वायुरिन्द्रस्ते\nह्येनन्नेदिष्ठं पस्पर्शुस्ते ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ २ ॥",
+      "iast": "tasmādvā ete devā atitarāmivānyāndevānyadagnirvāyurindraste\nhyenannediṣṭhaṃ pasparśuste hyenatprathamo vidāñcakāra brahmeti || 2 ||"
     },
     {
       "number": 29,
       "khanda": 4,
       "number_in_khanda": 3,
-      "text": "तस्माद्वा इन्द्रोऽतितरामिवान्यान्देवान्\nसह्येनन्नेदिष्ठं पस्पर्श स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ ३ ॥"
+      "text": "तस्माद्वा इन्द्रोऽतितरामिवान्यान्देवान्\nसह्येनन्नेदिष्ठं पस्पर्श स ह्येनत्प्रथमो विदाञ्चकार ब्रह्मेति ॥ ३ ॥",
+      "iast": "tasmādvā indro'titarāmivānyāndevān\nsahyenannediṣṭhaṃ pasparśa sa hyenatprathamo vidāñcakāra brahmeti || 3 ||"
     },
     {
       "number": 30,
       "khanda": 4,
       "number_in_khanda": 4,
-      "text": "तस्यैष आदेशो यदेतद्विद्युतो व्यद्युतदा३इतीन् न्यमीमिषदा३\nइत्यधिदैवतम् ॥ ४ ॥"
+      "text": "तस्यैष आदेशो यदेतद्विद्युतो व्यद्युतदा३इतीन् न्यमीमिषदा३\nइत्यधिदैवतम् ॥ ४ ॥",
+      "iast": "tasyaiṣa ādeśo yadetadvidyuto vyadyutadā3itīn nyamīmiṣadā3\nityadhidaivatam || 4 ||"
     },
     {
       "number": 31,
       "khanda": 4,
       "number_in_khanda": 5,
-      "text": "अथाध्यात्मं यद्देतद्गच्छतीव च मनोऽनेन\nचैतदुपस्मरत्यभीक्ष्णँ सङ्कल्पः ॥ ५ ॥"
+      "text": "अथाध्यात्मं यद्देतद्गच्छतीव च मनोऽनेन\nचैतदुपस्मरत्यभीक्ष्णँ सङ्कल्पः ॥ ५ ॥",
+      "iast": "athādhyātmaṃ yaddetadgacchatīva ca mano'nena\ncaitadupasmaratyabhīkṣṇam̐ saṅkalpaḥ || 5 ||"
     },
     {
       "number": 32,
       "khanda": 4,
       "number_in_khanda": 6,
-      "text": "तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाभि\nहैनँ सर्वाणि भूतानि संवाञ्छन्ति ॥ ६ ॥"
+      "text": "तद्ध तद्वनं नाम तद्वनमित्युपासितव्यं स य एतदेवं वेदाभि\nहैनँ सर्वाणि भूतानि संवाञ्छन्ति ॥ ६ ॥",
+      "iast": "taddha tadvanaṃ nāma tadvanamityupāsitavyaṃ sa ya etadevaṃ vedābhi\nhainam̐ sarvāṇi bhūtāni saṃvāñchanti || 6 ||"
     },
     {
       "number": 33,
       "khanda": 4,
       "number_in_khanda": 7,
-      "text": "उपनिषदं भो ब्रूहीत्युक्ता त उपनिषद्ब्राह्मीं वाव त\nउपनिषदमब्रूमेति ॥ ७ ॥"
+      "text": "उपनिषदं भो ब्रूहीत्युक्ता त उपनिषद्ब्राह्मीं वाव त\nउपनिषदमब्रूमेति ॥ ७ ॥",
+      "iast": "upaniṣadaṃ bho brūhītyuktā ta upaniṣadbrāhmīṃ vāva ta\nupaniṣadamabrūmeti || 7 ||"
     },
     {
       "number": 34,
       "khanda": 4,
       "number_in_khanda": 8,
-      "text": "तसै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि\nसत्यमायतनम् ॥ ८ ॥"
+      "text": "तसै तपो दमः कर्मेति प्रतिष्ठा वेदाः सर्वाङ्गानि\nसत्यमायतनम् ॥ ८ ॥",
+      "iast": "tasai tapo damaḥ karmeti pratiṣṭhā vedāḥ sarvāṅgāni\nsatyamāyatanam || 8 ||"
     },
     {
       "number": 35,
       "khanda": 4,
       "number_in_khanda": 9,
-      "text": "यो वा एतामेवं वेदापहत्य पाप्मानमनन्ते स्वर्गे\nलोके ज्येये प्रतितिष्ठति प्रतितिष्ठति ॥ ९ ॥"
+      "text": "यो वा एतामेवं वेदापहत्य पाप्मानमनन्ते स्वर्गे\nलोके ज्येये प्रतितिष्ठति प्रतितिष्ठति ॥ ९ ॥",
+      "iast": "yo vā etāmevaṃ vedāpahatya pāpmānamanante svarge\nloke jyeye pratitiṣṭhati pratitiṣṭhati || 9 ||"
     }
-  ]
+  ],
+  "opening_invocation_iast": "oṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ\nśrotramatho balamindriyāṇi ca sarvāṇi |\nsarvaṃ brahmaupaniṣadaṃ\nmā'haṃ brahma nirākuryāṃ mā mā brahma\nnirākarodanirākaraṇamastvanirākaraṇaṃ me'stu |\ntadātmani nirate ya\nupaniṣatsu dharmāste mayi santu te mayi santu |\n\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+  "closing_invocation_iast": "oṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ\nśrotramatho balamindriyāṇi ca sarvāṇi |\nsarvaṃ brahmaupaniṣadaṃ\nmā'haṃ brahma nirākuryāṃ mā mā brahma\nnirākārodanirākaraṇamastvanirākaraṇaṃ me'stu |\ntadātmani nirate ya\nupaniṣatsu dharmāste mayi santu te mayi santu |\n\noṃ śāntiḥ śāntiḥ śāntiḥ ||"
 }

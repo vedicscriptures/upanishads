@@ -25,219 +25,273 @@
   "mantras": [
     {
       "number": 1,
-      "text": "यद्ब्रह्म रुद्रहृदयमहाविद्याप्रकाशितम् ।\nतद्ब्रह्ममात्रावस्थानपदवीमधुना भजे ॥\nॐ सह नाववतु ॥ सह नौ भुनक्तु ॥ सह वीर्यं करवावहै ॥\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥"
+      "text": "यद्ब्रह्म रुद्रहृदयमहाविद्याप्रकाशितम् ।\nतद्ब्रह्ममात्रावस्थानपदवीमधुना भजे ॥\nॐ सह नाववतु ॥ सह नौ भुनक्तु ॥ सह वीर्यं करवावहै ॥\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
+      "iast": "yadbrahma rudrahṛdayamahāvidyāprakāśitam |\ntadbrahmamātrāvasthānapadavīmadhunā bhaje ||\noṃ saha nāvavatu || saha nau bhunaktu || saha vīryaṃ karavāvahai ||\ntejasvināvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||"
     },
     {
       "number": 2,
-      "text": "हरिः ॐ ॥\nहृदयं कुण्डली भस्मरुद्राक्षगणदर्शनम् ।\nतारसारं महावाक्यं पञ्चब्रह्माग्निहोत्रकम् ॥ १॥"
+      "text": "हरिः ॐ ॥\nहृदयं कुण्डली भस्मरुद्राक्षगणदर्शनम् ।\nतारसारं महावाक्यं पञ्चब्रह्माग्निहोत्रकम् ॥ १॥",
+      "iast": "hariḥ oṃ ||\nhṛdayaṃ kuṇḍalī bhasmarudrākṣagaṇadarśanam |\ntārasāraṃ mahāvākyaṃ pañcabrahmāgnihotrakam || 1||"
     },
     {
       "number": 3,
-      "text": "प्रणम्य शिरसा पादौ शुको व्यासमुवाच ह ।\nको देवः सर्वदेवेषु कस्मिन्देवाश्च सर्वशः ॥ २॥"
+      "text": "प्रणम्य शिरसा पादौ शुको व्यासमुवाच ह ।\nको देवः सर्वदेवेषु कस्मिन्देवाश्च सर्वशः ॥ २॥",
+      "iast": "praṇamya śirasā pādau śuko vyāsamuvāca ha |\nko devaḥ sarvadeveṣu kasmindevāśca sarvaśaḥ || 2||"
     },
     {
       "number": 4,
-      "text": "कस्य शुश्रूषणान्नित्यं प्रीता देवा भवन्ति मे ।\nतस्य तद्वचनं श्रुत्वा प्रत्युवाच पिता शुकम् ॥ ३॥"
+      "text": "कस्य शुश्रूषणान्नित्यं प्रीता देवा भवन्ति मे ।\nतस्य तद्वचनं श्रुत्वा प्रत्युवाच पिता शुकम् ॥ ३॥",
+      "iast": "kasya śuśrūṣaṇānnityaṃ prītā devā bhavanti me |\ntasya tadvacanaṃ śrutvā pratyuvāca pitā śukam || 3||"
     },
     {
       "number": 5,
-      "text": "सर्वदेवात्मको रुद्रः सर्वे देवाः शिवात्मकाः ।\nरुद्रस्य दक्षिणे पार्श्वे रविर्ब्रह्मा त्रयोऽग्नयः ॥ ४॥"
+      "text": "सर्वदेवात्मको रुद्रः सर्वे देवाः शिवात्मकाः ।\nरुद्रस्य दक्षिणे पार्श्वे रविर्ब्रह्मा त्रयोऽग्नयः ॥ ४॥",
+      "iast": "sarvadevātmako rudraḥ sarve devāḥ śivātmakāḥ |\nrudrasya dakṣiṇe pārśve ravirbrahmā trayo'gnayaḥ || 4||"
     },
     {
       "number": 6,
-      "text": "वामपार्श्वे उमा देवी विष्णुः सोमोऽपि ते त्रयः ।\nया उमा सा स्वयं विष्णुर्यो विष्णुः स हि चन्द्रमाः ॥ ५॥"
+      "text": "वामपार्श्वे उमा देवी विष्णुः सोमोऽपि ते त्रयः ।\nया उमा सा स्वयं विष्णुर्यो विष्णुः स हि चन्द्रमाः ॥ ५॥",
+      "iast": "vāmapārśve umā devī viṣṇuḥ somo'pi te trayaḥ |\nyā umā sā svayaṃ viṣṇuryo viṣṇuḥ sa hi candramāḥ || 5||"
     },
     {
       "number": 7,
-      "text": "ये नमस्यन्ति गोविन्दं ते नमस्यन्ति शङ्करम् ।\nयेऽर्चयन्ति हरिं भक्त्या तेऽर्चयन्ति वृषध्वजम् ॥ ६॥"
+      "text": "ये नमस्यन्ति गोविन्दं ते नमस्यन्ति शङ्करम् ।\nयेऽर्चयन्ति हरिं भक्त्या तेऽर्चयन्ति वृषध्वजम् ॥ ६॥",
+      "iast": "ye namasyanti govindaṃ te namasyanti śaṅkaram |\nye'rcayanti hariṃ bhaktyā te'rcayanti vṛṣadhvajam || 6||"
     },
     {
       "number": 8,
-      "text": "ये द्विषन्ति विरूपाक्षं ते द्विषन्ति जनार्दनम् ।\nये रुद्रं नाभिजानन्ति ते न जानन्ति केशवम् ॥ ७॥"
+      "text": "ये द्विषन्ति विरूपाक्षं ते द्विषन्ति जनार्दनम् ।\nये रुद्रं नाभिजानन्ति ते न जानन्ति केशवम् ॥ ७॥",
+      "iast": "ye dviṣanti virūpākṣaṃ te dviṣanti janārdanam |\nye rudraṃ nābhijānanti te na jānanti keśavam || 7||"
     },
     {
       "number": 9,
-      "text": "रुद्रात्प्रवर्तते बीजं बीजयोनिर्जनार्दनः ।\nयो रुद्रः स स्वयं ब्रह्मा यो ब्रह्मा स हुताशनः ॥ ८॥"
+      "text": "रुद्रात्प्रवर्तते बीजं बीजयोनिर्जनार्दनः ।\nयो रुद्रः स स्वयं ब्रह्मा यो ब्रह्मा स हुताशनः ॥ ८॥",
+      "iast": "rudrātpravartate bījaṃ bījayonirjanārdanaḥ |\nyo rudraḥ sa svayaṃ brahmā yo brahmā sa hutāśanaḥ || 8||"
     },
     {
       "number": 10,
-      "text": "ब्रह्मविष्णुमयो रुद्र अग्नीषोमात्कं जगत् ।\nपुंलिङ्गं सर्वमीशानं स्त्रीलिङ्गं भगवत्युमा ॥ ९॥"
+      "text": "ब्रह्मविष्णुमयो रुद्र अग्नीषोमात्कं जगत् ।\nपुंलिङ्गं सर्वमीशानं स्त्रीलिङ्गं भगवत्युमा ॥ ९॥",
+      "iast": "brahmaviṣṇumayo rudra agnīṣomātkaṃ jagat |\npuṃliṅgaṃ sarvamīśānaṃ strīliṅgaṃ bhagavatyumā || 9||"
     },
     {
       "number": 11,
-      "text": "उमारुद्रात्मिकाः सर्वाः ग्रजाः स्थावरजङ्गमाः ।\nव्यक्तं सर्वमुमारूपमव्यक्तं तु महेश्वरम् ॥ १०॥"
+      "text": "उमारुद्रात्मिकाः सर्वाः ग्रजाः स्थावरजङ्गमाः ।\nव्यक्तं सर्वमुमारूपमव्यक्तं तु महेश्वरम् ॥ १०॥",
+      "iast": "umārudrātmikāḥ sarvāḥ grajāḥ sthāvarajaṅgamāḥ |\nvyaktaṃ sarvamumārūpamavyaktaṃ tu maheśvaram || 10||"
     },
     {
       "number": 12,
-      "text": "उमा शङ्करयोगो यः स योगो विष्णुरुच्यते ।\nयस्तु तस्मै नमस्कारं कुर्याद्भक्तिसमन्वितः ॥ ११॥"
+      "text": "उमा शङ्करयोगो यः स योगो विष्णुरुच्यते ।\nयस्तु तस्मै नमस्कारं कुर्याद्भक्तिसमन्वितः ॥ ११॥",
+      "iast": "umā śaṅkarayogo yaḥ sa yogo viṣṇurucyate |\nyastu tasmai namaskāraṃ kuryādbhaktisamanvitaḥ || 11||"
     },
     {
       "number": 13,
-      "text": "आत्मानं परमात्मानमन्तरात्मानमेव च ।\nज्ञात्वा त्रिविधमात्मानं परमात्मानमाश्रयेत् ॥ १२॥"
+      "text": "आत्मानं परमात्मानमन्तरात्मानमेव च ।\nज्ञात्वा त्रिविधमात्मानं परमात्मानमाश्रयेत् ॥ १२॥",
+      "iast": "ātmānaṃ paramātmānamantarātmānameva ca |\njñātvā trividhamātmānaṃ paramātmānamāśrayet || 12||"
     },
     {
       "number": 14,
-      "text": "अन्तरात्मा भवेद्ब्रह्मा परमात्मा महेश्वरः ।\nसर्वेषामेव भूतानां विष्णुरात्मा सनातनः ॥ १३॥"
+      "text": "अन्तरात्मा भवेद्ब्रह्मा परमात्मा महेश्वरः ।\nसर्वेषामेव भूतानां विष्णुरात्मा सनातनः ॥ १३॥",
+      "iast": "antarātmā bhavedbrahmā paramātmā maheśvaraḥ |\nsarveṣāmeva bhūtānāṃ viṣṇurātmā sanātanaḥ || 13||"
     },
     {
       "number": 15,
-      "text": "अस्य त्रैलोक्यवृक्षस्य भूमौ विटपशाखिनः ।\nअग्रं मध्यं तथा मूलं विष्णुब्रह्ममहेश्वराः ॥ १४॥"
+      "text": "अस्य त्रैलोक्यवृक्षस्य भूमौ विटपशाखिनः ।\nअग्रं मध्यं तथा मूलं विष्णुब्रह्ममहेश्वराः ॥ १४॥",
+      "iast": "asya trailokyavṛkṣasya bhūmau viṭapaśākhinaḥ |\nagraṃ madhyaṃ tathā mūlaṃ viṣṇubrahmamaheśvarāḥ || 14||"
     },
     {
       "number": 16,
-      "text": "कार्यं विष्णुः क्रिया ब्रह्मा कारणं तु महेश्वरः ।\nप्रयोजनार्थं रुद्रेण मूर्तिरेका त्रिधा कृता ॥ १५॥"
+      "text": "कार्यं विष्णुः क्रिया ब्रह्मा कारणं तु महेश्वरः ।\nप्रयोजनार्थं रुद्रेण मूर्तिरेका त्रिधा कृता ॥ १५॥",
+      "iast": "kāryaṃ viṣṇuḥ kriyā brahmā kāraṇaṃ tu maheśvaraḥ |\nprayojanārthaṃ rudreṇa mūrtirekā tridhā kṛtā || 15||"
     },
     {
       "number": 17,
-      "text": "धर्मो रुद्रो जगद्विष्णुः सर्वज्ञानं पितामहः ।\nश्रीरुद्र रुद्र रुद्रेति यस्तं ब्रूयाद्विचक्षणः ॥ १६॥"
+      "text": "धर्मो रुद्रो जगद्विष्णुः सर्वज्ञानं पितामहः ।\nश्रीरुद्र रुद्र रुद्रेति यस्तं ब्रूयाद्विचक्षणः ॥ १६॥",
+      "iast": "dharmo rudro jagadviṣṇuḥ sarvajñānaṃ pitāmahaḥ |\nśrīrudra rudra rudreti yastaṃ brūyādvicakṣaṇaḥ || 16||"
     },
     {
       "number": 18,
-      "text": "कीर्तनात्सर्वदेवस्य सर्वपापैः प्रमुच्यते ।\nरुद्रो नर उमा नारी तस्मै तस्यै नमो नमः ॥ १७॥"
+      "text": "कीर्तनात्सर्वदेवस्य सर्वपापैः प्रमुच्यते ।\nरुद्रो नर उमा नारी तस्मै तस्यै नमो नमः ॥ १७॥",
+      "iast": "kīrtanātsarvadevasya sarvapāpaiḥ pramucyate |\nrudro nara umā nārī tasmai tasyai namo namaḥ || 17||"
     },
     {
       "number": 19,
-      "text": "रुद्रो ब्रह्मा उमा वाणी तस्मै तस्यै नमो नमः ।\nरुद्रो विष्णुरुमा लक्ष्मीस्तस्मै तस्यै नमो नमः ॥ १८॥"
+      "text": "रुद्रो ब्रह्मा उमा वाणी तस्मै तस्यै नमो नमः ।\nरुद्रो विष्णुरुमा लक्ष्मीस्तस्मै तस्यै नमो नमः ॥ १८॥",
+      "iast": "rudro brahmā umā vāṇī tasmai tasyai namo namaḥ |\nrudro viṣṇurumā lakṣmīstasmai tasyai namo namaḥ || 18||"
     },
     {
       "number": 20,
-      "text": "रुद्रः सूर्य उमा छाया तस्मै तस्यै नमो नमः ।\nरुद्रः सोम उमा तारा तस्मै तस्यै नमो नमः ॥ १९॥"
+      "text": "रुद्रः सूर्य उमा छाया तस्मै तस्यै नमो नमः ।\nरुद्रः सोम उमा तारा तस्मै तस्यै नमो नमः ॥ १९॥",
+      "iast": "rudraḥ sūrya umā chāyā tasmai tasyai namo namaḥ |\nrudraḥ soma umā tārā tasmai tasyai namo namaḥ || 19||"
     },
     {
       "number": 21,
-      "text": "रुद्रो दिवा उमा रात्रिस्तस्मै तस्यै नमो नमः ।\nरुद्रो यज्ञ उमा वेदिस्तस्मै तस्यै नमो नमः ॥ २०॥"
+      "text": "रुद्रो दिवा उमा रात्रिस्तस्मै तस्यै नमो नमः ।\nरुद्रो यज्ञ उमा वेदिस्तस्मै तस्यै नमो नमः ॥ २०॥",
+      "iast": "rudro divā umā rātristasmai tasyai namo namaḥ |\nrudro yajña umā vedistasmai tasyai namo namaḥ || 20||"
     },
     {
       "number": 22,
-      "text": "रुद्रो वह्निरुमा स्वाहा तस्मै तस्यै नमो नमः ।\nरुद्रो वेद उमा शास्तं तस्मै तस्यै नमो नमः ॥ २१॥"
+      "text": "रुद्रो वह्निरुमा स्वाहा तस्मै तस्यै नमो नमः ।\nरुद्रो वेद उमा शास्तं तस्मै तस्यै नमो नमः ॥ २१॥",
+      "iast": "rudro vahnirumā svāhā tasmai tasyai namo namaḥ |\nrudro veda umā śāstaṃ tasmai tasyai namo namaḥ || 21||"
     },
     {
       "number": 23,
-      "text": "रुद्रो वृक्ष उमा वल्ली तस्मै तस्यै नमो नमः ।\nरुद्रो गन्ध उमा पुष्पं तस्मै तस्यै नमो नमः ॥ २२॥"
+      "text": "रुद्रो वृक्ष उमा वल्ली तस्मै तस्यै नमो नमः ।\nरुद्रो गन्ध उमा पुष्पं तस्मै तस्यै नमो नमः ॥ २२॥",
+      "iast": "rudro vṛkṣa umā vallī tasmai tasyai namo namaḥ |\nrudro gandha umā puṣpaṃ tasmai tasyai namo namaḥ || 22||"
     },
     {
       "number": 24,
-      "text": "रुद्रोऽर्थ अक्षरः सोमा तस्मै तस्यै नमो नमः ।\nरुद्रो लिङ्गमुमा पीठं तस्मै तस्यै नमो नमः ॥ २३॥"
+      "text": "रुद्रोऽर्थ अक्षरः सोमा तस्मै तस्यै नमो नमः ।\nरुद्रो लिङ्गमुमा पीठं तस्मै तस्यै नमो नमः ॥ २३॥",
+      "iast": "rudro'rtha akṣaraḥ somā tasmai tasyai namo namaḥ |\nrudro liṅgamumā pīṭhaṃ tasmai tasyai namo namaḥ || 23||"
     },
     {
       "number": 25,
-      "text": "सर्वदेवात्मकं रुद्रं नमस्कुर्यात्पृथक्पृथक् ।\nएभिर्मन्त्रपदैरेव नमस्यामीशपार्वती ॥ २४॥"
+      "text": "सर्वदेवात्मकं रुद्रं नमस्कुर्यात्पृथक्पृथक् ।\nएभिर्मन्त्रपदैरेव नमस्यामीशपार्वती ॥ २४॥",
+      "iast": "sarvadevātmakaṃ rudraṃ namaskuryātpṛthakpṛthak |\nebhirmantrapadaireva namasyāmīśapārvatī || 24||"
     },
     {
       "number": 26,
-      "text": "यत्र यत्र भवेत्सार्धमिमं मन्त्रमुदीरयेत् ।\nब्रह्महा जलमध्ये तु सर्वपापैः प्रमुच्यते ॥ २५॥"
+      "text": "यत्र यत्र भवेत्सार्धमिमं मन्त्रमुदीरयेत् ।\nब्रह्महा जलमध्ये तु सर्वपापैः प्रमुच्यते ॥ २५॥",
+      "iast": "yatra yatra bhavetsārdhamimaṃ mantramudīrayet |\nbrahmahā jalamadhye tu sarvapāpaiḥ pramucyate || 25||"
     },
     {
       "number": 27,
-      "text": "सर्वाधिष्ठानमद्वन्द्वं परं ब्रह्म सनातनम् ।\nसच्चिदानन्दरूपं तदवाङ्मनसगोचरम् ॥ २६॥"
+      "text": "सर्वाधिष्ठानमद्वन्द्वं परं ब्रह्म सनातनम् ।\nसच्चिदानन्दरूपं तदवाङ्मनसगोचरम् ॥ २६॥",
+      "iast": "sarvādhiṣṭhānamadvandvaṃ paraṃ brahma sanātanam |\nsaccidānandarūpaṃ tadavāṅmanasagocaram || 26||"
     },
     {
       "number": 28,
-      "text": "तस्मिन्सुविदिते सर्वं विज्ञातं स्यादिदं शुक ।\nतदात्मकत्वात्सर्वस्य तस्माद्भिन्नं नहि क्वचित् ॥ २७॥"
+      "text": "तस्मिन्सुविदिते सर्वं विज्ञातं स्यादिदं शुक ।\nतदात्मकत्वात्सर्वस्य तस्माद्भिन्नं नहि क्वचित् ॥ २७॥",
+      "iast": "tasminsuvidite sarvaṃ vijñātaṃ syādidaṃ śuka |\ntadātmakatvātsarvasya tasmādbhinnaṃ nahi kvacit || 27||"
     },
     {
       "number": 29,
-      "text": "द्वे विद्ये वेदितव्ये हि परा चैवापरा च ते ।\nतत्रापरा तु विद्यैषा ऋग्वेदो यजुरेव च ॥ २८॥"
+      "text": "द्वे विद्ये वेदितव्ये हि परा चैवापरा च ते ।\nतत्रापरा तु विद्यैषा ऋग्वेदो यजुरेव च ॥ २८॥",
+      "iast": "dve vidye veditavye hi parā caivāparā ca te |\ntatrāparā tu vidyaiṣā ṛgvedo yajureva ca || 28||"
     },
     {
       "number": 30,
-      "text": "सामवेदस्तथाथर्ववेदः शिक्षा मुनीश्वर ।\nकल्पो व्याकरणं चैव निरुक्तं छन्द एव च ॥ २९॥"
+      "text": "सामवेदस्तथाथर्ववेदः शिक्षा मुनीश्वर ।\nकल्पो व्याकरणं चैव निरुक्तं छन्द एव च ॥ २९॥",
+      "iast": "sāmavedastathātharvavedaḥ śikṣā munīśvara |\nkalpo vyākaraṇaṃ caiva niruktaṃ chanda eva ca || 29||"
     },
     {
       "number": 31,
-      "text": "ज्योतिषं च यथा नात्मविषया अपि बुद्धयः ।\nअथैषा परमा विद्या ययात्मा परमाक्षरम् ॥ ३०॥"
+      "text": "ज्योतिषं च यथा नात्मविषया अपि बुद्धयः ।\nअथैषा परमा विद्या ययात्मा परमाक्षरम् ॥ ३०॥",
+      "iast": "jyotiṣaṃ ca yathā nātmaviṣayā api buddhayaḥ |\nathaiṣā paramā vidyā yayātmā paramākṣaram || 30||"
     },
     {
       "number": 32,
-      "text": "यत्तदद्रेश्यमग्राह्यमगोत्रं रूपवर्जितम् ।\nअचक्षुःश्रोत्रमत्यर्थं तदपाणिपदं तथा ॥ ३१॥"
+      "text": "यत्तदद्रेश्यमग्राह्यमगोत्रं रूपवर्जितम् ।\nअचक्षुःश्रोत्रमत्यर्थं तदपाणिपदं तथा ॥ ३१॥",
+      "iast": "yattadadreśyamagrāhyamagotraṃ rūpavarjitam |\nacakṣuḥśrotramatyarthaṃ tadapāṇipadaṃ tathā || 31||"
     },
     {
       "number": 33,
-      "text": "नित्यं विभुं सर्वगतं सुसूक्ष्मं च तदव्ययम् ।\nतद्भूतयोनिं पश्यन्ति धीरा आत्मानमात्मनि ॥ ३२॥"
+      "text": "नित्यं विभुं सर्वगतं सुसूक्ष्मं च तदव्ययम् ।\nतद्भूतयोनिं पश्यन्ति धीरा आत्मानमात्मनि ॥ ३२॥",
+      "iast": "nityaṃ vibhuṃ sarvagataṃ susūkṣmaṃ ca tadavyayam |\ntadbhūtayoniṃ paśyanti dhīrā ātmānamātmani || 32||"
     },
     {
       "number": 34,
-      "text": "यः सर्वज्ञः सर्वविद्यो यस्य ज्ञानमयं तपः ।\nतस्मादत्रान्नरूपेण जायते जगदावलिः ॥ ३३॥"
+      "text": "यः सर्वज्ञः सर्वविद्यो यस्य ज्ञानमयं तपः ।\nतस्मादत्रान्नरूपेण जायते जगदावलिः ॥ ३३॥",
+      "iast": "yaḥ sarvajñaḥ sarvavidyo yasya jñānamayaṃ tapaḥ |\ntasmādatrānnarūpeṇa jāyate jagadāvaliḥ || 33||"
     },
     {
       "number": 35,
-      "text": "सत्यवद्भाति तत्सर्वं रज्जुसर्पवदास्थितम् ।\nतदेतदक्षरं सत्यं तद्विज्ञाय विमुच्यते ॥ ३४॥"
+      "text": "सत्यवद्भाति तत्सर्वं रज्जुसर्पवदास्थितम् ।\nतदेतदक्षरं सत्यं तद्विज्ञाय विमुच्यते ॥ ३४॥",
+      "iast": "satyavadbhāti tatsarvaṃ rajjusarpavadāsthitam |\ntadetadakṣaraṃ satyaṃ tadvijñāya vimucyate || 34||"
     },
     {
       "number": 36,
-      "text": "ज्ञानेनैव हि संसारविनाशो नैव कर्मणा ।\nश्रोत्रियं ब्रह्मनिष्ठं स्वगुरुं गच्छेद्यथाविधि ॥ ३५॥"
+      "text": "ज्ञानेनैव हि संसारविनाशो नैव कर्मणा ।\nश्रोत्रियं ब्रह्मनिष्ठं स्वगुरुं गच्छेद्यथाविधि ॥ ३५॥",
+      "iast": "jñānenaiva hi saṃsāravināśo naiva karmaṇā |\nśrotriyaṃ brahmaniṣṭhaṃ svaguruṃ gacchedyathāvidhi || 35||"
     },
     {
       "number": 37,
-      "text": "गुरुस्तस्मै परां विद्यां दद्याद्ब्रह्मात्मबोधिनीम् ।\nगुहायां निहितं साक्षादक्षरं वेद चेन्नरः ॥ ३६॥"
+      "text": "गुरुस्तस्मै परां विद्यां दद्याद्ब्रह्मात्मबोधिनीम् ।\nगुहायां निहितं साक्षादक्षरं वेद चेन्नरः ॥ ३६॥",
+      "iast": "gurustasmai parāṃ vidyāṃ dadyādbrahmātmabodhinīm |\nguhāyāṃ nihitaṃ sākṣādakṣaraṃ veda cennaraḥ || 36||"
     },
     {
       "number": 38,
-      "text": "छित्त्वाऽविद्यामहाग्रन्थिं शिवं गच्छेत्सनातनम् ।\nतदेतदमृतं सत्यं तद्बोद्धव्यं मुमुक्षिभिः ॥ ३७॥"
+      "text": "छित्त्वाऽविद्यामहाग्रन्थिं शिवं गच्छेत्सनातनम् ।\nतदेतदमृतं सत्यं तद्बोद्धव्यं मुमुक्षिभिः ॥ ३७॥",
+      "iast": "chittvā'vidyāmahāgranthiṃ śivaṃ gacchetsanātanam |\ntadetadamṛtaṃ satyaṃ tadboddhavyaṃ mumukṣibhiḥ || 37||"
     },
     {
       "number": 39,
-      "text": "धनुस्तारं शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते ।\nअप्रमत्तेन वेद्धव्यं शरवत्तन्मयो भवेत् ॥ ३८॥"
+      "text": "धनुस्तारं शरो ह्यात्मा ब्रह्म तल्लक्ष्यमुच्यते ।\nअप्रमत्तेन वेद्धव्यं शरवत्तन्मयो भवेत् ॥ ३८॥",
+      "iast": "dhanustāraṃ śaro hyātmā brahma tallakṣyamucyate |\napramattena veddhavyaṃ śaravattanmayo bhavet || 38||"
     },
     {
       "number": 40,
-      "text": "लक्ष्यं सर्वगतं चैव शरः सर्वगतो मुखः ।\nवेद्धा सर्वगतश्चैव शिवलक्ष्यं न संशयः ॥ ३९॥"
+      "text": "लक्ष्यं सर्वगतं चैव शरः सर्वगतो मुखः ।\nवेद्धा सर्वगतश्चैव शिवलक्ष्यं न संशयः ॥ ३९॥",
+      "iast": "lakṣyaṃ sarvagataṃ caiva śaraḥ sarvagato mukhaḥ |\nveddhā sarvagataścaiva śivalakṣyaṃ na saṃśayaḥ || 39||"
     },
     {
       "number": 41,
-      "text": "न तत्र चन्द्रार्कवपुः प्रकाशते\nन वान्ति वाताः सकला देवताश्च ।\nस एष देवः कृतभावभूतः\nस्वयं विशुद्धो विरजः प्रकाशते ॥ ४०॥"
+      "text": "न तत्र चन्द्रार्कवपुः प्रकाशते\nन वान्ति वाताः सकला देवताश्च ।\nस एष देवः कृतभावभूतः\nस्वयं विशुद्धो विरजः प्रकाशते ॥ ४०॥",
+      "iast": "na tatra candrārkavapuḥ prakāśate\nna vānti vātāḥ sakalā devatāśca |\nsa eṣa devaḥ kṛtabhāvabhūtaḥ\nsvayaṃ viśuddho virajaḥ prakāśate || 40||"
     },
     {
       "number": 42,
-      "text": "द्वौ सुपर्णौ शरीरेऽस्मिञ्जीवेशाक्ष्यौ सह स्थितौ ।\nतयोर्जीवः फलं भुङ्क्ते कर्मणो न महेश्वरः ॥ ४१॥"
+      "text": "द्वौ सुपर्णौ शरीरेऽस्मिञ्जीवेशाक्ष्यौ सह स्थितौ ।\nतयोर्जीवः फलं भुङ्क्ते कर्मणो न महेश्वरः ॥ ४१॥",
+      "iast": "dvau suparṇau śarīre'smiñjīveśākṣyau saha sthitau |\ntayorjīvaḥ phalaṃ bhuṅkte karmaṇo na maheśvaraḥ || 41||"
     },
     {
       "number": 43,
-      "text": "केवलं साक्षिरूपेण विना भोगं महेश्वरः ।\nप्रकाशते स्वयं भेदः कल्पितो मायया तयोः ॥ ४२॥"
+      "text": "केवलं साक्षिरूपेण विना भोगं महेश्वरः ।\nप्रकाशते स्वयं भेदः कल्पितो मायया तयोः ॥ ४२॥",
+      "iast": "kevalaṃ sākṣirūpeṇa vinā bhogaṃ maheśvaraḥ |\nprakāśate svayaṃ bhedaḥ kalpito māyayā tayoḥ || 42||"
     },
     {
       "number": 44,
-      "text": "घटाकाशमठाकाशौ यथाकाशप्रभेदतः ।\nकल्पितौ परमौ जीवशिवरूपेण कल्पितौ ॥ ४३॥"
+      "text": "घटाकाशमठाकाशौ यथाकाशप्रभेदतः ।\nकल्पितौ परमौ जीवशिवरूपेण कल्पितौ ॥ ४३॥",
+      "iast": "ghaṭākāśamaṭhākāśau yathākāśaprabhedataḥ |\nkalpitau paramau jīvaśivarūpeṇa kalpitau || 43||"
     },
     {
       "number": 45,
-      "text": "तत्त्वतश्च शिवः साक्षाच्चिज्जीवश्च स्वतः सदा ।\nचिच्चिदाकारतो भिन्ना न भिन्ना चित्त्वहानितः ॥ ४४॥"
+      "text": "तत्त्वतश्च शिवः साक्षाच्चिज्जीवश्च स्वतः सदा ।\nचिच्चिदाकारतो भिन्ना न भिन्ना चित्त्वहानितः ॥ ४४॥",
+      "iast": "tattvataśca śivaḥ sākṣāccijjīvaśca svataḥ sadā |\nciccidākārato bhinnā na bhinnā cittvahānitaḥ || 44||"
     },
     {
       "number": 46,
-      "text": "चितश्चिन्न चिदाकारद्भिद्यते जडरूपतः ।\nभिद्यते चेज्जडो भेदश्चिदेका सर्वदा खलु ॥ ४५॥"
+      "text": "चितश्चिन्न चिदाकारद्भिद्यते जडरूपतः ।\nभिद्यते चेज्जडो भेदश्चिदेका सर्वदा खलु ॥ ४५॥",
+      "iast": "citaścinna cidākāradbhidyate jaḍarūpataḥ |\nbhidyate cejjaḍo bhedaścidekā sarvadā khalu || 45||"
     },
     {
       "number": 47,
-      "text": "तर्कतश्च प्रमाणाच्च चिदेकत्वव्यवस्थितेः ।\nचिदेकत्वपरिज्ञाने न शोचति न मुह्यति ॥ ४६॥"
+      "text": "तर्कतश्च प्रमाणाच्च चिदेकत्वव्यवस्थितेः ।\nचिदेकत्वपरिज्ञाने न शोचति न मुह्यति ॥ ४६॥",
+      "iast": "tarkataśca pramāṇācca cidekatvavyavasthiteḥ |\ncidekatvaparijñāne na śocati na muhyati || 46||"
     },
     {
       "number": 48,
-      "text": "अद्वैतं परमानन्दं शिवं याति तु कैवलम् ॥ ४७॥"
+      "text": "अद्वैतं परमानन्दं शिवं याति तु कैवलम् ॥ ४७॥",
+      "iast": "advaitaṃ paramānandaṃ śivaṃ yāti tu kaivalam || 47||"
     },
     {
       "number": 49,
-      "text": "अधिष्ठानं समस्तस्य जगतः सत्यचिद्घनम् ।\nअहमस्मीति निश्चित्य वीतशोको भवेन्मुनिः ॥ ४८॥"
+      "text": "अधिष्ठानं समस्तस्य जगतः सत्यचिद्घनम् ।\nअहमस्मीति निश्चित्य वीतशोको भवेन्मुनिः ॥ ४८॥",
+      "iast": "adhiṣṭhānaṃ samastasya jagataḥ satyacidghanam |\nahamasmīti niścitya vītaśoko bhavenmuniḥ || 48||"
     },
     {
       "number": 50,
-      "text": "स्वशरीरे स्वयं ज्योतिःस्वरूपं सर्वसाक्षिणम् ।\nक्षीणदोषाः प्रपश्यन्ति नेतरे माययावृताः ॥ ४९॥"
+      "text": "स्वशरीरे स्वयं ज्योतिःस्वरूपं सर्वसाक्षिणम् ।\nक्षीणदोषाः प्रपश्यन्ति नेतरे माययावृताः ॥ ४९॥",
+      "iast": "svaśarīre svayaṃ jyotiḥsvarūpaṃ sarvasākṣiṇam |\nkṣīṇadoṣāḥ prapaśyanti netare māyayāvṛtāḥ || 49||"
     },
     {
       "number": 51,
-      "text": "एवं रूपपरिज्ञानं यस्यास्ति परयोगिनः ।\nकुत्रचिद्गमनं नास्ति तस्य पूर्णस्वरूपिणः ॥ ५०॥"
+      "text": "एवं रूपपरिज्ञानं यस्यास्ति परयोगिनः ।\nकुत्रचिद्गमनं नास्ति तस्य पूर्णस्वरूपिणः ॥ ५०॥",
+      "iast": "evaṃ rūpaparijñānaṃ yasyāsti parayoginaḥ |\nkutracidgamanaṃ nāsti tasya pūrṇasvarūpiṇaḥ || 50||"
     },
     {
       "number": 52,
-      "text": "आकाशमेकं संपूर्णं कुत्रचिन्नैव गच्छति ।\nतद्वत्स्वात्मपरिज्ञानी कुत्रचिन्नैव गच्छति ॥ ५१॥"
+      "text": "आकाशमेकं संपूर्णं कुत्रचिन्नैव गच्छति ।\nतद्वत्स्वात्मपरिज्ञानी कुत्रचिन्नैव गच्छति ॥ ५१॥",
+      "iast": "ākāśamekaṃ saṃpūrṇaṃ kutracinnaiva gacchati |\ntadvatsvātmaparijñānī kutracinnaiva gacchati || 51||"
     },
     {
       "number": 53,
-      "text": "स यो ह वै तत्परमं ब्रह्म यो वेद वै मुनिः ।\nब्रह्मैव भवति स्वस्थः सच्चिदानन्द मातृकः ॥ ५२॥"
+      "text": "स यो ह वै तत्परमं ब्रह्म यो वेद वै मुनिः ।\nब्रह्मैव भवति स्वस्थः सच्चिदानन्द मातृकः ॥ ५२॥",
+      "iast": "sa yo ha vai tatparamaṃ brahma yo veda vai muniḥ |\nbrahmaiva bhavati svasthaḥ saccidānanda mātṛkaḥ || 52||"
     },
     {
       "number": 54,
-      "text": "इत्युपनिषत् ॥\nॐ सह नाववतु ॥ सह नौ भुनक्तु ॥ सह वीर्यं करवावहै ॥\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nइति रुद्रहृदयोपनिषत्समाप्ता ॥"
+      "text": "इत्युपनिषत् ॥\nॐ सह नाववतु ॥ सह नौ भुनक्तु ॥ सह वीर्यं करवावहै ॥\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nइति रुद्रहृदयोपनिषत्समाप्ता ॥",
+      "iast": "ityupaniṣat ||\noṃ saha nāvavatu || saha nau bhunaktu || saha vīryaṃ karavāvahai ||\ntejasvināvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\niti rudrahṛdayopaniṣatsamāptā ||"
     }
   ]
 }
