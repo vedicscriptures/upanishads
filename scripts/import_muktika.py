@@ -17,10 +17,8 @@ CATALOG_REVISION = 418102
 VERSE_END = re.compile(r"(?:॥|\|\|)\s*[०-९0-9]+(?:\s*[.।,/-]\s*[०-९0-9]+)*\s*(?:॥|\|\|)")
 BRIHAD_END = re.compile(r"([०-९]+)\s*[,\.]\s*([०-९]+)\s*[,.]\s*([०-९]+)\s*॥")
 LICENSE = "https://creativecommons.org/licenses/by-sa/4.0/"
-ANTHOLOGY_SCAN = "https://archive.org/details/120UpanishadSan"
-# Printed page range and zero-based BookReader leaf of the opening page.
-ANTHOLOGY_PAGES = {"narayana": (151, 152, 165), "advayataraka": (384, 386, 398),
-                   "jabali": (627, 628, 641)}
+ANTHOLOGY_PAGES = {"narayana": (151, 152), "advayataraka": (384, 386),
+                   "jabali": (627, 628)}
 
 
 def url(revision):
@@ -168,10 +166,10 @@ def make_work(editions, read=read_revision):
                "and page furniture, and assigned continuous passage numbers.")
     if work["id"] in ANTHOLOGY_PAGES:
         proofread_anthology(work["id"], records)
-        first, last, leaf = ANTHOLOGY_PAGES[work["id"]]
+        first, last = ANTHOLOGY_PAGES[work["id"]]
         sources.append({"title": "ईशादिविंशोत्तरशतोपनिषदः", "editor": "Narayana Ram Acharya",
                         "publisher": "Nirnaya Sagar Press, Bombay", "edition": 5, "year": 1948,
-                        "printed_pages": [first, last], "url": f"{ANTHOLOGY_SCAN}/page/n{leaf}/mode/1up"})
+                        "printed_pages": [first, last]})
         changes += " Proofread against the printed pages, joined words split at line endings and normalized spacing."
     if work["id"] in corrections():
         apply_readings(work["id"], records)
