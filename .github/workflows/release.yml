@@ -1,0 +1,115 @@
+name: Release Upanishads
+run-name: Release Upanishads from ${{ github.ref_name }}
+
+on:
+  push:
+    tags: ['**']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: upanishads-production-release
+  queue: max
+
+jobs:
+  publish:
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    environment: release
+    outputs:
+      version: ${{ steps.kaggle.outputs.version }}
+      commit: ${{ steps.tag.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Resolve the tagged commit
+        id: tag
+        run: echo "commit=$(git rev-parse 'HEAD^{commit}')" >> "$GITHUB_OUTPUT"
+
+      - name: Prepare the archive and identify changed passages
+        env:
+          HAS_KAGGLE_TOKEN: ${{ secrets.KAGGLE_API_TOKEN != '' }}
+          HAS_PAGES_KEY: ${{ secrets.PAGES_DEPLOY_KEY != '' }}
+        run: |
+          if [[ "$HAS_KAGGLE_TOKEN" != true || "$HAS_PAGES_KEY" != true ]]; then
+            echo "::error::Set KAGGLE_API_TOKEN and PAGES_DEPLOY_KEY on the release environment."
+            exit 1
+          fi
+          python3 -m unittest discover -s scripts/release
+          python3 scripts/release/kaggle_release.py prepare "$RUNNER_TEMP/release"
+          python3 scripts/release/playground.py "$RUNNER_TEMP/release"
+
+      - name: Check out the Pages repository
+        uses: actions/checkout@v6
+        with:
+          repository: vedicscriptures/vedicscriptures.github.io
+          ref: main
+          path: website
+          persist-credentials: false
+
+      - name: Trigger Pages with the tagged dataset revision
+        env:
+          PAGES_DEPLOY_KEY: ${{ secrets.PAGES_DEPLOY_KEY }}
+        run: |
+          eval "$(ssh-agent -s)"
+          trap 'ssh-agent -k >/dev/null' EXIT
+          ssh-add - <<< "$PAGES_DEPLOY_KEY"
+          unset PAGES_DEPLOY_KEY
+          curl -fsSL --retry 3 https://api.github.com/meta | jq -er '.ssh_keys[] | "github.com " + .' > "$RUNNER_TEMP/github-known-hosts"
+          export GIT_SSH_COMMAND="ssh -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$RUNNER_TEMP/github-known-hosts"
+          git -C website remote set-url --push origin git@github.com:vedicscriptures/vedicscriptures.github.io.git
+          bash scripts/release/pin_website.sh website
+
+      - name: Wait for the tagged deployment to reach the public site
+        timeout-minutes: 25
+        run: |
+          set -o pipefail
+          while ! curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' \
+            "https://vedicscriptures.github.io/assets/upanishads-release.json?run=$GITHUB_RUN_ID&attempt=$GITHUB_RUN_ATTEMPT" \
+            | jq -es --slurpfile expected website/upanishads-release.json 'length == 1 and .[0] == $expected[0]' >/dev/null; do
+            sleep 20
+          done
+
+      - name: Install the browser
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --no-audit --no-fund playwright@1.62.1
+          "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install --with-deps chromium
+
+      - name: Verify changed passages in the public playground
+        run: NODE_PATH="$RUNNER_TEMP/browser/node_modules" node scripts/release/playground.cjs "$RUNNER_TEMP/release/playground.json"
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install the Kaggle client
+        run: python -m pip install 'kaggle==2.2.5'
+
+      - name: Update the existing Kaggle dataset
+        id: kaggle
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: python scripts/release/kaggle_release.py publish "$RUNNER_TEMP/release"
+
+  verify-default:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 315
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.publish.outputs.commit }}
+          persist-credentials: false
+
+      - name: Verify every file in the anonymous default download against Git
+        env:
+          VERSION: ${{ needs.publish.outputs.version }}
+        run: |
+          set -o pipefail
+          python3 -u scripts/release/kaggle_release.py verify "$VERSION" | tee "$RUNNER_TEMP/verification.log"
+          tail -1 "$RUNNER_TEMP/verification.log" >> "$GITHUB_STEP_SUMMARY"

@@ -249,6 +249,21 @@ The table also records repairs to electronic markup. Brackets preserve the suppl
 | 107 | [Bahvricha](texts/bahvricha.json) | Rigveda | 11 | [100784](https://sa.wikisource.org/w/index.php?oldid=100784) |
 | 108 | [Muktika](texts/muktika.json) | Shukla Yajurveda | 142 | [333651](https://sa.wikisource.org/w/index.php?oldid=333651) |
 
+## Releasing a tag
+
+Push a Git tag on the dataset commit to release. For example, from a clean checkout of the intended commit:
+
+```sh
+git tag -a v1.0.0 -m "Upanishads release"
+git push origin refs/tags/v1.0.0
+```
+
+The [release workflow](.github/workflows/release.yml) runs on tag pushes. It pins the tagged commit in the website repository and waits until that revision is served on Pages. Chromium then opens the public playground, compares the catalogue and the changed work and passage responses with the tagged data, and checks removed URLs. The baseline is the preceding Kaggle dataset version. A release with only documentation or importer changes still tests a passage. [Deployed revision](https://vedicscriptures.github.io/assets/upanishads-release.json) · [Live playground](https://vedicscriptures.github.io/?resource=upanishads#playground)
+
+After the browser checks pass, the workflow publishes the tagged Git archive to the existing dataset. The final job downloads the public default ZIP and verifies every filename and SHA-256 digest against the tagged Git blobs. Missing, extra, duplicate and modified files fail verification. Kaggle can serve the previous default for some time. The job polls for up to five hours and fails if the new default cannot be verified. [Kaggle dataset](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database) · [Default download](https://www.kaggle.com/api/v1/datasets/download/ptprashanttripathi/upanishads-api-database)
+
+Releases queue in GitHub Actions. Rerun a failed run from its Actions page. A retry recognizes an existing upload by its commit in the Kaggle version notes. If only the final verification failed, rerunning that job repeats the anonymous download check. The tag-only GitHub environment named `release` holds `KAGGLE_API_TOKEN` for the dataset owner and `PAGES_DEPLOY_KEY` for the website repository's write-enabled SSH deploy key.
+
 ## Source and license
 
 The Isha transcription is credited to the Sanskrit Wikisource contributors and is redistributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The source is [ईशोपनिषत्, revision 37761](https://sa.wikisource.org/w/index.php?oldid=37761). The JSON splits the transcription into individual mantras and separates the two invocations. The Shukla Yajurveda affiliation follows the [Wikisource catalogue](https://sa.wikisource.org/wiki/उपनिषदः).
