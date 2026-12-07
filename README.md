@@ -1,10 +1,22 @@
-# Upanishads
+<a href="https://vedicscriptures.github.io/docs/upanishads/"><img align="right" width="250" src="https://vedicscriptures.github.io/assets/images/covers/upanishads.webp" alt="A teacher and students at a riverside school"></a>
+
+# Upanishads API
+
+All 108 Upanishads in Muktika order, with 8,328 numbered Sanskrit passages, IAST and edition-specific references.
+
+[Reader & API reference](https://vedicscriptures.github.io/docs/upanishads/) · [JSON index](https://vedicscriptures.github.io/upanishads/) · [Playground](https://vedicscriptures.github.io/?resource=upanishads/isha/1#playground) · [Kaggle download](https://www.kaggle.com/datasets/ptprashanttripathi/upanishads-api-database)
+
+**Read the first mantra of Isha**
+
+```sh
+curl -fsSL https://vedicscriptures.github.io/upanishads/isha/1/
+```
 
 The [translation source index](TRANSLATION_SOURCES.md) links the API identifiers to Hindi editions and to individual English translations. Each numbered Sanskrit record has an `iast` field. Separate invocations and closing formulas carry a corresponding `_iast` field.
 
 This repository holds the Sanskrit texts used by the [Vedic Scriptures Upanishads API](https://vedicscriptures.github.io/upanishads/). Each JSON file in `texts/` names its edition, language, source and license.
 
-The collection contains all **108 Upanishads in Muktika order**, with **8,328 API records**. The [online library](https://vedicscriptures.github.io/docs/upanishads/) has a reader for every work. The [catalogue endpoint](https://vedicscriptures.github.io/upanishads/) lists stable identifiers and counts. See the [edition table for positions 10–108](#editions-for-catalogue-positions-10108) for record counts and pinned sources.
+See the [edition table for positions 10–108](#editions-for-catalogue-positions-10108) for record counts and pinned sources.
 
 ## Isha Upanishad
 

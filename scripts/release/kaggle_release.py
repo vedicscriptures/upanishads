@@ -119,7 +119,7 @@ def publish(commit, directory):
         with ZipFile(stage / "upanishads.zip") as archive:
             works = json.loads(archive.read("catalog.json"))
             count = sum(json.loads(archive.read(f"texts/{slug}.json"))["mantra_count"] for slug in works)
-        card["subtitle"] = f"All {len(works)} Muktika Upanishads in Sanskrit with {count:,} API records"
+        card["subtitle"] = f"{len(works)} Muktika Upanishads and {count:,} Sanskrit passages with IAST"
         card["description"] = re.sub(r"The collection contains [\d,]+ numbered API records\.",
                                      f"The collection contains {count:,} numbered API records.", card["description"])
         (stage / "dataset-metadata.json").write_text(json.dumps(card, ensure_ascii=False), encoding="utf-8")
