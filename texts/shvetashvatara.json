@@ -44,26 +44,28 @@
   "closing_formula": "॥ इति श्वेताश्वतरोपनिषत्समाप्ता ॥",
   "source": {
     "attribution": "Sanskrit Wikisource contributors",
-
     "editions": [
       {
-        "title": "श्वेताश्वतरोपनिषत्/प्रथमः अध्यायः",
+        "title": "श्वेताश्वतरोपनिषत्/प्रथमः अध्यायः"
       },
       {
-        "title": "श्वेताश्वतरोपनिषत्/द्वितीयः अध्यायः",
-      {
-        "title": "श्वेताश्वतरोपनिषत्/तृतीयः अध्यायः",
-      },
-        "title": "श्वेताश्वतरोपनिषत्/चतुर्थः अध्यायः",
+        "title": "श्वेताश्वतरोपनिषत्/द्वितीयः अध्यायः"
       },
       {
+        "title": "श्वेताश्वतरोपनिषत्/तृतीयः अध्यायः"
       },
       {
-        "title": "श्वेताश्वतरोपनिषत्/षष्ठः अध्यायः",
+        "title": "श्वेताश्वतरोपनिषत्/चतुर्थः अध्यायः"
+      },
+      {
+        "title": "श्वेताश्वतरोपनिषत्/पञ्चमः अध्यायः"
+      },
+      {
+        "title": "श्वेताश्वतरोपनिषत्/षष्ठः अध्यायः"
       }
     ],
-
     "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+  },
   "mantras": [
     {
       "number": 1,

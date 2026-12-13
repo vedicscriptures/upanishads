@@ -137,7 +137,7 @@ The Veda labels and catalogue positions follow the *Muktika Upanishad*. Colophon
 
 The API numbers records in reading order. Brihadaranyaka follows its three-part printed references, and Shvetashvatara follows 113 numbered mantras across six chapters. For the other new works, a *passage* follows a source paragraph or a printed verse ending. Unnumbered prose, invocations, section headings and closing formulas can occupy records. `mantra_count` gives the number of API records. `record_unit` and `numbering_note` describe how to interpret them. Nrisimha Tapani includes both Purva and Uttara, and Darshana includes all ten khandas.
 
-The edition manifest records the revision and line range used for each work. Some editions contain nonstandard transliteration, variant readings and typesetting artifacts. The Jabali entry follows the Pippalada–Jabali dialogue. Tripadvibhuti Mahanarayana follows the Atharvaveda work of that title. [Edition manifest](scripts/muktika_editions.tsv)
+The edition manifest records the line range used for each work. Maintainers can find the pinned revisions in the private importer repository. Some editions contain nonstandard transliteration, variant readings and typesetting artifacts. The Jabali entry follows the Pippalada–Jabali dialogue. Tripadvibhuti Mahanarayana follows the Atharvaveda work of that title. [Edition manifest](scripts/muktika_editions.tsv)
 
 ### Scan-checked anthology texts
 

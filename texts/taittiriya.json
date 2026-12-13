@@ -30,17 +30,17 @@
   "closing_formula": "॥ इति तैत्तिरीयॊपनिषत्समाप्ता ॥",
   "source": {
     "attribution": "Sanskrit Wikisource contributors",
-
     "vallis": [
       {
-        "title": "तैत्तिरीयोपनिषदत्/शिक्षावल्ली",
+        "title": "तैत्तिरीयोपनिषदत्/शिक्षावल्ली"
       },
       {
-        "title": "तैत्तिरीयोपनिषदत्/ब्रह्मानन्दवल्ली",
+        "title": "तैत्तिरीयोपनिषदत्/ब्रह्मानन्दवल्ली"
+      },
       {
-        "title": "तैत्तिरीयोपनिषदत्/भृगुवल्ली",
+        "title": "तैत्तिरीयोपनिषदत्/भृगुवल्ली"
       }
-
+    ],
     "changes": "Split the text at the anuvaka headings and assigned continuous API numbers. Preserved printed subdivisions within each anuvaka. Removed wiki markup, trimmed line-edge whitespace and stored the prefatory and closing material separately."
   },
   "mantras": [

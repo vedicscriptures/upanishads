@@ -7,32 +7,36 @@
   "mantra_count": 631,
   "source": {
     "attribution": "Sanskrit Wikisource contributors, छान्दोग्योपनिषद्",
-
     "chapters": [
       {
-        "adhyaya": 1,
+        "adhyaya": 1
       },
       {
-        "adhyaya": 2,
-      {
-        "adhyaya": 3,
-      },
-        "adhyaya": 4,
+        "adhyaya": 2
       },
       {
+        "adhyaya": 3
       },
       {
-        "adhyaya": 6,
+        "adhyaya": 4
       },
       {
-        "adhyaya": 7,
+        "adhyaya": 5
+      },
       {
-        "adhyaya": 8,
+        "adhyaya": 6
+      },
+      {
+        "adhyaya": 7
+      },
+      {
+        "adhyaya": 8
       }
-
+    ],
     "changes": "Split the text at printed passage numbers. Added continuous and local reading-order numbers. Retained the Sanskrit link labels and printed punctuation, separated the invocations and colophon, and omitted navigation, media and editorial notes."
   },
   "numbering_note": "Numbers follow reading order. At 2.3.1 and 6.6.5 the text prints 4 and 6 respectively. These records also include printed_number.",
+  "opening_invocation": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणं मेऽस्तु तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥\n\n॥ॐ शान्तिः शान्तिः शान्तिः ॥",
   "closing_invocation": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्च्क्षुः श्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि । सर्वं ब्रह्मौपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोदनिकारणमस्त्वनिकारणं मेऽस्तु ।\nतदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
   "closing_formula": "॥ इति छान्दोग्योऽपनिषत्समाप्ता ॥",
   "adhyayas": [

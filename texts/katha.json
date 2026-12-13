@@ -8,8 +8,6 @@
   "numbering_note": "119 main mantras followed by the peace invocation numbered 2.3.19 in this edition.",
   "source": {
     "attribution": "Sanskrit Wikisource contributors, कठोपनिषद्",
-
-
     "changes": "Added continuous API numbers and retained the local verse markers. Trimmed line-edge spaces, kept link text, and omitted commentary, headings and colophons from the verses. The final numbered prayer includes its peace refrain. The surrounding invocations and final formula are stored separately."
   },
   "opening_invocation": "ॐ सह नाववतु ।\nसह नौ भुनक्तु ।\nसहवीर्यं करवावहै ।\nतेजस्वि नावधीतमस्तु ।\nमा विद्विषावहै ॥\n\nॐ शान्तिः शान्तिः शान्तिः ॥",
@@ -24,22 +22,22 @@
           "number": 1,
           "name": "प्रथमवल्ली",
           "mantra_count": 29,
-          "source": {
-          }
+          "source": {}
+        },
         {
           "number": 2,
           "name": "द्वितीयवल्ली",
           "mantra_count": 25,
-          "source": {
-          }
+          "source": {}
         },
+        {
           "number": 3,
           "name": "तृतीयवल्ली",
           "mantra_count": 17,
-          "source": {
-          }
+          "source": {}
         }
       ]
+    },
     {
       "number": 2,
       "name": "द्वितीयोध्यायः",
@@ -48,25 +46,25 @@
           "number": 1,
           "name": "प्रथमवल्ली",
           "mantra_count": 15,
-          "source": {
-          }
+          "source": {}
         },
         {
           "number": 2,
+          "name": "द्वितीयवल्ली",
           "mantra_count": 15,
-          "source": {
-          }
+          "source": {}
         },
         {
           "number": 3,
           "name": "तृतीयवल्ली",
-          "source": {
-          }
+          "mantra_count": 19,
+          "source": {}
         }
       ]
     }
   ],
   "mantras": [
+    {
       "number": 1,
       "adhyaya": 1,
       "valli": 1,

@@ -23,15 +23,14 @@
   ],
   "source": {
     "attribution": "Sanskrit Wikisource contributors",
-
     "editions": [
       {
-        "title": "नृसिंहतापनी उपनिषद्-1",
+        "title": "नृसिंहतापनी उपनिषद्-1"
       },
       {
-        "title": "नृसिंहोत्तरतापनीयोपनिषद",
+        "title": "नृसिंहोत्तरतापनीयोपनिषद"
+      }
     ],
-
     "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
   },
   "mantras": [
