@@ -23,22 +23,15 @@
   ],
   "source": {
     "attribution": "Sanskrit Wikisource contributors",
-    "url": "https://sa.wikisource.org/w/index.php?oldid=369108",
+
     "editions": [
       {
         "title": "नृसिंहतापनी उपनिषद्-1",
-        "revision_id": 369108,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=369108"
       },
       {
         "title": "नृसिंहोत्तरतापनीयोपनिषद",
-        "revision_id": 369115,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=369115"
-      }
     ],
-    "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+
     "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
   },
   "mantras": [

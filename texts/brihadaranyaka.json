@@ -290,44 +290,26 @@
   "closing_formula": "इति वाजसनेयके बृहदारण्यकोपनिषत्समाप्ता ॥",
   "source": {
     "attribution": "Sanskrit Wikisource contributors",
-    "url": "https://sa.wikisource.org/w/index.php?oldid=308886",
+
     "editions": [
       {
         "title": "बृहदारण्यक उपनिषद् 1a",
-        "revision_id": 308886,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=308886"
       },
       {
         "title": "बृहदारण्यक उपनिषद् 2p",
-        "revision_id": 308061,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=308061"
-      },
       {
         "title": "बृहदारण्यक उपनिषद् 3p",
-        "revision_id": 311982,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=311982"
       },
-      {
         "title": "बृहदारण्यक उपनिषद् 4p",
-        "revision_id": 324841,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=324841"
       },
       {
-        "title": "बृहदारण्यक उपनिषद् 5p",
-        "revision_id": 324627,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=324627"
       },
       {
         "title": "बृहदारण्यक उपनिषद् 6p",
-        "revision_id": 300812,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=300812"
       }
     ],
-    "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+
     "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
-  },
   "mantras": [
     {
       "number": 1,

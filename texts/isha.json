@@ -7,10 +7,7 @@
   "mantra_count": 18,
   "source": {
     "attribution": "Sanskrit Wikisource contributors, ईशोपनिषत्",
-    "url": "https://sa.wikisource.org/w/index.php?oldid=37761",
-    "revision_id": 37761,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+
     "changes": "Transcription segmented into numbered JSON records. Opening and closing invocations are stored separately."
   },
   "opening_invocation": "ॐ पूर्णमदः पूर्णमिदं पूर्णात् पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥\n\nॐ शांतिः शांतिः शांतिः ॥",

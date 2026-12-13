@@ -7,10 +7,7 @@
   "mantra_count": 35,
   "source": {
     "attribution": "Sanskrit Wikisource contributors, केनोपनिषद्",
-    "url": "https://sa.wikisource.org/w/index.php?oldid=407400",
-    "revision_id": 407400,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+
     "changes": "Separated the invocations and numbered mantras, added continuous API numbering, and trimmed line-edge whitespace. Section colophons and the editorial footnote in khanda 4, mantra 4 are omitted from the mantra text."
   },
   "opening_invocation": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः\nश्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि ।\nसर्वं ब्रह्मौपनिषदं\nमाऽहं ब्रह्म निराकुर्यां मा मा ब्रह्म\nनिराकरोदनिराकरणमस्त्वनिराकरणं मेऽस्तु ।\nतदात्मनि निरते य\nउपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ।\n\nॐ शान्तिः शान्तिः शान्तिः ॥",

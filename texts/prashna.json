@@ -7,11 +7,7 @@
   "mantra_count": 67,
   "source": {
     "attribution": "Sanskrit Wikisource contributors, प्रश्न उपनिषद्",
-    "url": "https://sa.wikisource.org/w/index.php?oldid=400463",
-    "revision_id": 400463,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "numbering_reference": "https://sa.wikisource.org/w/index.php?oldid=119150",
+
     "changes": "Separated the invocations and passages at the six question colophons, trimmed line-edge whitespace and added continuous and question-local numbers. The paragraph at 3.4 has no printed number in this edition. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "numbering_note": "Record 33 is question 3, mantra 4. Its paragraph has no printed number in this edition.",

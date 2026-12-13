@@ -1,8 +1,8 @@
 """Compare published API payloads with the previous Kaggle version to plan live checks."""
 
+import sys
 import json
 from pathlib import Path
-import sys
 from zipfile import ZipFile
 
 
@@ -19,10 +19,17 @@ def endpoints(archive):
     for slug in json.loads(archive.read("catalog.json")):
         work = json.loads(archive.read(f"texts/{slug}.json"))
         records = work.pop("mantras")
-        catalog.append({key: work[key] for key in ("id", "title", "name", "language", "mantra_count")})
+        catalog.append(
+            {
+                key: work[key]
+                for key in ("id", "title", "name", "language", "mantra_count")
+            }
+        )
         result[slug] = public(work)
         for record in records:
-            result[f"{slug}/{record['number']}"] = public({"work": slug, "language": work["language"], **record})
+            result[f"{slug}/{record['number']}"] = public(
+                {"work": slug, "language": work["language"], **record}
+            )
     return catalog, result
 
 
@@ -40,7 +47,14 @@ def plan(previous, tagged):
 
 if __name__ == "__main__":
     directory = Path(sys.argv[1])
-    with ZipFile(directory / "previous.zip") as previous, ZipFile(directory / "upload/upanishads.zip") as tagged:
+    with (
+        ZipFile(directory / "previous.zip") as previous,
+        ZipFile(directory / "upload/upanishads.zip") as tagged,
+    ):
         checks = plan(previous, tagged)
-    (directory / "playground.json").write_text(json.dumps(checks, ensure_ascii=False), encoding="utf-8")
-    print(f"Checking the catalogue, {len(checks['changed'])} work/passage responses and {len(checks['removed'])} removals.")
+    (directory / "playground.json").write_text(
+        json.dumps(checks, ensure_ascii=False), encoding="utf-8"
+    )
+    print(
+        f"Checking the catalogue, {len(checks['changed'])} work/passage responses and {len(checks['removed'])} removals."
+    )

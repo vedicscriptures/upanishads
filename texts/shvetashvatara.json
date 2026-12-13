@@ -44,44 +44,26 @@
   "closing_formula": "॥ इति श्वेताश्वतरोपनिषत्समाप्ता ॥",
   "source": {
     "attribution": "Sanskrit Wikisource contributors",
-    "url": "https://sa.wikisource.org/w/index.php?oldid=95888",
+
     "editions": [
       {
         "title": "श्वेताश्वतरोपनिषत्/प्रथमः अध्यायः",
-        "revision_id": 95888,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=95888"
       },
       {
         "title": "श्वेताश्वतरोपनिषत्/द्वितीयः अध्यायः",
-        "revision_id": 41460,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=41460"
-      },
       {
         "title": "श्वेताश्वतरोपनिषत्/तृतीयः अध्यायः",
-        "revision_id": 145853,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=145853"
       },
-      {
         "title": "श्वेताश्वतरोपनिषत्/चतुर्थः अध्यायः",
-        "revision_id": 41458,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=41458"
       },
       {
-        "title": "श्वेताश्वतरोपनिषत्/पञ्चमः अध्यायः",
-        "revision_id": 41457,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=41457"
       },
       {
         "title": "श्वेताश्वतरोपनिषत्/षष्ठः अध्यायः",
-        "revision_id": 41456,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=41456"
       }
     ],
-    "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+
     "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
-  },
   "mantras": [
     {
       "number": 1,

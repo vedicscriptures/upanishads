@@ -30,27 +30,17 @@
   "closing_formula": "॥ इति तैत्तिरीयॊपनिषत्समाप्ता ॥",
   "source": {
     "attribution": "Sanskrit Wikisource contributors",
-    "url": "https://sa.wikisource.org/w/index.php?oldid=41423",
-    "revision_id": 41423,
+
     "vallis": [
       {
         "title": "तैत्तिरीयोपनिषदत्/शिक्षावल्ली",
-        "revision_id": 41419,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=41419"
       },
       {
         "title": "तैत्तिरीयोपनिषदत्/ब्रह्मानन्दवल्ली",
-        "revision_id": 41421,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=41421"
-      },
       {
         "title": "तैत्तिरीयोपनिषदत्/भृगुवल्ली",
-        "revision_id": 41420,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=41420"
       }
-    ],
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+
     "changes": "Split the text at the anuvaka headings and assigned continuous API numbers. Preserved printed subdivisions within each anuvaka. Removed wiki markup, trimmed line-edge whitespace and stored the prefatory and closing material separately."
   },
   "mantras": [

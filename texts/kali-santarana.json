@@ -9,17 +9,13 @@
   "numbering_note": "Passage numbers follow the edition in reading order. The text retains printed numbering. Unnumbered material, including prayers and colophons, can occupy a passage.",
   "source": {
     "attribution": "Sanskrit Wikisource contributors",
-    "url": "https://sa.wikisource.org/w/index.php?oldid=348185",
+
     "editions": [
       {
-        "title": "कलिसन्तरणोपनिषत्",
-        "revision_id": 348185,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=348185"
+        "title": "कलिसन्तरणोपनिषत्"
       }
     ],
-    "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+
     "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
   },
   "mantras": [

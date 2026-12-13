@@ -71,68 +71,38 @@
   ],
   "source": {
     "attribution": "Sanskrit Wikisource contributors",
-    "url": "https://sa.wikisource.org/w/index.php?oldid=398071",
+
     "editions": [
       {
         "title": "जाबालदर्शनोपनिषत्/खण्डः १",
-        "revision_id": 398071,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=398071"
       },
       {
         "title": "जाबालदर्शनोपनिषत्/खण्डः २",
-        "revision_id": 398052,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=398052"
-      },
       {
         "title": "जाबालदर्शनोपनिषत्/खण्डः ३",
-        "revision_id": 398054,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=398054"
       },
-      {
         "title": "जाबालदर्शनोपनिषत्/खण्डः ४",
-        "revision_id": 398070,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=398070"
       },
       {
-        "title": "जाबालदर्शनोपनिषत्/खण्डः ५",
-        "revision_id": 398058,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=398058"
       },
       {
         "title": "जाबालदर्शनोपनिषत्/खण्डः ६",
-        "revision_id": 398060,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=398060"
       },
       {
         "title": "जाबालदर्शनोपनिषत्/खण्डः ७",
-        "revision_id": 398062,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=398062"
-      },
       {
         "title": "जाबालदर्शनोपनिषत्/खण्डः ८",
-        "revision_id": 398064,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=398064"
       },
-      {
         "title": "जाबालदर्शनोपनिषत्/खण्डः ९",
-        "revision_id": 398066,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=398066"
       },
       {
-        "title": "जाबालदर्शनोपनिषत्/खण्डः १०",
-        "revision_id": 398068,
-        "url": "https://sa.wikisource.org/w/index.php?oldid=398068"
       }
     ],
-    "catalog_url": "https://sa.wikisource.org/w/index.php?oldid=418102",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
+
   },
   "mantras": [
     {
       "number": 1,
-      "text": "यमाद्यष्टाङ्गयोगेद्धं ब्रह्ममात्रप्रबोधतः ।\nयोगिनो यत्पदं यान्ति तत्कैवल्यपदं भजे ॥\nॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च ॥\nसर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म\nनिराकरोदनिराकरणमस्त्वनिराकरणं मेस्तु तदात्मनि निरते य उपनिषत्सु\nधर्मास्ते मयि सन्तु ते मयि सन्तु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nहरिः ॐ ॥",
       "iast": "yamādyaṣṭāṅgayogeddhaṃ brahmamātraprabodhataḥ |\nyogino yatpadaṃ yānti tatkaivalyapadaṃ bhaje ||\noṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ śrotramatho balamindriyāṇi ca ||\nsarvāṇi sarvaṃ brahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma\nnirākarodanirākaraṇamastvanirākaraṇaṃ mestu tadātmani nirate ya upaniṣatsu\ndharmāste mayi santu te mayi santu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\nhariḥ oṃ ||"
     },
     {
