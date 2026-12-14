@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 384
+    },
     "number": 384,
     "text": "यथावज्ज्ञास्यसि स्वस्थो मद्वाग्वृष्टिबलाबलम् ।\nअविद्ययैवोत्तमया स्वार्थनाशोद्यमार्थया ॥ १०९॥",
     "iast": "yathāvajjñāsyasi svastho madvāgvṛṣṭibalābalam |\navidyayaivottamayā svārthanāśodyamārthayā || 109||"

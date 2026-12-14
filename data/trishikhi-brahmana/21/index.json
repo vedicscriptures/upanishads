@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "प्रत्यगानन्दरूपात्मा मूर्ध्नि स्थाने परे पदे । अनन्तशक्तिसंयुक्तो जगद्रूपेण भासते ॥ ९॥",
     "iast": "pratyagānandarūpātmā mūrdhni sthāne pare pade | anantaśaktisaṃyukto jagadrūpeṇa bhāsate || 9||"

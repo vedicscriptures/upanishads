@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "चिदणोः परमस्यान्तः कोटिब्रह्माण्डरेणवः ।\nउत्पत्तिस्थितिमभ्येत्य लीयन्ते शक्तिपर्ययात् ॥ ४॥",
     "iast": "cidaṇoḥ paramasyāntaḥ koṭibrahmāṇḍareṇavaḥ |\nutpattisthitimabhyetya līyante śaktiparyayāt || 4||"

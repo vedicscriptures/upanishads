@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "तत्र नाड्यः समुत्पन्नाः सहस्राणि द्विसप्ततिः ।\nतेषु नाडीसहस्रेषु द्विसप्ततिरुदाहृताः ॥ ५१ ॥",
     "iast": "tatra nāḍyaḥ samutpannāḥ sahasrāṇi dvisaptatiḥ |\nteṣu nāḍīsahasreṣu dvisaptatirudāhṛtāḥ || 51 ||"

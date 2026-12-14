@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 139
+    },
     "number": 139,
     "text": "वर्णत्रयात्मकाः प्रोक्ता रेचपूरककुम्भकाः ।\nस एष प्रणवः प्रोक्तः प्राणायामस्तु तन्मयः ॥ २॥",
     "iast": "varṇatrayātmakāḥ proktā recapūrakakumbhakāḥ |\nsa eṣa praṇavaḥ proktaḥ prāṇāyāmastu tanmayaḥ || 2||"

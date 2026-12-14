@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "कृतं कृत्यं प्रापणीयं प्राप्तमित्येव नित्यशः ।\nव्यवहारो लौकिको वा शास्त्रीयो वान्यथापि वा ।\nममाकर्तुरलेपस्य यथारब्धं प्रवर्तताम् ॥ २२॥",
     "iast": "kṛtaṃ kṛtyaṃ prāpaṇīyaṃ prāptamityeva nityaśaḥ |\nvyavahāro laukiko vā śāstrīyo vānyathāpi vā |\nmamākarturalepasya yathārabdhaṃ pravartatām || 22||"

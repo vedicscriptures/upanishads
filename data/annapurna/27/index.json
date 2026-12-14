@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "व्युत्थितस्य भवत्येषा समाधिस्थस्य चानघ ।\nज्ञस्य केवलमज्ञस्य न भवत्येव बोधजा ।\nअनानन्दसमानन्दमुग्धमुग्धमुखद्युतिः ॥ 26॥",
     "iast": "vyutthitasya bhavatyeṣā samādhisthasya cānagha |\njñasya kevalamajñasya na bhavatyeva bodhajā |\nanānandasamānandamugdhamugdhamukhadyutiḥ || 26||"

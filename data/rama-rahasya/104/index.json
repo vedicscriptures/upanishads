@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 104
+    },
     "number": 104,
     "text": "ऋषिश्छन्दो देवतादि ब्रह्मानुष्टुभराघवाः ।\nसप्तर्तुसप्तदश षड्रुद्रसंख्यैः षडङ्गकम् ॥ ९३॥",
     "iast": "ṛṣiśchando devatādi brahmānuṣṭubharāghavāḥ |\nsaptartusaptadaśa ṣaḍrudrasaṃkhyaiḥ ṣaḍaṅgakam || 93||"

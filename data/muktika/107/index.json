@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 107
+    },
     "number": 107,
     "text": "अङ्कुशेन विना मत्तो यथा दुष्टमतङ्गजः ।\nअध्यात्मविद्याधिगमः साधुसंगतिरेव च ॥ ४४॥",
     "iast": "aṅkuśena vinā matto yathā duṣṭamataṅgajaḥ |\nadhyātmavidyādhigamaḥ sādhusaṃgatireva ca || 44||"

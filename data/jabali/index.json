@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabali",
+        "veda": "Samaveda"
+    },
     "id": "jabali",
     "title": "Jabali Upanishad",
     "name": "जाबाल्युपनिषत्",

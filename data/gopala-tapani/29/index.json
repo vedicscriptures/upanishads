@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "पञ्चमादम्बरोत्पत्तिस्तमेवैकं समभ्यसेत् ।\nचन्द्रध्वजोऽगमद्विष्णोः परमं पदमव्ययम् ॥ २॥",
     "iast": "pañcamādambarotpattistamevaikaṃ samabhyaset |\ncandradhvajo'gamadviṣṇoḥ paramaṃ padamavyayam || 2||"

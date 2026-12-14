@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 163
+    },
     "number": 163,
     "text": "शरीरमस्थिमांसं च त्यक्त्वा रक्ताद्यशोभनम् ।\nभूतमुक्तावलीतन्तुं चिन्मात्रमवलोकयेत् ॥ २३॥",
     "iast": "śarīramasthimāṃsaṃ ca tyaktvā raktādyaśobhanam |\nbhūtamuktāvalītantuṃ cinmātramavalokayet || 23||"

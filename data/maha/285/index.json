@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 285
+    },
     "number": 285,
     "text": "प्रथमं चेतनं यत्स्यादनाख्यं निर्मलं चितः ।\nभविष्यच्चित्तजीवादिनामशब्दार्थभाजनम् ॥ ५.१०॥",
     "iast": "prathamaṃ cetanaṃ yatsyādanākhyaṃ nirmalaṃ citaḥ |\nbhaviṣyaccittajīvādināmaśabdārthabhājanam || 5.10||"

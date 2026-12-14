@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 278
+    },
     "number": 278,
     "text": "जीवत्रयगुणाभावात्तापत्रयविवर्जनात् ।\nलोकत्रयविहीनत्वात्सर्वमात्मेति शासनात् ॥ १८ ॥",
     "iast": "jīvatrayaguṇābhāvāttāpatrayavivarjanāt |\nlokatrayavihīnatvātsarvamātmeti śāsanāt || 18 ||"

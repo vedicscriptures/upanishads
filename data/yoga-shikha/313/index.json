@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 313
+    },
     "number": 313,
     "text": "न पुण्यपापे नास्वस्थो न दुःखं न पराजयः ।\nन चास्ति पुनरावृत्तिरस्मिन्संसारमण्डले ॥ ६१॥",
     "iast": "na puṇyapāpe nāsvastho na duḥkhaṃ na parājayaḥ |\nna cāsti punarāvṛttirasminsaṃsāramaṇḍale || 61||"

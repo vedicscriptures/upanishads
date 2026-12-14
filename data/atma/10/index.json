@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "अनात्मकमसत्तुच्छं किं नु तस्यावभासकम् ।\nवेदशास्त्रपुराणानि भूतानि सकलान्यपि ॥ ९॥",
     "iast": "anātmakamasattucchaṃ kiṃ nu tasyāvabhāsakam |\nvedaśāstrapurāṇāni bhūtāni sakalānyapi || 9||"

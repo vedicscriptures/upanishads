@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "प्रारब्धकर्मपर्यन्तमहिनिर्मोकवद्व्यवहरति । चन्द्रवच्चरते देही स मुक्तश्चानिकेतनः ॥ ४.४॥",
     "iast": "prārabdhakarmaparyantamahinirmokavadvyavaharati | candravaccarate dehī sa muktaścāniketanaḥ || 4.4||"

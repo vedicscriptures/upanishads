@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "vajrasuchika",
+        "veda": "Samaveda"
+    },
     "id": "vajrasuchika",
     "title": "Vajrasuchika Upanishad",
     "name": "वज्रसूच्युपनिषत्",

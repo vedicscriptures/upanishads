@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "savitri",
+        "veda": "Samaveda"
+    },
     "id": "savitri",
     "title": "Savitri Upanishad",
     "name": "सावित्र्युपनिषत्",

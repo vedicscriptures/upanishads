@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 149
+    },
     "number": 149,
     "text": "क्रीडते त्रिषु लिकेषु जायन्ते सिद्धयोऽखिलाः ।\nकर्पूरे लीयमाने किं काठिन्यं तत्र विद्यते ॥ १४९॥",
     "iast": "krīḍate triṣu likeṣu jāyante siddhayo'khilāḥ |\nkarpūre līyamāne kiṃ kāṭhinyaṃ tatra vidyate || 149||"

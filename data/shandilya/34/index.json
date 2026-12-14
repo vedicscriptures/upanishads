@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "अन्तर्लक्ष्यविलीनचित्तपवनो योगी सदा वर्तते दृष्ट्या निश्चलतारया बहिरधः पश्यन्नपश्यन्नपि । मुद्रेयं खलु खेचरी भवति सा लक्ष्यैकताना शिवा शून्याशून्यविवर्जितं स्फुरति सा तत्त्वं पदं वैष्णवी ॥ १.७.१५॥",
     "iast": "antarlakṣyavilīnacittapavano yogī sadā vartate dṛṣṭyā niścalatārayā bahiradhaḥ paśyannapaśyannapi | mudreyaṃ khalu khecarī bhavati sā lakṣyaikatānā śivā śūnyāśūnyavivarjitaṃ sphurati sā tattvaṃ padaṃ vaiṣṇavī || 1.7.15||"

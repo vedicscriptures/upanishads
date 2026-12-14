@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ganapati",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "हरिः ॐ नमस्ते गणपतये । त्वमेव प्रत्यक्शं तत्त्वमसि ।त्वमेव केवलं\nकर्तासि । त्वमेव केवलं धर्तासि । त्वमेव केवलं हर्तासि ।त्वमेव\nसर्वं खल्विदं ब्रह्मासि । त्वं साक्शादात्मासि नित्यम् ॥ १॥",
     "iast": "hariḥ oṃ namaste gaṇapataye | tvameva pratyakśaṃ tattvamasi |tvameva kevalaṃ\nkartāsi | tvameva kevalaṃ dhartāsi | tvameva kevalaṃ hartāsi |tvameva\nsarvaṃ khalvidaṃ brahmāsi | tvaṃ sākśādātmāsi nityam || 1||"

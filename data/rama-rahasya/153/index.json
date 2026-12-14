@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 153
+    },
     "number": 153,
     "text": "भुक्तिमुक्तिप्रदं चैतत्तस्मादप्यतिरिच्यते ।\nमनुष्वेतेषु सर्वेषामधिकारोऽस्ति देहिनाम् ॥ १५॥",
     "iast": "bhuktimuktipradaṃ caitattasmādapyatiricyate |\nmanuṣveteṣu sarveṣāmadhikāro'sti dehinām || 15||"

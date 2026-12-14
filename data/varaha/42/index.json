@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "प्रज्ञानमेव तद्ब्रह्म सत्यप्रज्ञालक्षणम् ।\nएवं ब्रह्मपरिज्ञानादेव मर्त्योऽमृतो भवेत् ॥ १९॥",
     "iast": "prajñānameva tadbrahma satyaprajñālakṣaṇam |\nevaṃ brahmaparijñānādeva martyo'mṛto bhavet || 19||"

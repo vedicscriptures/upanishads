@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "जाग्रन्निन्दान्तःपरिज्ञानेन ब्रह्मविद्भवति ॥२॥",
     "iast": "jāgrannindāntaḥparijñānena brahmavidbhavati ||2||"

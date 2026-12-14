@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 166
+    },
     "number": 166,
     "text": "मासमात्रं त्रिसन्ध्यायां जिह्वयारोप्य मारुतम् ।\nअमृतं च पिबेन्नाभौ मन्दंमन्दं निरोधयेत् ॥ २९॥",
     "iast": "māsamātraṃ trisandhyāyāṃ jihvayāropya mārutam |\namṛtaṃ ca pibennābhau mandaṃmandaṃ nirodhayet || 29||"

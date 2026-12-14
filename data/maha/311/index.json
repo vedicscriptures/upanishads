@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 311
+    },
     "number": 311,
     "text": "ये निदाघ महाभागाः साप्तमीं भूमिमाश्रिताः ।\nआत्मारामा महात्मानस्ते महत्पदमागताः ॥ ३६॥",
     "iast": "ye nidāgha mahābhāgāḥ sāptamīṃ bhūmimāśritāḥ |\nātmārāmā mahātmānaste mahatpadamāgatāḥ || 36||"

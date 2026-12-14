@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "तथैव ब्रह्मविच्छ्रेष्ठः सदा ब्रह्मैव नापरः ।\nघटे नष्टे यथा व्योम व्योमैव भवति स्वयम् ॥ २२॥",
     "iast": "tathaiva brahmavicchreṣṭhaḥ sadā brahmaiva nāparaḥ |\nghaṭe naṣṭe yathā vyoma vyomaiva bhavati svayam || 22||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 228
+    },
     "number": 228,
     "text": "तथा भ्रान्तैर्द्विधा प्रोक्तो ह्यात्मा जीवेश्वरात्मना ।\nनाहं देहो न च प्राणो नेन्द्रियाणि मनो नहि ॥ ४॥",
     "iast": "tathā bhrāntairdvidhā prokto hyātmā jīveśvarātmanā |\nnāhaṃ deho na ca prāṇo nendriyāṇi mano nahi || 4||"

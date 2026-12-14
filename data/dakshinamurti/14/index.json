@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "भस्मव्यापाण्डुरङ्गः शशिशकलधरो ज्ञानमृद्राक्षमालावीणापुस्तैर्विराजत्करकमलधरो योगपट्टाभिरामः ।\nव्याख्यापीठे निषण्णो मुनिवरनिकरैः सेव्यमानः प्रसन्नः सव्यालः कृत्तिवासाः सततमवतु नो दक्षिणामूर्तिरीशः ॥ १३ ॥",
     "iast": "bhasmavyāpāṇḍuraṅgaḥ śaśiśakaladharo jñānamṛdrākṣamālāvīṇāpustairvirājatkarakamaladharo yogapaṭṭābhirāmaḥ |\nvyākhyāpīṭhe niṣaṇṇo munivaranikaraiḥ sevyamānaḥ prasannaḥ savyālaḥ kṛttivāsāḥ satatamavatu no dakṣiṇāmūrtirīśaḥ || 13 ||"

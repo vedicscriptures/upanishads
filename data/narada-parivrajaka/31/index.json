@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "कौपीनयुगलं कन्था दण्ड एकः परिग्रहः ।\nयतेः परमहंसस्य नाधिकं तु विधीयते ॥ २८॥",
     "iast": "kaupīnayugalaṃ kanthā daṇḍa ekaḥ parigrahaḥ |\nyateḥ paramahaṃsasya nādhikaṃ tu vidhīyate || 28||"

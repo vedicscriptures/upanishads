@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 53
+    },
     "number": 53,
     "text": "ज्ञानं तु जन्मनैकेन योगादेव प्रजायते ।\nतस्मायोगात्परतरो नास्ति मार्गस्तु मोक्षदः ॥ ५३॥",
     "iast": "jñānaṃ tu janmanaikena yogādeva prajāyate |\ntasmāyogātparataro nāsti mārgastu mokṣadaḥ || 53||"

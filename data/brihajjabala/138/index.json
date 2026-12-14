@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 138
+    },
     "number": 138,
     "text": "अथ जनको वैदेहो याज्ञवल्क्यमुपसमेत्योवाच\nभगवान् त्रिपुण्ड्रविधिं नो ब्रूहीति स होवाच\nसद्योजातादिपञ्चब्रह्ममन्त्रैः परिगृह्याग्निरिति\nभस्मेत्यभिमन्त्र्य मानस्तोक इति समुद्धृत्य\nत्रियायुषमिति जलेन संमृज्य त्र्यम्बकमिति\nशिरोललाटवक्षःस्कन्धेषु धृत्वा पूतो भवति\nमोक्षी भवति । शतरुद्रेण यत्फलमवप्नोति तत्फलमश्नुते\nस एष भस्मज्योतिरिति वै याज्ञवल्क्यः ॥ १॥",
     "iast": "atha janako vaideho yājñavalkyamupasametyovāca\nbhagavān tripuṇḍravidhiṃ no brūhīti sa hovāca\nsadyojātādipañcabrahmamantraiḥ parigṛhyāgniriti\nbhasmetyabhimantrya mānastoka iti samuddhṛtya\ntriyāyuṣamiti jalena saṃmṛjya tryambakamiti\nśirolalāṭavakṣaḥskandheṣu dhṛtvā pūto bhavati\nmokṣī bhavati | śatarudreṇa yatphalamavapnoti tatphalamaśnute\nsa eṣa bhasmajyotiriti vai yājñavalkyaḥ || 1||"

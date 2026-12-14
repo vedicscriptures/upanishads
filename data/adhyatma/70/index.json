@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 70
+    },
     "number": 70,
     "text": "असङ्गोऽहमनङ्गोऽहमलिङ्गोऽहं हरिः ।\nप्रशान्तोऽहमनन्तोऽहं परिपूर्णश्चिरन्तनः ॥ ६९ ॥",
     "iast": "asaṅgo'hamanaṅgo'hamaliṅgo'haṃ hariḥ |\npraśānto'hamananto'haṃ paripūrṇaścirantanaḥ || 69 ||"

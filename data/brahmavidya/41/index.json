@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "अर्धमात्र परा ज्ञेया तत ऊर्ध्वं परात्परम् ।  पञ्चधा पञ्चदैवत्यं सकलं परिपठ्यते  ॥ ४० ॥",
     "iast": "ardhamātra parā jñeyā tata ūrdhvaṃ parātparam |  pañcadhā pañcadaivatyaṃ sakalaṃ paripaṭhyate  || 40 ||"

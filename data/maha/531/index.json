@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 531
+    },
     "number": 531,
     "text": "त्यक्ताहंकृतिराश्वस्तमतिराकाशशोभनः ।\nअगृहीतकलङ्काङ्को लोके विहर शुद्धधीः ॥ ६९॥",
     "iast": "tyaktāhaṃkṛtirāśvastamatirākāśaśobhanaḥ |\nagṛhītakalaṅkāṅko loke vihara śuddhadhīḥ || 69||"

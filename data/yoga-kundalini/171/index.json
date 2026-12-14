@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 171
+    },
     "number": 171,
     "text": "दहरस्थः प्रत्यगात्मा नष्टे ज्ञाने ततः परम् ।\nविततो व्याप्य विज्ञानं दहत्येव क्षणेन तु ॥ ३१॥",
     "iast": "daharasthaḥ pratyagātmā naṣṭe jñāne tataḥ param |\nvitato vyāpya vijñānaṃ dahatyeva kṣaṇena tu || 31||"

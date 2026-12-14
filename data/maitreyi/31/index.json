@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "चित्तशुद्धिकरं शौचं वासनात्रयनाशनम् ।\nज्ञानवैराग्यमृत्तोयैः क्षालनाच्छौचमुच्यते ॥ ९ ॥",
     "iast": "cittaśuddhikaraṃ śaucaṃ vāsanātrayanāśanam |\njñānavairāgyamṛttoyaiḥ kṣālanācchaucamucyate || 9 ||"

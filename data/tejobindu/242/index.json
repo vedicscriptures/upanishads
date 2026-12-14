@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 242
+    },
     "number": 242,
     "text": "जीवात्मपरमात्मेति चिन्तासर्वस्ववर्जितः ।\nमुक्तामुक्तस्वरूपात्मा मुक्तामुक्तविवर्जितः ॥ ६५ ॥",
     "iast": "jīvātmaparamātmeti cintāsarvasvavarjitaḥ |\nmuktāmuktasvarūpātmā muktāmuktavivarjitaḥ || 65 ||"

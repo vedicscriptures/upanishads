@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "यथा निरिन्धनो वह्निः स्वयोनावुपशाम्यति ।\nतथा वृत्तिक्षयाच्चित्तं स्वयोनावुपशाम्यति ॥ ७ ॥",
     "iast": "yathā nirindhano vahniḥ svayonāvupaśāmyati |\ntathā vṛttikṣayāccittaṃ svayonāvupaśāmyati || 7 ||"

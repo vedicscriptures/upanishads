@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tarasara",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "यथा प्रथममन्त्रोक्तावाद्यन्तौ तथा सर्वमन्त्रेषु द्रष्टव्यम् ।\nउकारवाच्य उपेन्द्रस्वरूपो हरिनायकः २ मकारवाच्यः",
     "iast": "yathā prathamamantroktāvādyantau tathā sarvamantreṣu draṣṭavyam |\nukāravācya upendrasvarūpo harināyakaḥ 2 makāravācyaḥ"

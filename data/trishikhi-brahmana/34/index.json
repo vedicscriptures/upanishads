@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "तस्मादभ्यासयोगेन मनः प्राणान्निरोधयेत् । योगी निशितधारेण क्षुरेणैव निकृन्तयेत् ॥ २२॥",
     "iast": "tasmādabhyāsayogena manaḥ prāṇānnirodhayet | yogī niśitadhāreṇa kṣureṇaiva nikṛntayet || 22||"

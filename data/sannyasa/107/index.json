@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 107
+    },
     "number": 107,
     "text": "नापृष्टः कस्यचिद्ब्रूयान्न चान्यायेन पृच्छतः ।\nजानन्नपि हि मेधावी जडवल्लोकमाचरेत् ॥ १०२॥",
     "iast": "nāpṛṣṭaḥ kasyacidbrūyānna cānyāyena pṛcchataḥ |\njānannapi hi medhāvī jaḍavallokamācaret || 102||"

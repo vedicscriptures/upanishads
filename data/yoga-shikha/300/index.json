@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 300
+    },
     "number": 300,
     "text": "कालात्मनि मनो लीनं त्रिकालज्ञानकारणम् ।\nपरकायमनोयोगः परकायप्रवेशकृत् ॥ ४८॥",
     "iast": "kālātmani mano līnaṃ trikālajñānakāraṇam |\nparakāyamanoyogaḥ parakāyapraveśakṛt || 48||"

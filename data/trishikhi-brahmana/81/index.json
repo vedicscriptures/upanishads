@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 81
+    },
     "number": 81,
     "text": "ब्रह्मणो विवरं यावद्विद्युदाभासनालकम् । वैष्णवी ब्रह्मनाडी च निर्वाणप्राप्तिपद्धतिः ॥ ६९॥",
     "iast": "brahmaṇo vivaraṃ yāvadvidyudābhāsanālakam | vaiṣṇavī brahmanāḍī ca nirvāṇaprāptipaddhatiḥ || 69||"

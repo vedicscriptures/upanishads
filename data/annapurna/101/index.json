@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 101
+    },
     "number": 101,
     "text": "शुद्धमात्मानमालिङ्ग्य नित्यमन्तस्थया धिया ।\nयः स्थितस्तं क आत्मेह भोगो बाधयितुं क्षमः ॥ 42॥",
     "iast": "śuddhamātmānamāliṅgya nityamantasthayā dhiyā |\nyaḥ sthitastaṃ ka ātmeha bhogo bādhayituṃ kṣamaḥ || 42||"

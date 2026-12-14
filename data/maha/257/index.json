@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 257
+    },
     "number": 257,
     "text": "इच्छामात्रमविद्येयं तन्नाशो मोक्ष उच्यते ।\nस चासंकल्पमात्रेण सिद्धो भवति वै मुने ॥ ११६॥",
     "iast": "icchāmātramavidyeyaṃ tannāśo mokṣa ucyate |\nsa cāsaṃkalpamātreṇa siddho bhavati vai mune || 116||"

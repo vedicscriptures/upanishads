@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 440
+    },
     "number": 440,
     "text": "न जायते न म्रियते क्वचित्किंचित्कदाचन ।\nपरमार्थेन विप्रेन्द्र मिथ्या सर्वं तु दृश्यते ॥ १६५॥",
     "iast": "na jāyate na mriyate kvacitkiṃcitkadācana |\nparamārthena viprendra mithyā sarvaṃ tu dṛśyate || 165||"

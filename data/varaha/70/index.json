@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 70
+    },
     "number": 70,
     "text": "संकल्पमात्रकलने हि जगद्विलासः ।\nसंकल्पमात्रमिदमुत्सृज निर्विकल्प\nमाश्रित्य मामकपदं हृदि भावयस्व ॥ ४५॥",
     "iast": "saṃkalpamātrakalane hi jagadvilāsaḥ |\nsaṃkalpamātramidamutsṛja nirvikalpa\nmāśritya māmakapadaṃ hṛdi bhāvayasva || 45||"

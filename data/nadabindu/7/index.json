@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "न भिद्यते कर्मचारैः पापकोटिशतैरपि ।\nआग्नेयी प्रथमा मात्रा वायव्येषा तथापरा ॥ ६ ॥",
     "iast": "na bhidyate karmacāraiḥ pāpakoṭiśatairapi |\nāgneyī prathamā mātrā vāyavyeṣā tathāparā || 6 ||"

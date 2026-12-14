@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 127
+    },
     "number": 127,
     "text": "दर्शनादर्शने हित्वा स्वयं केवलरूपतः ।\nय आस्ते कपिशार्दूल ब्रह्म स ब्रह्मवित्स्वयम् ॥ ६४॥",
     "iast": "darśanādarśane hitvā svayaṃ kevalarūpataḥ |\nya āste kapiśārdūla brahma sa brahmavitsvayam || 64||"

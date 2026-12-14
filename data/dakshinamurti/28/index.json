@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "स होवाच ।\nवैराग्यतैलसंपूर्णे भक्तिवर्तिसमन्विते ।\nप्रबोधपूर्णपात्रे तु ज्ञप्तिदीपं विलोकयेत् ॥ २७ ॥",
     "iast": "sa hovāca |\nvairāgyatailasaṃpūrṇe bhaktivartisamanvite |\nprabodhapūrṇapātre tu jñaptidīpaṃ vilokayet || 27 ||"

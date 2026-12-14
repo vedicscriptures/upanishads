@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "savitri",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "बलातिबलयोर्विराट् पुरुष ऋषिः ।  गायत्री छन्दः ।\nगायत्री देवता ।  अकारोकारमकारा बीजाद्याः ।\nक्षुधाऽऽदिनिरसने विनियोगः ।  क्लामित्यादिषडङ्गम् (षडङ्गन्यासः) ।\nध्यानम् ।\nअमृतकरतलाग्रौ (तलार्द्रौ) सर्वसंजीवनाढ्या-\nवघहरणसुदक्षौ वेदसारे मयूखे ।\nप्रणवमयविकारौ भास्कराकारदेहौ\nसततमनूभवेऽहं तौ बलातिबलान्तौ ॥ (पाठान्तरम् बलाती)",
     "iast": "balātibalayorvirāṭ puruṣa ṛṣiḥ |  gāyatrī chandaḥ |\ngāyatrī devatā |  akārokāramakārā bījādyāḥ |\nkṣudhā''dinirasane viniyogaḥ |  klāmityādiṣaḍaṅgam (ṣaḍaṅganyāsaḥ) |\ndhyānam |\namṛtakaratalāgrau (talārdrau) sarvasaṃjīvanāḍhyā-\nvaghaharaṇasudakṣau vedasāre mayūkhe |\npraṇavamayavikārau bhāskarākāradehau\nsatatamanūbhave'haṃ tau balātibalāntau || (pāṭhāntaram balātī)"

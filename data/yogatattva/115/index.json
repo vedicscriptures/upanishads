@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 115
+    },
     "number": 115,
     "text": "चुबुकं हृदि विन्यस्य पूरयेद्वायुना पुनः ।\nकुम्भकेन यथाशक्ति धारयित्वा तु रेचयेत् ॥ ११३ ॥",
     "iast": "cubukaṃ hṛdi vinyasya pūrayedvāyunā punaḥ |\nkumbhakena yathāśakti dhārayitvā tu recayet || 113 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "वृत्तयस्तु तदानीमप्यज्ञाता आत्मगोचराः ।\nस्मरणादनुमीयन्ते व्युत्थितस्य समुत्थिताः ॥ ३६ ॥",
     "iast": "vṛttayastu tadānīmapyajñātā ātmagocarāḥ |\nsmaraṇādanumīyante vyutthitasya samutthitāḥ || 36 ||"

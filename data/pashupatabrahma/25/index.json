@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "न स जीवो न च ब्रह्मा न चान्यदपि किंचन ।\nन तस्य वर्णा विद्यन्ते नाश्रमाश्च तथैव च ॥ २२॥",
     "iast": "na sa jīvo na ca brahmā na cānyadapi kiṃcana |\nna tasya varṇā vidyante nāśramāśca tathaiva ca || 22||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 72
+    },
     "number": 72,
     "text": "अथ धारणा । सा त्रिविधा । आत्मनि मनोधारणं दहराकाशे बाह्याकाशधारणं पृथिव्यप्तेजोवाय्वाकाशेषु पञ्चमूर्तिधारणं चेति ॥ १.९॥",
     "iast": "atha dhāraṇā | sā trividhā | ātmani manodhāraṇaṃ daharākāśe bāhyākāśadhāraṇaṃ pṛthivyaptejovāyvākāśeṣu pañcamūrtidhāraṇaṃ ceti || 1.9||"

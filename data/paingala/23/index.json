@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "तपेद्वर्षसहस्राणि एकपादस्थितो नरः । एतस्य ध्यानयोगस्य कलां नार्हति षोडशीम् ॥ ४.१५॥",
     "iast": "tapedvarṣasahasrāṇi ekapādasthito naraḥ | etasya dhyānayogasya kalāṃ nārhati ṣoḍaśīm || 4.15||"

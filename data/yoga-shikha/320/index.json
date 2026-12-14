@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 320
+    },
     "number": 320,
     "text": "एकोत्तरं नाडिशतं तासां मध्ये परा स्मृता ।\nसुषुम्ना तु परे लीना विरजा ब्रह्मरूपिणी ॥ ५॥",
     "iast": "ekottaraṃ nāḍiśataṃ tāsāṃ madhye parā smṛtā |\nsuṣumnā tu pare līnā virajā brahmarūpiṇī || 5||"

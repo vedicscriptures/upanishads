@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "ॐ नमः शिवाय गुरवे सच्चिदानन्दमूर्तये ।\nनिष्प्रपञ्चाय शान्ताय निरालम्बाय तेजसे ॥",
     "iast": "oṃ namaḥ śivāya gurave saccidānandamūrtaye |\nniṣprapañcāya śāntāya nirālambāya tejase ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "ॐ नृसिंहाय विद्महे वज्रनखाय धीमहि । तन्नः सिंहः प्रचोदयात् इत्येषा वै नृसिंहगायत्री देवानां वेदानां निदानं भवति य एवं वेद निदानवान्भवति ॥ १३ ॥",
     "iast": "oṃ nṛsiṃhāya vidmahe vajranakhāya dhīmahi | tannaḥ siṃhaḥ pracodayāt ityeṣā vai nṛsiṃhagāyatrī devānāṃ vedānāṃ nidānaṃ bhavati ya evaṃ veda nidānavānbhavati || 13 ||"

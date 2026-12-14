@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 219
+    },
     "number": 219,
     "text": "पररन्ध्रा सुषुम्ना च चत्वारो रत्नपूरिताः ।\nकुण्डल्या पिहितं शश्वद्ब्रह्मरन्ध्रस्य मध्यमम् ॥ ५.३०॥",
     "iast": "pararandhrā suṣumnā ca catvāro ratnapūritāḥ |\nkuṇḍalyā pihitaṃ śaśvadbrahmarandhrasya madhyamam || 5.30||"

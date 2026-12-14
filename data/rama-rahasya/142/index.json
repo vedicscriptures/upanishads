@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 142
+    },
     "number": 142,
     "text": "सच्चिदानन्दरूपोऽस्य परमात्मार्थ उच्यते ।\nव्यञ्जनं निष्कलं ब्रह्म प्राणो मायेति च स्वरः ॥ ४॥",
     "iast": "saccidānandarūpo'sya paramātmārtha ucyate |\nvyañjanaṃ niṣkalaṃ brahma prāṇo māyeti ca svaraḥ || 4||"

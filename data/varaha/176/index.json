@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 176
+    },
     "number": 176,
     "text": "तमेव धीरो विज्ञाय प्रज्ञां कुर्वीत ब्राह्मणः ।\nनानुध्यायाद्बहूञ्छब्दान्वाचो विग्लापनं हि तत् ॥ ३३॥",
     "iast": "tameva dhīro vijñāya prajñāṃ kurvīta brāhmaṇaḥ |\nnānudhyāyādbahūñchabdānvāco viglāpanaṃ hi tat || 33||"

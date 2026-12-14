@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 148
+    },
     "number": 148,
     "text": "स्मर्तव्या पञ्चघटिकास्तत्रारोप्यप्रभञ्जनम् । आजानुकटिपर्यन्तमपां स्थानं प्रकीर्तितम् ॥ १३६॥",
     "iast": "smartavyā pañcaghaṭikāstatrāropyaprabhañjanam | ājānukaṭiparyantamapāṃ sthānaṃ prakīrtitam || 136||"

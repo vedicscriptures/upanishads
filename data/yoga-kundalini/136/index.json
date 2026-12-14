@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 136
+    },
     "number": 136,
     "text": "शनैः सुमथनं कुर्याद्भ्रूमध्ये न्यस्य चक्षुषी ।\nषण्मासं मथनावस्था भावेनैव प्रजायते ॥ ४६॥",
     "iast": "śanaiḥ sumathanaṃ kuryādbhrūmadhye nyasya cakṣuṣī |\nṣaṇmāsaṃ mathanāvasthā bhāvenaiva prajāyate || 46||"

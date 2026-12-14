@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "तस्मिन्दृष्टे महायोगे यातायातो न विद्यते ।\nस्वशब्देन भवेत्प्राणः स्वाधिष्ठानं तदाश्रयः ॥ ११॥",
     "iast": "tasmindṛṣṭe mahāyoge yātāyāto na vidyate |\nsvaśabdena bhavetprāṇaḥ svādhiṣṭhānaṃ tadāśrayaḥ || 11||"

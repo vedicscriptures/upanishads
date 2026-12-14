@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "शाण्डिल्योपनिषत्प्रोक्तयमाद्यष्टाङ्गयोगिनः ।\nयद्बोधाद्यान्ति कैवल्यं स रामो मे परा गतिः ॥",
     "iast": "śāṇḍilyopaniṣatproktayamādyaṣṭāṅgayoginaḥ |\nyadbodhādyānti kaivalyaṃ sa rāmo me parā gatiḥ ||"

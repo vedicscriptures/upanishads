@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "विपर्यस्तो निदिध्यासे किं ध्यानमविपर्यये ।\nदेहात्मत्वविपर्यासं न कदाचिद्भजाम्यहम् ॥ १७॥",
     "iast": "viparyasto nididhyāse kiṃ dhyānamaviparyaye |\ndehātmatvaviparyāsaṃ na kadācidbhajāmyaham || 17||"

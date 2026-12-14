@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "तथा ज्ञानी यदा तिष्ठेद्वासनावासितस्तदा ।\nतयोर्नास्ति विशेषोऽत्र समा संसारभावना ॥ २३॥",
     "iast": "tathā jñānī yadā tiṣṭhedvāsanāvāsitastadā |\ntayornāsti viśeṣo'tra samā saṃsārabhāvanā || 23||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 104
+    },
     "number": 104,
     "text": "विश्वव्यापी राघवो यस्तदानीमन्तर्दधे श्ङ्खचक्रे गदाब्जे ।\nधृत्वा रमासहितः सानुजश्च सपत्तनः सानुगः सर्वलोकी ॥ ९॥",
     "iast": "viśvavyāpī rāghavo yastadānīmantardadhe śṅkhacakre gadābje |\ndhṛtvā ramāsahitaḥ sānujaśca sapattanaḥ sānugaḥ sarvalokī || 9||"

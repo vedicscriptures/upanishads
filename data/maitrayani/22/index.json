@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "अथान्यत्राप्युक्तं शरीरमिदं मैथुनादेवोद्भूतं\nसंविदपेतं निरय एव मूत्रद्वारेण\nनिष्क्रामन्तमस्थिभिश्चितं मांसेनानुलिप्तं\nचर्मणावबद्धं विण्मूत्रपित्तकफमज्जामेदोवसाभिरन्यैश्च\nमलैर्बहुभिः परिपूर्णं कोश इवावसन्नेति ॥ ४॥",
     "iast": "athānyatrāpyuktaṃ śarīramidaṃ maithunādevodbhūtaṃ\nsaṃvidapetaṃ niraya eva mūtradvāreṇa\nniṣkrāmantamasthibhiścitaṃ māṃsenānuliptaṃ\ncarmaṇāvabaddhaṃ viṇmūtrapittakaphamajjāmedovasābhiranyaiśca\nmalairbahubhiḥ paripūrṇaṃ kośa ivāvasanneti || 4||"

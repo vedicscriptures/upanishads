@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 174
+    },
     "number": 174,
     "text": "सद्ब्रह्मणि स्थिरे स्फारे पूर्णे विषयवर्जिते ।\nआचार्यशास्त्रमार्गेण प्रविश्याशु स्थिरो भव ॥ ३१॥",
     "iast": "sadbrahmaṇi sthire sphāre pūrṇe viṣayavarjite |\nācāryaśāstramārgeṇa praviśyāśu sthiro bhava || 31||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "सिद्धये सर्वभूतादि विश्वाधिष्ठानमद्वयम् ।\nयस्मिन्सिद्धिं गताः सिद्धास्तत्सिद्धासनमुच्यते ॥ २६ ॥",
     "iast": "siddhaye sarvabhūtādi viśvādhiṣṭhānamadvayam |\nyasminsiddhiṃ gatāḥ siddhāstatsiddhāsanamucyate || 26 ||"

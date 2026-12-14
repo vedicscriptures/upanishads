@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 272
+    },
     "number": 272,
     "text": "गुणं वा विगुणं वापि सम आत्मा न संशयः ।\nयस्य वाच्यं वाचकं वा श्रवणं मननं च वा ॥ १२ ॥",
     "iast": "guṇaṃ vā viguṇaṃ vāpi sama ātmā na saṃśayaḥ |\nyasya vācyaṃ vācakaṃ vā śravaṇaṃ mananaṃ ca vā || 12 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 68
+    },
     "number": 68,
     "text": "सर्वेन्द्रियविहीनोऽस्मि सर्वकर्मकृदप्यहम् ।\nसर्ववेदान्ततृप्तोऽस्मि सर्वदा सुलभोऽस्म्यहम् ॥ १५ ॥",
     "iast": "sarvendriyavihīno'smi sarvakarmakṛdapyaham |\nsarvavedāntatṛpto'smi sarvadā sulabho'smyaham || 15 ||"

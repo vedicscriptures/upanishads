@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "ओमित्येकाक्षरं ब्रह्म ध्येयं सर्वमुमुक्षिभिः ।\nपृथिव्यग्निश्च ऋग्वेदो भूरित्येव पितामहः ॥ ९ ॥",
     "iast": "omityekākṣaraṃ brahma dhyeyaṃ sarvamumukṣibhiḥ |\npṛthivyagniśca ṛgvedo bhūrityeva pitāmahaḥ || 9 ||"

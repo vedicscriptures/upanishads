@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 343
+    },
     "number": 343,
     "text": "वेदान्ते परमं गुह्यं पुराकल्पप्रचोदितम् ।\nनाप्रशान्ताय दातव्यं न चाशिष्याय वै पुनः ॥ 119॥",
     "iast": "vedānte paramaṃ guhyaṃ purākalpapracoditam |\nnāpraśāntāya dātavyaṃ na cāśiṣyāya vai punaḥ || 119||"

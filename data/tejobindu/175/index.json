@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 175
+    },
     "number": 175,
     "text": "सर्वमन्त्रान्समुत्सृज्य एतं मन्त्रं समभ्यसेत् ।\nसद्यो मोक्षमवाप्नोति नात्र सन्देहमण्वपि ॥ ७४ ॥",
     "iast": "sarvamantrānsamutsṛjya etaṃ mantraṃ samabhyaset |\nsadyo mokṣamavāpnoti nātra sandehamaṇvapi || 74 ||"

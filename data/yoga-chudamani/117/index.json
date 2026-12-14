@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 117
+    },
     "number": 117,
     "text": "प्राणायामेन युक्तेन सर्वरोगक्षयो भवेत् ।\nप्राणायामवियुक्तेभ्यः सर्वरोगसमुद्भवः ॥ ११६॥",
     "iast": "prāṇāyāmena yuktena sarvarogakṣayo bhavet |\nprāṇāyāmaviyuktebhyaḥ sarvarogasamudbhavaḥ || 116||"

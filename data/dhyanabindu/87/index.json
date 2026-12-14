@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 87
+    },
     "number": 87,
     "text": "शशिस्थाने वसेद्बिन्दुःस्तयोरैक्यं सुदुर्लभम् ।\nबिन्दुः शिवो रजः शक्तिर्बिन्दुरिन्दू रजो रविः ॥ ८८ ॥",
     "iast": "śaśisthāne vasedbinduḥstayoraikyaṃ sudurlabham |\nbinduḥ śivo rajaḥ śaktirbindurindū rajo raviḥ || 88 ||"

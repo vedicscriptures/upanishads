@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "अगरुत्रितयं चैव चूर्णयित्वा तु सूक्ष्मतः ।\nक्षिपेद्भस्मनि तच्चूर्णमोमिति ब्रह्ममन्त्रतः ॥ २८॥",
     "iast": "agarutritayaṃ caiva cūrṇayitvā tu sūkṣmataḥ |\nkṣipedbhasmani taccūrṇamomiti brahmamantrataḥ || 28||"

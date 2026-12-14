@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 119
+    },
     "number": 119,
     "text": "अहं शिष्यवदाभामि ह्ययं लोकत्रयाश्रयः ।\nअहं कालत्रयातीत अहं वेदैरुपासितः ॥ १८ ॥",
     "iast": "ahaṃ śiṣyavadābhāmi hyayaṃ lokatrayāśrayaḥ |\nahaṃ kālatrayātīta ahaṃ vedairupāsitaḥ || 18 ||"

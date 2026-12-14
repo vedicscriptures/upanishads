@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "निरस्तनिषयासङ्गं संनिरुद्धं मनो हृदि ।\nयदाऽऽयात्यात्मनो भावं तदा तत्परमं पदम् ॥ 4॥",
     "iast": "nirastaniṣayāsaṅgaṃ saṃniruddhaṃ mano hṛdi |\nyadā''yātyātmano bhāvaṃ tadā tatparamaṃ padam || 4||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 63
+    },
     "number": 63,
     "text": "जगती छन्द इत्युक्तं श्रीरामो देवता मतः ।\nप्रणवो बीजमित्युक्तः क्लीं शक्तिर्ह्रीं च कीलकम् ॥ ५२॥",
     "iast": "jagatī chanda ityuktaṃ śrīrāmo devatā mataḥ |\npraṇavo bījamityuktaḥ klīṃ śaktirhrīṃ ca kīlakam || 52||"

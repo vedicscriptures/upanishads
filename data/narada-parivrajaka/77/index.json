@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "अपापमशठं वृत्तमजिह्मं नित्यमाचरेत् ।\nइन्द्रियाणि समाहृत्य कूर्मोऽङ्गानीव सर्वशः ॥ ७४॥",
     "iast": "apāpamaśaṭhaṃ vṛttamajihmaṃ nityamācaret |\nindriyāṇi samāhṛtya kūrmo'ṅgānīva sarvaśaḥ || 74||"

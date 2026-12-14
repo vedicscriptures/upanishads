@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "दया सा रोहिणी माता सत्यभामा धरेति वै  ।\nअघासुरो महाव्याधिः कलिः कंसः स भूपतिः   ॥ १५॥",
     "iast": "dayā sā rohiṇī mātā satyabhāmā dhareti vai  |\naghāsuro mahāvyādhiḥ kaliḥ kaṃsaḥ sa bhūpatiḥ   || 15||"

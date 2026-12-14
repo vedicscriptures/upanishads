@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 231
+    },
     "number": 231,
     "text": "सर्ववृत्तिविहीनात्मा वैदेही मुक्त एव सः ।\nतस्मिन्काले विदेहीति देहस्मरणवर्जितः ॥ ५४ ॥",
     "iast": "sarvavṛttivihīnātmā vaidehī mukta eva saḥ |\ntasminkāle videhīti dehasmaraṇavarjitaḥ || 54 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 61
+    },
     "number": 61,
     "text": "पुनःपुनः सर्वावस्थासु ज्ञानज्ञेयौ ध्यानध्येयौ लक्ष्यालक्ष्ये दृश्यादृश्ये चोहापोहादि परित्यज्य जीवन्मुक्तो भवेत् ।\nय एवं वेद ॥ ७ ॥",
     "iast": "punaḥpunaḥ sarvāvasthāsu jñānajñeyau dhyānadhyeyau lakṣyālakṣye dṛśyādṛśye cohāpohādi parityajya jīvanmukto bhavet |\nya evaṃ veda || 7 ||"

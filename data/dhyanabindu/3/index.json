@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "अनाहतं तु यच्छब्दं तस्य शब्दस्य यत्परम् ।\nतत्परं विन्दते यस्तु स योगी छिन्नसंशयः ॥ ३ ॥",
     "iast": "anāhataṃ tu yacchabdaṃ tasya śabdasya yatparam |\ntatparaṃ vindate yastu sa yogī chinnasaṃśayaḥ || 3 ||"

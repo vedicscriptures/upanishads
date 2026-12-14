@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "कलिना स्फूर्तिरूपेण संसारभ्रमतां गतम् ।\nनिष्कलं निर्मलं साक्षात्सकलं गगनोपमम् ॥ १.२०॥",
     "iast": "kalinā sphūrtirūpeṇa saṃsārabhramatāṃ gatam |\nniṣkalaṃ nirmalaṃ sākṣātsakalaṃ gaganopamam || 1.20||"

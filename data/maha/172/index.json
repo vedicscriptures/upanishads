@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 172
+    },
     "number": 172,
     "text": "श्रुत्वा स्पृष्ट्वा च भुक्त्वा च दृष्ट्वा ज्ञात्वा शुभाशुभम् ।\nन हृष्यति ग्लायति यः स शान्त इति कथ्यते ॥ ३२॥",
     "iast": "śrutvā spṛṣṭvā ca bhuktvā ca dṛṣṭvā jñātvā śubhāśubham |\nna hṛṣyati glāyati yaḥ sa śānta iti kathyate || 32||"

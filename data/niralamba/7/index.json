@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "स होवाच महदहङ्कारपृथिव्यप्तॆजोवाय्वाकाशत्वेन बृहद्रूपेणाण्डकोशेन कर्मज्ञानार्थरूपतया भासमानमद्वितीयमखिलोपाद्विनिर्मुक्तं  तत्सकलशक्त्युपबृंहितमनाद्यनन्तं शुद्धं शिवं शान्तं निर्गुणमित्यादिवाच्यमनिर्वाच्यं चैतन्यं ब्रह्म ईश्वर इति च । ब्रह्मैव स्वशक्तिं प्रकृत्यभिधेयामाश्रित्य लोकान्सृष्ट्वा प्रविश्यान्तर्यामित्वेन ब्रह्मादीनां बुद्धीन्द्रियनियन्तृत्वादीश्वरः ॥ ४ ॥",
     "iast": "sa hovāca mahadahaṅkārapṛthivyaptèjovāyvākāśatvena bṛhadrūpeṇāṇḍakośena karmajñānārtharūpatayā bhāsamānamadvitīyamakhilopādvinirmuktaṃ  tatsakalaśaktyupabṛṃhitamanādyanantaṃ śuddhaṃ śivaṃ śāntaṃ nirguṇamityādivācyamanirvācyaṃ caitanyaṃ brahma īśvara iti ca | brahmaiva svaśaktiṃ prakṛtyabhidheyāmāśritya lokānsṛṣṭvā praviśyāntaryāmitvena brahmādīnāṃ buddhīndriyaniyantṛtvādīśvaraḥ || 4 ||"

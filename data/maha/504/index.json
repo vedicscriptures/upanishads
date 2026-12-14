@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 504
+    },
     "number": 504,
     "text": "इत्यन्तर्निश्चयं त्यक्त्वा विचार्य मनसा सह ।\nनाहं पदार्थस्य न मे पदार्थ इति भाविते ॥ ४२॥",
     "iast": "ityantarniścayaṃ tyaktvā vicārya manasā saha |\nnāhaṃ padārthasya na me padārtha iti bhāvite || 42||"

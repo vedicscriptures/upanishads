@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 58
+    },
     "number": 58,
     "text": "केनच्छान्दोग्यारुणिमैत्रायणिमैत्रेयीवज्रसूचिकायोगचूडामणि\nवासुदेवमहत्संन्यासाव्यक्तकुण्डिकासावित्रीरुद्राक्षजाबालदर्शन\nजाबालीनां सामवेदगतानां षोडशसंख्याकाना\nमुपनिषदानामाप्यायन्त्विति शान्तिः ॥ ४॥",
     "iast": "kenacchāndogyāruṇimaitrāyaṇimaitreyīvajrasūcikāyogacūḍāmaṇi\nvāsudevamahatsaṃnyāsāvyaktakuṇḍikāsāvitrīrudrākṣajābāladarśana\njābālīnāṃ sāmavedagatānāṃ ṣoḍaśasaṃkhyākānā\nmupaniṣadānāmāpyāyantviti śāntiḥ || 4||"

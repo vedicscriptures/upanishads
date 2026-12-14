@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "स वा एष सूक्ष्मोऽग्राह्योऽदृश्यः पुरुषसंज्ञको\nबुद्धिपूर्वमिहैवावर्ततेंऽशेन सुषुप्तस्यैव बुद्धिपूर्वं\nनिबोधयत्यथ योह खलु वावाइतस्यांशोऽयं\nयश्चेतनमात्रः प्रतिपूरुषं क्षेत्रज्ञः\nसण्कल्पाध्यवसायाभिमानलिण्गः प्रजापतिर्विश्वक्षस्तेन\nचेतनेनेदं शरीरं चेतनवत्प्रतिष्ठापितं प्रचोदयिता\nचैषोऽस्येति ते होचुर्भगवन्नीदृशस्य कथमंशेन\nवर्तनमिति तान्होवाच ॥ ५॥",
     "iast": "sa vā eṣa sūkṣmo'grāhyo'dṛśyaḥ puruṣasaṃjñako\nbuddhipūrvamihaivāvartateṃ'śena suṣuptasyaiva buddhipūrvaṃ\nnibodhayatyatha yoha khalu vāvāitasyāṃśo'yaṃ\nyaścetanamātraḥ pratipūruṣaṃ kṣetrajñaḥ\nsaṇkalpādhyavasāyābhimānaliṇgaḥ prajāpatirviśvakṣastena\ncetanenedaṃ śarīraṃ cetanavatpratiṣṭhāpitaṃ pracodayitā\ncaiṣo'syeti te hocurbhagavannīdṛśasya kathamaṃśena\nvartanamiti tānhovāca || 5||"

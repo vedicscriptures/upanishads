@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 124
+    },
     "number": 124,
     "text": "इति योगचूडामण्युपनिषत्समाप्ता",
     "iast": "iti yogacūḍāmaṇyupaniṣatsamāptā"

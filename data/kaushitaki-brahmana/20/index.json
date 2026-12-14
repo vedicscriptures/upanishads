@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "अथ प्रोष्यान्पुत्रस्य मूर्धानमभिमृशेत् । अङ्गादङ्गात्सम्भवसि हृदयादधिजायसे । आत्मा त्वं पुत्र माविथ स जीव शरदः शतमसाविति नामास्य गृह्णाति । अश्मा भव परशुर्भव हिरण्यमस्तृतं भव । तेजो वै पुत्रनामासि स जीव शरदः शतमसाविति नामास्य गृह्णाति। येन प्रजापतिः प्रजाः पर्यगृह्णादरिष्ट्यै तेन त्वा परिगृह्णाम्यसाविति नामास्य गृह्णात्यथास्य दक्षिणे कर्णे जपत्यस्मै प्रयन्धि मघवन्नृजीषिन्नितीन्द्र श्रेष्ठानि द्रविणानि धेहीति सव्ये मा च्छित्था मा व्यथिष्ठाः शतं शरद आयुषो जीव पुत्र । ते नाम्ना मूर्धानमभिजिघ्राम्यसाविति त्रिर्मूर्धानमवजिघ्रेद्गवां त्वा हिङ्कारेणाभिहिङ्करोमीति त्रिर्मूर्धानमभिहिङ्कुर्यात् ॥ ११ ॥",
     "iast": "atha proṣyānputrasya mūrdhānamabhimṛśet | aṅgādaṅgātsambhavasi hṛdayādadhijāyase | ātmā tvaṃ putra māvitha sa jīva śaradaḥ śatamasāviti nāmāsya gṛhṇāti | aśmā bhava paraśurbhava hiraṇyamastṛtaṃ bhava | tejo vai putranāmāsi sa jīva śaradaḥ śatamasāviti nāmāsya gṛhṇāti| yena prajāpatiḥ prajāḥ paryagṛhṇādariṣṭyai tena tvā parigṛhṇāmyasāviti nāmāsya gṛhṇātyathāsya dakṣiṇe karṇe japatyasmai prayandhi maghavannṛjīṣinnitīndra śreṣṭhāni draviṇāni dhehīti savye mā cchitthā mā vyathiṣṭhāḥ śataṃ śarada āyuṣo jīva putra | te nāmnā mūrdhānamabhijighrāmyasāviti trirmūrdhānamavajighredgavāṃ tvā hiṅkāreṇābhihiṅkaromīti trirmūrdhānamabhihiṅkuryāt || 11 ||"

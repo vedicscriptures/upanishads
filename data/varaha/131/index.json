@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 131
+    },
     "number": 131,
     "text": "जलस्य चलनादेव चञ्चलत्वं यथा रवेः ।\nतथाहंकारसम्बधादेव संसार आत्मनः ॥ ३.२०॥",
     "iast": "jalasya calanādeva cañcalatvaṃ yathā raveḥ |\ntathāhaṃkārasambadhādeva saṃsāra ātmanaḥ || 3.20||"

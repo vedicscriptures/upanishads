@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 417
+    },
     "number": 417,
     "text": "ब्रह्मणोऽन्यद्गुरुर्नास्ति ब्रह्मणोऽन्यमसद्वपुः ।\nब्रह्मणोऽन्यन्न चाहन्ता त्वत्तेदन्ते नहि क्वचित् ॥ ५१ ॥",
     "iast": "brahmaṇo'nyadgururnāsti brahmaṇo'nyamasadvapuḥ |\nbrahmaṇo'nyanna cāhantā tvattedante nahi kvacit || 51 ||"

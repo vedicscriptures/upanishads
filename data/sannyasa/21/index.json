@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "चित्प्रसादोपलब्धात्मा स्पर्शो नाहमचेतनः ।\nलब्धात्मा जिह्वया तुच्छो लोलया लोलसत्तया ॥ १६॥",
     "iast": "citprasādopalabdhātmā sparśo nāhamacetanaḥ |\nlabdhātmā jihvayā tuccho lolayā lolasattayā || 16||"

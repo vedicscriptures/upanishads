@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 210
+    },
     "number": 210,
     "text": "जान्वन्तं पृथिवी ह्यंशो ह्यपां पाय्वन्तमुच्यते ।\nहृदयांशस्तथाग्नंशो भ्रूमध्यान्तोऽनिलांशकः ॥ ४॥",
     "iast": "jānvantaṃ pṛthivī hyaṃśo hyapāṃ pāyvantamucyate |\nhṛdayāṃśastathāgnaṃśo bhrūmadhyānto'nilāṃśakaḥ || 4||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarvasara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "कथं बन्धः कथं मोक्षः का विद्या काऽविद्येति । जाग्रत्स्वप्नसुषुप्तितुरीयं च कथम् । अन्नमयप्राणमयमनोमयविज्ञानमयानन्दमयकोशाः कथम् । कर्ता जीवः पञ्चवर्गः क्षेत्रज्ञः साक्षी कूटस्थः अन्तर्यामी कथम् । प्रत्यगात्मा माया चेति कथम् ॥ १ ॥",
     "iast": "kathaṃ bandhaḥ kathaṃ mokṣaḥ kā vidyā kā'vidyeti | jāgratsvapnasuṣuptiturīyaṃ ca katham | annamayaprāṇamayamanomayavijñānamayānandamayakośāḥ katham | kartā jīvaḥ pañcavargaḥ kṣetrajñaḥ sākṣī kūṭasthaḥ antaryāmī katham | pratyagātmā māyā ceti katham || 1 ||"

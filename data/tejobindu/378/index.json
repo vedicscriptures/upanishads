@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 378
+    },
     "number": 378,
     "text": "न सर्वं न भयं द्वैतं न वृक्षतृणपर्वताः ।\nन ध्यानं योगसंसिद्धिर्न ब्रह्मवैश्यक्षत्रकम् ॥ १२ ॥",
     "iast": "na sarvaṃ na bhayaṃ dvaitaṃ na vṛkṣatṛṇaparvatāḥ |\nna dhyānaṃ yogasaṃsiddhirna brahmavaiśyakṣatrakam || 12 ||"

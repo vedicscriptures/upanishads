@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 120
+    },
     "number": 120,
     "text": "रेचकं पूरकं मुक्त्वा कुम्भीकरणमेव यः । करोति त्रिषु कालेषु नैव तस्यास्ति दुर्लभम् ॥ १०८॥",
     "iast": "recakaṃ pūrakaṃ muktvā kumbhīkaraṇameva yaḥ | karoti triṣu kāleṣu naiva tasyāsti durlabham || 108||"

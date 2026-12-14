@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "एवं पृष्टेन मुनिना व्यासेनाखिलमात्मजे ।\nयथावदखिलं प्रोक्तं वक्तव्यं विदितात्मना ॥ १६॥",
     "iast": "evaṃ pṛṣṭena muninā vyāsenākhilamātmaje |\nyathāvadakhilaṃ proktaṃ vaktavyaṃ viditātmanā || 16||"

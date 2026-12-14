@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "त्रिवक्त्रं त्रिगुणं स्थानं त्रिधातुं रूपवर्जितम् ।\nनिश्चलं निर्विकल्पं च निराकारं निराश्रयम् ॥ ६ ॥",
     "iast": "trivaktraṃ triguṇaṃ sthānaṃ tridhātuṃ rūpavarjitam |\nniścalaṃ nirvikalpaṃ ca nirākāraṃ nirāśrayam || 6 ||"

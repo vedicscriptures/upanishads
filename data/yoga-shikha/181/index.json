@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 181
+    },
     "number": 181,
     "text": "तस्मै वाच्यं यथातथ्यं दान्ताय ब्रह्मचारिणे ।\nपाण्डित्यादर्थलोभाद्वा प्रमादाद्वा प्रयच्छति ॥ ३॥",
     "iast": "tasmai vācyaṃ yathātathyaṃ dāntāya brahmacāriṇe |\npāṇḍityādarthalobhādvā pramādādvā prayacchati || 3||"

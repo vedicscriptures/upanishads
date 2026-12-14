@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "पादस्योपरि यन्मर्म तद्रूपं नाम चिन्तयेत् ।\nमनोद्वारेण तीक्ष्णेन योगमाश्रित्य नित्यशः ॥ १२ ॥",
     "iast": "pādasyopari yanmarma tadrūpaṃ nāma cintayet |\nmanodvāreṇa tīkṣṇena yogamāśritya nityaśaḥ || 12 ||"

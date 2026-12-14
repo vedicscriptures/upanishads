@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 145
+    },
     "number": 145,
     "text": "हठयोगक्रमात्काष्ठासहजीवलयादिकम् ।\nनाकृतं मोक्षमार्गं स्यात्प्रसिद्धां पश्चिमं विना ॥ १४५॥",
     "iast": "haṭhayogakramātkāṣṭhāsahajīvalayādikam |\nnākṛtaṃ mokṣamārgaṃ syātprasiddhāṃ paścimaṃ vinā || 145||"

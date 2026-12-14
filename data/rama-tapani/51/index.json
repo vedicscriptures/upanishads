@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "आदाय मैथिलीमद्य ददताश्वाशु गच्छत ।\nततस्ततार हनुमानब्धिं लङ्कां समाययौ ॥ २५॥",
     "iast": "ādāya maithilīmadya dadatāśvāśu gacchata |\ntatastatāra hanumānabdhiṃ laṅkāṃ samāyayau || 25||"

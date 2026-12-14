@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 106
+    },
     "number": 106,
     "text": "उपविश्योपविश्यैकां चिन्तकेन मुहुर्मुहुः ।\nन शक्यते मनो जेतुं विना युक्तिमनिन्दिताम् ॥ ४३॥",
     "iast": "upaviśyopaviśyaikāṃ cintakena muhurmuhuḥ |\nna śakyate mano jetuṃ vinā yuktimaninditām || 43||"

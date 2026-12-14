@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 111
+    },
     "number": 111,
     "text": "इति द्वितीयोऽध्यायः ॥ २॥",
     "iast": "iti dvitīyo'dhyāyaḥ || 2||"

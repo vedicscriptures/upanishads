@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 61
+    },
     "number": 61,
     "text": "मुखं विना च तत्सर्वमुद्धूल्य क्रमयोगतः ।\nसन्ध्याद्वये निशीथे च तथा पूर्वावसानयोः ॥ ५॥",
     "iast": "mukhaṃ vinā ca tatsarvamuddhūlya kramayogataḥ |\nsandhyādvaye niśīthe ca tathā pūrvāvasānayoḥ || 5||"

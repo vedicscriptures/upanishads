@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "द्वादशाङ्गुलदैर्घ्यं च अम्बरं चतुरङ्गुलम् ।\nविस्तीर्य तेन तन्नाडीं वेष्टयित्वा ततः सुधीः ॥ ११॥",
     "iast": "dvādaśāṅguladairghyaṃ ca ambaraṃ caturaṅgulam |\nvistīrya tena tannāḍīṃ veṣṭayitvā tataḥ sudhīḥ || 11||"

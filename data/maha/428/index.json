@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 428
+    },
     "number": 428,
     "text": "अहंकारकलायुक्तं बुद्धिबीजसमन्वितम् ।\nतत्पुर्यष्टकमित्युक्तं भूतहृत्पद्मषट्पदम् ॥ १५३॥",
     "iast": "ahaṃkārakalāyuktaṃ buddhibījasamanvitam |\ntatpuryaṣṭakamityuktaṃ bhūtahṛtpadmaṣaṭpadam || 153||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 65
+    },
     "number": 65,
     "text": "यस्मिन्काले स्वमात्मानं योगी जानाति केवलम् ।\nतस्मात्कालात्समारभ्य जीवन्मुक्तो भयेदसौ ॥ ४२॥",
     "iast": "yasminkāle svamātmānaṃ yogī jānāti kevalam |\ntasmātkālātsamārabhya jīvanmukto bhayedasau || 42||"

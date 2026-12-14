@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 519
+    },
     "number": 519,
     "text": "जगज्जाल पदार्थात्मा सर्व एवाहमक्षयः ।\nतृतीयो निश्चयश्चोक्तो मोक्षायैव द्विजोत्तम ॥ ५७॥",
     "iast": "jagajjāla padārthātmā sarva evāhamakṣayaḥ |\ntṛtīyo niścayaścokto mokṣāyaiva dvijottama || 57||"

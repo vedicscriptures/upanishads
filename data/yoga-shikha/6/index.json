@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "तदेव जीवरूपेण पुण्यपापफलैर्वृतम् ।\nपरमात्मपदं नित्यं तत्कथं जीवतां गतम् ॥ ६॥",
     "iast": "tadeva jīvarūpeṇa puṇyapāpaphalairvṛtam |\nparamātmapadaṃ nityaṃ tatkathaṃ jīvatāṃ gatam || 6||"

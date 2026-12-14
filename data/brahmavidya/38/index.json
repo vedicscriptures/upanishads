@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "पुष्पवत्सकलं विद्याद्गन्धस्तस्य तु निष्कलः ।  वृक्षस्तु सकलं विद्याच्छाया तस्य तु निष्कला  ॥ ३७ ॥",
     "iast": "puṣpavatsakalaṃ vidyādgandhastasya tu niṣkalaḥ |  vṛkṣastu sakalaṃ vidyācchāyā tasya tu niṣkalā  || 37 ||"

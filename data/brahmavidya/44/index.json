@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "देहातीतं तु तं विद्यान्नासाग्रे द्वादशाङ्गुलम्  । तदन्तं तं विजानीयात्तत्रस्थो व्यापयेत्प्रभुः ॥ ४३ ॥",
     "iast": "dehātītaṃ tu taṃ vidyānnāsāgre dvādaśāṅgulam  | tadantaṃ taṃ vijānīyāttatrastho vyāpayetprabhuḥ || 43 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "vajrasuchika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "तर्हि धार्मिको ब्राह्मण इति चेत् तन्न । क्षत्रियादयो हिरण्यदातारो बहवः सन्ति । तस्मात् न धार्मिको ब्राह्मण इति ॥ ८ ॥",
     "iast": "tarhi dhārmiko brāhmaṇa iti cet tanna | kṣatriyādayo hiraṇyadātāro bahavaḥ santi | tasmāt na dhārmiko brāhmaṇa iti || 8 ||"

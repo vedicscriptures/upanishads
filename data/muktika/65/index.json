@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 65
+    },
     "number": 65,
     "text": "लोकवासनया जन्तोः शास्त्रवासनयापि च ।\nदेहवासनया ज्ञानं यथावन्नैव जायते ॥ २॥",
     "iast": "lokavāsanayā jantoḥ śāstravāsanayāpi ca |\ndehavāsanayā jñānaṃ yathāvannaiva jāyate || 2||"

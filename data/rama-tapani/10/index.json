@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "रूपस्थानां देवतानां पुंस्त्र्यङ्गास्त्रादिकल्पना ।\nद्विचत्तत्वारिषडष्टानां दश द्वादश षोडश ॥ ८॥",
     "iast": "rūpasthānāṃ devatānāṃ puṃstryaṅgāstrādikalpanā |\ndvicattatvāriṣaḍaṣṭānāṃ daśa dvādaśa ṣoḍaśa || 8||"

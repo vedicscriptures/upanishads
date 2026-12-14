@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "प्रथमा शब्दब्रह्ममयी स्वाध्यायकाले प्रसन्ना । उद्भावनकरी सात्मिका द्वितीया भूतले हलाग्रे समुत्पन्ना । तृतीया ईकाररूपिणी अव्यक्तस्वरूपा भवतीति सीताइत्युदाहरन्ति शौनकीये ॥६॥",
     "iast": "prathamā śabdabrahmamayī svādhyāyakāle prasannā | udbhāvanakarī sātmikā dvitīyā bhūtale halāgre samutpannā | tṛtīyā īkārarūpiṇī avyaktasvarūpā bhavatīti sītāityudāharanti śaunakīye ||6||"

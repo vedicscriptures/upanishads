@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 350
+    },
     "number": 350,
     "text": "देहोऽहमिति सङ्कल्पो महत्संसार उच्यते ।\nदेहोऽहमिति सङ्कल्पस्तद्बन्धमिति चोच्यते ॥ ९० ॥",
     "iast": "deho'hamiti saṅkalpo mahatsaṃsāra ucyate |\ndeho'hamiti saṅkalpastadbandhamiti cocyate || 90 ||"

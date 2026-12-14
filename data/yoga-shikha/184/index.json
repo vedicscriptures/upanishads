@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 184
+    },
     "number": 184,
     "text": "एतत्पीठमिति प्रोक्तं नादलिङ्गं चिदात्मकम् ।\nतस्य विज्ञानमात्रेण जीवन्मुक्तो भवेज्जनः ॥ ६॥",
     "iast": "etatpīṭhamiti proktaṃ nādaliṅgaṃ cidātmakam |\ntasya vijñānamātreṇa jīvanmukto bhavejjanaḥ || 6||"

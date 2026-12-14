@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "अप्रमत्तेन वेद्धव्यं शरवत्तन्मयो भवेत् ।\nनिवर्तन्ते क्रियाः सर्वास्तस्मिन्दृष्टे परावरे ॥ १५ ॥",
     "iast": "apramattena veddhavyaṃ śaravattanmayo bhavet |\nnivartante kriyāḥ sarvāstasmindṛṣṭe parāvare || 15 ||"

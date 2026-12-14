@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "ज्ञानतोऽज्ञानतो वापि पठतां बन्धमोचकम् ।\nराज्यं देयं धनं देयं याचतः कामपूरणम् ॥ ४५॥",
     "iast": "jñānato'jñānato vāpi paṭhatāṃ bandhamocakam |\nrājyaṃ deyaṃ dhanaṃ deyaṃ yācataḥ kāmapūraṇam || 45||"

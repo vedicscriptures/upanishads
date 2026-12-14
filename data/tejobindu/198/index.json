@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 198
+    },
     "number": 198,
     "text": "न मे भोक्तव्यमीषद्वा न मे स्मर्तव्यमण्वपि ।\nन मे भोगो न मे रागो न मे यागो न मे लयः ॥ २१ ॥",
     "iast": "na me bhoktavyamīṣadvā na me smartavyamaṇvapi |\nna me bhogo na me rāgo na me yāgo na me layaḥ || 21 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "हरिः ॐ ॥",
     "iast": "hariḥ oṃ ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "॥तृतीय: खण्ड:॥",
     "iast": "||tṛtīya: khaṇḍa:||"

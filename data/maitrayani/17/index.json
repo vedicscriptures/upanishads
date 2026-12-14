@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "स वा एष आत्मेत्यदो वशं नीत इव सितासितैः\nकर्मफलैरभिभूयमान इव प्रतिशरीरेषु\nचरत्यव्यक्तत्वात्सूक्ष्मत्वाददृश्यत्वादग्राह्यत्वान्निर्ममत्वा\nच्चानवस्थोऽकर्ता कर्तेवावस्थितः ॥ १०॥",
     "iast": "sa vā eṣa ātmetyado vaśaṃ nīta iva sitāsitaiḥ\nkarmaphalairabhibhūyamāna iva pratiśarīreṣu\ncaratyavyaktatvātsūkṣmatvādadṛśyatvādagrāhyatvānnirmamatvā\nccānavastho'kartā kartevāvasthitaḥ || 10||"

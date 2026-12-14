@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "पञ्चब्रह्म परं विद्यात्सद्योजातादिपूर्वकम् ।\nदृश्यते श्रूयते यच्च पञ्चब्रह्मात्मकं स्वयम् ॥ २१॥",
     "iast": "pañcabrahma paraṃ vidyātsadyojātādipūrvakam |\ndṛśyate śrūyate yacca pañcabrahmātmakaṃ svayam || 21||"

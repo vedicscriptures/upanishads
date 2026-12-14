@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "आकाशमेकं संपूर्णं कुत्रचिन्नैव गच्छति ।\nतद्वत्स्वात्मपरिज्ञानी कुत्रचिन्नैव गच्छति ॥ ५१॥",
     "iast": "ākāśamekaṃ saṃpūrṇaṃ kutracinnaiva gacchati |\ntadvatsvātmaparijñānī kutracinnaiva gacchati || 51||"

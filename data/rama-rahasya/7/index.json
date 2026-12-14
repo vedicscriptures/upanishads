@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "हनूमान्होवाच ॥\nभो योगीन्द्राश्चैव ऋषयो विष्णुभक्तास्तथैव च ।\nश्रुणुध्वं मामकीं वाचं भवबन्धविनाशिनीम् ॥ ५॥",
     "iast": "hanūmānhovāca ||\nbho yogīndrāścaiva ṛṣayo viṣṇubhaktāstathaiva ca |\nśruṇudhvaṃ māmakīṃ vācaṃ bhavabandhavināśinīm || 5||"

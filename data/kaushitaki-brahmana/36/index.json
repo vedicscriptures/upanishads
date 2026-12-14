@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "अथ गार्ग्यो ह वै बालाकिरनूचानः संस्पृष्ट आस सोऽयमुशिनरेषु संवसन्मत्स्येषु कुरुपञ्चालेषु काशीविदेहेष्विति सहाजातशत्रुं काश्यमेत्योवाच । ब्रह्म ते ब्रवाणीति तं होवाच अजातशत्रुः । सहस्रं दद्मस्त इत्येतस्यां वाचि जनको जनक इति वा उ जना धावन्तीति ॥ १ ॥",
     "iast": "atha gārgyo ha vai bālākiranūcānaḥ saṃspṛṣṭa āsa so'yamuśinareṣu saṃvasanmatsyeṣu kurupañcāleṣu kāśīvideheṣviti sahājātaśatruṃ kāśyametyovāca | brahma te bravāṇīti taṃ hovāca ajātaśatruḥ | sahasraṃ dadmasta ityetasyāṃ vāci janako janaka iti vā u janā dhāvantīti || 1 ||"

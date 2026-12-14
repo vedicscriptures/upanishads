@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 166
+    },
     "number": 166,
     "text": "चतुःपीठसमाकीर्णं चतुराम्नायदीपकम् ।\nबिन्दुनादमहालिङ्गं शिवशक्तिनिकेतनम् ॥ १६७॥",
     "iast": "catuḥpīṭhasamākīrṇaṃ caturāmnāyadīpakam |\nbindunādamahāliṅgaṃ śivaśaktiniketanam || 167||"

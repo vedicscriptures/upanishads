@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 139
+    },
     "number": 139,
     "text": "जनको ह वैदेहः स होवाच याज्ञवल्क्यं भस्मधारणात्किं\nफलमश्नुत इति स होवाच तद्भस्मधारणादेव\nमुक्तिर्भवति तद्भस्मधारणादेव शिवसायुज्यमवाप्नोति\nन स पुनरावर्तते न स पुनरावर्तते स एष भस्मज्योतिरिति\nवै याज्ञवल्क्यः ॥ २॥",
     "iast": "janako ha vaidehaḥ sa hovāca yājñavalkyaṃ bhasmadhāraṇātkiṃ\nphalamaśnuta iti sa hovāca tadbhasmadhāraṇādeva\nmuktirbhavati tadbhasmadhāraṇādeva śivasāyujyamavāpnoti\nna sa punarāvartate na sa punarāvartate sa eṣa bhasmajyotiriti\nvai yājñavalkyaḥ || 2||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "skanda",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "जीवः शिवः शिवो जीवः स जीवः केवलः शिवः ।\nतुषेण बद्धो व्रीहिः स्यात्तुषाभावेन तण्डुलः ॥ ६॥",
     "iast": "jīvaḥ śivaḥ śivo jīvaḥ sa jīvaḥ kevalaḥ śivaḥ |\ntuṣeṇa baddho vrīhiḥ syāttuṣābhāvena taṇḍulaḥ || 6||"

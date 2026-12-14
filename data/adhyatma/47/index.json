@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "न प्रत्यग्ब्रह्मणोर्भेदं कदापि ब्रह्मसर्गयोः ।\nप्रज्ञया यो विजानाति स जीवन्मुक्त इष्यते ॥ ४७ ॥",
     "iast": "na pratyagbrahmaṇorbhedaṃ kadāpi brahmasargayoḥ |\nprajñayā yo vijānāti sa jīvanmukta iṣyate || 47 ||"

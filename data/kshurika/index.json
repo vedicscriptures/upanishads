@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "kshurika",
     "title": "Kshurika Upanishad",
     "name": "क्षुरिकोपनिषत्",

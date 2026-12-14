@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 58
+    },
     "number": 58,
     "text": "सव्यदक्षिणनाडीस्थो मध्ये चरति मारुतः । तिष्ठतः खेचरी मुद्रा तस्मिन्स्थाने न संशयः ॥ १.७.४०॥",
     "iast": "savyadakṣiṇanāḍīstho madhye carati mārutaḥ | tiṣṭhataḥ khecarī mudrā tasminsthāne na saṃśayaḥ || 1.7.40||"

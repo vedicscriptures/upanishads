@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 121
+    },
     "number": 121,
     "text": "मौञ्जीकौपीनसहितं मां ध्यायेद्रामसेवकम् ॥ इति॥ १०६॥",
     "iast": "mauñjīkaupīnasahitaṃ māṃ dhyāyedrāmasevakam || iti|| 106||"

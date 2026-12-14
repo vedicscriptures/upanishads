@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 135
+    },
     "number": 135,
     "text": "तस्य संवत्सरादूर्ध्वं जीवितस्य क्षयो भवेत् । मणिबन्धे तथा गुल्फे स्फुरणं यस्य नश्यति ॥ १२३॥",
     "iast": "tasya saṃvatsarādūrdhvaṃ jīvitasya kṣayo bhavet | maṇibandhe tathā gulphe sphuraṇaṃ yasya naśyati || 123||"

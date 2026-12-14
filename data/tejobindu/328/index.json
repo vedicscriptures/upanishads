@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 328
+    },
     "number": 328,
     "text": "अमृतोऽसि विभुश्चासि चञ्चलो ह्यचलो ह्यसि ।\nसर्वोऽसि सर्वहीनोऽसि शान्ताशान्तविवर्जितः ॥ ६८ ॥",
     "iast": "amṛto'si vibhuścāsi cañcalo hyacalo hyasi |\nsarvo'si sarvahīno'si śāntāśāntavivarjitaḥ || 68 ||"

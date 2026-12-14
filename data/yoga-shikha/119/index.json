@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 119
+    },
     "number": 119,
     "text": "सुषुम्नायां स्थितः सर्वे सूत्रे मणिगणा इव ।\nमोक्षमार्गे प्रतिष्ठानात्सुषुम्ना विश्वरूपिणी ॥ ११९॥",
     "iast": "suṣumnāyāṃ sthitaḥ sarve sūtre maṇigaṇā iva |\nmokṣamārge pratiṣṭhānātsuṣumnā viśvarūpiṇī || 119||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "विष्णू ऋषिरनुष्टुप् छन्दः ।\nदेवता दक्षिणास्यः ।\nमन्त्रेण न्यासः ।\nतारं नमो भगवते तुभ्यं वटपदं ततः ।\nमूलेति पदमुच्चार्य वासिने पदमुद्धरेत् ॥ १६ ॥",
     "iast": "viṣṇū ṛṣiranuṣṭup chandaḥ |\ndevatā dakṣiṇāsyaḥ |\nmantreṇa nyāsaḥ |\ntāraṃ namo bhagavate tubhyaṃ vaṭapadaṃ tataḥ |\nmūleti padamuccārya vāsine padamuddharet || 16 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "अथ मासि मास्यमावास्यायां पश्चाच्चन्द्रमसं दृश्यमानमुपतिष्ठेतैतयैवावृता हरिततृणाभ्यां वाक्प्रत्यस्यति यत्ते सुसीमं हृदयमधि चन्द्रमसि श्रितं तेनामृतत्वस्येशानं माहं पौत्रमघं रुदमिति न हास्मात्पूर्वाः प्रजाः प्रयन्तीति नु जातपुत्रस्याथाजातपुत्रस्याप्यायस्व समेतु ते सन्ते पयांसि समुयन्तु वाजा यमादित्या अंशुमाप्याययन्तीत्येतास्तिस्र ऋचो जपित्वा मास्माकं प्राणेन प्रजया पशुभिराप्याययिष्ठा यॊऽस्मान्द्वेष्टि यं च वयं द्विष्मस्तस्य प्राणेन प्रजया पशुभिराप्यायस्वेति दैवीमावृतमावर्त आदित्यस्यावृतमन्वावर्तयति दक्षिणं बाहुमन्वावर्तते ॥ ८ ॥",
     "iast": "atha māsi māsyamāvāsyāyāṃ paścāccandramasaṃ dṛśyamānamupatiṣṭhetaitayaivāvṛtā haritatṛṇābhyāṃ vākpratyasyati yatte susīmaṃ hṛdayamadhi candramasi śritaṃ tenāmṛtatvasyeśānaṃ māhaṃ pautramaghaṃ rudamiti na hāsmātpūrvāḥ prajāḥ prayantīti nu jātaputrasyāthājātaputrasyāpyāyasva sametu te sante payāṃsi samuyantu vājā yamādityā aṃśumāpyāyayantītyetāstisra ṛco japitvā māsmākaṃ prāṇena prajayā paśubhirāpyāyayiṣṭhā yò'smāndveṣṭi yaṃ ca vayaṃ dviṣmastasya prāṇena prajayā paśubhirāpyāyasveti daivīmāvṛtamāvarta ādityasyāvṛtamanvāvartayati dakṣiṇaṃ bāhumanvāvartate || 8 ||"

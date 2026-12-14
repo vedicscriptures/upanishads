@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 105
+    },
     "number": 105,
     "text": "प्राणापानौ नादबिन्दू मूलबन्धेन चैकताम् ।\nगत्वा योगस्य संसिद्धिं यच्छतो नात्र संशयः ॥ १०५॥",
     "iast": "prāṇāpānau nādabindū mūlabandhena caikatām |\ngatvā yogasya saṃsiddhiṃ yacchato nātra saṃśayaḥ || 105||"

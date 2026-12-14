@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "संसाराडम्बरमिदं कथमभ्युत्थितं गुरो ।\nकथं प्रशममायाति यथावत्कथयाशु मे ॥२.३०॥",
     "iast": "saṃsārāḍambaramidaṃ kathamabhyutthitaṃ guro |\nkathaṃ praśamamāyāti yathāvatkathayāśu me ||2.30||"

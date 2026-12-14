@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 150
+    },
     "number": 150,
     "text": "मुमूर्षूणां शिवकृतरामतारकोपदेशः -",
     "iast": "mumūrṣūṇāṃ śivakṛtarāmatārakopadeśaḥ -"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "तस्माद्दोषविनाशार्थमुपायं कथयामि ते ।\nज्ञानं केचिद्वदन्त्यत्र केवलं तन्न सिद्धये ॥ १२॥",
     "iast": "tasmāddoṣavināśārthamupāyaṃ kathayāmi te |\njñānaṃ kecidvadantyatra kevalaṃ tanna siddhaye || 12||"

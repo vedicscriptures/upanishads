@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 118
+    },
     "number": 118,
     "text": "इति पञ्चमं ब्राह्मणम् ॥ ५॥",
     "iast": "iti pañcamaṃ brāhmaṇam || 5||"

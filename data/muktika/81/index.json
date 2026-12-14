@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 81
+    },
     "number": 81,
     "text": "वासनां संपरित्यज्य मयि चिन्मात्र विग्रहे ।\nयस्तिष्ठति गतो व्यग्रः सोऽहं सच्चित्सुखात्मकः ॥ १८॥",
     "iast": "vāsanāṃ saṃparityajya mayi cinmātra vigrahe |\nyastiṣṭhati gato vyagraḥ so'haṃ saccitsukhātmakaḥ || 18||"

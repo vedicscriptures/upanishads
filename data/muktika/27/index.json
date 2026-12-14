@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "गुरूपदिष्टमार्गेण ध्यायन्मद्गुणमव्ययम् ।\nमत्सायुज्यं द्विजः सम्यग्भजेद्भ्रमरकीटवत् ॥ २४॥",
     "iast": "gurūpadiṣṭamārgeṇa dhyāyanmadguṇamavyayam |\nmatsāyujyaṃ dvijaḥ samyagbhajedbhramarakīṭavat || 24||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 155
+    },
     "number": 155,
     "text": "अद्वैते स्थैर्यमायाते द्वैते च प्रशमं गते ।\nपश्यन्ति स्वप्नवल्लोकं तुर्यभूमि सुयोगतः ॥ १२॥",
     "iast": "advaite sthairyamāyāte dvaite ca praśamaṃ gate |\npaśyanti svapnavallokaṃ turyabhūmi suyogataḥ || 12||"

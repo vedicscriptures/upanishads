@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "त्यक्तेषणो ह्यनृणस्तं विदित्वा मौनी वसेदाश्रमे यत्र कुत्र ।\nअथाश्रमं चरमं संप्रविश्य यथोपपत्तिं पञ्चमात्रां दधानः ॥ ६ ॥",
     "iast": "tyakteṣaṇo hyanṛṇastaṃ viditvā maunī vasedāśrame yatra kutra |\nathāśramaṃ caramaṃ saṃpraviśya yathopapattiṃ pañcamātrāṃ dadhānaḥ || 6 ||"

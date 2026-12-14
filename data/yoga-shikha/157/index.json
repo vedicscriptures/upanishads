@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 157
+    },
     "number": 157,
     "text": "स्वयमेव प्रजायन्ते लाभालाभविवर्जिते ।\nयोगमार्गे तथैवेदं सिद्धिजालं प्रवर्तते ॥ १५८॥",
     "iast": "svayameva prajāyante lābhālābhavivarjite |\nyogamārge tathaivedaṃ siddhijālaṃ pravartate || 158||"

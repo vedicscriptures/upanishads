@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "कस्य शुश्रूषणान्नित्यं प्रीता देवा भवन्ति मे ।\nतस्य तद्वचनं श्रुत्वा प्रत्युवाच पिता शुकम् ॥ ३॥",
     "iast": "kasya śuśrūṣaṇānnityaṃ prītā devā bhavanti me |\ntasya tadvacanaṃ śrutvā pratyuvāca pitā śukam || 3||"

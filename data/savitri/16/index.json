@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "savitri",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "तस्या एष तृतीयः पादः स्वर्धियो यो नः प्रचोदयादिति\nस्त्री चैव पुरुषश्च प्रजनयतः ॥ १२॥",
     "iast": "tasyā eṣa tṛtīyaḥ pādaḥ svardhiyo yo naḥ pracodayāditi\nstrī caiva puruṣaśca prajanayataḥ || 12||"

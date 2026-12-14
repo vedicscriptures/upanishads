@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "बलं ज्ञानं सुराणां वै तेषां ज्ञानं हृतं क्षणात्  ।\nशेशनागो भवेद्रामः कृष्णो ब्रह्मैव शाश्वतम्  ॥ १२॥",
     "iast": "balaṃ jñānaṃ surāṇāṃ vai teṣāṃ jñānaṃ hṛtaṃ kṣaṇāt  |\nśeśanāgo bhavedrāmaḥ kṛṣṇo brahmaiva śāśvatam  || 12||"

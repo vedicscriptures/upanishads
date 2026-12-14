@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 62
+    },
     "number": 62,
     "text": "एतन्सङ्ख्यान्वितं मन्त्रं जीवो जपति सर्वदा ।\nअजपा नाम गायत्री योगिनां मोक्षदा सदा ॥ ६३ ॥",
     "iast": "etansaṅkhyānvitaṃ mantraṃ jīvo japati sarvadā |\najapā nāma gāyatrī yogināṃ mokṣadā sadā || 63 ||"

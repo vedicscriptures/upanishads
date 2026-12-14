@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 502
+    },
     "number": 502,
     "text": "एतामहंभावमयीपपुण्यां\nछित्त्वानहंभाव शलाकयैव ॥\nस्वभावजां भव्यभवन्तभूमौ\nभव प्रशान्ताखिलभूतभीतिः ॥ ६.४०॥",
     "iast": "etāmahaṃbhāvamayīpapuṇyāṃ\nchittvānahaṃbhāva śalākayaiva ||\nsvabhāvajāṃ bhavyabhavantabhūmau\nbhava praśāntākhilabhūtabhītiḥ || 6.40||"

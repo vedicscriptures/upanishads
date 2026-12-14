@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 98
+    },
     "number": 98,
     "text": "यदा पश्चिमदले विश्रमते तत्पश्चिमदलं स्फटिकवर्णं तदा क्रीडाविनोदे मतिर्भवति ॥ ९३-६ ॥",
     "iast": "yadā paścimadale viśramate tatpaścimadalaṃ sphaṭikavarṇaṃ tadā krīḍāvinode matirbhavati || 93-6 ||"

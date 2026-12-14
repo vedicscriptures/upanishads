@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "मृता मोहमयी माता जातो बोधमयः सुतः ।\nसूतकद्वयसम्प्राप्तौ कथं सन्ध्यामुपास्महे ॥ १३ ॥",
     "iast": "mṛtā mohamayī mātā jāto bodhamayaḥ sutaḥ |\nsūtakadvayasamprāptau kathaṃ sandhyāmupāsmahe || 13 ||"

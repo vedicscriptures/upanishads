@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 110
+    },
     "number": 110,
     "text": "अविमुक्तं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम् ।\nतस्माद्यत्र क्वचन गच्छति तदेव मन्येतेतीदं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम् ।\nअत्र हि जन्तोः प्राणेषूत्क्रममाणेषु रुद्रस्तारकं ब्रह्म व्याचष्टे येनासावमृतीभूत्वा मोक्षीभवति ।\nतस्मादविमुक्तमेव निषेवेत । अविमुक्तं न विमुञ्चेत् ॥ २ ॥",
     "iast": "avimuktaṃ vai kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanam |\ntasmādyatra kvacana gacchati tadeva manyetetīdaṃ vai kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanam |\natra hi jantoḥ prāṇeṣūtkramamāṇeṣu rudrastārakaṃ brahma vyācaṣṭe yenāsāvamṛtībhūtvā mokṣībhavati |\ntasmādavimuktameva niṣeveta | avimuktaṃ na vimuñcet || 2 ||"

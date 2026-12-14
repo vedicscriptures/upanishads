@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 84
+    },
     "number": 84,
     "text": "एवं तत्तल्लक्ष्यदर्शनात्तत्तद्रूपो भवति ॥४॥",
     "iast": "evaṃ tattallakṣyadarśanāttattadrūpo bhavati ||4||"

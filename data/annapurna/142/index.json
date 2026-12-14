@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 142
+    },
     "number": 142,
     "text": "ये हि विज्ञातविज्ञेया वीतरागा महाधियः ।\nविच्छिन्नग्रन्थयः सर्वे ते स्वतन्त्रास्तनौ स्थितः ॥ 11",
     "iast": "ye hi vijñātavijñeyā vītarāgā mahādhiyaḥ |\nvicchinnagranthayaḥ sarve te svatantrāstanau sthitaḥ || 11"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "सर्वदेवमयं शान्तं शान्त्यतीतं स्वराद्बहिः ।\nअकारादिस्वराध्यक्षमाकाशमयविग्रहम् ॥ १५॥",
     "iast": "sarvadevamayaṃ śāntaṃ śāntyatītaṃ svarādbahiḥ |\nakārādisvarādhyakṣamākāśamayavigraham || 15||"

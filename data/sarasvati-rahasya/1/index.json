@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "प्रतियोगिविनिर्मुक्तब्रह्मविद्यैकगोचरम् ।\nअखण्डनिर्विकल्पं तद्रामचन्द्रपदं भजे ॥",
     "iast": "pratiyogivinirmuktabrahmavidyaikagocaram |\nakhaṇḍanirvikalpaṃ tadrāmacandrapadaṃ bhaje ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 241
+    },
     "number": 241,
     "text": "एषा हि चञ्चलास्पन्दशक्तिश्चित्तत्वसंस्थिता ।\nतां विद्धि मानसीं शक्तिं जगदाडंबरात्मिकाम् ॥ ४.१००॥",
     "iast": "eṣā hi cañcalāspandaśaktiścittatvasaṃsthitā |\ntāṃ viddhi mānasīṃ śaktiṃ jagadāḍaṃbarātmikām || 4.100||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 393
+    },
     "number": 393,
     "text": "स्वकायं घटमित्युक्तं यथा जीवो हि तत्पदम् ।\nगुरुवाक्यसमाभिन्ने ब्रह्मज्ञानं प्रकाशते ॥ ७८॥",
     "iast": "svakāyaṃ ghaṭamityuktaṃ yathā jīvo hi tatpadam |\nguruvākyasamābhinne brahmajñānaṃ prakāśate || 78||"

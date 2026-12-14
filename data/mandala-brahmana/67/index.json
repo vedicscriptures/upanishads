@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 67
+    },
     "number": 67,
     "text": "तद्वांश्चक्षुरादिबाह्यप्रपञ्चरतो विगतप्रपञ्चगन्धः सर्वजगदात्मत्वेन पश्यंस्त्यक्ताहङ्कारो ब्रह्माहमस्मीति चिन्तयन्निदं सर्वं यदयमात्मेति भावयन्कृतकृत्यो भवति ॥ ६ ॥",
     "iast": "tadvāṃścakṣurādibāhyaprapañcarato vigataprapañcagandhaḥ sarvajagadātmatvena paśyaṃstyaktāhaṅkāro brahmāhamasmīti cintayannidaṃ sarvaṃ yadayamātmeti bhāvayankṛtakṛtyo bhavati || 6 ||"

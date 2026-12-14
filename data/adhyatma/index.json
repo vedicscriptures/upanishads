@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "adhyatma",
     "title": "Adhyatma Upanishad",
     "name": "अध्यात्मोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 89
+    },
     "number": 89,
     "text": "दीर्घस्वप्नमिदं यत्तद्दीर्घं वा चित्तविभ्रमम् ।\nदीर्घं वापि मनोराज्यं संसारं दुःखसागरम् ।\nसुप्तेरुत्थाय सुप्त्यन्तं ब्रह्मैकं प्रविचिन्त्यताम् ॥ ६४॥",
     "iast": "dīrghasvapnamidaṃ yattaddīrghaṃ vā cittavibhramam |\ndīrghaṃ vāpi manorājyaṃ saṃsāraṃ duḥkhasāgaram |\nsupterutthāya suptyantaṃ brahmaikaṃ pravicintyatām || 64||"

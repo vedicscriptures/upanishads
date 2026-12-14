@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "कुण्डिकोपनिषत्ख्यातपरिव्राजकसंततिः ।\nयत्र विश्रान्तिमगमत्तद्रामपदमाश्रये ॥",
     "iast": "kuṇḍikopaniṣatkhyātaparivrājakasaṃtatiḥ |\nyatra viśrāntimagamattadrāmapadamāśraye ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 128
+    },
     "number": 128,
     "text": "अधीत्य चतुरो वेदान्सर्वशास्त्राण्यनेकशः ।\nब्रह्मतत्त्वं न जानाति दर्वी पाकरसं यथा ॥ ६५॥",
     "iast": "adhītya caturo vedānsarvaśāstrāṇyanekaśaḥ |\nbrahmatattvaṃ na jānāti darvī pākarasaṃ yathā || 65||"

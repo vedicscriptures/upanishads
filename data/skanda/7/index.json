@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "skanda",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "चिज्जडानां तु यो द्रष्टा सोऽच्युतो ज्ञानविग्रहः ।\nस एव हि महादेवः स एव हि महाहरिः ॥ ४॥",
     "iast": "cijjaḍānāṃ tu yo draṣṭā so'cyuto jñānavigrahaḥ |\nsa eva hi mahādevaḥ sa eva hi mahāhariḥ || 4||"

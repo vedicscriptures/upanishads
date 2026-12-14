@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 151
+    },
     "number": 151,
     "text": "न कुर्यान्न वदेत्किञ्चिन्न ध्यायेत्साध्वसाधु वा ।\nआत्मारामोऽनया वृत्त्या विचरेज्जडवन्मुनिः ॥ २४॥",
     "iast": "na kuryānna vadetkiñcinna dhyāyetsādhvasādhu vā |\nātmārāmo'nayā vṛttyā vicarejjaḍavanmuniḥ || 24||"

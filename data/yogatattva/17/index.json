@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "अज्ञानादेव संसारो ज्ञानादेव विमुच्यते ।\nज्ञानस्वरूपमेवादौ ज्ञानं ज्ञेयैकसाधनम् ॥ १६ ॥",
     "iast": "ajñānādeva saṃsāro jñānādeva vimucyate |\njñānasvarūpamevādau jñānaṃ jñeyaikasādhanam || 16 ||"

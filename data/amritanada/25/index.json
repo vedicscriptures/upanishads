@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "तालमात्राविनिष्कम्पो धारणायोजनं तथा ।\nद्वादशमात्रो योगस्तु कालतो नियमः स्मृतः ॥ २४ ॥",
     "iast": "tālamātrāviniṣkampo dhāraṇāyojanaṃ tathā |\ndvādaśamātro yogastu kālato niyamaḥ smṛtaḥ || 24 ||"

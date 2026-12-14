@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 100
+    },
     "number": 100,
     "text": "अहंकारवशाद्यद्यन्मया भुक्तं चराचरम् ।\nतत्तत्सर्वमवस्त्वेव वस्त्वहंकाररिक्तता ॥ १७॥",
     "iast": "ahaṃkāravaśādyadyanmayā bhuktaṃ carācaram |\ntattatsarvamavastveva vastvahaṃkārariktatā || 17||"

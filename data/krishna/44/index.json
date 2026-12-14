@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "स एव भगवान् युगसंधिकाले शारदाभ्रसंनिकाशो\nरौहिणेयो वासुदेवः सर्वाणि गदाद्यायुधशास्त्राणि\nव्याचक्षाणो नैकान् राजन्यमण्डलान्निराचिकीर्षुः\nभूभारमखिलं निचखान ।",
     "iast": "sa eva bhagavān yugasaṃdhikāle śāradābhrasaṃnikāśo\nrauhiṇeyo vāsudevaḥ sarvāṇi gadādyāyudhaśāstrāṇi\nvyācakṣāṇo naikān rājanyamaṇḍalānnirācikīrṣuḥ\nbhūbhāramakhilaṃ nicakhāna |"

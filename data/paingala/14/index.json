@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "नाशौचं नाग्निकार्यं च न पिण्डं नोदकक्रिया । न कुर्यात्पार्वणादीनि ब्रह्मभूताय भिक्षवे ॥ ४.६॥",
     "iast": "nāśaucaṃ nāgnikāryaṃ ca na piṇḍaṃ nodakakriyā | na kuryātpārvaṇādīni brahmabhūtāya bhikṣave || 4.6||"

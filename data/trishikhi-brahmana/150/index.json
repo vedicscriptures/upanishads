@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 150
+    },
     "number": 150,
     "text": "आदेहमध्यकट्यन्तमग्निस्थानमुदाहृतम् । तत्र सिन्दूरवर्णोऽग्निर्ज्वलनं दशपञ्च च ॥ १३८॥",
     "iast": "ādehamadhyakaṭyantamagnisthānamudāhṛtam | tatra sindūravarṇo'gnirjvalanaṃ daśapañca ca || 138||"

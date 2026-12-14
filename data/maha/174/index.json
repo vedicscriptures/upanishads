@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 174
+    },
     "number": 174,
     "text": "तपस्विषु बहुज्ञेषु याजकेषु नृपेषु च ।\nबलवत्सु गुणाढ्येषु शमवानेव राजते ॥ ३४॥",
     "iast": "tapasviṣu bahujñeṣu yājakeṣu nṛpeṣu ca |\nbalavatsu guṇāḍhyeṣu śamavāneva rājate || 34||"

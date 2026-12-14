@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "devi",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "एषात्मशक्तिः । एषा विश्वमोहिनी\nपाशाङ्कुशधनुर्बाणधरा । एषा श्रीमहाविद्या ॥ १५ ॥",
     "iast": "eṣātmaśaktiḥ | eṣā viśvamohinī\npāśāṅkuśadhanurbāṇadharā | eṣā śrīmahāvidyā || 15 ||"

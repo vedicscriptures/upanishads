@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "तदनु नित्यशुद्धः परमात्माहमेवेति तत्त्वमसीत्युपदेशेन त्वमेवाहमहमेव त्वमिति तारकयोगमार्गेणाखण्डानन्दपूर्णः कृतार्थो भवति ॥ ६ ॥",
     "iast": "tadanu nityaśuddhaḥ paramātmāhameveti tattvamasītyupadeśena tvamevāhamahameva tvamiti tārakayogamārgeṇākhaṇḍānandapūrṇaḥ kṛtārtho bhavati || 6 ||"

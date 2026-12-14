@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kalagnirudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "ॐ सह नाववतु । सह नौ भुनक्तु । सहवीर्यं करवावहै । तेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
     "iast": "oṃ saha nāvavatu | saha nau bhunaktu | sahavīryaṃ karavāvahai | tejasvināvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 376
+    },
     "number": 376,
     "text": "आकाशशतभागाच्छा ज्ञेषु निष्कलरूपिणी ।\nसकलामलसंसारस्वरूपैकात्मदर्शिनी ॥ १०१॥",
     "iast": "ākāśaśatabhāgācchā jñeṣu niṣkalarūpiṇī |\nsakalāmalasaṃsārasvarūpaikātmadarśinī || 101||"

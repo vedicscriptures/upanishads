@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 285
+    },
     "number": 285,
     "text": "विषं वर्षति सूर्योऽसौ स्रवत्यमृतमुन्मुखः ।\nतालुमूले स्थितश्चन्द्रः सुधां वर्षत्यधोमुखः ॥ ३३॥",
     "iast": "viṣaṃ varṣati sūryo'sau sravatyamṛtamunmukhaḥ |\ntālumūle sthitaścandraḥ sudhāṃ varṣatyadhomukhaḥ || 33||"

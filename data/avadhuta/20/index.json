@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "अहं मनुष्य इत्यादिव्यवहारो विनाप्यमुम् ।\nविपर्यासं चिराभ्यस्तवासनातोऽवकल्पते ॥ १८॥",
     "iast": "ahaṃ manuṣya ityādivyavahāro vināpyamum |\nviparyāsaṃ cirābhyastavāsanāto'vakalpate || 18||"

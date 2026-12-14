@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 389
+    },
     "number": 389,
     "text": "मुने नासाद्यते तद्धि पदमक्षयमुच्यते ।\nकुतो जातेयमिति ते द्विज मास्तु विचारणा ॥ ११४॥",
     "iast": "mune nāsādyate taddhi padamakṣayamucyate |\nkuto jāteyamiti te dvija māstu vicāraṇā || 114||"

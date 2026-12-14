@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "हर्षामर्षभयक्रोधकामकार्पण्यदृष्टिभिः ।\nन परामृश्यते योऽन्तः स जीवन्मुक्त उच्यते ॥ ४४॥",
     "iast": "harṣāmarṣabhayakrodhakāmakārpaṇyadṛṣṭibhiḥ |\nna parāmṛśyate yo'ntaḥ sa jīvanmukta ucyate || 44||"

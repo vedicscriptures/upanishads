@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 168
+    },
     "number": 168,
     "text": "ध्यायतो योगिनः सर्वमनोवृत्तिर्विनश्यति । हृत्पुण्डरीकमध्यस्थं चैतन्यज्योतिरव्ययम् ॥ १५६॥",
     "iast": "dhyāyato yoginaḥ sarvamanovṛttirvinaśyati | hṛtpuṇḍarīkamadhyasthaṃ caitanyajyotiravyayam || 156||"

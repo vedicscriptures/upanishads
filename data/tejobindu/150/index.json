@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 150
+    },
     "number": 150,
     "text": "देहत्रयमसद्विद्धि कालत्रयमसत्सदा ।\nगुणत्रयमसत्विद्धि ह्ययं सत्यात्मकः शुचिः ॥ ४९ ॥",
     "iast": "dehatrayamasadviddhi kālatrayamasatsadā |\nguṇatrayamasatviddhi hyayaṃ satyātmakaḥ śuciḥ || 49 ||"

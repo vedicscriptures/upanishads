@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "अग्नेरमृतनिष्पत्तिरमृतेनाग्निरेधते ।\nअत एव हविः क्लृप्तमग्नीषोमात्मकं जगत् ॥ ४॥",
     "iast": "agneramṛtaniṣpattiramṛtenāgniredhate |\nata eva haviḥ klṛptamagnīṣomātmakaṃ jagat || 4||"

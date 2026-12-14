@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "गर्जति गायति वाति वर्षति वरुणोऽर्यमा चन्द्रमाः कालः कलिर्धाता ब्रह्मा प्रजापतिर्मघवा दिवसाश्चार्धदिवसाश्च कलाः कल्पाश्चोर्ध्वं च दिशश्च सर्वं नारायणः ॥ ६ ॥",
     "iast": "garjati gāyati vāti varṣati varuṇo'ryamā candramāḥ kālaḥ kalirdhātā brahmā prajāpatirmaghavā divasāścārdhadivasāśca kalāḥ kalpāścordhvaṃ ca diśaśca sarvaṃ nārāyaṇaḥ || 6 ||"

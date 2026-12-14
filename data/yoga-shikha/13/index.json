@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "योगहीनं कथं ज्ञानं मोक्षदं भवतीह भोः ।\nयोगोऽपि ज्ञानहीनस्तु न क्षमो मोक्षकर्मणि ॥ १३॥",
     "iast": "yogahīnaṃ kathaṃ jñānaṃ mokṣadaṃ bhavatīha bhoḥ |\nyogo'pi jñānahīnastu na kṣamo mokṣakarmaṇi || 13||"

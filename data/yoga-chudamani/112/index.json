@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 112
+    },
     "number": 112,
     "text": "प्राणायामद्विषट्केन प्रत्याहारः प्रकीर्तितः ।\nप्रत्याहारद्विषट्केन जायते धारणा शुभा ॥ १११॥",
     "iast": "prāṇāyāmadviṣaṭkena pratyāhāraḥ prakīrtitaḥ |\npratyāhāradviṣaṭkena jāyate dhāraṇā śubhā || 111||"

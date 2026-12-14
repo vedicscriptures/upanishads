@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 63
+    },
     "number": 63,
     "text": "अथान्यत्रापि उक्तम्  सर्वाणि ह वा इमानि भूतान्यहरहः\nप्रपतन्त्यन्नमभिजिघृक्षमाणानि  सूर्यो रश्मिभिराददात्यन्नं\nतेनासौ तपत्यन्नेनाभिषिक्ताः पचन्तीमे प्राणा  अग्निर्वा\nअन्नेनोज्ज्वलत्यन्नकामेनेदं प्रकल्पितं ब्रह्मणा\nअतोऽन्नमात्मेत्युपासीतेत्वेयं\nह्याह । अनाद्भूतानि जायन्ते  जातान्यन्नेन\nवर्धन्ते  अद्यतेऽत्ति च भूतानि\nतस्मादन्नं तदुच्यते ॥ १२॥",
     "iast": "athānyatrāpi uktam  sarvāṇi ha vā imāni bhūtānyaharahaḥ\nprapatantyannamabhijighṛkṣamāṇāni  sūryo raśmibhirādadātyannaṃ\ntenāsau tapatyannenābhiṣiktāḥ pacantīme prāṇā  agnirvā\nannenojjvalatyannakāmenedaṃ prakalpitaṃ brahmaṇā\nato'nnamātmetyupāsītetveyaṃ\nhyāha | anādbhūtāni jāyante  jātānyannena\nvardhante  adyate'tti ca bhūtāni\ntasmādannaṃ taducyate || 12||"

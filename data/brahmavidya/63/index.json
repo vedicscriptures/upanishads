@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 63
+    },
     "number": 63,
     "text": "सर्वदेवस्य मध्यस्थो हंस एव महेश्वरः  । पृथिव्यादिशिवान्तं तु अकाराद्याश्च वर्णकाः  ॥ ६२ ॥",
     "iast": "sarvadevasya madhyastho haṃsa eva maheśvaraḥ  | pṛthivyādiśivāntaṃ tu akārādyāśca varṇakāḥ  || 62 ||"

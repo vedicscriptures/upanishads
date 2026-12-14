@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "एवं चतुष्पथं कृत्वा ते यान्ति परमां गतिम् ।\nन कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः ॥ ५॥",
     "iast": "evaṃ catuṣpathaṃ kṛtvā te yānti paramāṃ gatim |\nna karmaṇā na prajayā dhanena tyāgenaike amṛtatvamānaśuḥ || 5||"

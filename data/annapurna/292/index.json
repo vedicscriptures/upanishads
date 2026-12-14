@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 292
+    },
     "number": 292,
     "text": "न बद्धोऽस्मि न मुक्तोऽस्मि ब्रह्मैवास्मि निरामयम् ।\nद्वैतभावविमुक्तोऽस्मि सच्चिदानन्दलक्षणः ।\nएवं भावय यत्नेन जीवन्मुक्तो भविष्यसि ॥ 68॥",
     "iast": "na baddho'smi na mukto'smi brahmaivāsmi nirāmayam |\ndvaitabhāvavimukto'smi saccidānandalakṣaṇaḥ |\nevaṃ bhāvaya yatnena jīvanmukto bhaviṣyasi || 68||"

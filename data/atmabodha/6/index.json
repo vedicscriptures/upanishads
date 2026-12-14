@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "सर्वभूतस्थमेकं नारायणं कारणपुरुषमकारणं परं ब्रह्मोम् ॥४॥",
     "iast": "sarvabhūtasthamekaṃ nārāyaṇaṃ kāraṇapuruṣamakāraṇaṃ paraṃ brahmom ||4||"

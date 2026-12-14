@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "स होवाच ।\nयेन दक्षिणामुखः शिवोऽपरोक्षीकृतो भवति तत्परमरहस्यशिवतत्त्वज्ञानम् ॥४॥",
     "iast": "sa hovāca |\nyena dakṣiṇāmukhaḥ śivo'parokṣīkṛto bhavati tatparamarahasyaśivatattvajñānam ||4||"

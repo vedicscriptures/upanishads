@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 110
+    },
     "number": 110,
     "text": "एवं पुनः पुनः कार्यं व्युत्क्रमानुक्रमेण तु । संपूर्णकुम्भवद्देहं कुम्भयेन्मातरिश्वना ॥ ९८॥",
     "iast": "evaṃ punaḥ punaḥ kāryaṃ vyutkramānukrameṇa tu | saṃpūrṇakumbhavaddehaṃ kumbhayenmātariśvanā || 98||"

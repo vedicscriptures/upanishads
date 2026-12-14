@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "अहो पुण्यमहो पुण्यं फलितं फलितं दृढम् ।\nअस्य पुण्यस्य संपत्तेरहो वयमहो वयम् ॥ ३१॥",
     "iast": "aho puṇyamaho puṇyaṃ phalitaṃ phalitaṃ dṛḍham |\nasya puṇyasya saṃpatteraho vayamaho vayam || 31||"

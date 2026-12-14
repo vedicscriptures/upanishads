@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "ॐ व्यानात्मने ॐ तत्सद्भूर्भुवः सुवस्तस्मै व्यानात्मने नमोनमः ॥ ५॥",
     "iast": "oṃ vyānātmane oṃ tatsadbhūrbhuvaḥ suvastasmai vyānātmane namonamaḥ || 5||"

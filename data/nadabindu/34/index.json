@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "श्रूयते प्रथमाभ्यासे नादो नानाविधो महान् ।\nवर्धमानस्तथाभ्यासे श्रूयते सूक्ष्मसूक्ष्मतः ॥ ३३ ॥",
     "iast": "śrūyate prathamābhyāse nādo nānāvidho mahān |\nvardhamānastathābhyāse śrūyate sūkṣmasūkṣmataḥ || 33 ||"

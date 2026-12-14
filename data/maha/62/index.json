@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 62
+    },
     "number": 62,
     "text": "जन्मस्थितिविनाशेषु सोदयास्तमयेषु च ।\nसममेव मनो यस्य स जीवन्मुक्त उच्यते ॥ ५९॥",
     "iast": "janmasthitivināśeṣu sodayāstamayeṣu ca |\nsamameva mano yasya sa jīvanmukta ucyate || 59||"

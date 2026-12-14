@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "ॐ वाङ्मे मनसि प्रतिष्ठिता\nमनो मे वाचि प्रतिष्ठितम् ॥",
     "iast": "oṃ vāṅme manasi pratiṣṭhitā\nmano me vāci pratiṣṭhitam ||"

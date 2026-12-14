@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahma",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "brahma",
     "title": "Brahma Upanishad",
     "name": "ब्रह्मोपनिषद्",

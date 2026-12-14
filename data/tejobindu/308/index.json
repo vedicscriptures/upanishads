@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 308
+    },
     "number": 308,
     "text": "इदमित्येव निर्दिष्टमयमित्येव कल्प्यते ।\nत्वमहं तदिदं सोऽहमन्यत्सद्भावमेव च ॥ ४८ ॥",
     "iast": "idamityeva nirdiṣṭamayamityeva kalpyate |\ntvamahaṃ tadidaṃ so'hamanyatsadbhāvameva ca || 48 ||"

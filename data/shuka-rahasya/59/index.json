@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 59
+    },
     "number": 59,
     "text": "ॐ सह नाववतु ॥ सह नौ भुनक्तु ॥ सह वीर्यं करवावहै ॥ तेजस्विनाधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
     "iast": "oṃ saha nāvavatu || saha nau bhunaktu || saha vīryaṃ karavāvahai || tejasvinādhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||"

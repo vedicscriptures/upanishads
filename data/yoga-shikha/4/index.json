@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "सिद्धिमार्गेण लभते नान्यथा पद्मसंभव ।\nपतिताः शास्त्रजालेषु प्रज्ञया तेन मोहिताः ॥ ४॥",
     "iast": "siddhimārgeṇa labhate nānyathā padmasaṃbhava |\npatitāḥ śāstrajāleṣu prajñayā tena mohitāḥ || 4||"

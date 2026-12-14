@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 224
+    },
     "number": 224,
     "text": "भक्तिगम्यं परं तत्त्वमन्तर्लीनेन चेतसा ।\nभावनामात्रमेवात्र कारणं पद्मसंभव ॥ २३॥",
     "iast": "bhaktigamyaṃ paraṃ tattvamantarlīnena cetasā |\nbhāvanāmātramevātra kāraṇaṃ padmasaṃbhava || 23||"

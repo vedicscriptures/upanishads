@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "विना तर्कप्रमाणाभ्यां ब्रह्म यो वेद वेद सः ।\nप्रत्यगात्मा परंज्योतिर्माया सा तु महत्तमः ॥ १६॥",
     "iast": "vinā tarkapramāṇābhyāṃ brahma yo veda veda saḥ |\npratyagātmā paraṃjyotirmāyā sā tu mahattamaḥ || 16||"

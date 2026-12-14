@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 144
+    },
     "number": 144,
     "text": "सोऽविमुक्तः कस्मि प्रतिष्ठित इति ॥ ३ ॥",
     "iast": "so'vimuktaḥ kasmi pratiṣṭhita iti || 3 ||"

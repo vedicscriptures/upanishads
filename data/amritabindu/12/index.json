@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "एक एव हि भूतात्मा भूते भूते व्यवस्थितः ।\nएकधा बहुधा चैव दृष्यते जलचन्द्रवत् ॥ 12॥",
     "iast": "eka eva hi bhūtātmā bhūte bhūte vyavasthitaḥ |\nekadhā bahudhā caiva dṛṣyate jalacandravat || 12||"

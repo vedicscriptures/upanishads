@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "एकमात्रस्तथाकाशो ह्यर्धमात्रं तु चिन्तयेत् ।\nसिद्धिं कृत्वा तु मनसा चिन्तयेदात्मनात्मनि ॥ ३२ ॥",
     "iast": "ekamātrastathākāśo hyardhamātraṃ tu cintayet |\nsiddhiṃ kṛtvā tu manasā cintayedātmanātmani || 32 ||"

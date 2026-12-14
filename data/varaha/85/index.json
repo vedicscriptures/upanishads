@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 85
+    },
     "number": 85,
     "text": "बुद्धेः पूर्णविकासोऽयं जागरः परिकीर्त्यते ।\nविकारादिविहीनत्वाज्जागरो मे न विद्यते ॥ २.६०॥",
     "iast": "buddheḥ pūrṇavikāso'yaṃ jāgaraḥ parikīrtyate |\nvikārādivihīnatvājjāgaro me na vidyate || 2.60||"

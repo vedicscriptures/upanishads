@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "धन्योऽहं धन्योऽहं तृप्तेर्मे कोपमा भवेल्लोके ।\nधन्योऽहं धन्योऽहं धन्यो धन्यः पुनः पुनर्धन्यः ॥ ३०॥",
     "iast": "dhanyo'haṃ dhanyo'haṃ tṛpterme kopamā bhavelloke |\ndhanyo'haṃ dhanyo'haṃ dhanyo dhanyaḥ punaḥ punardhanyaḥ || 30||"

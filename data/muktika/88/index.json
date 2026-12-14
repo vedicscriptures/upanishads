@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 88
+    },
     "number": 88,
     "text": "दृढाभ्यस्तपदार्थैकभावनादतिचञ्चलम् ।\nचित्तं संजायते जन्मजरामरणकारणम् ॥ २५॥",
     "iast": "dṛḍhābhyastapadārthaikabhāvanādaticañcalam |\ncittaṃ saṃjāyate janmajarāmaraṇakāraṇam || 25||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "तज्ज्ञानप्लवाधिरूढेन ज्ञेयम् ।\nतद्बाह्याभ्यन्तर्लक्ष्यम् ॥३॥",
     "iast": "tajjñānaplavādhirūḍhena jñeyam |\ntadbāhyābhyantarlakṣyam ||3||"

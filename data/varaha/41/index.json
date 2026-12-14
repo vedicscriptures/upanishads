@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "सर्वगं सच्चिदात्मानं ज्ञानचक्षुर्निरीक्षते ।\nअज्ञानचक्षुर्नेक्षेत भास्वन्तं भानुमन्धवत् ॥ १८॥",
     "iast": "sarvagaṃ saccidātmānaṃ jñānacakṣurnirīkṣate |\najñānacakṣurnekṣeta bhāsvantaṃ bhānumandhavat || 18||"

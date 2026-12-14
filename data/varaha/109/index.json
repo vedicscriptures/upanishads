@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 109
+    },
     "number": 109,
     "text": "ब्रह्मावलोकनधियं न जहाति योगी ।\nसङ्गीतताललयवाद्यवशं गतापि\nमौलिस्थकुम्भपरिरक्षणधीर्नटीव ॥ ८२॥",
     "iast": "brahmāvalokanadhiyaṃ na jahāti yogī |\nsaṅgītatālalayavādyavaśaṃ gatāpi\nmaulisthakumbhaparirakṣaṇadhīrnaṭīva || 82||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "garuda",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "यदि महापद्मकदूतोऽसि यदि वा महापद्मकः स्वयं\nसचरति सचरति तत्कारी मत्कारी विषनाशिनी विषदूषिणी हतं\nविषं नष्टं विषं हतमिन्द्रस्य वज्रेण विषं हतं ते ब्रह्मणा\nविषमिन्द्रस्य वज्रेण स्वाहा ॥",
     "iast": "yadi mahāpadmakadūto'si yadi vā mahāpadmakaḥ svayaṃ\nsacarati sacarati tatkārī matkārī viṣanāśinī viṣadūṣiṇī hataṃ\nviṣaṃ naṣṭaṃ viṣaṃ hatamindrasya vajreṇa viṣaṃ hataṃ te brahmaṇā\nviṣamindrasya vajreṇa svāhā ||"

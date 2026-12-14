@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "त्वचमेवाप्येति यस्त्वचमेवास्तमेति स्पर्शयितव्यमेवाप्येति यः स्पर्शैतव्यमेवास्तमेति वायुमेवाप्येति यो वायुमेवास्तमेति मोधामेवाप्येति यो मोधामेवास्तमेति समानमेवाप्येति यः समानमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ ५ ॥",
     "iast": "tvacamevāpyeti yastvacamevāstameti sparśayitavyamevāpyeti yaḥ sparśaitavyamevāstameti vāyumevāpyeti yo vāyumevāstameti modhāmevāpyeti yo modhāmevāstameti samānamevāpyeti yaḥ samānamevāstameti vijñānamevāpyeti tadamṛtamabhayamaśokamanantanirbījamevāpyetīti hovāca || 5 ||"

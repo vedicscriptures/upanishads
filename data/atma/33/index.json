@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "इत्युपनिषत् ॥\nॐ भद्रं कर्णेभिः श्रुणुयाम देवाः । भद्रं पश्येमाक्षभिर्यजत्राः ।\nस्थिरैरङ्गैस्तुष्टुवाꣳसस्तनूभिः । व्यशेम देवहितं यदायुः ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\n॥ हरिः ॐ तत्सत् ॥",
     "iast": "ityupaniṣat ||\noṃ bhadraṃ karṇebhiḥ śruṇuyāma devāḥ | bhadraṃ paśyemākṣabhiryajatrāḥ |\nsthirairaṅgaistuṣṭuvām̐sastanūbhiḥ | vyaśema devahitaṃ yadāyuḥ ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\n|| hariḥ oṃ tatsat ||"

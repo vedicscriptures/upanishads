@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 258
+    },
     "number": 258,
     "text": "यत्र कुण्डलिनी नाम परा शक्तिः प्रतिष्ठिता ।\nयस्मादुत्पद्यते वायुर्यस्माद्वह्निः प्रवर्तते ॥ ६॥",
     "iast": "yatra kuṇḍalinī nāma parā śaktiḥ pratiṣṭhitā |\nyasmādutpadyate vāyuryasmādvahniḥ pravartate || 6||"

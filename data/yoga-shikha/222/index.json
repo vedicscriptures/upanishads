@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 222
+    },
     "number": 222,
     "text": "निष्कलं निर्गुणं शान्तं निर्विकारं निराश्रयम् ।\nनिर्लेपकं निरापायं कूटस्थमचलं ध्रुवम् ॥ २१॥",
     "iast": "niṣkalaṃ nirguṇaṃ śāntaṃ nirvikāraṃ nirāśrayam |\nnirlepakaṃ nirāpāyaṃ kūṭasthamacalaṃ dhruvam || 21||"

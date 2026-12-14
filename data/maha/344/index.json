@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 344
+    },
     "number": 344,
     "text": "नाहं न चान्यदस्तीह ब्रह्मैवास्मि निरामयम् ।\nइत्थं सदस्तोर्मध्याद्यः पश्यति स पश्यति ॥ ६९॥",
     "iast": "nāhaṃ na cānyadastīha brahmaivāsmi nirāmayam |\nitthaṃ sadastormadhyādyaḥ paśyati sa paśyati || 69||"

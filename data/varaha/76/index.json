@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 76
+    },
     "number": 76,
     "text": "एवं मयि चिदाकाशे जीवेशौ परिकल्पितौ ।\nया च प्रागात्मनो माया तथान्ते च तिरस्कृता ॥ ५१॥",
     "iast": "evaṃ mayi cidākāśe jīveśau parikalpitau |\nyā ca prāgātmano māyā tathānte ca tiraskṛtā || 51||"

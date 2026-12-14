@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "katharudra",
     "title": "Katharudra Upanishad",
     "name": "कठरुद्रोपनिषत्",

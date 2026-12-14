@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 84
+    },
     "number": 84,
     "text": "पिण्डब्रह्माण्डयोरैक्यं लिङ्गसूत्रात्मनोरपि ।\nस्वापाव्याकृतयोरैक्यं स्वप्रकाशचिदात्मनोः ॥ ८१॥",
     "iast": "piṇḍabrahmāṇḍayoraikyaṃ liṅgasūtrātmanorapi |\nsvāpāvyākṛtayoraikyaṃ svaprakāśacidātmanoḥ || 81||"

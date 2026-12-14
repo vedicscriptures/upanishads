@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 243
+    },
     "number": 243,
     "text": "नाडीनामाश्रयः पिण्डो नाड्यः प्राणस्य चाश्रयः ।\nजीवस्य निलयः प्राणो जीवो हंसस्य चाश्रयः ॥ ५४॥",
     "iast": "nāḍīnāmāśrayaḥ piṇḍo nāḍyaḥ prāṇasya cāśrayaḥ |\njīvasya nilayaḥ prāṇo jīvo haṃsasya cāśrayaḥ || 54||"

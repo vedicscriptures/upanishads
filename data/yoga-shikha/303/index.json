@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 303
+    },
     "number": 303,
     "text": "वायौ मनोलयं कुर्यादाकाशगमनं भवेत् ।\nआकाशे धारयेच्चित्तमणिमादिकमाप्नुयात् ॥ ५१॥",
     "iast": "vāyau manolayaṃ kuryādākāśagamanaṃ bhavet |\nākāśe dhārayeccittamaṇimādikamāpnuyāt || 51||"

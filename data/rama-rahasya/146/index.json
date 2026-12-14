@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 146
+    },
     "number": 146,
     "text": "प्रकृतिः पुरुषश्चोभौ समायाद्ब्रह्मणः स्मृतौ ।\nबिन्दुनादात्मकं बीजं वह्निसोमकलात्मकम् ॥ ८॥",
     "iast": "prakṛtiḥ puruṣaścobhau samāyādbrahmaṇaḥ smṛtau |\nbindunādātmakaṃ bījaṃ vahnisomakalātmakam || 8||"

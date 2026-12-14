@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "surya",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "इति सूर्योपनिषत्समाप्ता ॥",
     "iast": "iti sūryopaniṣatsamāptā ||"

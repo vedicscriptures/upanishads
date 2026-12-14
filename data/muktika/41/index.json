@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "तारसारमहावाक्य पञ्चब्रह्माग्निहोत्रकम् ।\nगोपालतपनं कृष्णं याज्ञवल्क्यं वराहकम् ॥ ३८॥",
     "iast": "tārasāramahāvākya pañcabrahmāgnihotrakam |\ngopālatapanaṃ kṛṣṇaṃ yājñavalkyaṃ varāhakam || 38||"

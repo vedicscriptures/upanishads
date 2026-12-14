@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "अल्पमृष्टाशनाभ्यां च चतुर्थांशावशेषकम् ।\nतस्माद्योगानुगुण्येन भोजनं मितभोजनम् ॥ १९॥",
     "iast": "alpamṛṣṭāśanābhyāṃ ca caturthāṃśāvaśeṣakam |\ntasmādyogānuguṇyena bhojanaṃ mitabhojanam || 19||"

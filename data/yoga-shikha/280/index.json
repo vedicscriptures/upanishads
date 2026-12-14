@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 280
+    },
     "number": 280,
     "text": "स्थूलं सूक्ष्मं परं चेति त्रिविधं ब्रह्मणो वपुः ।\nस्थूलं शुक्लात्मकं बिन्दुः सूक्ष्मं पञ्चाग्निरूपकम् ॥ २८॥",
     "iast": "sthūlaṃ sūkṣmaṃ paraṃ ceti trividhaṃ brahmaṇo vapuḥ |\nsthūlaṃ śuklātmakaṃ binduḥ sūkṣmaṃ pañcāgnirūpakam || 28||"

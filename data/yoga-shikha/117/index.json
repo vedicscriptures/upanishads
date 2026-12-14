@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 117
+    },
     "number": 117,
     "text": "शिवशक्तिसमायोगे जायते परमा स्थितिः ।\nयथा करी करेणैव पानीयं प्रपिबेत्सदा ॥ ११७॥",
     "iast": "śivaśaktisamāyoge jāyate paramā sthitiḥ |\nyathā karī kareṇaiva pānīyaṃ prapibetsadā || 117||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "skanda",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "skanda",
     "title": "Skanda Upanishad",
     "name": "स्कन्दोपनिषत्",

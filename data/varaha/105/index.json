@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 105
+    },
     "number": 105,
     "text": "इन्द्रियाणां मनो नाथो मनोनाथस्तु मारुतः ।\nमारुतस्य लयो नाथस्तन्नाथं लयमाश्रय ॥ २.८०॥",
     "iast": "indriyāṇāṃ mano nātho manonāthastu mārutaḥ |\nmārutasya layo nāthastannāthaṃ layamāśraya || 2.80||"

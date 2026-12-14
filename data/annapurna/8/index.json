@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "सप्तविंशति वर्णात्मा योगिनीगणसेविता ॥ 7॥",
     "iast": "saptaviṃśati varṇātmā yoginīgaṇasevitā || 7||"

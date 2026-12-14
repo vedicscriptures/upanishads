@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "यत्सप्तभूमिकाविद्यावेद्यानन्दकलेवरम् ।\nविकलेवरकैवल्यं रामचन्द्रपदं भजे ॥\nॐ सह नाववतु सह नौ भुनक्तु\nसह वीर्यं करवावहै ।\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
     "iast": "yatsaptabhūmikāvidyāvedyānandakalevaram |\nvikalevarakaivalyaṃ rāmacandrapadaṃ bhaje ||\noṃ saha nāvavatu saha nau bhunaktu\nsaha vīryaṃ karavāvahai |\ntejasvināvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||"

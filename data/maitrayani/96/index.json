@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 96
+    },
     "number": 96,
     "text": "विश्वे देवा अनुष्टुबेकविंशो वैराजः शरत्समानो वरुणः साध्या\nउत्तरत उद्यन्ति  तपन्ति  वर्षन्ति  स्तुवन्ति  पुनर्विशन्ति\nअन्तर्विवरेणेक्षन्ति  अन्तःशुद्धः  पूतः  शून्यः  शान्तोऽप्राणो\nनिरात्मानन्तः ॥ ४॥",
     "iast": "viśve devā anuṣṭubekaviṃśo vairājaḥ śaratsamāno varuṇaḥ sādhyā\nuttarata udyanti  tapanti  varṣanti  stuvanti  punarviśanti\nantarvivareṇekṣanti  antaḥśuddhaḥ  pūtaḥ  śūnyaḥ  śānto'prāṇo\nnirātmānantaḥ || 4||"

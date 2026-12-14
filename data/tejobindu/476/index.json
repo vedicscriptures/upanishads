@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 476
+    },
     "number": 476,
     "text": "सर्वोपनिषदभ्यासं दूरतस्त्यज्य सादरम् ।\nतेजोबिन्दूपनिषदमभ्यसेत्सर्वदा मुदा ॥ ११० ॥",
     "iast": "sarvopaniṣadabhyāsaṃ dūratastyajya sādaram |\ntejobindūpaniṣadamabhyasetsarvadā mudā || 110 ||"

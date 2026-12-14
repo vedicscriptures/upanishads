@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 216
+    },
     "number": 216,
     "text": "अविशेषेण सर्वं तु यः पश्यति चिदन्वयात् ।\nस एव साक्षाद्विज्ञानी स शिवः स हरिर्विधिः ॥ ७६॥",
     "iast": "aviśeṣeṇa sarvaṃ tu yaḥ paśyati cidanvayāt |\nsa eva sākṣādvijñānī sa śivaḥ sa harirvidhiḥ || 76||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 54
+    },
     "number": 54,
     "text": "अतः प्रपञ्चानुभवः सदा न हि\nस्वरूपबोधानुभवः सदा खलु ।\nइति प्रपश्यन्परिपूर्णवेदनो\nन बन्धमुक्तो न च बद्ध एव तु ॥ ३१॥",
     "iast": "ataḥ prapañcānubhavaḥ sadā na hi\nsvarūpabodhānubhavaḥ sadā khalu |\niti prapaśyanparipūrṇavedano\nna bandhamukto na ca baddha eva tu || 31||"

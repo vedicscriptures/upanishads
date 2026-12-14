@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mantrika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "ध्यानक्रियाभ्यां भगवान्भुङ्क्तेऽसौ प्रसहद्विभुः ।\nसर्वसाधारणीं दोग्ध्रीं पीयमानां तु यज्वमिः ॥ ७॥",
     "iast": "dhyānakriyābhyāṃ bhagavānbhuṅkte'sau prasahadvibhuḥ |\nsarvasādhāraṇīṃ dogdhrīṃ pīyamānāṃ tu yajvamiḥ || 7||"

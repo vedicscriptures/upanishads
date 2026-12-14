@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ekakshara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "त्वं भूर्भुवः स्वस्त्वं हि स्वयम्भूरथ विश्वतोमुखः ।\nय एवं नित्यं वेदयते गुहाशयं प्रभुं पुराणं सर्वभूतं हिरण्मयम् ॥ १३॥",
     "iast": "tvaṃ bhūrbhuvaḥ svastvaṃ hi svayambhūratha viśvatomukhaḥ |\nya evaṃ nityaṃ vedayate guhāśayaṃ prabhuṃ purāṇaṃ sarvabhūtaṃ hiraṇmayam || 13||"

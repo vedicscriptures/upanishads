@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "छिन्द्यते ध्यानयोगेन सुषुम्नैका न छिद्यते ।\nयोगनिर्मलधारेण क्षुरेणानलवर्चसा ॥ १८ ॥",
     "iast": "chindyate dhyānayogena suṣumnaikā na chidyate |\nyoganirmaladhāreṇa kṣureṇānalavarcasā || 18 ||"

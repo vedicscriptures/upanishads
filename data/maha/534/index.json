@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 534
+    },
     "number": 534,
     "text": "भावाभावविनिर्मुक्तं जरामरणवर्जितम् ।\nप्रशान्तकलनारभ्यं नीरागं पदमाश्रय ॥ ७२॥",
     "iast": "bhāvābhāvavinirmuktaṃ jarāmaraṇavarjitam |\npraśāntakalanārabhyaṃ nīrāgaṃ padamāśraya || 72||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 140
+    },
     "number": 140,
     "text": "इडया वायुमाकृष्य पूरयित्वोदरे स्थितम् ।\nशनैः षोडशभिर्मात्रैरकारं तत्र संस्मरेत् ॥ ३॥",
     "iast": "iḍayā vāyumākṛṣya pūrayitvodare sthitam |\nśanaiḥ ṣoḍaśabhirmātrairakāraṃ tatra saṃsmaret || 3||"

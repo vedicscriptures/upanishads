@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 212
+    },
     "number": 212,
     "text": "वेदशास्त्रपुराणानां स्वयं कर्ता भविष्यति ।\nयत्र बिन्दुश्च नादश्च सोमसूर्याग्निवायवः ॥ ११॥",
     "iast": "vedaśāstrapurāṇānāṃ svayaṃ kartā bhaviṣyati |\nyatra binduśca nādaśca somasūryāgnivāyavaḥ || 11||"

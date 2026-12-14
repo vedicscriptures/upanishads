@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 211
+    },
     "number": 211,
     "text": "यावन्न चित्तोपशमो न तावत्तत्त्ववेदनम् ।\nयावन्न वासनानाशस्तावत्तत्त्वागमः कुतः ।\nयावन्न तत्त्वसंप्राप्तिर्न तावद्वासनक्षयः ॥ 4.80॥",
     "iast": "yāvanna cittopaśamo na tāvattattvavedanam |\nyāvanna vāsanānāśastāvattattvāgamaḥ kutaḥ |\nyāvanna tattvasaṃprāptirna tāvadvāsanakṣayaḥ || 4.80||"

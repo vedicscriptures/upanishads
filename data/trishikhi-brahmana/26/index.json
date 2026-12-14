@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "यथा रसाशये फेनं मथनादेव जायते । मनोनिर्मथनादेव विकल्पा बहवस्तथा ॥ १४॥",
     "iast": "yathā rasāśaye phenaṃ mathanādeva jāyate | manonirmathanādeva vikalpā bahavastathā || 14||"

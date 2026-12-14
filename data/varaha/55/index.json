@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "स्वस्वरूपानुसन्धानान्नृत्यन्तं सर्वसाक्षिणम् ।\nमुहूर्तं चिन्तयेन्मां यः सर्वबन्धैः प्रमुच्यते ॥ ३२॥",
     "iast": "svasvarūpānusandhānānnṛtyantaṃ sarvasākṣiṇam |\nmuhūrtaṃ cintayenmāṃ yaḥ sarvabandhaiḥ pramucyate || 32||"

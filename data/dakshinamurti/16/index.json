@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "वीणां करैः पुस्तकमक्षमालां बिभ्राणमभ्राभगलं वराढ्यम् ।\nफणीन्द्रकक्ष्यं मुनिभिः शुकाद्यैः सेव्यं वटाधः कृतनीडमीडे ॥ १५ ॥",
     "iast": "vīṇāṃ karaiḥ pustakamakṣamālāṃ bibhrāṇamabhrābhagalaṃ varāḍhyam |\nphaṇīndrakakṣyaṃ munibhiḥ śukādyaiḥ sevyaṃ vaṭādhaḥ kṛtanīḍamīḍe || 15 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 134
+    },
     "number": 134,
     "text": "यस्माज्जातो भगात्पूर्वं तस्मिन्नेव भगे रमन् ।\nया माता सा पुनर्भार्या या भार्या मातरेव हि ॥ १३२ ॥",
     "iast": "yasmājjāto bhagātpūrvaṃ tasminneva bhage raman |\nyā mātā sā punarbhāryā yā bhāryā mātareva hi || 132 ||"

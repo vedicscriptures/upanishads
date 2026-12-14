@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "isha",
+        "veda": "Shukla Yajurveda",
+        "unit": "mantra",
+        "passage": 17
+    },
     "number": 17,
     "text": "वायुरनिलममृतमथेदं भस्मांतँ शरीरम् ।\nॐ क्रतो स्मर कृतँ स्मर क्रतो स्मर कृतँ स्मर ॥ १७ ॥",
     "iast": "vāyuranilamamṛtamathedaṃ bhasmāṃtam̐ śarīram |\noṃ krato smara kṛtam̐ smara krato smara kṛtam̐ smara || 17 ||"

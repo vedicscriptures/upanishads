@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "एकात्मके परे तत्त्वे भेदकर्ता कथं वसेत् ।\nसुषुप्तौ सुखमात्रायां भेदः केनावलोकितः ॥ २५ ॥",
     "iast": "ekātmake pare tattve bhedakartā kathaṃ vaset |\nsuṣuptau sukhamātrāyāṃ bhedaḥ kenāvalokitaḥ || 25 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 209
+    },
     "number": 209,
     "text": "वासनासंपरित्यागे यदि यत्नं करोषि भोः ।\nयावद्विलीनं न मनो न तावद्वासनाक्षयः ॥ 78॥",
     "iast": "vāsanāsaṃparityāge yadi yatnaṃ karoṣi bhoḥ |\nyāvadvilīnaṃ na mano na tāvadvāsanākṣayaḥ || 78||"

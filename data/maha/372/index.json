@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 372
+    },
     "number": 372,
     "text": "भोगेच्छामात्रको बन्धस्तत्त्यागो मोक्ष उच्यते ।\nमनसोऽभ्युदयो नाशो मनोनाशो महोदयः ॥ ९७॥",
     "iast": "bhogecchāmātrako bandhastattyāgo mokṣa ucyate |\nmanaso'bhyudayo nāśo manonāśo mahodayaḥ || 97||"

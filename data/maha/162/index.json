@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 162
+    },
     "number": 162,
     "text": "नाकर्मसु नियोक्तव्यं नानार्येण सहावसेत् ।\nद्रष्टव्यः सर्वसंहर्ता न मृत्युरवहेलया ॥ २२॥",
     "iast": "nākarmasu niyoktavyaṃ nānāryeṇa sahāvaset |\ndraṣṭavyaḥ sarvasaṃhartā na mṛtyuravahelayā || 22||"

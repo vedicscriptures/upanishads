@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "यावत्सर्वं न संत्यक्तं तावदात्मा न लभ्यते ।\nसर्ववस्तुपरित्यागे शेष आत्मेति कथ्यते ॥ 45॥",
     "iast": "yāvatsarvaṃ na saṃtyaktaṃ tāvadātmā na labhyate |\nsarvavastuparityāge śeṣa ātmeti kathyate || 45||"

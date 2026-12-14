@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 94
+    },
     "number": 94,
     "text": "ॐ योऽसौ भूतात्मा गोपाल ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ १३॥",
     "iast": "oṃ yo'sau bhūtātmā gopāla oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 13||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 545
+    },
     "number": 545,
     "text": "इति ।",
     "iast": "iti |"

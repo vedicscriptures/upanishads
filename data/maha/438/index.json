@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 438
+    },
     "number": 438,
     "text": "तासां स्वर्गापवर्गार्थं धर्मकामार्थसिद्धये ।\nअनन्तानि विचित्राणि शास्त्राणि समकल्पयत् ॥ १६३॥",
     "iast": "tāsāṃ svargāpavargārthaṃ dharmakāmārthasiddhaye |\nanantāni vicitrāṇi śāstrāṇi samakalpayat || 163||"

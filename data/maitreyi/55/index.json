@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "अहमेवास्मि सिद्धोऽस्मि शुद्धोऽस्मि परमोऽस्म्यहम् ।\nअहमस्मि सदासॊऽस्मि नित्योऽस्मि विमलोऽस्म्यहम् ॥ २ ॥",
     "iast": "ahamevāsmi siddho'smi śuddho'smi paramo'smyaham |\nahamasmi sadāsò'smi nityo'smi vimalo'smyaham || 2 ||"

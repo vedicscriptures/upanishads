@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "एकमेवाद्वितीयं यद्गुरोर्वाक्येन निश्चितम् ।\nएतदेकान्तमित्युक्तं न मठो न वनान्तरम् ॥ १५ ॥",
     "iast": "ekamevādvitīyaṃ yadgurorvākyena niścitam |\netadekāntamityuktaṃ na maṭho na vanāntaram || 15 ||"

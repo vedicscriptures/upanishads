@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "तत्रतत्र परं ब्रह्म सर्वत्र समवस्थितम् । हन्यान्मुष्टिभिराकाशं क्षुधार्तः खण्डयेत्तुषम् ॥ ४.२२॥",
     "iast": "tatratatra paraṃ brahma sarvatra samavasthitam | hanyānmuṣṭibhirākāśaṃ kṣudhārtaḥ khaṇḍayettuṣam || 4.22||"

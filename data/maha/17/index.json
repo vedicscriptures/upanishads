@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "कदा सोऽमलप्रज्ञो मेरावेकान्तसंस्थितः ।\nपप्रच्छ पितरं भक्त्या कृष्णद्वैपायनं मुनिम् ॥ १४॥",
     "iast": "kadā so'malaprajño merāvekāntasaṃsthitaḥ |\npapraccha pitaraṃ bhaktyā kṛṣṇadvaipāyanaṃ munim || 14||"

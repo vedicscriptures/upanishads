@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "॥ 2.1 प्रथम: खण्ड:॥\nअथ ह याज्ञवल्क्य आदित्यमण्डलपुरुषं पप्रच्छ ।\nभगवन्नन्तर्लक्ष्यादिकं बहुधोक्तम् ।\nमया तन्नज्ञातम् ।\nतद्ब्रूहि मह्यम् ॥१॥",
     "iast": "|| 2.1 prathama: khaṇḍa:||\natha ha yājñavalkya ādityamaṇḍalapuruṣaṃ papraccha |\nbhagavannantarlakṣyādikaṃ bahudhoktam |\nmayā tannajñātam |\ntadbrūhi mahyam ||1||"

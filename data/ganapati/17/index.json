@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ganapati",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "अष्टौ ब्राह्मणान् सम्यग् ग्राहयित्वा । सूर्यवर्चस्वी भवति ।\nसूर्यग्रहे महानद्यां प्रतिमासन्निधौ वा जप्त्वा । सिद्धमन्त्रो भवति\n। महाविघ्नात् प्रमुच्यते । महादोषात् प्रमुच्यते । महापापात्\nप्रमुच्यते । महाप्रत्यवायात् प्रमुच्यते । स सर्वविद्भवति स\nसर्वविद्भवति । य एवं वेद । इत्युपनिषत् ॥ १४॥",
     "iast": "aṣṭau brāhmaṇān samyag grāhayitvā | sūryavarcasvī bhavati |\nsūryagrahe mahānadyāṃ pratimāsannidhau vā japtvā | siddhamantro bhavati\n| mahāvighnāt pramucyate | mahādoṣāt pramucyate | mahāpāpāt\npramucyate | mahāpratyavāyāt pramucyate | sa sarvavidbhavati sa\nsarvavidbhavati | ya evaṃ veda | ityupaniṣat || 14||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "तथैव स्वशरीरस्थं चालयेत्पवनं शनैः ।\nयथा श्रमो भवेद्देहे तथा सूर्येण पूरयेत् ॥ ३५॥",
     "iast": "tathaiva svaśarīrasthaṃ cālayetpavanaṃ śanaiḥ |\nyathā śramo bhaveddehe tathā sūryeṇa pūrayet || 35||"

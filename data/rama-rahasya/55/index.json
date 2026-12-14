@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "अयोध्यानगरे रत्नचित्रे सौवर्णमण्डपे ।\nमन्दारपुष्पैराबद्धविताने तोरणाञ्चिते ॥ ४४॥",
     "iast": "ayodhyānagare ratnacitre sauvarṇamaṇḍape |\nmandārapuṣpairābaddhavitāne toraṇāñcite || 44||"

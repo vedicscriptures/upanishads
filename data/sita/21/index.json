@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "तत्रत्रयीमयं शास्त्रमाद्यं सर्वार्थदर्शनम् । ऋग्यजुःसामरूपत्वात्त्रयीति परिकीर्तिता ॥२१॥",
     "iast": "tatratrayīmayaṃ śāstramādyaṃ sarvārthadarśanam | ṛgyajuḥsāmarūpatvāttrayīti parikīrtitā ||21||"

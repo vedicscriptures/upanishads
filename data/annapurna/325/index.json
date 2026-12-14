@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 325
+    },
     "number": 325,
     "text": "तनुं त्यजतु वा तीर्थे श्वपचस्य गृहेऽथ वा ।\nज्ञानसंपत्तिसमये मुक्तोऽसौ विगताशयः ॥ 101॥",
     "iast": "tanuṃ tyajatu vā tīrthe śvapacasya gṛhe'tha vā |\njñānasaṃpattisamaye mukto'sau vigatāśayaḥ || 101||"

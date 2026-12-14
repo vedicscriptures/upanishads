@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "॥प्रथमं ब्राह्मणम्॥",
     "iast": "||prathamaṃ brāhmaṇam||"

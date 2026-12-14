@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "इति\nद्वितीयः प्रपाठकः ॥\nते होचुर्भगवन्यद्येवमस्यात्मनो महिमानं सूचयसीत्यन्यो\nवा परः कोऽयमात्मा सितासितैः कर्मफलैरभिभूयमानः\nसदसद्योनिमापद्यत इत्यवाचीं वोर्ध्वां वा गतं\nद्वन्द्वैरभिभूयमानः परिभ्रमतीति कतम एष इति\nतान्होवाच ॥ १॥",
     "iast": "iti\ndvitīyaḥ prapāṭhakaḥ ||\nte hocurbhagavanyadyevamasyātmano mahimānaṃ sūcayasītyanyo\nvā paraḥ ko'yamātmā sitāsitaiḥ karmaphalairabhibhūyamānaḥ\nsadasadyonimāpadyata ityavācīṃ vordhvāṃ vā gataṃ\ndvandvairabhibhūyamānaḥ paribhramatīti katama eṣa iti\ntānhovāca || 1||"

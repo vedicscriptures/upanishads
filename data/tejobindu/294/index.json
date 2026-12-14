@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 294
+    },
     "number": 294,
     "text": "समाधिद्वितयं नास्ति मातृमानादि नास्ति हि ।\nअज्ञानं चापि नास्त्येव ह्यविवेकं कदाचन ॥ ३४ ॥",
     "iast": "samādhidvitayaṃ nāsti mātṛmānādi nāsti hi |\najñānaṃ cāpi nāstyeva hyavivekaṃ kadācana || 34 ||"

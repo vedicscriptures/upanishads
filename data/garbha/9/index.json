@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "garbha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "॥ इति गर्भोपनिषत्समाप्ता ॥",
     "iast": "|| iti garbhopaniṣatsamāptā ||"

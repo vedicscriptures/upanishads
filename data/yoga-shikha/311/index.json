@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 311
+    },
     "number": 311,
     "text": "नाद्वैतवादं कुर्वीत गुरुणा सह कुत्रचित् ।\nअद्वैतं भावयेद्भक्त्या गुरोर्देवस्य चात्मनः ॥ ५९॥",
     "iast": "nādvaitavādaṃ kurvīta guruṇā saha kutracit |\nadvaitaṃ bhāvayedbhaktyā gurordevasya cātmanaḥ || 59||"

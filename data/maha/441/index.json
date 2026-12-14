@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 441
+    },
     "number": 441,
     "text": "कोशमाशाभुजङ्गानां संसाराडंबरं त्यज ।\nअसदेतदिति ज्ञात्वा मातृभावं निवेशय ॥ १६६॥",
     "iast": "kośamāśābhujaṅgānāṃ saṃsārāḍaṃbaraṃ tyaja |\nasadetaditi jñātvā mātṛbhāvaṃ niveśaya || 166||"

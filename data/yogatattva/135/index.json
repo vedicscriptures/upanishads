@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 135
+    },
     "number": 135,
     "text": "यः पिता स पुनः पुत्रः यः पुत्रः स पुनः पिता ।\nएवं संसारचक्रेण कूपचक्रेण घटा इव ॥ १३३ ॥",
     "iast": "yaḥ pitā sa punaḥ putraḥ yaḥ putraḥ sa punaḥ pitā |\nevaṃ saṃsāracakreṇa kūpacakreṇa ghaṭā iva || 133 ||"

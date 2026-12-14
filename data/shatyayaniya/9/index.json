@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "अथाह यत्परमं ब्रह्म सनातनं ये श्रोत्रिया अकामहता अधीयुः ।\nशान्तो दान्त उपरतिस्तितिक्षुहु-र्योऽनूचानो ह्यभिजज्ञौ समानः ॥ ५ ॥",
     "iast": "athāha yatparamaṃ brahma sanātanaṃ ye śrotriyā akāmahatā adhīyuḥ |\nśānto dānta uparatistitikṣuhu-ryo'nūcāno hyabhijajñau samānaḥ || 5 ||"

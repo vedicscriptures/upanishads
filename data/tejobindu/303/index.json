@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 303
+    },
     "number": 303,
     "text": "वेदशास्त्रं पुराणं च कार्यं कारणमीश्वरः ।\nलोको भूतं जनस्त्वैक्यं सर्वं मिथ्या न संशयः ॥ ४३ ॥",
     "iast": "vedaśāstraṃ purāṇaṃ ca kāryaṃ kāraṇamīśvaraḥ |\nloko bhūtaṃ janastvaikyaṃ sarvaṃ mithyā na saṃśayaḥ || 43 ||"

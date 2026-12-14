@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "अशब्दमस्पर्शमरूपमव्ययं\nतथा रसं नित्यमगन्धवच्च यत् ।\nअनाद्यनन्तं महतः परं ध्रुवं\nतदेव शिष्यत्यमलं निरामयम् ॥ ३.४॥",
     "iast": "aśabdamasparśamarūpamavyayaṃ\ntathā rasaṃ nityamagandhavacca yat |\nanādyanantaṃ mahataḥ paraṃ dhruvaṃ\ntadeva śiṣyatyamalaṃ nirāmayam || 3.4||"

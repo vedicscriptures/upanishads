@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 241
+    },
     "number": 241,
     "text": "शान्तः प्रसन्नवदनो नक्रोधो भक्तवत्सलः ।\nअनेन सदृशो मन्त्रो जगत्स्वपि न विद्यते ॥ २९ ॥",
     "iast": "śāntaḥ prasannavadano nakrodho bhaktavatsalaḥ |\nanena sadṛśo mantro jagatsvapi na vidyate || 29 ||"

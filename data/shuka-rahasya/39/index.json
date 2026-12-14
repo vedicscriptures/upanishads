@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "स्वतः पूर्णः परात्मात्र ब्रह्मशब्देन वर्णितः । अस्मीत्यैक्यपरामर्शस्तेन ब्रह्म भवाम्यहम् ॥ ३४ ॥",
     "iast": "svataḥ pūrṇaḥ parātmātra brahmaśabdena varṇitaḥ | asmītyaikyaparāmarśastena brahma bhavāmyaham || 34 ||"

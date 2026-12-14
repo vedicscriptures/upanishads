@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 132
+    },
     "number": 132,
     "text": "एवं वर्षत्रयं कृत्वा ब्रह्मद्वारं प्रविश्यति ।\nब्रह्मद्वारे प्रविष्टे तु सम्यङ्मथनमाचरेत् ॥ ४२॥",
     "iast": "evaṃ varṣatrayaṃ kṛtvā brahmadvāraṃ praviśyati |\nbrahmadvāre praviṣṭe tu samyaṅmathanamācaret || 42||"

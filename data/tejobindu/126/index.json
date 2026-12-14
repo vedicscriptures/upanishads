@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 126
+    },
     "number": 126,
     "text": "स्वचैतन्ये स्वयं स्थास्ये स्वात्मराज्ये सुखे रमे ।\nस्वात्मसिंहासने स्थित्वा स्वात्मनोऽन्यन्न चिन्तये ॥ २५ ॥",
     "iast": "svacaitanye svayaṃ sthāsye svātmarājye sukhe rame |\nsvātmasiṃhāsane sthitvā svātmano'nyanna cintaye || 25 ||"

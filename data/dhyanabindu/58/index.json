@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 58
+    },
     "number": 58,
     "text": "वामदक्षिणमार्गेण चञ्चलत्वान्न दृश्यते ।\nआक्षिप्तो भुजदण्डेन यथोच्चलति कन्दुकः ॥ ५९ ॥",
     "iast": "vāmadakṣiṇamārgeṇa cañcalatvānna dṛśyate |\nākṣipto bhujadaṇḍena yathoccalati kandukaḥ || 59 ||"

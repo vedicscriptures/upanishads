@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "स्थूलदेहगता एते स्थूलाद्भिन्नस्य मे नहि । क्षुत्पिपासान्ध्यबाधिर्यकाम क्रोधादयोऽखिलाः ॥ २३॥",
     "iast": "sthūladehagatā ete sthūlādbhinnasya me nahi | kṣutpipāsāndhyabādhiryakāma krodhādayo'khilāḥ || 23||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 119
+    },
     "number": 119,
     "text": "यथा सिंहो गजो व्याघ्रो भवेद्वश्यः शनैः शनैः ।\nतथैव सेवितो वायुरन्यथा हन्ति साधकम् ॥ ११८॥",
     "iast": "yathā siṃho gajo vyāghro bhavedvaśyaḥ śanaiḥ śanaiḥ |\ntathaiva sevito vāyuranyathā hanti sādhakam || 118||"

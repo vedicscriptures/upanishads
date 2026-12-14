@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 362
+    },
     "number": 362,
     "text": "मन एव हि तेजश्च मन एव मरुन्महान् ।\nमन एव हि चाकाशं मन एव हि शब्दकम् ॥ १०२ ॥",
     "iast": "mana eva hi tejaśca mana eva marunmahān |\nmana eva hi cākāśaṃ mana eva hi śabdakam || 102 ||"

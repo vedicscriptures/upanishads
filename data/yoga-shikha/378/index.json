@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 378
+    },
     "number": 378,
     "text": "मनसा मन आलोक्य मुक्तो भवति योगवित् ।\nमनसा मन आलोक्य उन्मन्यन्तं सदा स्मरेत् ॥ ६३॥",
     "iast": "manasā mana ālokya mukto bhavati yogavit |\nmanasā mana ālokya unmanyantaṃ sadā smaret || 63||"

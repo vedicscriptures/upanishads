@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pranagnihotra",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "pranagnihotra",
     "title": "Pranagnihotra Upanishad",
     "name": "प्राणाग्निहोत्रोपनिषत्",

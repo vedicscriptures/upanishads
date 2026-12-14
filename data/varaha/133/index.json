@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 133
+    },
     "number": 133,
     "text": "क्व धनानि महीपानां ब्रह्मणः क्व जगन्ति वा ।\nप्राक्तनानि प्रयातानि गताः सर्गपरम्परः ।\nकोटयो ब्रह्मणां याता भूपा नष्टाः परागवत् ॥ २२॥",
     "iast": "kva dhanāni mahīpānāṃ brahmaṇaḥ kva jaganti vā |\nprāktanāni prayātāni gatāḥ sargaparamparaḥ |\nkoṭayo brahmaṇāṃ yātā bhūpā naṣṭāḥ parāgavat || 22||"

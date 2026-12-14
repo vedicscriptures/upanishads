@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 82
+    },
     "number": 82,
     "text": "आत्मभावं च चिन्मात्रमखण्डैकरसं विदुः ।\nसर्वलोकं च चिन्मात्रं वत्ता मत्ता च चिन्मयम् ॥ २६ ॥",
     "iast": "ātmabhāvaṃ ca cinmātramakhaṇḍaikarasaṃ viduḥ |\nsarvalokaṃ ca cinmātraṃ vattā mattā ca cinmayam || 26 ||"

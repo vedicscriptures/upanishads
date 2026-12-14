@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": "ज्ञानेनाज्ञानकार्यस्य समूलस्य लयो यदि ।\nतिष्ठत्ययं कथं देह इति शङ्कावतो जडान् ॥ 59॥",
     "iast": "jñānenājñānakāryasya samūlasya layo yadi |\ntiṣṭhatyayaṃ kathaṃ deha iti śaṅkāvato jaḍān || 59||"

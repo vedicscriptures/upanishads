@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 105
+    },
     "number": 105,
     "text": "विदेहमुक्तेः किं रूपं तद्वान्को वा महामुनिः ।\nकं योगं समुपस्थाय प्राप्तवान्परमं पदम् ॥ 1॥",
     "iast": "videhamukteḥ kiṃ rūpaṃ tadvānko vā mahāmuniḥ |\nkaṃ yogaṃ samupasthāya prāptavānparamaṃ padam || 1||"

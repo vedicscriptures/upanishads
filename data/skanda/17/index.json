@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "skanda",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः ।\nदिवीव चक्षुराततम् ॥ १४॥",
     "iast": "tadviṣṇoḥ paramaṃ padaṃ sadā paśyanti sūrayaḥ |\ndivīva cakṣurātatam || 14||"

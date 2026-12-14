@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "यद्वाग्वदन्तीति मन्त्रस्य भार्गव ऋषिः ।\nत्रिष्टुप् छन्दः ।\nसरस्वती देवता ।\nक्लीमिति बीजशक्तिः कीलकम् ।\nमन्त्रेण न्यासः ।\nनामजात्यादिमिर्भेदैरष्टधा या विकल्पिता ।\nनिर्विकल्पात्मना व्यक्ता सा मां पातु सरस्वती ॥\nक्लीं यद्वाग्वदन्त्यविचेतनानि राष्ट्री देवानां निषसाद मन्द्रा ।\nचतस्र ऊर्जं दुदुहे पयांसि क्व स्विदस्याः परमं जगाम ॥ २.७ ॥",
     "iast": "yadvāgvadantīti mantrasya bhārgava ṛṣiḥ |\ntriṣṭup chandaḥ |\nsarasvatī devatā |\nklīmiti bījaśaktiḥ kīlakam |\nmantreṇa nyāsaḥ |\nnāmajātyādimirbhedairaṣṭadhā yā vikalpitā |\nnirvikalpātmanā vyaktā sā māṃ pātu sarasvatī ||\nklīṃ yadvāgvadantyavicetanāni rāṣṭrī devānāṃ niṣasāda mandrā |\ncatasra ūrjaṃ duduhe payāṃsi kva svidasyāḥ paramaṃ jagāma || 2.7 ||"

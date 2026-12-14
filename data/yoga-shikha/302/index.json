@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 302
+    },
     "number": 302,
     "text": "सलिले धारयेच्चित्तं नाम्भसा परिभूयते ।\nअग्नौ सन्धारयेच्चित्तमग्निना दह्यते न सः ॥ ५.५०॥",
     "iast": "salile dhārayeccittaṃ nāmbhasā paribhūyate |\nagnau sandhārayeccittamagninā dahyate na saḥ || 5.50||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": "॥ इति शुकरहस्योपनिषत्समाप्ता ॥",
     "iast": "|| iti śukarahasyopaniṣatsamāptā ||"

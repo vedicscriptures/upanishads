@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "इन्द्रियाणि हयानाहुर्विषयांस्तेषु गोचरान् । जङ्गमानि विमानानि हृदयानि मनीषिणः ॥ ४.२॥",
     "iast": "indriyāṇi hayānāhurviṣayāṃsteṣu gocarān | jaṅgamāni vimānāni hṛdayāni manīṣiṇaḥ || 4.2||"

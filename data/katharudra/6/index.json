@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "पवित्रं ज्ञानशाटीं च उत्तरासङ्गमेव च ।\nयज्ञोपवीतं वेदांश्च सर्वं तद्वर्जयेद्यतिः ॥ २॥",
     "iast": "pavitraṃ jñānaśāṭīṃ ca uttarāsaṅgameva ca |\nyajñopavītaṃ vedāṃśca sarvaṃ tadvarjayedyatiḥ || 2||"

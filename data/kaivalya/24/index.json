@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "न पुण्यपापे मम नास्ति नाशो न जन्म देहेन्द्रियबुद्धिरस्ति ।\nन भूमिरापो न च वह्निरस्ति न चानिलो मेऽस्ति न चाम्बरं च ॥ २३ ॥",
     "iast": "na puṇyapāpe mama nāsti nāśo na janma dehendriyabuddhirasti |\nna bhūmirāpo na ca vahnirasti na cānilo me'sti na cāmbaraṃ ca || 23 ||"

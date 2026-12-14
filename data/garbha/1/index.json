@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "garbha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "यद्गर्भोपनिषद्वेद्यं गर्भस्य स्वात्मबोधकम् ।\nशरीरापह्नवात्सिद्धं स्वमात्रं कलये हरिम् ॥",
     "iast": "yadgarbhopaniṣadvedyaṃ garbhasya svātmabodhakam |\nśarīrāpahnavātsiddhaṃ svamātraṃ kalaye harim ||"

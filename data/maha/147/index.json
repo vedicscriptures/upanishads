@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 147
+    },
     "number": 147,
     "text": "संकल्पाशानुसन्धानवर्जनं चेत्प्रतिक्षणम् ।\nकरोषि तदचित्तत्वं प्राप्त एवासि पावनम् ॥ ६॥",
     "iast": "saṃkalpāśānusandhānavarjanaṃ cetpratikṣaṇam |\nkaroṣi tadacittatvaṃ prāpta evāsi pāvanam || 6||"

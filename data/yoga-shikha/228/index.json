@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 228
+    },
     "number": 228,
     "text": "चैतनस्यैकरूपत्वद्भेदो युक्तो न कर्हिचित् ।\nजीवत्वं च तथा ज्ञेयं रज्ज्वां सर्पग्रहो यथा ॥ ४.१॥",
     "iast": "caitanasyaikarūpatvadbhedo yukto na karhicit |\njīvatvaṃ ca tathā jñeyaṃ rajjvāṃ sarpagraho yathā || 4.1||"

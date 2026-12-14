@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 105
+    },
     "number": 105,
     "text": "अधमे द्वादश मात्रा मध्यमे द्विगुणा मता ।\nउत्तमे त्रिगुणा प्रोक्ता प्राणायामस्य निर्णयः ॥ १०४॥",
     "iast": "adhame dvādaśa mātrā madhyame dviguṇā matā |\nuttame triguṇā proktā prāṇāyāmasya nirṇayaḥ || 104||"

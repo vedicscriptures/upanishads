@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 63
+    },
     "number": 63,
     "text": "यो जित्वा पवनं मोहाद्योगमिच्छति योगिनाम् ।\nसोऽपक्वं कुम्भमारुह्य सागरं तर्तुमिच्छति ॥ ६३॥",
     "iast": "yo jitvā pavanaṃ mohādyogamicchati yoginām |\nso'pakvaṃ kumbhamāruhya sāgaraṃ tartumicchati || 63||"

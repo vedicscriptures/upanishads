@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "उत्पत्तिस्थितिसंहारस्फूर्तिज्ञानविवर्जितम् ।\nएतद्रूपं समायातः स कथं मोहसागरे ॥ २१॥",
     "iast": "utpattisthitisaṃhārasphūrtijñānavivarjitam |\netadrūpaṃ samāyātaḥ sa kathaṃ mohasāgare || 21||"

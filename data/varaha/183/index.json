@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 183
+    },
     "number": 183,
     "text": "अलब्ध्वापि फलं सम्यक्पुनर्भूत्वा महाकुले ।\nपुनर्वासनयैवायं योगाभ्यासं पुनश्चरन् ॥ ४.४०॥",
     "iast": "alabdhvāpi phalaṃ samyakpunarbhūtvā mahākule |\npunarvāsanayaivāyaṃ yogābhyāsaṃ punaścaran || 4.40||"

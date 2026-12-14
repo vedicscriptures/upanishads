@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 342
+    },
     "number": 342,
     "text": "दृष्ट्वा रम्यमरम्यं वा स्थेयं पाषाणवत्सदा ।\nएतावतात्मयत्नेन जिता भवति संसृतिः ॥ 118॥",
     "iast": "dṛṣṭvā ramyamaramyaṃ vā stheyaṃ pāṣāṇavatsadā |\netāvatātmayatnena jitā bhavati saṃsṛtiḥ || 118||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 198
+    },
     "number": 198,
     "text": "अणिमादिकमैश्वर्यमचिरात्तस्य जायते ।\nनास्ति नादात्परो मन्त्रो न देवः स्वात्मनः परः ॥ २.२०॥",
     "iast": "aṇimādikamaiśvaryamacirāttasya jāyate |\nnāsti nādātparo mantro na devaḥ svātmanaḥ paraḥ || 2.20||"

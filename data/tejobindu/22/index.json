@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "त्यागो हि महता पूज्यः सद्यो मोक्षप्रदायकः ॥ १९ ॥",
     "iast": "tyāgo hi mahatā pūjyaḥ sadyo mokṣapradāyakaḥ || 19 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kali-santarana",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "हरिः ॐ । द्वापरान्ते नारदो ब्रह्माणं जगाम कथं भगवन् गां\nपर्यटन् कलिं सन्तरेयमिति ।\nस होवाच ब्रह्मा साधु पृष्टोऽस्मि सर्वश्रुतिरहस्यं गोप्यं\nतच्छृणु येन कलिसंसारं तरिष्यसि ।\nभगवत आदिपुरुषस्य नारायणस्य नामोच्चारणमात्रेण\nनिर्धूतकलिर्भवतीति ॥ १ ॥",
     "iast": "hariḥ oṃ | dvāparānte nārado brahmāṇaṃ jagāma kathaṃ bhagavan gāṃ\nparyaṭan kaliṃ santareyamiti |\nsa hovāca brahmā sādhu pṛṣṭo'smi sarvaśrutirahasyaṃ gopyaṃ\ntacchṛṇu yena kalisaṃsāraṃ tariṣyasi |\nbhagavata ādipuruṣasya nārāyaṇasya nāmoccāraṇamātreṇa\nnirdhūtakalirbhavatīti || 1 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 88
+    },
     "number": 88,
     "text": "अतः सर्वं जगच्चित्तगोचरम् ।\nतदेव चित्तं निराश्रयं मनोन्मन्यवस्थापरिपक्वं लययोग्यं भवति ॥२॥",
     "iast": "ataḥ sarvaṃ jagaccittagocaram |\ntadeva cittaṃ nirāśrayaṃ manonmanyavasthāparipakvaṃ layayogyaṃ bhavati ||2||"

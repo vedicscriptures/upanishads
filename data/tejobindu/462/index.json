@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 462
+    },
     "number": 462,
     "text": "ज्ञानिनो हृदयं मूढैर्ज्ञातं चेत्कल्पनं तदा ।\nश्वानेन सागरे पीते निःशेषेण मनो भवेत् ॥ ९६ ॥",
     "iast": "jñānino hṛdayaṃ mūḍhairjñātaṃ cetkalpanaṃ tadā |\nśvānena sāgare pīte niḥśeṣeṇa mano bhavet || 96 ||"

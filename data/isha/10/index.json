@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "isha",
+        "veda": "Shukla Yajurveda",
+        "unit": "mantra",
+        "passage": 10
+    },
     "number": 10,
     "text": "अन्यदेवाहुर्विद्ययाऽन्यदाहुरविद्यया ।\nइति शुश्रुम धीराणां ये नस्तद्विचचक्षिरे ॥ १० ॥",
     "iast": "anyadevāhurvidyayā'nyadāhuravidyayā |\niti śuśruma dhīrāṇāṃ ye nastadvicacakṣire || 10 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "कन्दोर्ध्वे कुण्डलीशक्तिरष्टधा कुण्डलीकृतिः ।\nबन्धनाय च मूढानां योगिनां मोक्षदा सदा ॥ ४४॥",
     "iast": "kandordhve kuṇḍalīśaktiraṣṭadhā kuṇḍalīkṛtiḥ |\nbandhanāya ca mūḍhānāṃ yogināṃ mokṣadā sadā || 44||"

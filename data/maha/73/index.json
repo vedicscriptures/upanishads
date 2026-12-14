@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 73
+    },
     "number": 73,
     "text": "स्वयमेव त्वया ज्ञातं गुरुतश्च पुनः श्रुतम् ।\nस्वसंकल्पवशाद्बद्धो निःसंकल्पाद्विमुच्यते ॥ २.७०॥",
     "iast": "svayameva tvayā jñātaṃ gurutaśca punaḥ śrutam |\nsvasaṃkalpavaśādbaddho niḥsaṃkalpādvimucyate || 2.70||"

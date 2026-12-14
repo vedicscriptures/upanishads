@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "लयस्तमश्च विक्षेपस्तेजः स्वेदश्च शून्यता ।\nएवं हि विघ्नबाहुल्यं त्याज्यं ब्रह्मविशारदैः ॥ ४१ ॥",
     "iast": "layastamaśca vikṣepastejaḥ svedaśca śūnyatā |\nevaṃ hi vighnabāhulyaṃ tyājyaṃ brahmaviśāradaiḥ || 41 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "एवमं मुहूर्तत्त्रितयं मुहूर्तद्वितयं मुहूर्तमात्त्रं वा\nभावनापरो जीवन्मुक्त्तो भवति स एव शिवयोगीति गद्यते॥ ३५॥",
     "iast": "evamaṃ muhūrtattritayaṃ muhūrtadvitayaṃ muhūrtamāttraṃ vā\nbhāvanāparo jīvanmuktto bhavati sa eva śivayogīti gadyate|| 35||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "अनन्तानन्दसंभोगा परोपशमशालिनी ।\nशुद्धेयं चिन्मयी दृष्टिर्जयत्यखिलदृष्टिषु ॥ २४॥",
     "iast": "anantānandasaṃbhogā paropaśamaśālinī |\nśuddheyaṃ cinmayī dṛṣṭirjayatyakhiladṛṣṭiṣu || 24||"

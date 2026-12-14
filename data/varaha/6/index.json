@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "तेषां क्रमं प्रवक्ष्यामि सावधानमनाः शृणु ।\nज्ञानेन्द्रियाणि पञ्चैव श्रोत्रत्वग्लोचनादयः ॥ २॥",
     "iast": "teṣāṃ kramaṃ pravakṣyāmi sāvadhānamanāḥ śṛṇu |\njñānendriyāṇi pañcaiva śrotratvaglocanādayaḥ || 2||"

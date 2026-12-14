@@ -1,4 +1,15 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "aitareya",
+        "veda": "Rigveda",
+        "unit": "mantra",
+        "passage": 14,
+        "adhyaya": 1,
+        "khanda": 3,
+        "number_in_adhyaya": 14,
+        "number_in_khanda": 5
+    },
     "number": 14,
     "adhyaya": 1,
     "number_in_adhyaya": 14,

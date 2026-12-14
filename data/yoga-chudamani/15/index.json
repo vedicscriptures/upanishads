@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "तावज्जीवो भ्रमत्येवं यावत्तत्त्वं न विन्दति ।\nऊर्ध्वं मेढ्रादधो नाभेः कन्दे योनिः खगाण्डवत् ॥ १४॥",
     "iast": "tāvajjīvo bhramatyevaṃ yāvattattvaṃ na vindati |\nūrdhvaṃ meḍhrādadho nābheḥ kande yoniḥ khagāṇḍavat || 14||"

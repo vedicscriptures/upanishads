@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "तदेतदृषिणोक्तं निदर्शनं स ईं पाहि य ऋजीषी तरुत्रः श्रियं लक्ष्मीमौपलामम्बिकां गां षष्ठीं च यामिन्द्रसेनेत्युदाहुः तां विद्यां ब्रह्मयोनिं सरूपामीहायुषे शरणमहं प्रपद्ये ॥ ४ ॥",
     "iast": "tadetadṛṣiṇoktaṃ nidarśanaṃ sa īṃ pāhi ya ṛjīṣī tarutraḥ śriyaṃ lakṣmīmaupalāmambikāṃ gāṃ ṣaṣṭhīṃ ca yāmindrasenetyudāhuḥ tāṃ vidyāṃ brahmayoniṃ sarūpāmīhāyuṣe śaraṇamahaṃ prapadye || 4 ||"

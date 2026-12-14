@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 159
+    },
     "number": 159,
     "text": "अलौकिकगुणस्तस्य कदाचिद्दृश्यते ध्रुवम् ।\nसिद्धिभिः परिहीनं तु नरं बद्धं तु लक्षयेत् ॥ १.१६०॥",
     "iast": "alaukikaguṇastasya kadāciddṛśyate dhruvam |\nsiddhibhiḥ parihīnaṃ tu naraṃ baddhaṃ tu lakṣayet || 1.160||"

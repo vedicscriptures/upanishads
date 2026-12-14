@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 439
+    },
     "number": 439,
     "text": "विरञ्चिरूपान्मनसः कल्पितत्वाज्जगत्स्थितेः ।\nतावत्स्थितिरियं प्रोक्ता तन्नाशे नाशमाप्नुयात् ॥ १६४॥",
     "iast": "virañcirūpānmanasaḥ kalpitatvājjagatsthiteḥ |\ntāvatsthitiriyaṃ proktā tannāśe nāśamāpnuyāt || 164||"

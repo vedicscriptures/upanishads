@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 160
+    },
     "number": 160,
     "text": "अब्धिवद्धतमर्याद भवति विशदाशयाः ।\nनियतिं न विमुञ्चन्ति महान्तो भास्करा इव ॥ ४.२०॥",
     "iast": "abdhivaddhatamaryāda bhavati viśadāśayāḥ |\nniyatiṃ na vimuñcanti mahānto bhāskarā iva || 4.20||"

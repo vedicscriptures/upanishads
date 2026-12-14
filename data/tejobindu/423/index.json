@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 423
+    },
     "number": 423,
     "text": "असत्यं षड्विकारादि असत्यमरिवर्गकम् ।\nअसत्यं षडृतुश्चैव असत्यं षड्रसस्तथा ॥ ५७ ॥",
     "iast": "asatyaṃ ṣaḍvikārādi asatyamarivargakam |\nasatyaṃ ṣaḍṛtuścaiva asatyaṃ ṣaḍrasastathā || 57 ||"

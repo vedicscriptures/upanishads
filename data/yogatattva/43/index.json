@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "रेचयेत्पिङ्गलानाड्या द्वात्रिंशन्मात्रया पुनः ।\nपुनः पिङ्गलयापूर्य पूर्ववत्सुसमाहितः ॥ ४२ ॥",
     "iast": "recayetpiṅgalānāḍyā dvātriṃśanmātrayā punaḥ |\npunaḥ piṅgalayāpūrya pūrvavatsusamāhitaḥ || 42 ||"

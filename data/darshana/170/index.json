@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 170
+    },
     "number": 170,
     "text": "अपानमूर्ध्वमुत्थाप्य प्रणवेन शनैः शनैः ।\nहस्ताभ्यां धारयेत्सम्यक्कर्णादिकरणानि च ॥ ३३॥",
     "iast": "apānamūrdhvamutthāpya praṇavena śanaiḥ śanaiḥ |\nhastābhyāṃ dhārayetsamyakkarṇādikaraṇāni ca || 33||"

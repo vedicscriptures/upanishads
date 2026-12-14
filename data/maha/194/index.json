@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 194
+    },
     "number": 194,
     "text": "अहं त्वं जगतित्यादौ प्रशान्ते दृश्यसंभ्रमे ।\nस्यात्तादृशी केवलता दृश्ये सत्तामुपागते ॥ ५४॥",
     "iast": "ahaṃ tvaṃ jagatityādau praśānte dṛśyasaṃbhrame |\nsyāttādṛśī kevalatā dṛśye sattāmupāgate || 54||"

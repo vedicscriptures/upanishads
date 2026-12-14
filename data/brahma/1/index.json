@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "ॐ शौनको ह चै महाशालोऽङ्गिरसं भगवन्तं पिप्पलादमपृच्छत् ।\nदिव्ये ब्रह्मपुरे संप्रतिष्ठिता भवन्ति कथं सृजन्ति कस्यैष महिमा बभूव यो ह्मेष महिमा बभूव क एषः ।",
     "iast": "oṃ śaunako ha cai mahāśālo'ṅgirasaṃ bhagavantaṃ pippalādamapṛcchat |\ndivye brahmapure saṃpratiṣṭhitā bhavanti kathaṃ sṛjanti kasyaiṣa mahimā babhūva yo hmeṣa mahimā babhūva ka eṣaḥ |"

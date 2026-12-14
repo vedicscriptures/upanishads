@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 226
+    },
     "number": 226,
     "text": "अधिष्ठानमनौपम्यमवाङ्मनसगोचरम् ।\nनित्यं विभुं सर्वगतं सुसूक्ष्मं च तदव्ययम् ॥ ८६॥",
     "iast": "adhiṣṭhānamanaupamyamavāṅmanasagocaram |\nnityaṃ vibhuṃ sarvagataṃ susūkṣmaṃ ca tadavyayam || 86||"

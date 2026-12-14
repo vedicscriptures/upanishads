@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 176
+    },
     "number": 176,
     "text": "॥ चतुर्थोध्यायः ॥",
     "iast": "|| caturthodhyāyaḥ ||"

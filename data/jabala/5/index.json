@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "अथ हैनं ब्रह्मचारिण ऊचुः किं जप्येनामृतत्वं ब्रूहीति । स होवाच याज्ञवल्क्यः । शतरुद्रियेणेत्येतान्येव ह वा अमृतस्य नामानि । एतैर्ह वा अमृतो भवतीति ॥ ४ ॥",
     "iast": "atha hainaṃ brahmacāriṇa ūcuḥ kiṃ japyenāmṛtatvaṃ brūhīti | sa hovāca yājñavalkyaḥ | śatarudriyeṇetyetānyeva ha vā amṛtasya nāmāni | etairha vā amṛto bhavatīti || 4 ||"

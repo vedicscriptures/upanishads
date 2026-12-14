@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "आरब्धकर्मणि क्षीणे व्यवहारो निवर्तते ।\nकर्मक्षये त्वसौ नैव शामेद्ध्यानसहस्रतः ॥ १९॥",
     "iast": "ārabdhakarmaṇi kṣīṇe vyavahāro nivartate |\nkarmakṣaye tvasau naiva śāmeddhyānasahasrataḥ || 19||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "पञ्चमी नामधेया तु षष्ठी चैन्द्र्यभिधीयते ।\nसप्तमी वैष्णवी नाम अष्टमी शाङ्करीति च ॥ १० ॥",
     "iast": "pañcamī nāmadheyā tu ṣaṣṭhī caindryabhidhīyate |\nsaptamī vaiṣṇavī nāma aṣṭamī śāṅkarīti ca || 10 ||"

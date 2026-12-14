@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 118
+    },
     "number": 118,
     "text": "त्रैलोक्यसंभवांस्त्यक्त्वा संकल्पैकविनिर्मितान् ।\nसह प्रणवपर्यन्तदीर्घनिःस्वनतन्तुना ॥ 14॥",
     "iast": "trailokyasaṃbhavāṃstyaktvā saṃkalpaikavinirmitān |\nsaha praṇavaparyantadīrghaniḥsvanatantunā || 14||"

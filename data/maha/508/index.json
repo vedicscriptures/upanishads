@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 508
+    },
     "number": 508,
     "text": "निर्मूलं कलनां त्यक्त्वा वासनां यः शमं गतः ।\nज्ञेयं त्यागमिमं विद्धि मुक्तं तं ब्राह्मणोत्तमम् ॥ ४६॥",
     "iast": "nirmūlaṃ kalanāṃ tyaktvā vāsanāṃ yaḥ śamaṃ gataḥ |\njñeyaṃ tyāgamimaṃ viddhi muktaṃ taṃ brāhmaṇottamam || 46||"

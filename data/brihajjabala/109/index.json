@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 109
+    },
     "number": 109,
     "text": "येषां कोपो भवेद्ब्रह्मँल्ललाटे भस्मदर्शनात् ।\nतेषामुत्पत्तिसाङ्कर्यमनुमेयं विपश्चिता ॥ ११॥",
     "iast": "yeṣāṃ kopo bhavedbrahmam̐llalāṭe bhasmadarśanāt |\nteṣāmutpattisāṅkaryamanumeyaṃ vipaścitā || 11||"

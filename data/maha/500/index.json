@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 500
+    },
     "number": 500,
     "text": "स्वदनं केवलं ध्यायन्परमात्ममयो भव ।\nअवलम्ब्य निरालम्बं मध्येमध्ये स्थिरो भव ॥ ३८॥",
     "iast": "svadanaṃ kevalaṃ dhyāyanparamātmamayo bhava |\navalambya nirālambaṃ madhyemadhye sthiro bhava || 38||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 471
+    },
     "number": 471,
     "text": "न देहो न च कर्माणि सर्वं ब्रह्मैव केवलम् ।\nन भूतं न च कार्यं च न चावस्थाचतुष्टयम् ॥ १०५ ॥",
     "iast": "na deho na ca karmāṇi sarvaṃ brahmaiva kevalam |\nna bhūtaṃ na ca kāryaṃ ca na cāvasthācatuṣṭayam || 105 ||"

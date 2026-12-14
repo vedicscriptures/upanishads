@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 100
+    },
     "number": 100,
     "text": "अस्य संसारवृक्षस्य मनोमूलमिदं स्थितम् ।\nसंकल्प एव तन्मन्ये संकल्पोपशमेन तत् ॥ ३७॥",
     "iast": "asya saṃsāravṛkṣasya manomūlamidaṃ sthitam |\nsaṃkalpa eva tanmanye saṃkalpopaśamena tat || 37||"

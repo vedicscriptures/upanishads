@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "मैत्रायणी कौषीतकी बृहज्जाबालतापनी ।\nकालाग्निरुद्रमैत्रेयी सुबालक्षुरिमन्त्रिका ॥ ३२॥",
     "iast": "maitrāyaṇī kauṣītakī bṛhajjābālatāpanī |\nkālāgnirudramaitreyī subālakṣurimantrikā || 32||"

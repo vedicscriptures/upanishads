@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 423
+    },
     "number": 423,
     "text": "भावयत्यनिलस्पन्दं स्पर्शबीजरसोन्मुखम् ।\nताभ्यामाकाशवाताभ्यां दृढाभ्यासवशात्ततः ॥ १४८॥",
     "iast": "bhāvayatyanilaspandaṃ sparśabījarasonmukham |\ntābhyāmākāśavātābhyāṃ dṛḍhābhyāsavaśāttataḥ || 148||"

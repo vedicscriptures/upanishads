@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "बीजशक्तिं न्यसेद्दक्षवामयोः स्तनयोरपि ।\nकीलो मध्ये विना भाव्यः स्ववाञ्छाविनियोगवान् ॥ ४॥",
     "iast": "bījaśaktiṃ nyaseddakṣavāmayoḥ stanayorapi |\nkīlo madhye vinā bhāvyaḥ svavāñchāviniyogavān || 4||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 109
+    },
     "number": 109,
     "text": "ततः स्वमनसः स्थैर्यं मनसा विगतैनसा ।\nअहो नु चञ्चलमिदं प्रत्याहृतमपि स्फुटम् ॥ 5॥",
     "iast": "tataḥ svamanasaḥ sthairyaṃ manasā vigatainasā |\naho nu cañcalamidaṃ pratyāhṛtamapi sphuṭam || 5||"

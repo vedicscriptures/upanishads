@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "यदा सर्वे प्रमुच्यन्ते कामा येऽस्य हृदि श्रिताः ।\nअथ मर्त्योऽमृतो भवत्यत्र ब्रह्म समश्नुते ॥ २५ ॥",
     "iast": "yadā sarve pramucyante kāmā ye'sya hṛdi śritāḥ |\natha martyo'mṛto bhavatyatra brahma samaśnute || 25 ||"

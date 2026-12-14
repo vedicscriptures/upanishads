@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "॥ अष्टमः खण्डः ॥",
     "iast": "|| aṣṭamaḥ khaṇḍaḥ ||"

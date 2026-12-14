@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "यद्वा मण्डलाद्वा स्तनबिंबमेकं मुखं चाधस्त्रीणि गुहा सदनानि ।\nकामी कलां काम्यरूपां विदित्वा [ चिकित्वा ] नरो जायते\nकामरूपश्च काम्यः [ कामः ] ॥ ११॥",
     "iast": "yadvā maṇḍalādvā stanabiṃbamekaṃ mukhaṃ cādhastrīṇi guhā sadanāni |\nkāmī kalāṃ kāmyarūpāṃ viditvā [ cikitvā ] naro jāyate\nkāmarūpaśca kāmyaḥ [ kāmaḥ ] || 11||"

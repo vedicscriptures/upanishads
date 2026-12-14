@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "तस्य ब्रह्मा बिभेति स ब्रह्माणमेव विवेश स मानसान्सप्त पुत्रानसृजत्ते ह विराजः सप्त मानसानसृजन्ते ह प्रजापतयः ॥ ५ ॥",
     "iast": "tasya brahmā bibheti sa brahmāṇameva viveśa sa mānasānsapta putrānasṛjatte ha virājaḥ sapta mānasānasṛjante ha prajāpatayaḥ || 5 ||"

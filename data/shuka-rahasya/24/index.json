@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "ॐ अहं ब्रह्मास्मि ॥ २ ॥",
     "iast": "oṃ ahaṃ brahmāsmi || 2 ||"

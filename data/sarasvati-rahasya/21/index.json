@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "उत त्व इति मन्त्रस्य बृहस्पतिरृषिः ।\nत्रिष्टुप्छन्दः ।\nसरस्वती देवता ।\nसमिति बीजशक्तिः कीलकम् ।\nमन्त्रेण न्यासः ।\nयां विदित्वाखिलं बन्धं निर्मथ्याखिलवर्त्मना ।\nयोगी याति परं स्थानं सा मां पातु सरस्वती ॥\nसं उत त्वः पश्यन्न ददर्श वाचमुत त्वः शृण्वन्न शृणोत्येनाम् ।\nउतो त्वस्मै तन्वं १ विसस्रे जायेव पत्य उशती सुवासाः ॥ २.९ ॥",
     "iast": "uta tva iti mantrasya bṛhaspatirṛṣiḥ |\ntriṣṭupchandaḥ |\nsarasvatī devatā |\nsamiti bījaśaktiḥ kīlakam |\nmantreṇa nyāsaḥ |\nyāṃ viditvākhilaṃ bandhaṃ nirmathyākhilavartmanā |\nyogī yāti paraṃ sthānaṃ sā māṃ pātu sarasvatī ||\nsaṃ uta tvaḥ paśyanna dadarśa vācamuta tvaḥ śṛṇvanna śṛṇotyenām |\nuto tvasmai tanvaṃ 1 visasre jāyeva patya uśatī suvāsāḥ || 2.9 ||"

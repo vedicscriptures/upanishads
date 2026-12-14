@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "शाट्यायनीब्रह्मविद्याखण्डाकारसुखाकृति ।\nयतिवृन्दहृदागारं रामचन्द्रपदं भजे ॥",
     "iast": "śāṭyāyanībrahmavidyākhaṇḍākārasukhākṛti |\nyativṛndahṛdāgāraṃ rāmacandrapadaṃ bhaje ||"

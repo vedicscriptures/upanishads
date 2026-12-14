@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarvasara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "ज्ञातृज्ञानज्ञेयानामाविर्भावतिरोभावज्ञाता स्वयमाविर्भावतिरोभावरहितः स्वयंज्योतिः साक्षीत्युच्यते ॥ ९ ॥",
     "iast": "jñātṛjñānajñeyānāmāvirbhāvatirobhāvajñātā svayamāvirbhāvatirobhāvarahitaḥ svayaṃjyotiḥ sākṣītyucyate || 9 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 261
+    },
     "number": 261,
     "text": "नाभिदेशे स्थितं चक्रं दशास्रं मणिपूरकम् ।\nद्वादशारं महाचक्रं हृदये चाप्यनाहतम् ॥ ९॥",
     "iast": "nābhideśe sthitaṃ cakraṃ daśāsraṃ maṇipūrakam |\ndvādaśāraṃ mahācakraṃ hṛdaye cāpyanāhatam || 9||"

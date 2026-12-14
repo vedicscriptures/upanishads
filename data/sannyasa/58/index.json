@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 58
+    },
     "number": 58,
     "text": "समेष्यामि शिलासाम्यं निर्विकल्पसमाधिना ।\nनिरंशध्यानविश्रान्तिमूकस्य मम मस्तके ॥ ५३॥",
     "iast": "sameṣyāmi śilāsāmyaṃ nirvikalpasamādhinā |\nniraṃśadhyānaviśrāntimūkasya mama mastake || 53||"

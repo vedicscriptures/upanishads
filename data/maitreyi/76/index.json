@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 76
+    },
     "number": 76,
     "text": "सत्यासत्यादिहीनोऽस्मि सन्मात्रान्नास्म्यहं सदा ।\nगन्तव्यदेशहीनोऽस्मि गमनादिविवर्जितः ॥ २३ ॥",
     "iast": "satyāsatyādihīno'smi sanmātrānnāsmyahaṃ sadā |\ngantavyadeśahīno'smi gamanādivivarjitaḥ || 23 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "अशना च पिपासा च शोकमोहौ जरा मृतिः ।\nएते षडूर्मयः प्रोक्ताः षट्कोशानथ वच्मि ते ॥ ९॥",
     "iast": "aśanā ca pipāsā ca śokamohau jarā mṛtiḥ |\nete ṣaḍūrmayaḥ proktāḥ ṣaṭkośānatha vacmi te || 9||"

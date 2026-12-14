@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 99
+    },
     "number": 99,
     "text": "सहस्राङ्कुरशाखात्मफलपल्लवशालिनः ॥ ३६॥",
     "iast": "sahasrāṅkuraśākhātmaphalapallavaśālinaḥ || 36||"

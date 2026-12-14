@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "शरीरेण जिताः सर्वे शरीरं योगिभिर्जितम् ।\nतत्कथं कुरुते तेषां सुखदुःखादिकं फलम् ॥ ३८॥",
     "iast": "śarīreṇa jitāḥ sarve śarīraṃ yogibhirjitam |\ntatkathaṃ kurute teṣāṃ sukhaduḥkhādikaṃ phalam || 38||"

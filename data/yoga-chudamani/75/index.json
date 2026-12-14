@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 75
+    },
     "number": 75,
     "text": "अकार उकारो मकारश्चेति त्रयो वर्णास्त्रयो वेदास्त्रयो लोकास्त्रयो गुणास्त्रीण्यक्षराणि त्रयः स्वरा एवं प्रणवः प्रकाशते ।\nअकारो जाग्रति नेत्रे वर्तते सर्वजन्तुषु ।\nउकारः कण्ठतः स्वप्ने मकारो हृदि सुप्तितः ॥ ७४॥",
     "iast": "akāra ukāro makāraśceti trayo varṇāstrayo vedāstrayo lokāstrayo guṇāstrīṇyakṣarāṇi trayaḥ svarā evaṃ praṇavaḥ prakāśate |\nakāro jāgrati netre vartate sarvajantuṣu |\nukāraḥ kaṇṭhataḥ svapne makāro hṛdi suptitaḥ || 74||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 173
+    },
     "number": 173,
     "text": "ध्यायन्नास्ते मुनिश्चैवमासुप्तेरामृतेस्तु यः ।\nजीवन्मुक्तः स विज्ञेयः स धन्यः कृतकृत्यवान् ॥ ३३॥",
     "iast": "dhyāyannāste muniścaivamāsupterāmṛtestu yaḥ |\njīvanmuktaḥ sa vijñeyaḥ sa dhanyaḥ kṛtakṛtyavān || 33||"

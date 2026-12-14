@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 138
+    },
     "number": 138,
     "text": "यस्येच्छा विद्यते काचित्सा सिद्धिं साधयत्यहो ।\nनिरिच्छोः परिपूर्णस्य नेच्छा संभवति क्वचित् ॥ 7॥",
     "iast": "yasyecchā vidyate kācitsā siddhiṃ sādhayatyaho |\nniricchoḥ paripūrṇasya necchā saṃbhavati kvacit || 7||"

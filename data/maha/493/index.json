@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 493
+    },
     "number": 493,
     "text": "गृहीततृष्णाशबरीवासनाजालमाततम् ।\nसंसारवारिप्रसृतं चिन्तातन्तुभिराततम् ॥ ३१॥",
     "iast": "gṛhītatṛṣṇāśabarīvāsanājālamātatam |\nsaṃsāravāriprasṛtaṃ cintātantubhirātatam || 31||"

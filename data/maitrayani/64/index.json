@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 64
+    },
     "number": 64,
     "text": "अथान्यत्रापि उक्तम् विश्वभृद्वै नामैषा तनुर्भगवतो\nविष्णोर्यदिदमन्नं  प्राणो वा अन्नस्य रसो मनः प्राणस्य\nविज्ञानं मनस  आनन्दं विज्ञानस्येति  अन्नवान्  प्राणवान्\nमनश्वान्  विज्ञानवान्  आनन्दवान् च भवति यो हैवं वेद\nयावान्तीह वै भूतान्यन्नमदन्ति तावत्स्वन्तस्थोऽन्नमत्ति यो हैवंवेद\n।\nअन्नमेव विजरन्नमन्नं संवननं स्मृतम् । अन्नं पशूनां\nप्राणोऽन्नं ज्येष्ठमन्नं भिषक् स्मृतम् ॥ १३॥",
     "iast": "athānyatrāpi uktam viśvabhṛdvai nāmaiṣā tanurbhagavato\nviṣṇoryadidamannaṃ  prāṇo vā annasya raso manaḥ prāṇasya\nvijñānaṃ manasa  ānandaṃ vijñānasyeti  annavān  prāṇavān\nmanaśvān  vijñānavān  ānandavān ca bhavati yo haivaṃ veda\nyāvāntīha vai bhūtānyannamadanti tāvatsvantastho'nnamatti yo haivaṃveda\n|\nannameva vijarannamannaṃ saṃvananaṃ smṛtam | annaṃ paśūnāṃ\nprāṇo'nnaṃ jyeṣṭhamannaṃ bhiṣak smṛtam || 13||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 229
+    },
     "number": 229,
     "text": "रज्ज्वज्ञानात्क्षणेनैव यद्वद्रज्जुर्हि सर्पिणी ।\nभाति तद्वच्चितिः साक्षाद्विश्वाकारेण केवला ॥ २॥",
     "iast": "rajjvajñānātkṣaṇenaiva yadvadrajjurhi sarpiṇī |\nbhāti tadvaccitiḥ sākṣādviśvākāreṇa kevalā || 2||"

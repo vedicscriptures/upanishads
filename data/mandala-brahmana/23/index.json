@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "शीर्षोपरि द्वादशाङ्गुलिमानं ज्योतिः पश्यति तदाऽमृतत्वमेति ॥१०॥",
     "iast": "śīrṣopari dvādaśāṅgulimānaṃ jyotiḥ paśyati tadā'mṛtatvameti ||10||"

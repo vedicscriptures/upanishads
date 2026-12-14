@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 542
+    },
     "number": 542,
     "text": "नित्योदितो निराभासो द्रष्टा साक्षी चिदात्मकः ॥ ६.८०॥",
     "iast": "nityodito nirābhāso draṣṭā sākṣī cidātmakaḥ || 6.80||"

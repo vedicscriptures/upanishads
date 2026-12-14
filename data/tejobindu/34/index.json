@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "चित्तादिसर्वभावेषु ब्रह्मत्वेनैव भावनात् ।\nनिरोधः सर्ववृत्तीनां प्राणायामः स उच्यते ॥ ३१ ॥",
     "iast": "cittādisarvabhāveṣu brahmatvenaiva bhāvanāt |\nnirodhaḥ sarvavṛttīnāṃ prāṇāyāmaḥ sa ucyate || 31 ||"

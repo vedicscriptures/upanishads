@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "स एव भगवान् भगवन्तं बहुधा विप्रीयमाणः अखिलेन स्वेन\nरुपेण युगे युगे तेनैव जयमानः स एव सौमित्रिरैक्ष्वाकः\nसर्वाणि धानुषशास्त्राणि सर्वाण्यस्त्रशास्त्राणि बहुधा\nविप्रीयमाणो रक्षांसि सर्वाणि विनिघ्नंश्चातुर्वर्ण्यधर्मान्\nप्रवर्तयामास ।",
     "iast": "sa eva bhagavān bhagavantaṃ bahudhā viprīyamāṇaḥ akhilena svena\nrupeṇa yuge yuge tenaiva jayamānaḥ sa eva saumitriraikṣvākaḥ\nsarvāṇi dhānuṣaśāstrāṇi sarvāṇyastraśāstrāṇi bahudhā\nviprīyamāṇo rakṣāṃsi sarvāṇi vinighnaṃścāturvarṇyadharmān\npravartayāmāsa |"

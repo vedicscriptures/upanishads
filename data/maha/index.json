@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda"
+    },
     "id": "maha",
     "title": "Maha Upanishad",
     "name": "महोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "सरस्वतीदशश्लोक्या सऋचा बीजमिश्रया ।\nस्तुत्वा जप्त्वा परां सिद्धिमलभं मुनिपुङ्गवाः ॥ १.२ ॥",
     "iast": "sarasvatīdaśaślokyā saṛcā bījamiśrayā |\nstutvā japtvā parāṃ siddhimalabhaṃ munipuṅgavāḥ || 1.2 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 275
+    },
     "number": 275,
     "text": "विश्वोदरी तु या नाडी सा भुङ्क्तेऽन्नं चतुर्विधम् ।\nसरस्वती तु या नाडी सा जिह्वान्तं प्रसर्पति ॥ २३॥",
     "iast": "viśvodarī tu yā nāḍī sā bhuṅkte'nnaṃ caturvidham |\nsarasvatī tu yā nāḍī sā jihvāntaṃ prasarpati || 23||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "लोकानुवर्तनं त्यक्त्वा त्यक्त्वा देहानुवर्तनम् ।\nशास्त्रानुवर्तनं त्यक्त्वा स्वाध्यासापनयं कुरु ॥ ३ ॥",
     "iast": "lokānuvartanaṃ tyaktvā tyaktvā dehānuvartanam |\nśāstrānuvartanaṃ tyaktvā svādhyāsāpanayaṃ kuru || 3 ||"

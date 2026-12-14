@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 113
+    },
     "number": 113,
     "text": "अगस्त्यऋषिरस्याथ शेषं पूर्ववदाचरेत् ।\nभरतं श्यामलं शान्तं रामसेवापरायणम् ॥ १०२॥",
     "iast": "agastyaṛṣirasyātha śeṣaṃ pūrvavadācaret |\nbharataṃ śyāmalaṃ śāntaṃ rāmasevāparāyaṇam || 102||"

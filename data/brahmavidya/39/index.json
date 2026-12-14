@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "निष्कलः सकलो भावः सर्वत्रैव व्यवस्थितः । उपायः सकलस्तद्वदुपेयश्चैव निष्कलः ॥ ३८ ॥",
     "iast": "niṣkalaḥ sakalo bhāvaḥ sarvatraiva vyavasthitaḥ | upāyaḥ sakalastadvadupeyaścaiva niṣkalaḥ || 38 ||"

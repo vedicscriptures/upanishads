@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 330
+    },
     "number": 330,
     "text": "साक्षिभूते समे स्वच्छे निर्विकल्पे चिदात्मनि ।\nनिरिच्छं प्रतिबिम्बन्ति जगन्ति मुकुरे यथा ॥ ५५॥",
     "iast": "sākṣibhūte same svacche nirvikalpe cidātmani |\nniricchaṃ pratibimbanti jaganti mukure yathā || 55||"

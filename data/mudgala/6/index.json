@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "एतेनैव च मन्त्रेण चतुर्व्यूहो विभाषितः ।\nत्रिपादित्यनया प्रोक्तमनिरुद्धस्य वैभवम् ॥ ४॥",
     "iast": "etenaiva ca mantreṇa caturvyūho vibhāṣitaḥ |\ntripādityanayā proktamaniruddhasya vaibhavam || 4||"

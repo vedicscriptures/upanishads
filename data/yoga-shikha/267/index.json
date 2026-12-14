@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 267
+    },
     "number": 267,
     "text": "आकाशमण्डलं वृत्तं श्रीमन्नारायणोऽत्राधिदेवता ।\nनादरूपं भ्रुवोर्मध्ये मनसो मण्डलं विदुः ॥ १५॥",
     "iast": "ākāśamaṇḍalaṃ vṛttaṃ śrīmannārāyaṇo'trādhidevatā |\nnādarūpaṃ bhruvormadhye manaso maṇḍalaṃ viduḥ || 15||"

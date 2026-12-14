@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "यदि वा कुरुते रागादधिकस्य परिग्रहम् ।\nरौरवं नरकं गत्वा तिर्यग्योनिषु जायते ॥ २९॥",
     "iast": "yadi vā kurute rāgādadhikasya parigraham |\nrauravaṃ narakaṃ gatvā tiryagyoniṣu jāyate || 29||"

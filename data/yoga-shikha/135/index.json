@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 135
+    },
     "number": 135,
     "text": "तदैक्ये साधिते ब्रह्मंश्चित्तं याति विलीनताम् ।\nपवनः स्थैर्यमायाति लययोगोदये सति ॥ १३५॥",
     "iast": "tadaikye sādhite brahmaṃścittaṃ yāti vilīnatām |\npavanaḥ sthairyamāyāti layayogodaye sati || 135||"

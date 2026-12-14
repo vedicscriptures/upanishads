@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "तस्माद्वा एतस्मादात्मनि सर्वे प्राणाः  सर्वे लोकाः  सर्वे वेदाः\nसर्वे देवाः  सर्वाणि च भूतान्युच्चरन्ति तस्योपनिषत्सत्यस्य सत्यमिति",
     "iast": "tasmādvā etasmādātmani sarve prāṇāḥ  sarve lokāḥ  sarve vedāḥ\nsarve devāḥ  sarvāṇi ca bhūtānyuccaranti tasyopaniṣatsatyasya satyamiti"

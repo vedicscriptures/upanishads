@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "भिक्षादिवैदलं पात्रं स्नानद्रव्यमवारितम् ।\nएवं वृत्तिमुपासीनो यतेन्द्रियो जपेत्सदा ॥ १३॥",
     "iast": "bhikṣādivaidalaṃ pātraṃ snānadravyamavāritam |\nevaṃ vṛttimupāsīno yatendriyo japetsadā || 13||"

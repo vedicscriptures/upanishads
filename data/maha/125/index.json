@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 125
+    },
     "number": 125,
     "text": "श्मशानेषु दिगन्तेषु स एव ललनास्तनः ।\nश्वभिरास्वाद्यते काले लघुपिण्ड इवान्धसः ॥ ४२॥",
     "iast": "śmaśāneṣu diganteṣu sa eva lalanāstanaḥ |\nśvabhirāsvādyate kāle laghupiṇḍa ivāndhasaḥ || 42||"

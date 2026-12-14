@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "न जहाति मृतं वापि सर्वव्यापी धनञ्जयः ।\nएते नाडीषु सर्वासु भ्रमन्ते जीवजन्तवः ॥ २६॥",
     "iast": "na jahāti mṛtaṃ vāpi sarvavyāpī dhanañjayaḥ |\nete nāḍīṣu sarvāsu bhramante jīvajantavaḥ || 26||"

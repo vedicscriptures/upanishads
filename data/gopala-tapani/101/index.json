@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 101
+    },
     "number": 101,
     "text": "ब्रह्मणे ब्रह्मपुत्रेभ्यो नारदात्तु श्रुतं मुने ।\nतथा प्रोक्तं तु गान्धर्वि गच्छ त्वं स्वालयान्तिकम् ॥ २०॥",
     "iast": "brahmaṇe brahmaputrebhyo nāradāttu śrutaṃ mune |\ntathā proktaṃ tu gāndharvi gaccha tvaṃ svālayāntikam || 20||"

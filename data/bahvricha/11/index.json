@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bahvricha",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "॥ इति  बह्वृचोपनिषत्  ॥",
     "iast": "|| iti  bahvṛcopaniṣat  ||"

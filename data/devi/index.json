@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "devi",
+        "veda": "Atharvaveda"
+    },
     "id": "devi",
     "title": "Devi Upanishad",
     "name": "देव्युपनिषत्",

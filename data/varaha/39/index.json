@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "सत्यज्ञानानन्दपूर्णलक्षणं तमसः परम् ।\nब्रह्मानन्दं सदा पश्यन्कथं बध्येत कर्मणा ॥ १६॥",
     "iast": "satyajñānānandapūrṇalakṣaṇaṃ tamasaḥ param |\nbrahmānandaṃ sadā paśyankathaṃ badhyeta karmaṇā || 16||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "hamsa",
     "title": "Hamsa Upanishad",
     "name": "हंसोपनिषद्",

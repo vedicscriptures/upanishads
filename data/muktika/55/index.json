@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "ऐतरेयकौषीतकीनादबिन्द्वात्मप्रबोधनिर्वाण\nमुद्गलाक्षमालिकात्रिपुरासौभाग्यबह्वृचा\nनामृग्वेदगतानां दशसंख्याकानामुपनिषदां\nवाङ्मे मनसीति शान्तिः ॥ १॥",
     "iast": "aitareyakauṣītakīnādabindvātmaprabodhanirvāṇa\nmudgalākṣamālikātripurāsaubhāgyabahvṛcā\nnāmṛgvedagatānāṃ daśasaṃkhyākānāmupaniṣadāṃ\nvāṅme manasīti śāntiḥ || 1||"

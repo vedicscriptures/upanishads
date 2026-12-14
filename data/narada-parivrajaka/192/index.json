@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 192
+    },
     "number": 192,
     "text": "गुरूणां च हिते युक्तस्तत्र संवत्सरं वसेत् ।\nनियमेष्वप्रमात्तस्तु यमेषु च सदाभवेत् ॥ २६॥",
     "iast": "gurūṇāṃ ca hite yuktastatra saṃvatsaraṃ vaset |\nniyameṣvapramāttastu yameṣu ca sadābhavet || 26||"

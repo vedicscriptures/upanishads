@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "॥ 1.3 तृतीय: खण्ड:॥\nतद्योगं च द्विधा विद्धि पूर्वोत्तरविभागतः ।\nपूर्वं तु तारकं विद्यादमनस्कं तदुत्तरमिति ।\nतारकं द्विविधम् ।\nमूर्तितारकममूर्तितारकमिति ।\nयदिन्द्रियान्तं तन्मूर्तितारकम् ।\nयद्भ्रूयुगातीतं तदमूर्तितारकमिति ॥१॥",
     "iast": "|| 1.3 tṛtīya: khaṇḍa:||\ntadyogaṃ ca dvidhā viddhi pūrvottaravibhāgataḥ |\npūrvaṃ tu tārakaṃ vidyādamanaskaṃ taduttaramiti |\ntārakaṃ dvividham |\nmūrtitārakamamūrtitārakamiti |\nyadindriyāntaṃ tanmūrtitārakam |\nyadbhrūyugātītaṃ tadamūrtitārakamiti ||1||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 99
+    },
     "number": 99,
     "text": "मायादिरपि वैदुष्ट्यं रामादिश्च श्रियःपदम् ।\nमदनेनापि संयुक्तः स मोहयति मेदिनीम् ॥ ८८॥",
     "iast": "māyādirapi vaiduṣṭyaṃ rāmādiśca śriyaḥpadam |\nmadanenāpi saṃyuktaḥ sa mohayati medinīm || 88||"

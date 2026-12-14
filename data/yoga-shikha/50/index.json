@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "पश्चात्पुण्येन लभते सिद्धेन सह सङ्गतिम् ।\nततः सिद्धस्य कृपया योगी भवति नान्यथा ॥ १.५०॥",
     "iast": "paścātpuṇyena labhate siddhena saha saṅgatim |\ntataḥ siddhasya kṛpayā yogī bhavati nānyathā || 1.50||"

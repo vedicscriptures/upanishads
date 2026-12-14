@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "अम्बितम इति मन्त्रस्य गृत्समद ऋषिः ।\nअनुष्टुप् छन्दः ।\nसरस्वती देवता ।\nऐमिति बीजशक्तिः कीलकम् ।\nमन्त्रेण न्यासः ।\nनामरूपात्मकं सर्वं यस्यामावेश्य तं पुनः ।\nध्यायन्ति ब्रह्मरूपैका सा मां पातु सरस्वती ॥\nऐं अम्बितमे नदीतमे देवितमे सरस्वती ।\nअप्रशस्ता इव स्मसि प्रशस्तिमम्ब नस्कृधि ॥ २.१० ॥",
     "iast": "ambitama iti mantrasya gṛtsamada ṛṣiḥ |\nanuṣṭup chandaḥ |\nsarasvatī devatā |\naimiti bījaśaktiḥ kīlakam |\nmantreṇa nyāsaḥ |\nnāmarūpātmakaṃ sarvaṃ yasyāmāveśya taṃ punaḥ |\ndhyāyanti brahmarūpaikā sā māṃ pātu sarasvatī ||\naiṃ ambitame nadītame devitame sarasvatī |\napraśastā iva smasi praśastimamba naskṛdhi || 2.10 ||"

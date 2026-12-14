@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "तदुपायं लक्ष्यत्रयावलोकनम् ॥५॥",
     "iast": "tadupāyaṃ lakṣyatrayāvalokanam ||5||"

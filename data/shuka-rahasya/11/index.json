@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "कृतकृत्यः शुकस्तत्र समागत्य सुभक्तिमान् । तस्मात्स प्रणवं लब्ध्वा पुनरित्यब्रवीच्छिवम् ॥ १० ॥",
     "iast": "kṛtakṛtyaḥ śukastatra samāgatya subhaktimān | tasmātsa praṇavaṃ labdhvā punarityabravīcchivam || 10 ||"

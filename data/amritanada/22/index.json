@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "ओमित्येकाक्षरं ब्रह्म ओमित्येकेन रेचयेत् ।\nदिव्यमन्त्रेण बहुधा कुर्यादात्ममलच्युतिम् ॥ २१ ॥",
     "iast": "omityekākṣaraṃ brahma omityekena recayet |\ndivyamantreṇa bahudhā kuryādātmamalacyutim || 21 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 148
+    },
     "number": 148,
     "text": "विचारणाशुभेच्छाभ्यामिन्द्रियार्थेषु रक्तता ।\nयत्र सा तनुतामेति प्रोच्यते तनुमानसी ॥ ५॥",
     "iast": "vicāraṇāśubhecchābhyāmindriyārtheṣu raktatā |\nyatra sā tanutāmeti procyate tanumānasī || 5||"

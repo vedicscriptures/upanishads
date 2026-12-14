@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "isha",
+        "veda": "Shukla Yajurveda",
+        "unit": "mantra",
+        "passage": 1
+    },
     "number": 1,
     "text": "ॐ ईशा वास्यमिदँ सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥ १ ॥",
     "iast": "oṃ īśā vāsyamidam̐ sarvaṃ yatkiñca jagatyāṃ jagat |\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasyasviddhanam || 1 ||"

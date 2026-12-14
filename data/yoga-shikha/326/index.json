@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 326
+    },
     "number": 326,
     "text": "भूतलोका दिशः क्षेत्राः समुद्राः पर्वताः शिलाः ।\nद्वीपाश्च निम्नगा वेदाः शास्त्रविद्याकलाक्षराः ॥ ११॥",
     "iast": "bhūtalokā diśaḥ kṣetrāḥ samudrāḥ parvatāḥ śilāḥ |\ndvīpāśca nimnagā vedāḥ śāstravidyākalākṣarāḥ || 11||"

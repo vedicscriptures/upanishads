@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "पाशं छित्त्वा यथा हंसो निर्विशङ्कं खमुत्क्रमेत् ।\nछिन्नपाशस्तथा जीवः संसारं तरते सदा ॥ २२ ॥",
     "iast": "pāśaṃ chittvā yathā haṃso nirviśaṅkaṃ khamutkramet |\nchinnapāśastathā jīvaḥ saṃsāraṃ tarate sadā || 22 ||"

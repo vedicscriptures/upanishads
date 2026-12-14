@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 279
+    },
     "number": 279,
     "text": "चित्राख्या सीविनि नाडी शुक्लमोचनकारणी ।\nनाडीचक्रमिति प्रोक्तं बिन्दुरूपमतः शृणु ॥ २७॥",
     "iast": "citrākhyā sīvini nāḍī śuklamocanakāraṇī |\nnāḍīcakramiti proktaṃ bindurūpamataḥ śṛṇu || 27||"

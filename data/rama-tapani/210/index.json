@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 210
+    },
     "number": 210,
     "text": "॥ पञ्चमोखण्डः ॥",
     "iast": "|| pañcamokhaṇḍaḥ ||"

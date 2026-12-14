@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 286
+    },
     "number": 286,
     "text": "बीजरूपस्थितं जाग्रद्बीजजाग्रत्तदुच्यते ।\nएषा ज्ञप्तेर्नवावस्था त्वजाग्रत्संस्थितिं श्रुणु ॥ ११॥",
     "iast": "bījarūpasthitaṃ jāgradbījajāgrattaducyate |\neṣā jñapternavāvasthā tvajāgratsaṃsthitiṃ śruṇu || 11||"

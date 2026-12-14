@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 513
+    },
     "number": 513,
     "text": "इदमस्तु ममेत्यन्तमिच्छां प्रार्थनयान्विताम् ।\nतां तीक्ष्णां शृङ्खलां विद्धि दुःखजन्मभयप्रदाम् ॥ ५१॥",
     "iast": "idamastu mametyantamicchāṃ prārthanayānvitām |\ntāṃ tīkṣṇāṃ śṛṅkhalāṃ viddhi duḥkhajanmabhayapradām || 51||"

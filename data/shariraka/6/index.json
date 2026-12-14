@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shariraka",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "अहं कर्ताऽस्म्यहं भोक्ताऽस्म्यहं वक्ताऽभिमानवान् ।\nएते गुणा राजसस्य प्रोच्यन्ते ब्रह्मवित्तमैः ॥ ३॥",
     "iast": "ahaṃ kartā'smyahaṃ bhoktā'smyahaṃ vaktā'bhimānavān |\nete guṇā rājasasya procyante brahmavittamaiḥ || 3||"

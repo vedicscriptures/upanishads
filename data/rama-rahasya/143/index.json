@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 143
+    },
     "number": 143,
     "text": "व्यञ्जनैः स्वरसंयोगं विद्धि तत्प्राणयोजनम् ।\nरेफो ज्योतिर्मये तस्मात्कृतमाकरयोजनम् ॥ ५॥",
     "iast": "vyañjanaiḥ svarasaṃyogaṃ viddhi tatprāṇayojanam |\nrepho jyotirmaye tasmātkṛtamākarayojanam || 5||"

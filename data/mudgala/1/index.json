@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "ॐ वाङ् मे मनसि प्रतिष्ठिता मनो मे वाचि प्रतिष्ठितमाविरावीर्म एधि ॥\nवेदस्य म आणीस्थः । श्रुतं मे मा प्रहासीरनेनाधीते नाहोरात्रान्सन्दधाम्यृतं वदिष्यामि सत्यं वदिष्यामि ॥\nतन्मामवतु तद्वक्तारमवतु अवतु मामवतु वक्तारमवतु वक्तारम् ॥",
     "iast": "oṃ vāṅ me manasi pratiṣṭhitā mano me vāci pratiṣṭhitamāvirāvīrma edhi ||\nvedasya ma āṇīsthaḥ | śrutaṃ me mā prahāsīranenādhīte nāhorātrānsandadhāmyṛtaṃ vadiṣyāmi satyaṃ vadiṣyāmi ||\ntanmāmavatu tadvaktāramavatu avatu māmavatu vaktāramavatu vaktāram ||"

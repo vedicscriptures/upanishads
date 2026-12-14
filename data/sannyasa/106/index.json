@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 106
+    },
     "number": 106,
     "text": "प्रवृत्तिर्द्विविधा प्रोक्ता मार्जारी चैव वानरी ।\nज्ञानाभ्यासवतामोतुर्वानरीभाक्त्वमेव च ॥ १०१॥",
     "iast": "pravṛttirdvividhā proktā mārjārī caiva vānarī |\njñānābhyāsavatāmoturvānarībhāktvameva ca || 101||"

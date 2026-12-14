@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 96
+    },
     "number": 96,
     "text": "कुहोः क्षुद्देवता प्रोक्ता गान्धारी चन्द्रदेवता ।\nशङ्खिन्याश्चन्द्रमास्तद्वत्पयस्विन्याः प्रजापतिः ॥ ३८॥",
     "iast": "kuhoḥ kṣuddevatā proktā gāndhārī candradevatā |\nśaṅkhinyāścandramāstadvatpayasvinyāḥ prajāpatiḥ || 38||"

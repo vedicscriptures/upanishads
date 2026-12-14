@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 195
+    },
     "number": 195,
     "text": "शुद्धं सूक्ष्मं निराकारं निर्विकारं निरञ्जनम् ।\nअनन्तमपरिच्छेद्यमनूपममनामयम् ॥ १७॥",
     "iast": "śuddhaṃ sūkṣmaṃ nirākāraṃ nirvikāraṃ nirañjanam |\nanantamaparicchedyamanūpamamanāmayam || 17||"

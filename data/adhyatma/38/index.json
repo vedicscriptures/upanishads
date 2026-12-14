@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "अनादाविह संसारे सञ्चिताः कर्मकोटयः ।\nअनेन विलयं यान्ति शुद्धो धर्मो विवर्धते ॥ ३७ ॥",
     "iast": "anādāviha saṃsāre sañcitāḥ karmakoṭayaḥ |\nanena vilayaṃ yānti śuddho dharmo vivardhate || 37 ||"

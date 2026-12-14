@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "भासमानमिदं सर्वं मानरूपं परं पदम् ।\nपश्यन्वेदान्तमानेन सद्य एव विमुच्यते ॥ १४॥",
     "iast": "bhāsamānamidaṃ sarvaṃ mānarūpaṃ paraṃ padam |\npaśyanvedāntamānena sadya eva vimucyate || 14||"

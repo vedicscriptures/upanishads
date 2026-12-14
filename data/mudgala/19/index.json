@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "य इमं सृष्टियज्ञं जानाति मोक्षप्रकारं च सर्वमायुरेति ॥७॥",
     "iast": "ya imaṃ sṛṣṭiyajñaṃ jānāti mokṣaprakāraṃ ca sarvamāyureti ||7||"

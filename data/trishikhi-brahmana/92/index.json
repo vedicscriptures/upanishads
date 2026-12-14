@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 92
+    },
     "number": 92,
     "text": "पादाङ्गुष्ठमिति प्राणस्थानानि द्विजसत्तम । अपानश्चरति ब्रह्मन्गुदमेढ्रोरुजानुषु ॥ २.८०॥",
     "iast": "pādāṅguṣṭhamiti prāṇasthānāni dvijasattama | apānaścarati brahmangudameḍhrorujānuṣu || 2.80||"

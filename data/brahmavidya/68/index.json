@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 68
+    },
     "number": 68,
     "text": "पञ्चकर्मेन्द्रियैरुक्ताः क्रियाशक्तिबलोद्यताः  । नागः कूर्मश्च कृकरो देवदत्तो धनञ्जयः ॥ ६७ ॥",
     "iast": "pañcakarmendriyairuktāḥ kriyāśaktibalodyatāḥ  | nāgaḥ kūrmaśca kṛkaro devadatto dhanañjayaḥ || 67 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "ब्रह्मणोऽव्यक्तम् । अव्यक्तान्महत् । महतोऽहङ्कारः । अहङ्कारात्पञ्चतन्मात्राणि । पञ्चतन्मात्रेभ्यः पञ्चमहाभूतानि । पञ्चमहाभूतेभ्योऽखिलं जगत् ॥३॥",
     "iast": "brahmaṇo'vyaktam | avyaktānmahat | mahato'haṅkāraḥ | ahaṅkārātpañcatanmātrāṇi | pañcatanmātrebhyaḥ pañcamahābhūtāni | pañcamahābhūtebhyo'khilaṃ jagat ||3||"

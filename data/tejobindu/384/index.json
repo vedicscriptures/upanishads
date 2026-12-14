@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 384
+    },
     "number": 384,
     "text": "न वारपक्षमासादि वत्सरं न च चञ्चलम् ।\nन ब्रह्मलोको वैकुण्ठो न कैलासो न चान्यकः ॥ १८ ॥",
     "iast": "na vārapakṣamāsādi vatsaraṃ na ca cañcalam |\nna brahmaloko vaikuṇṭho na kailāso na cānyakaḥ || 18 ||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "prashna",
+        "veda": "Atharvaveda"
+    },
     "id": "prashna",
     "title": "Prashna Upanishad",
     "name": "प्रश्नोपनिषत्",

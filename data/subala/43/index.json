@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "माता पिता भ्राता निवासः शरणं सुहृद्गतिर्नारायणः ॥ ४ ॥",
     "iast": "mātā pitā bhrātā nivāsaḥ śaraṇaṃ suhṛdgatirnārāyaṇaḥ || 4 ||"

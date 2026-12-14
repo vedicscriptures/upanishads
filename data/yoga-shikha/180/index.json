@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 180
+    },
     "number": 180,
     "text": "शृणु ब्रह्मन्प्रवक्ष्यामि गोपनीयं प्रयत्नतः ।\nद्वादशाब्दं तु शुश्रूषां यः कुर्यादप्रमादतः ॥ २॥",
     "iast": "śṛṇu brahmanpravakṣyāmi gopanīyaṃ prayatnataḥ |\ndvādaśābdaṃ tu śuśrūṣāṃ yaḥ kuryādapramādataḥ || 2||"

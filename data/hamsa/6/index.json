@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "सर्वेषु देहेषु व्याप्तो वर्तते । यथा ह्यग्निः काष्ठेषु तिलेषु तैलमिव तं विदित्वा मृत्युमत्येति ॥ ५ ॥",
     "iast": "sarveṣu deheṣu vyāpto vartate | yathā hyagniḥ kāṣṭheṣu tileṣu tailamiva taṃ viditvā mṛtyumatyeti || 5 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 360
+    },
     "number": 360,
     "text": "आस्थामात्रमनन्तानां दुःखानामाकरं विदुः ।\nअनास्थामात्रमभितः सुखानामालयं विदुः ॥ ८५॥",
     "iast": "āsthāmātramanantānāṃ duḥkhānāmākaraṃ viduḥ |\nanāsthāmātramabhitaḥ sukhānāmālayaṃ viduḥ || 85||"

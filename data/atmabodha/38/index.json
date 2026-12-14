@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "तथाऽज्ञानावृतो देही ब्रह्म नास्तीति मन्यते । यथामृतं विषाद्भिन्नं विषदोषैर्न लिप्यते ॥ २७॥",
     "iast": "tathā'jñānāvṛto dehī brahma nāstīti manyate | yathāmṛtaṃ viṣādbhinnaṃ viṣadoṣairna lipyate || 27||"

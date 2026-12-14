@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 409
+    },
     "number": 409,
     "text": "चैतन्यमात्रमोङ्कारं ब्रह्मैव सकलं स्वयम् ।\nअहमेव जगत्सर्वमहमेव परं पदम् ॥ ४३ ॥",
     "iast": "caitanyamātramoṅkāraṃ brahmaiva sakalaṃ svayam |\nahameva jagatsarvamahameva paraṃ padam || 43 ||"

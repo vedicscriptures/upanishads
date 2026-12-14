@@ -1,4 +1,14 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katha",
+        "veda": "Krishna Yajurveda",
+        "unit": "mantra",
+        "passage": 92,
+        "adhyaya": 2,
+        "valli": 2,
+        "number_in_valli": 6
+    },
     "number": 92,
     "adhyaya": 2,
     "valli": 2,

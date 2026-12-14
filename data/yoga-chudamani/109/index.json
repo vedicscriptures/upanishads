@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 109
+    },
     "number": 109,
     "text": "प्राणायामो भवेदेवं पातकेन्धनपावकः ।\nभवोदधिमहासेतुः प्रोच्यते योगिभिः सदा ॥ १०८॥",
     "iast": "prāṇāyāmo bhavedevaṃ pātakendhanapāvakaḥ |\nbhavodadhimahāsetuḥ procyate yogibhiḥ sadā || 108||"

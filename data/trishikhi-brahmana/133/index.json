@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 133
+    },
     "number": 133,
     "text": "अङ्गुष्ठादिस्वावयवस्फुरणादशनैरपि । अरिष्टैर्जीवितस्यापि जानीयात्क्शयमात्मनः ॥१२१॥",
     "iast": "aṅguṣṭhādisvāvayavasphuraṇādaśanairapi | ariṣṭairjīvitasyāpi jānīyātkśayamātmanaḥ ||121||"

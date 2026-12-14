@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "एकान्तध्यानयोगाच्च मनःस्पन्दो निरुध्यते । ओङ्कारोच्चारणप्रान्तशब्दतत्त्वानुभावनात् । सुषुप्ते संविदा ज्ञाते प्राणस्पन्दो निरुध्यते ॥ १.७.२९॥",
     "iast": "ekāntadhyānayogācca manaḥspando nirudhyate | oṅkāroccāraṇaprāntaśabdatattvānubhāvanāt | suṣupte saṃvidā jñāte prāṇaspando nirudhyate || 1.7.29||"

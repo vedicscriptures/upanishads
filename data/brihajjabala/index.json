@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda"
+    },
     "id": "brihajjabala",
     "title": "Brihajjabala Upanishad",
     "name": "बृहज्जाबालोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "सा हि वाचामगम्यत्वादसत्तामिव शाश्वतीम् ।\nनैरात्मसिद्धात्मदशामुपयातैव शिष्यते ॥ २८॥",
     "iast": "sā hi vācāmagamyatvādasattāmiva śāśvatīm |\nnairātmasiddhātmadaśāmupayātaiva śiṣyate || 28||"

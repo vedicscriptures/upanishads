@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 119
+    },
     "number": 119,
     "text": "स्नुहिपत्रनिभं शस्त्रं सुतीक्ष्णं स्निग्धनिर्मलम् ।\nसमादाय ततस्तेन रोममात्रं समुच्छिनेत् ॥ २९॥",
     "iast": "snuhipatranibhaṃ śastraṃ sutīkṣṇaṃ snigdhanirmalam |\nsamādāya tatastena romamātraṃ samucchinet || 29||"

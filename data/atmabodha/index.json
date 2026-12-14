@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda"
+    },
     "id": "atmabodha",
     "title": "Atmabodha Upanishad",
     "name": "आत्मबोधोपनिषत्",

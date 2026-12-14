@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 361
+    },
     "number": 361,
     "text": "वासनातन्तुबद्धोऽयं लोको विपरिवर्तते ।\nसा प्रसिद्धातिदुःखाय सुखायोच्छेदमागता ॥ ८६॥",
     "iast": "vāsanātantubaddho'yaṃ loko viparivartate |\nsā prasiddhātiduḥkhāya sukhāyocchedamāgatā || 86||"

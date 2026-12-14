@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 363
+    },
     "number": 363,
     "text": "स्पर्शं रूपं रसं गन्धं कोशाः पञ्च मनोभवाः ।\nजाग्रत्स्वप्नसुषुप्त्यादि मनोमयरितीरितम् ॥ १०३ ॥",
     "iast": "sparśaṃ rūpaṃ rasaṃ gandhaṃ kośāḥ pañca manobhavāḥ |\njāgratsvapnasuṣuptyādi manomayaritīritam || 103 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 196
+    },
     "number": 196,
     "text": "द्वाविमौ न विरज्येते विपरीतेन कर्मणा ।\nनिरारम्भो गृहस्थश्च कार्यवांश्चैव भिक्षुकः ॥ ६.३०॥",
     "iast": "dvāvimau na virajyete viparītena karmaṇā |\nnirārambho gṛhasthaśca kāryavāṃścaiva bhikṣukaḥ || 6.30||"

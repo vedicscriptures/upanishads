@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "परिपूर्णं स्वरूपं तत्सत्यं कमलसंभव ।\nसकलं निष्कलं चैव पूर्णत्वाच्च तदेव हि ॥ १९॥",
     "iast": "paripūrṇaṃ svarūpaṃ tatsatyaṃ kamalasaṃbhava |\nsakalaṃ niṣkalaṃ caiva pūrṇatvācca tadeva hi || 19||"

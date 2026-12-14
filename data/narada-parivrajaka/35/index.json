@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "कुटुम्बं पुत्रदारांश्च वेदाङ्गानि च सर्वशः ।\nयज्ञं यज्ञोपवीतं च त्यक्त्वा गूढश्चरीद्यतिः ॥ ३२॥",
     "iast": "kuṭumbaṃ putradārāṃśca vedāṅgāni ca sarvaśaḥ |\nyajñaṃ yajñopavītaṃ ca tyaktvā gūḍhaścarīdyatiḥ || 32||"

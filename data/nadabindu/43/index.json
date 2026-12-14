@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "मकरन्दं पिबन्भृङ्गो गन्धान्नापेक्षते तथा ।\nनादासक्तं सदा चित्तं विषयं न हि काङ्क्षति ॥ ४२ ॥",
     "iast": "makarandaṃ pibanbhṛṅgo gandhānnāpekṣate tathā |\nnādāsaktaṃ sadā cittaṃ viṣayaṃ na hi kāṅkṣati || 42 ||"

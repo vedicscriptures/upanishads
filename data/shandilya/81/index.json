@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 81
+    },
     "number": 81,
     "text": "एवं यः सततं ध्यायेद्देवदेवं सनातनम् । स मुक्तः सर्वपापेभ्यो निःश्रेयसमवाप्नुयात् ॥ ४॥",
     "iast": "evaṃ yaḥ satataṃ dhyāyeddevadevaṃ sanātanam | sa muktaḥ sarvapāpebhyo niḥśreyasamavāpnuyāt || 4||"

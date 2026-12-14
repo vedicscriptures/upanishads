@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "हुंकारं चात्र रामस्य मालमन्त्रोऽधुनेरितः ।\nतारो नतिश्च निद्रायाः स्मृतिर्भेदश्च कामिका ॥ ५७॥",
     "iast": "huṃkāraṃ cātra rāmasya mālamantro'dhuneritaḥ |\ntāro natiśca nidrāyāḥ smṛtirbhedaśca kāmikā || 57||"

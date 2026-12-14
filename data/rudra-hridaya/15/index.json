@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "अस्य त्रैलोक्यवृक्षस्य भूमौ विटपशाखिनः ।\nअग्रं मध्यं तथा मूलं विष्णुब्रह्ममहेश्वराः ॥ १४॥",
     "iast": "asya trailokyavṛkṣasya bhūmau viṭapaśākhinaḥ |\nagraṃ madhyaṃ tathā mūlaṃ viṣṇubrahmamaheśvarāḥ || 14||"

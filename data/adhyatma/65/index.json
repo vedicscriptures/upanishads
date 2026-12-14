@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 65
+    },
     "number": 65,
     "text": "सत्समृद्धं स्वतःसिद्धं शुद्धं बुद्धमनोदृशम् ।\nएकमेवाद्वयं ब्रह्म नेह नानास्ति किञ्चन ॥ ६४ ॥",
     "iast": "satsamṛddhaṃ svataḥsiddhaṃ śuddhaṃ buddhamanodṛśam |\nekamevādvayaṃ brahma neha nānāsti kiñcana || 64 ||"

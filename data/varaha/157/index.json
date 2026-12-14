@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 157
+    },
     "number": 157,
     "text": "पञ्चभूमिं समारुह्य सुषुप्तिपदनामिकाम् ।\nशान्ताशेषविशेषांशस्तिष्ठत्यद्वैतमात्रके ॥ १४॥",
     "iast": "pañcabhūmiṃ samāruhya suṣuptipadanāmikām |\nśāntāśeṣaviśeṣāṃśastiṣṭhatyadvaitamātrake || 14||"

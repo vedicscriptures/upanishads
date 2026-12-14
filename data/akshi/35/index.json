@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "चित्तं तु शरदभ्रांशविलयं प्रविलीयते ।\nसत्त्वावशेष एवास्ते पञ्चमीं भूमिकां गतः ॥ 33॥",
     "iast": "cittaṃ tu śaradabhrāṃśavilayaṃ pravilīyate |\nsattvāvaśeṣa evāste pañcamīṃ bhūmikāṃ gataḥ || 33||"

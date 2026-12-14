@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "प्रभाशून्यं मनःशून्यं बुद्धिशून्यं निरामयम् ।\nसर्वशून्यं निराभासं समाधिरभिधीयते ॥ १७॥",
     "iast": "prabhāśūnyaṃ manaḥśūnyaṃ buddhiśūnyaṃ nirāmayam |\nsarvaśūnyaṃ nirābhāsaṃ samādhirabhidhīyate || 17||"

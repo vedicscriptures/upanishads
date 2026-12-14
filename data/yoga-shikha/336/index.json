@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 336
+    },
     "number": 336,
     "text": "अनाहतस्य शब्दस्य तस्य शब्दस्य यो ध्वनिः ।\nध्वनेरन्तर्गतं ज्योतिर्ज्योतिषोऽन्तर्गतं मनः ।\nतन्मनो विलयं याति तद्विष्णोः परमं पदम् ॥ २१॥",
     "iast": "anāhatasya śabdasya tasya śabdasya yo dhvaniḥ |\ndhvanerantargataṃ jyotirjyotiṣo'ntargataṃ manaḥ |\ntanmano vilayaṃ yāti tadviṣṇoḥ paramaṃ padam || 21||"

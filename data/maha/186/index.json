@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 186
+    },
     "number": 186,
     "text": "यथा कटकशब्दार्थः पृथग्भावो न काञ्चनात् ।\nन हेमकटकात्तद्वज्जगच्छब्दार्थता परा ॥ ४६॥",
     "iast": "yathā kaṭakaśabdārthaḥ pṛthagbhāvo na kāñcanāt |\nna hemakaṭakāttadvajjagacchabdārthatā parā || 46||"

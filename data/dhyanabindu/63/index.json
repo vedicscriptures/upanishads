@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 63
+    },
     "number": 63,
     "text": "अस्याः सङ्कल्पमात्रेण नरः पापैः प्रमुच्यते ।\nअनया सदृशी विद्या अनया सदृशो जपः ॥ ६४ ॥",
     "iast": "asyāḥ saṅkalpamātreṇa naraḥ pāpaiḥ pramucyate |\nanayā sadṛśī vidyā anayā sadṛśo japaḥ || 64 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 92
+    },
     "number": 92,
     "text": "तल्लयाच्छुद्धाद्वैतसिद्धिर्भेदाभावात् ।\nएतदेव परमतत्त्वम् ॥६॥",
     "iast": "tallayācchuddhādvaitasiddhirbhedābhāvāt |\netadeva paramatattvam ||6||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 65
+    },
     "number": 65,
     "text": "भैक्षेण वर्तयेन्नित्यं नैकान्नाशी भवेत्क्वचित् ।\nनिरीक्षन्ते त्वनुद्विग्नास्तद्गृहं यत्नतो व्रजेत् ॥ ६०॥",
     "iast": "bhaikṣeṇa vartayennityaṃ naikānnāśī bhavetkvacit |\nnirīkṣante tvanudvignāstadgṛhaṃ yatnato vrajet || 60||"

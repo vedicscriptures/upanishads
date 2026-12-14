@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "इति य इदमधीते सोऽपि कृतकृत्यो भवति । सुरापानात्पूतो भवति ।\nस्वर्णस्तेयात्पूतो भवति । ब्रह्महत्यात्पूतो भवति ।\nकृत्याकृत्यात्पूतो भवति । एवं विदित्वा स्वेच्छाचारपरो\nभूयादोंसत्यमित्युपनिषत् ॥",
     "iast": "iti ya idamadhīte so'pi kṛtakṛtyo bhavati | surāpānātpūto bhavati |\nsvarṇasteyātpūto bhavati | brahmahatyātpūto bhavati |\nkṛtyākṛtyātpūto bhavati | evaṃ viditvā svecchācāraparo\nbhūyādoṃsatyamityupaniṣat ||"

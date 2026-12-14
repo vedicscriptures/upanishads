@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 98
+    },
     "number": 98,
     "text": "अज्ञानमेव न कुतो जगतः प्रसङ्गो\nजीवेशदेशिकविकल्पकथातिदूरे ।\nएकान्तकेवलचिदेकरसस्वभावे\nब्रह्मैव केवलमहं परिपूर्णमस्मि ॥ ७३॥",
     "iast": "ajñānameva na kuto jagataḥ prasaṅgo\njīveśadeśikavikalpakathātidūre |\nekāntakevalacidekarasasvabhāve\nbrahmaiva kevalamahaṃ paripūrṇamasmi || 73||"

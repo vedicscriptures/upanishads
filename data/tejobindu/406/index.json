@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 406
+    },
     "number": 406,
     "text": "नित्यनिर्मलरूपात्मा ह्यात्मनोऽन्यन्न किञ्चन ।\nअणुमात्रलसद्रूपमणुमात्रमिदं जगत् ॥ ४० ॥",
     "iast": "nityanirmalarūpātmā hyātmano'nyanna kiñcana |\naṇumātralasadrūpamaṇumātramidaṃ jagat || 40 ||"

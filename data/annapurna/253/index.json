@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 253
+    },
     "number": 253,
     "text": "अपानश्चन्द्रमा देहमाप्याययति सुव्रत ।\nप्राणः सूर्योऽग्निरथ वा पचत्यनत्रिदं वपुः ॥ 29॥",
     "iast": "apānaścandramā dehamāpyāyayati suvrata |\nprāṇaḥ sūryo'gniratha vā pacatyanatridaṃ vapuḥ || 29||"

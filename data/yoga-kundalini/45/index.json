@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "अधोगतिमपानं वै ऊर्ध्वगं कुरुते बलात् ।\nआकुञ्चनेन तं प्राहुर्मूलबन्धोऽयमुच्यते ॥ ४२॥",
     "iast": "adhogatimapānaṃ vai ūrdhvagaṃ kurute balāt |\nākuñcanena taṃ prāhurmūlabandho'yamucyate || 42||"

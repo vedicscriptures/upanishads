@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "जीववाची नमो नाम चात्मारामेति गीयते ।\nतदात्मिका या चतुर्थी तथा मायेति गीयते ॥ १॥",
     "iast": "jīvavācī namo nāma cātmārāmeti gīyate |\ntadātmikā yā caturthī tathā māyeti gīyate || 1||"

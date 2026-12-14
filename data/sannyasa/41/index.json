@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "मनसा मनसि च्छिन्ने निरहंकारं गते ।\nभावेन गलिते भावे स्वस्थस्तिष्ठामि केवलः ॥ ३६॥",
     "iast": "manasā manasi cchinne nirahaṃkāraṃ gate |\nbhāvena galite bhāve svasthastiṣṭhāmi kevalaḥ || 36||"

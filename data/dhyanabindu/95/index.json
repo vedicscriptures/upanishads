@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 95
+    },
     "number": 95,
     "text": "यदाऽग्नेयदले विश्रमते तदाग्नेयदलं रक्तवर्णं तदा निद्रालस्यमतिर्भवति ॥ ९३-३ ॥",
     "iast": "yadā'gneyadale viśramate tadāgneyadalaṃ raktavarṇaṃ tadā nidrālasyamatirbhavati || 93-3 ||"

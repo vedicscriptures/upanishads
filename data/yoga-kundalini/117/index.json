@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 117
+    },
     "number": 117,
     "text": "यदिदं लभ्यते शास्त्रं तदा विद्यां समाश्रयेत् ।\nततस्तदोदितां सिद्धिमाशु तां लभते मुनिः ॥ २७॥",
     "iast": "yadidaṃ labhyate śāstraṃ tadā vidyāṃ samāśrayet |\ntatastadoditāṃ siddhimāśu tāṃ labhate muniḥ || 27||"

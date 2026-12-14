@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 267
+    },
     "number": 267,
     "text": "अखण्डैकरसो वाहमानन्दोऽस्मीति वर्जितः ।\nसर्वातीतस्वभावात्मा नादान्तर्ज्योतिरेव सः ॥ ७ ॥",
     "iast": "akhaṇḍaikaraso vāhamānando'smīti varjitaḥ |\nsarvātītasvabhāvātmā nādāntarjyotireva saḥ || 7 ||"

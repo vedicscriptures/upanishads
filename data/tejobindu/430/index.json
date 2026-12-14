@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 430
+    },
     "number": 430,
     "text": "अहमेव हरिः साक्षादहमेव सदाशिवः ।\nशुद्धचैतन्यभावोऽहं शुद्धसत्त्वानुभावनः ॥ ६४ ॥",
     "iast": "ahameva hariḥ sākṣādahameva sadāśivaḥ |\nśuddhacaitanyabhāvo'haṃ śuddhasattvānubhāvanaḥ || 64 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "यद्युत्तरोत्तराभावे पूर्वपूर्वं तु निष्फलम् ।\nनिवृत्तिः परमा तृप्तिरानन्दोऽनुपमः स्वतः ॥ २९ ॥",
     "iast": "yadyuttarottarābhāve pūrvapūrvaṃ tu niṣphalam |\nnivṛttiḥ paramā tṛptirānando'nupamaḥ svataḥ || 29 ||"

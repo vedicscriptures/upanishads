@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "कुण्डिकां चमसं शिक्यं त्रिविष्टमुपानहौ ।\nशीतोपघातिनीं कन्थां कौपीनाच्छादनं तथा ॥ १॥",
     "iast": "kuṇḍikāṃ camasaṃ śikyaṃ triviṣṭamupānahau |\nśītopaghātinīṃ kanthāṃ kaupīnācchādanaṃ tathā || 1||"

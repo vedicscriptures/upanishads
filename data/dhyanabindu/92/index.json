@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 92
+    },
     "number": 92,
     "text": "वक्षोन्यस्तहनुर्निपीड्य सुषिरं योनेश्च वामाङ्घ्रिणा हस्ताभ्यामनुधारयन्प्रविततं पादं तथा दक्षिणम् ।\nआपूर्य श्वसनेन कुक्षियुगलं बध्वा शनैरेचयेदेषा पातकनाशिनी ननु महामुद्रा नृणां प्रोच्यते ॥ ९३ ॥",
     "iast": "vakṣonyastahanurnipīḍya suṣiraṃ yoneśca vāmāṅghriṇā hastābhyāmanudhārayanpravitataṃ pādaṃ tathā dakṣiṇam |\nāpūrya śvasanena kukṣiyugalaṃ badhvā śanairecayedeṣā pātakanāśinī nanu mahāmudrā nṛṇāṃ procyate || 93 ||"

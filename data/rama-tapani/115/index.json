@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 115
+    },
     "number": 115,
     "text": "अथ हैनं भारद्वाजः पप्रच्छ याज्ञवल्क्यं\nकिं तारकं किं तारयतीति ॥ १ ॥",
     "iast": "atha hainaṃ bhāradvājaḥ papraccha yājñavalkyaṃ\nkiṃ tārakaṃ kiṃ tārayatīti || 1 ||"

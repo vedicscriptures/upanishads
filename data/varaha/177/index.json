@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 177
+    },
     "number": 177,
     "text": "शुको मुक्तो वामदेवोऽपि मुक्त\nस्ताभ्यां विना मुक्तिभाजो न सन्ति ।\nशुकमार्गं येऽनुसरन्ति धीराः\nसद्यो मुक्तास्ते भवन्तीह लोके ॥ ३४॥",
     "iast": "śuko mukto vāmadevo'pi mukta\nstābhyāṃ vinā muktibhājo na santi |\nśukamārgaṃ ye'nusaranti dhīrāḥ\nsadyo muktāste bhavantīha loke || 34||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 48
+    },
     "number": 48,
     "text": "सर्वं किंचिदिदं दृश्यं दृश्यते यज्जगद्गतम् ।\nचिन्निष्पन्दांशमात्रं तन्नान्यत्किंचन शाश्वतम् ॥ 47॥",
     "iast": "sarvaṃ kiṃcididaṃ dṛśyaṃ dṛśyate yajjagadgatam |\ncinniṣpandāṃśamātraṃ tannānyatkiṃcana śāśvatam || 47||"

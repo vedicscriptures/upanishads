@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "गुञ्जापुञ्जादि दह्येत नान्यारोपितवह्निना ।\nनान्यारोपितसंसारधर्मा नैवमहं भजे ॥ १५॥",
     "iast": "guñjāpuñjādi dahyeta nānyāropitavahninā |\nnānyāropitasaṃsāradharmā naivamahaṃ bhaje || 15||"

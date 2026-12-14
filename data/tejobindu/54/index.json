@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 54
+    },
     "number": 54,
     "text": "विद्वान्नित्यं सुखे तिष्ठेद्धिया चिद्रसपूर्णया ॥",
     "iast": "vidvānnityaṃ sukhe tiṣṭheddhiyā cidrasapūrṇayā ||"

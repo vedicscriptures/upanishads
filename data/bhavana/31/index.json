@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "अनन्यचित्तत्वेन च सिद्धिः ॥ ३०॥",
     "iast": "ananyacittatvena ca siddhiḥ || 30||"

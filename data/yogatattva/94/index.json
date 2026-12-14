@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 94
+    },
     "number": 94,
     "text": "त्रियक्षं वरदं रुद्रं तरुणादित्यसंनिभम् ।\nभस्मोद्धूलितसर्वाङ्गं सुप्रसन्नमनुस्मरन् ॥ ९३ ॥",
     "iast": "triyakṣaṃ varadaṃ rudraṃ taruṇādityasaṃnibham |\nbhasmoddhūlitasarvāṅgaṃ suprasannamanusmaran || 93 ||"

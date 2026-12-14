@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "गुल्फौ तु वृषणस्याधः सीवन्याः पार्श्वयोः क्षिपेत् । पादपार्श्वे तु पाणिभ्यां दृढं बध्वा सुनिश्चलम् । भद्रासनं भवेदेतत्सर्वव्याधिविषापहम् ॥ ८॥",
     "iast": "gulphau tu vṛṣaṇasyādhaḥ sīvanyāḥ pārśvayoḥ kṣipet | pādapārśve tu pāṇibhyāṃ dṛḍhaṃ badhvā suniścalam | bhadrāsanaṃ bhavedetatsarvavyādhiviṣāpaham || 8||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 221
+    },
     "number": 221,
     "text": "न शक्यते मनो जेतुं विना युक्तिमनिन्दिताम् ।\nशुद्धां संविदमाश्रित्यवीतरागः स्थिरो भव ॥ 4.90॥",
     "iast": "na śakyate mano jetuṃ vinā yuktimaninditām |\nśuddhāṃ saṃvidamāśrityavītarāgaḥ sthiro bhava || 4.90||"

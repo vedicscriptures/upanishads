@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "स्वप्ने स जीवः सुखदुःखभोक्ता स्वमायया कल्पितजीवलोके ।\nसुषुप्तिकाले सकले विलीने तमोऽभिभूतः सुखरूपमेति ॥ १३ ॥",
     "iast": "svapne sa jīvaḥ sukhaduḥkhabhoktā svamāyayā kalpitajīvaloke |\nsuṣuptikāle sakale vilīne tamo'bhibhūtaḥ sukharūpameti || 13 ||"

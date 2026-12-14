@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "परप्रेमास्पदतया मा न भूवमहं सदा ।\nभूयासमिति यो द्रष्टा सोऽहं विष्णुर्मुनीश्वर ॥ ८॥",
     "iast": "parapremāspadatayā mā na bhūvamahaṃ sadā |\nbhūyāsamiti yo draṣṭā so'haṃ viṣṇurmunīśvara || 8||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "savitri",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "ॐ शान्तिः शान्तिः शान्तिः ॥\nहरिः ॐ ॥",
     "iast": "oṃ śāntiḥ śāntiḥ śāntiḥ ||\nhariḥ oṃ ||"

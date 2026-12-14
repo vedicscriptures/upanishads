@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "तन्निरासस्तु निःसङ्कल्पक्षमालघ्वाहारप्रमादतातत्त्वसेवनम् ॥२॥",
     "iast": "tannirāsastu niḥsaṅkalpakṣamālaghvāhārapramādatātattvasevanam ||2||"

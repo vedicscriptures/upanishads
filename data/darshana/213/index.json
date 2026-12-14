@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 213
+    },
     "number": 213,
     "text": "अथवा तव वक्श्यामि धारणां मुनिपुङ्गव ।\nपुरुषे सर्वशास्तारं बोधानन्दमयं शिवम् ॥ ७॥",
     "iast": "athavā tava vakśyāmi dhāraṇāṃ munipuṅgava |\npuruṣe sarvaśāstāraṃ bodhānandamayaṃ śivam || 7||"

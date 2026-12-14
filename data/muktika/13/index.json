@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "ऋग्वेदादिविभागेन वेदाश्चत्वार ईरिताः ।\nतेषां शाखा ह्यनेकाः स्युस्तासूपनिषदस्तथा ॥ ११॥",
     "iast": "ṛgvedādivibhāgena vedāścatvāra īritāḥ |\nteṣāṃ śākhā hyanekāḥ syustāsūpaniṣadastathā || 11||"

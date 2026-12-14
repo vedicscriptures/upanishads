@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 123
+    },
     "number": 123,
     "text": "पुनः षण्मासमात्रेण नित्यं संघर्षणान्मुने ।\nभ्रूमध्यावधि चाप्येति तिर्यक्कणबिलावधिः ॥ ३३॥",
     "iast": "punaḥ ṣaṇmāsamātreṇa nityaṃ saṃgharṣaṇānmune |\nbhrūmadhyāvadhi cāpyeti tiryakkaṇabilāvadhiḥ || 33||"

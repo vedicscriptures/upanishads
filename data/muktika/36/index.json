@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "सर्वसारं निरालम्बं रहस्यं वज्रसूचिकम् ।\nतेजोनादध्यानविद्यायोगतत्त्वात्मबोधकम् ॥ ३३॥",
     "iast": "sarvasāraṃ nirālambaṃ rahasyaṃ vajrasūcikam |\ntejonādadhyānavidyāyogatattvātmabodhakam || 33||"

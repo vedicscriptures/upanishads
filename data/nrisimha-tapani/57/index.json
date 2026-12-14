@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "स होवाच प्रजापतिः । ॐ यो ह वै नृसिंहो देवो भगवान्यश्च ब्रह्मा बूर्भुवः स्वस्तस्मै वै नमो नमः ॥ १ ॥",
     "iast": "sa hovāca prajāpatiḥ | oṃ yo ha vai nṛsiṃho devo bhagavānyaśca brahmā būrbhuvaḥ svastasmai vai namo namaḥ || 1 ||"

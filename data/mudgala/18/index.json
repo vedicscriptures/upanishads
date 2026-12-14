@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "एतेन जीवात्मनोर्योगेन मोक्षप्रकारश्च कथित इत्यनुसन्धेयम् ॥६॥",
     "iast": "etena jīvātmanoryogena mokṣaprakāraśca kathita ityanusandheyam ||6||"

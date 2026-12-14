@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 167
+    },
     "number": 167,
     "text": "रागद्वेषभयादीनामनुरूपं चरन्नपि ।\nयोऽन्तर्व्योमवदच्छन्नः स जीवन्मुक्त उच्यते ॥ २४॥",
     "iast": "rāgadveṣabhayādīnāmanurūpaṃ carannapi |\nyo'ntarvyomavadacchannaḥ sa jīvanmukta ucyate || 24||"

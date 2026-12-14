@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "तदा पश्यति योगेन संसारोच्छेदनं महत् ।\nअधुना संप्रवक्ष्यामि योगाभ्यासस्य लक्षणम् ॥ ७९॥",
     "iast": "tadā paśyati yogena saṃsārocchedanaṃ mahat |\nadhunā saṃpravakṣyāmi yogābhyāsasya lakṣaṇam || 79||"

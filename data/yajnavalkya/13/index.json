@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "नामादिभ्यः परे भूम्नि स्वाराज्ये चेत्स्थितोऽद्वथे ।\nप्रणमेत्कं तदात्मज्ञो न कार्यं कर्मणा तदा ॥ १२ ॥",
     "iast": "nāmādibhyaḥ pare bhūmni svārājye cetsthito'dvathe |\npraṇametkaṃ tadātmajño na kāryaṃ karmaṇā tadā || 12 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 236
+    },
     "number": 236,
     "text": "यदज्ञानद्भवेद्द्वैतमितरत्तत्प्रपश्यति ।\nआत्मत्वेन तदा सर्वं नेतरत्तत्र चाण्वपि ॥ ९॥",
     "iast": "yadajñānadbhaveddvaitamitarattatprapaśyati |\nātmatvena tadā sarvaṃ netarattatra cāṇvapi || 9||"

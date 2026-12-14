@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 330
+    },
     "number": 330,
     "text": "सर्वमार्गेण सुषिरास्तिर्यञ्चः सुषिरात्मताः ।\nअधश्चोर्ध्वं च कुण्डल्याः सर्वद्वारनिरोधनात् ॥ १५॥",
     "iast": "sarvamārgeṇa suṣirāstiryañcaḥ suṣirātmatāḥ |\nadhaścordhvaṃ ca kuṇḍalyāḥ sarvadvāranirodhanāt || 15||"

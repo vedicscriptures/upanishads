@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 118
+    },
     "number": 118,
     "text": "प्रभाशून्यं मनःशून्यं बुद्धिशून्यं चिदात्मकम् ।\nअतद्व्यावृत्तिरूपोऽसौ समाधिर्मुनिभावितः ॥ ५५॥",
     "iast": "prabhāśūnyaṃ manaḥśūnyaṃ buddhiśūnyaṃ cidātmakam |\natadvyāvṛttirūpo'sau samādhirmunibhāvitaḥ || 55||"

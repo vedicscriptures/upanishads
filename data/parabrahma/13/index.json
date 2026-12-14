@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "parabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "शिखा ज्ञानमयी यस्य उपवीतं च तन्मयम् ।\nब्राह्मण्यं सकलं तस्य नेतरेषां तु किंचन ॥ १२॥",
     "iast": "śikhā jñānamayī yasya upavītaṃ ca tanmayam |\nbrāhmaṇyaṃ sakalaṃ tasya netareṣāṃ tu kiṃcana || 12||"

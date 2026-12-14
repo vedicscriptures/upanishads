@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 273
+    },
     "number": 273,
     "text": "तन्नाभिचक्रमित्युक्तं कुक्कुटाण्डमिव स्थितम् ।\nगान्धारी हस्तिजिह्वा च तस्मान्नेत्रद्वयं गते ॥ २१॥",
     "iast": "tannābhicakramityuktaṃ kukkuṭāṇḍamiva sthitam |\ngāndhārī hastijihvā ca tasmānnetradvayaṃ gate || 21||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "कारणं यस्य वै कार्यं कारणं तस्य जायते ।\nकारणं तत्त्वतो नश्येत्कार्याभावे विचारतः ॥ ४८ ॥",
     "iast": "kāraṇaṃ yasya vai kāryaṃ kāraṇaṃ tasya jāyate |\nkāraṇaṃ tattvato naśyetkāryābhāve vicārataḥ || 48 ||"

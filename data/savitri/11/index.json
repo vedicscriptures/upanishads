@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "savitri",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "कः सविता का सावित्री चन्द्र एव सविता नक्षत्राणि सावित्री\nस यत्र चन्द्रस्तन्नक्षत्राणि यत्र वा नक्षत्राणे स चन्द्रमास्ते\nद्वे योनिस्तदेकं मिथुनम् ॥ ७॥",
     "iast": "kaḥ savitā kā sāvitrī candra eva savitā nakṣatrāṇi sāvitrī\nsa yatra candrastannakṣatrāṇi yatra vā nakṣatrāṇe sa candramāste\ndve yonistadekaṃ mithunam || 7||"

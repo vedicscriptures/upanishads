@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 98
+    },
     "number": 98,
     "text": "नीरुजश्च युवा चैव भिक्षुर्नावसथे वसेत् ।\nपरार्थं न प्रतिग्राह्यं न दद्याच्च कथंचन ॥ ९३॥",
     "iast": "nīrujaśca yuvā caiva bhikṣurnāvasathe vaset |\nparārthaṃ na pratigrāhyaṃ na dadyācca kathaṃcana || 93||"

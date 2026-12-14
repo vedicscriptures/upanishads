@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "त्यक्त्वा सर्वाश्रमान्धीरो वसेन्मोक्षाश्रमे चिरम् ।\nमोक्षाश्रमात्परिभ्रष्टो न गतिस्तस्य विद्यते ॥ २८ ॥",
     "iast": "tyaktvā sarvāśramāndhīro vasenmokṣāśrame ciram |\nmokṣāśramātparibhraṣṭo na gatistasya vidyate || 28 ||"

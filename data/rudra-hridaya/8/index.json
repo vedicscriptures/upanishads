@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "ये द्विषन्ति विरूपाक्षं ते द्विषन्ति जनार्दनम् ।\nये रुद्रं नाभिजानन्ति ते न जानन्ति केशवम् ॥ ७॥",
     "iast": "ye dviṣanti virūpākṣaṃ te dviṣanti janārdanam |\nye rudraṃ nābhijānanti te na jānanti keśavam || 7||"

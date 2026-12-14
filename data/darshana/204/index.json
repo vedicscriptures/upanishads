@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 204
+    },
     "number": 204,
     "text": "प्रत्याहारः समाख्यातः साक्शाद्वेदान्तवेदिभिः ।\nएवमभ्यसतस्तस्य न किंचिदपि दुर्लभम् ॥ १४॥",
     "iast": "pratyāhāraḥ samākhyātaḥ sākśādvedāntavedibhiḥ |\nevamabhyasatastasya na kiṃcidapi durlabham || 14||"

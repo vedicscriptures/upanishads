@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "असक्तं निर्मलं चित्तं युक्तं संसार्यविस्फुटम् ।\nसक्तं तु दीर्घतपसा मुक्तमप्यतिबद्धवत् ॥ 56॥",
     "iast": "asaktaṃ nirmalaṃ cittaṃ yuktaṃ saṃsāryavisphuṭam |\nsaktaṃ tu dīrghatapasā muktamapyatibaddhavat || 56||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 171
+    },
     "number": 171,
     "text": "ॐ यो ह वै श्रीरामचन्द्रः स भगवान् ये मत्स्यकूर्माद्यवताराः\nभूर्भुवः सुवस्तस्मै वै नमो नमः ॥ १० ॥",
     "iast": "oṃ yo ha vai śrīrāmacandraḥ sa bhagavān ye matsyakūrmādyavatārāḥ\nbhūrbhuvaḥ suvastasmai vai namo namaḥ || 10 ||"

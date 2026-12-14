@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 158
+    },
     "number": 158,
     "text": "विनियोगान्प्रवक्श्यामि प्राणायामस्य सुव्रत ।\nसन्ध्ययोर्ब्राह्मकालेऽपि मध्याह्ने वाथवा सदा ॥ २१॥",
     "iast": "viniyogānpravakśyāmi prāṇāyāmasya suvrata |\nsandhyayorbrāhmakāle'pi madhyāhne vāthavā sadā || 21||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 139
+    },
     "number": 139,
     "text": "स्फुरन्ति हि न भोगाशा मृगतृष्णासरःस्वपि ।\nअतो मां बोधयाशु त्वं तत्त्वज्ञानेन वै गुरो ॥ ५६॥",
     "iast": "sphuranti hi na bhogāśā mṛgatṛṣṇāsaraḥsvapi |\nato māṃ bodhayāśu tvaṃ tattvajñānena vai guro || 56||"

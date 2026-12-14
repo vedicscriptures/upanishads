@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 160
+    },
     "number": 160,
     "text": "अजरामरपिण्डो यो जीवन्मुक्तः स एव हि ।\nपशुकुक्कुटकीटाद्या मृतिं संप्राप्नुवन्ति वै ॥ १६१॥",
     "iast": "ajarāmarapiṇḍo yo jīvanmuktaḥ sa eva hi |\npaśukukkuṭakīṭādyā mṛtiṃ saṃprāpnuvanti vai || 161||"

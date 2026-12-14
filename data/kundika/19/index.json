@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "न मे देहेन संबन्धो मेघेनेव विहायसः ।\nअतः कुतो मे तद्धर्मा जाग्रत्स्वप्नसुषुप्तिषु ॥ १५॥",
     "iast": "na me dehena saṃbandho megheneva vihāyasaḥ |\nataḥ kuto me taddharmā jāgratsvapnasuṣuptiṣu || 15||"

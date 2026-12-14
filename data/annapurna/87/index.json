@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 87
+    },
     "number": 87,
     "text": "नापेक्षते भविष्यच्च वर्तमाने न तिष्ठति ।\nन संस्मरत्यतीतं च सर्वमेव करोति च ॥ 28॥",
     "iast": "nāpekṣate bhaviṣyacca vartamāne na tiṣṭhati |\nna saṃsmaratyatītaṃ ca sarvameva karoti ca || 28||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "तेजसीव तमो यत्र विलीनं भ्रान्तिकारणम् ।\nअद्वितीये परे तत्त्वे निर्विशेषे भिदा कुतः ॥ २४ ॥",
     "iast": "tejasīva tamo yatra vilīnaṃ bhrāntikāraṇam |\nadvitīye pare tattve nirviśeṣe bhidā kutaḥ || 24 ||"

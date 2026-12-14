@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 150
+    },
     "number": 150,
     "text": "दशाचतुष्टयाभ्यासादसंसर्गफला तु या ।\nरूढसत्त्वचमत्कारा प्रोक्ता संसक्तिनामिका ॥ ७॥",
     "iast": "daśācatuṣṭayābhyāsādasaṃsargaphalā tu yā |\nrūḍhasattvacamatkārā proktā saṃsaktināmikā || 7||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "अनानानन्दनातीतं दुष्प्रेक्ष्यं मुक्तिमव्ययम् ।\nचिन्त्यमेवं विनिर्मुक्तं शाश्वतं ध्रुवमच्युतम् ॥ ८ ॥",
     "iast": "anānānandanātītaṃ duṣprekṣyaṃ muktimavyayam |\ncintyamevaṃ vinirmuktaṃ śāśvataṃ dhruvamacyutam || 8 ||"

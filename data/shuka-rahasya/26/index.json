@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "ॐ अयमात्मा ब्रह्म ॥ ४ ॥",
     "iast": "oṃ ayamātmā brahma || 4 ||"

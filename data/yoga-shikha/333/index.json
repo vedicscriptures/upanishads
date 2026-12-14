@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 333
+    },
     "number": 333,
     "text": "सुषुम्ना शाम्भवी शक्तिः शेषास्त्वन्ये निरर्थकाः ।\nहृल्लेखे परमानन्दे तालुमूले व्यवस्थिते ॥ १८॥",
     "iast": "suṣumnā śāmbhavī śaktiḥ śeṣāstvanye nirarthakāḥ |\nhṛllekhe paramānande tālumūle vyavasthite || 18||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "पञ्चाशन्मातृकामन्त्रवर्णप्रत्येकपूर्वकम् ।\nलक्ष्मीवाङ्मन्मथादिश्च तारादिः स्यादनेकधा ॥ १७॥",
     "iast": "pañcāśanmātṛkāmantravarṇapratyekapūrvakam |\nlakṣmīvāṅmanmathādiśca tārādiḥ syādanekadhā || 17||"

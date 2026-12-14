@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 143
+    },
     "number": 143,
     "text": "सुखदुःखदशाधीरं साम्यान्न प्रोद्धरन्ति यम् ।\nनिश्वासा इव शैलेन्द्रं चित्तं तस्य मृतं विदुः ॥ 12॥",
     "iast": "sukhaduḥkhadaśādhīraṃ sāmyānna proddharanti yam |\nniśvāsā iva śailendraṃ cittaṃ tasya mṛtaṃ viduḥ || 12||"

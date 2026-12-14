@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mantrika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "मन्त्रोपनिषदं ब्रह्म पदक्रमसमन्वितम् ।\nपठन्ति भार्गवा ह्येते ह्यथर्वाणो भृगूत्तमाः ॥ १०॥",
     "iast": "mantropaniṣadaṃ brahma padakramasamanvitam |\npaṭhanti bhārgavā hyete hyatharvāṇo bhṛgūttamāḥ || 10||"

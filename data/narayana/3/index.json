@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narayana",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "ॐमित्यग्रे व्याहरेत् ॥ नम इति पश्चात् ॥ नारायणायेत्युपरिष्टात् ॥ ॐमित्येकाक्षरम् ॥ नम इति द्वे अक्षरे ॥ नारायणायेति पञ्चाक्षराणि ॥ एतद्वै नारायणस्याष्टाक्षरं पदम् ॥ यो ह वै नारायणस्याष्टाक्षरं पदमध्येति । अनपब्रुवः सर्वमायुरेति ॥ विन्दते प्राजापत्यं रायस्पोषं गौपत्यं ततोऽमृतत्वमश्नुते ततोऽमृतत्वमश्नुत इति ॥ एतत्सामवेदशिरोऽधीते ॥ ३ ॥",
     "iast": "oṃmityagre vyāharet || nama iti paścāt || nārāyaṇāyetyupariṣṭāt || oṃmityekākṣaram || nama iti dve akṣare || nārāyaṇāyeti pañcākṣarāṇi || etadvai nārāyaṇasyāṣṭākṣaraṃ padam || yo ha vai nārāyaṇasyāṣṭākṣaraṃ padamadhyeti | anapabruvaḥ sarvamāyureti || vindate prājāpatyaṃ rāyaspoṣaṃ gaupatyaṃ tato'mṛtatvamaśnute tato'mṛtatvamaśnuta iti || etatsāmavedaśiro'dhīte || 3 ||"

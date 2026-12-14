@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 194
+    },
     "number": 194,
     "text": "परं ब्रह्म परं सत्यं सच्चिदानन्दलक्षणम् ।\nअप्रमेयमनिर्देश्यमवाङ्मनसगोचरम् ॥ १६॥",
     "iast": "paraṃ brahma paraṃ satyaṃ saccidānandalakṣaṇam |\naprameyamanirdeśyamavāṅmanasagocaram || 16||"

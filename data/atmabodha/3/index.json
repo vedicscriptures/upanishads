@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "ॐ प्रत्यगानन्दं ब्रह्मपुरुषं प्रणवस्वरूपं अकारो उकार मकार इति त्र्यक्षरं प्रणवं तदेतदोमिति । यमुक्त्वा मुच्यते योगी जन्मसंसारबन्धनात् । ॐ नमोनारायणाय शङ्खचक्रगदाधराय तस्मात् ॐ नमो नारायणायेति मन्त्रोपासको वैकुण्ठभवनं गमिष्यति । ॥ १॥",
     "iast": "oṃ pratyagānandaṃ brahmapuruṣaṃ praṇavasvarūpaṃ akāro ukāra makāra iti tryakṣaraṃ praṇavaṃ tadetadomiti | yamuktvā mucyate yogī janmasaṃsārabandhanāt | oṃ namonārāyaṇāya śaṅkhacakragadādharāya tasmāt oṃ namo nārāyaṇāyeti mantropāsako vaikuṇṭhabhavanaṃ gamiṣyati | || 1||"

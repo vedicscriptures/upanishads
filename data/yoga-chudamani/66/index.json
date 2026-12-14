@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 66
+    },
     "number": 66,
     "text": "शोधनं नाडिजालस्य चालनं चन्द्रसूर्ययोः ।\nरसानां शोषणं चैव महामुद्राभिधीयते ॥ ६५॥",
     "iast": "śodhanaṃ nāḍijālasya cālanaṃ candrasūryayoḥ |\nrasānāṃ śoṣaṇaṃ caiva mahāmudrābhidhīyate || 65||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "समाः स्निग्धा दृढाः स्थूलाः कण्टकैः संयुताः शुभाः ।\nकृमिदष्टं भिन्नभिन्नं कण्टकैर्हीनमेव च ॥ ११॥",
     "iast": "samāḥ snigdhā dṛḍhāḥ sthūlāḥ kaṇṭakaiḥ saṃyutāḥ śubhāḥ |\nkṛmidaṣṭaṃ bhinnabhinnaṃ kaṇṭakairhīnameva ca || 11||"

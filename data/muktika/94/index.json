@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 94
+    },
     "number": 94,
     "text": "ततः पक्वकषायेण नूनं विज्ञात वस्तुना ।\nशुभोऽप्यसौ त्वया त्याज्यो वासनौघो निराधिना ॥ ३१॥",
     "iast": "tataḥ pakvakaṣāyeṇa nūnaṃ vijñāta vastunā |\nśubho'pyasau tvayā tyājyo vāsanaugho nirādhinā || 31||"

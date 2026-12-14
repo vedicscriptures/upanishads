@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "इन्द्रवज्र इति प्रोक्तं मर्मजङ्घानुकृन्तनम् ।\nतद्ध्यानबलयोगेन धारणाभिर्निकृन्तयेत् ॥ १३ ॥",
     "iast": "indravajra iti proktaṃ marmajaṅghānukṛntanam |\ntaddhyānabalayogena dhāraṇābhirnikṛntayet || 13 ||"

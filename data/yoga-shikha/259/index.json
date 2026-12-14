@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 259
+    },
     "number": 259,
     "text": "यस्मादुत्पद्यते बिन्दुर्यस्मान्नादः प्रवर्तते ।\nयस्मादुत्पद्यते हंसो यस्मादुत्पद्यते मनः ॥ ७॥",
     "iast": "yasmādutpadyate binduryasmānnādaḥ pravartate |\nyasmādutpadyate haṃso yasmādutpadyate manaḥ || 7||"

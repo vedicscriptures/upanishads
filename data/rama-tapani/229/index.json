@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 229
+    },
     "number": 229,
     "text": "ब्राह्मणं क्षत्रियं वैश्यं शूद्रं हत्वा च किल्बिषम् ।\nसंचिनोति नरो मोहात् यद्यत् तदपि नाशयेत् ॥ १७ ॥",
     "iast": "brāhmaṇaṃ kṣatriyaṃ vaiśyaṃ śūdraṃ hatvā ca kilbiṣam |\nsaṃcinoti naro mohāt yadyat tadapi nāśayet || 17 ||"

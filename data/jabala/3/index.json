@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "अथ हैनमत्रिः पप्रच्छ याज्ञवल्क्यं य एषोऽनन्तोऽव्यक्त आत्मा तं कथमहं विजानीयामिति । स होवाच याज्ञवल्क्यः सोऽविमुक्त उपास्यो य एषोऽनन्तोऽव्यक्त आत्मा सोऽविमुक्ते प्रतिष्ठित इति ॥ २ ॥",
     "iast": "atha hainamatriḥ papraccha yājñavalkyaṃ ya eṣo'nanto'vyakta ātmā taṃ kathamahaṃ vijānīyāmiti | sa hovāca yājñavalkyaḥ so'vimukta upāsyo ya eṣo'nanto'vyakta ātmā so'vimukte pratiṣṭhita iti || 2 ||"

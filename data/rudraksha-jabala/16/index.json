@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "सर्वगात्रेण सौम्येन सामान्यानि विचक्षणः ।\nनिकषे हेमरेखाभा यस्य रेखा प्रदृश्यते ॥ १४॥",
     "iast": "sarvagātreṇa saumyena sāmānyāni vicakṣaṇaḥ |\nnikaṣe hemarekhābhā yasya rekhā pradṛśyate || 14||"

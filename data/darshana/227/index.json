@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 227
+    },
     "number": 227,
     "text": "तस्मादद्वैतमेवास्ति न प्रपञ्चो न संसृतिः ।\nयथाकाशो घटाकाशो मठाकाश इतीरितः ॥ ३॥",
     "iast": "tasmādadvaitamevāsti na prapañco na saṃsṛtiḥ |\nyathākāśo ghaṭākāśo maṭhākāśa itīritaḥ || 3||"

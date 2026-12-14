@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 196
+    },
     "number": 196,
     "text": "उड्डियाणं तदेव स्यात्तत्र बन्धोऽभिधीयते ।\nउड्डियाणो ह्यसौ बन्धो मृत्युमातङ्गकेशरी ॥ ७॥",
     "iast": "uḍḍiyāṇaṃ tadeva syāttatra bandho'bhidhīyate |\nuḍḍiyāṇo hyasau bandho mṛtyumātaṅgakeśarī || 7||"

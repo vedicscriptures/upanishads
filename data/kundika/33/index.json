@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "इत्युपनिषत् ॥",
     "iast": "ityupaniṣat ||"

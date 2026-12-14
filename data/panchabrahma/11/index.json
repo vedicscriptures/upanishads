@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "वर्णं शुक्लं तमोमिश्रं पूर्णबोधकरं स्वयम् ।\nधामत्रयनियन्तारं धामत्रयसमन्वितम् ॥ ८॥",
     "iast": "varṇaṃ śuklaṃ tamomiśraṃ pūrṇabodhakaraṃ svayam |\ndhāmatrayaniyantāraṃ dhāmatrayasamanvitam || 8||"

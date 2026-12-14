@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "दृष्टीं ज्ञानमयीं कृत्वा पश्येद्ब्रह्ममयं जगत् ।\nसा दृष्टिः परमोदारा न नासाग्रावलोकिनी ॥ २९ ॥",
     "iast": "dṛṣṭīṃ jñānamayīṃ kṛtvā paśyedbrahmamayaṃ jagat |\nsā dṛṣṭiḥ paramodārā na nāsāgrāvalokinī || 29 ||"

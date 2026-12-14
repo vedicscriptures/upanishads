@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 108
+    },
     "number": 108,
     "text": "आख्यातं खेचरीबीजं तेन योगः प्रसिध्यति ।\nसोमांशनवकं वर्णं प्रतिलोमेन चोद्धरेत् ॥ १८॥",
     "iast": "ākhyātaṃ khecarībījaṃ tena yogaḥ prasidhyati |\nsomāṃśanavakaṃ varṇaṃ pratilomena coddharet || 18||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "sarasvati-rahasya",
     "title": "Sarasvati Rahasya Upanishad",
     "name": "सरस्वतीरहस्योपनिषत्",

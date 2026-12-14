@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "क्शीरोत्तरं प्रस्फुरन्तं कुण्डलं युगलं स्मृतम् ।\nध्यायेन्मम प्रियं नित्यं स मोक्शमधिगच्छति ॥ २९॥",
     "iast": "kśīrottaraṃ prasphurantaṃ kuṇḍalaṃ yugalaṃ smṛtam |\ndhyāyenmama priyaṃ nityaṃ sa mokśamadhigacchati || 29||"

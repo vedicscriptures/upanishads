@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": "विततां भुवमासाद्य विहराभि यथासुखम् ।\nपदं तदनु यातोऽस्मि केवलोऽस्मि जयाम्यहम् ॥ ५५॥",
     "iast": "vitatāṃ bhuvamāsādya viharābhi yathāsukham |\npadaṃ tadanu yāto'smi kevalo'smi jayāmyaham || 55||"

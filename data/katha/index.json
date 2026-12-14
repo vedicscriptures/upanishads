@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katha",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "katha",
     "title": "Katha Upanishad",
     "name": "कठोपनिषद्",

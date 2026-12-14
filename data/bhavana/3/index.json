@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "तेन नवरन्ध्ररूपो देहः ॥ २॥",
     "iast": "tena navarandhrarūpo dehaḥ || 2||"

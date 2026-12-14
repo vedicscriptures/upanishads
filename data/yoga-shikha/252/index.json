@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 252
+    },
     "number": 252,
     "text": "इति॥\nइति चतुर्थोऽध्यायः ॥ ४॥",
     "iast": "iti||\niti caturtho'dhyāyaḥ || 4||"

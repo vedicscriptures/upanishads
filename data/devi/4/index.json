@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "devi",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "साब्रवीदहं ब्रह्मस्वरूपिणी । मत्तः प्रकृतिपुरुषात्मकं जगच्छून्यं चाशून्यं च ।\nअहमानन्दानानन्दाः विज्ञानाविज्ञानेऽहम् । ब्रह्मा ब्रह्मणी वेदितव्ये । इत्याहाथर्वणी श्रुतिः ॥ २ ॥",
     "iast": "sābravīdahaṃ brahmasvarūpiṇī | mattaḥ prakṛtipuruṣātmakaṃ jagacchūnyaṃ cāśūnyaṃ ca |\nahamānandānānandāḥ vijñānāvijñāne'ham | brahmā brahmaṇī veditavye | ityāhātharvaṇī śrutiḥ || 2 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 64
+    },
     "number": 64,
     "text": "निर्गुणं निष्क्रियं सूक्ष्मं निर्विकल्पं निरञ्जनम् ।\nअनिरूप्यस्वरूपं यन्मनोवाचामगोचरम् ॥ ६३ ॥",
     "iast": "nirguṇaṃ niṣkriyaṃ sūkṣmaṃ nirvikalpaṃ nirañjanam |\nanirūpyasvarūpaṃ yanmanovācāmagocaram || 63 ||"

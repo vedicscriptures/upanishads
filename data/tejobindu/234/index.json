@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 234
+    },
     "number": 234,
     "text": "ब्रह्मामृतरसासक्तो ब्रह्मामृतरसः स्वयम् ।\nब्रह्मामृतरसे मग्नो ब्रह्मानन्दशिवार्चनः ॥ ५७ ॥",
     "iast": "brahmāmṛtarasāsakto brahmāmṛtarasaḥ svayam |\nbrahmāmṛtarase magno brahmānandaśivārcanaḥ || 57 ||"

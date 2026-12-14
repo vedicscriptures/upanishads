@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 122
+    },
     "number": 122,
     "text": "यथा तृतीयकाले तु रविः प्रत्याहरेत्प्रभाम् ।\nतृतीयङ्गस्थितो योगी विकारं मनसं हरेत् । इत्युपनिषत् ॥ १२१॥",
     "iast": "yathā tṛtīyakāle tu raviḥ pratyāharetprabhām |\ntṛtīyaṅgasthito yogī vikāraṃ manasaṃ haret | ityupaniṣat || 121||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 104
+    },
     "number": 104,
     "text": "केवलं सत्त्वरूपोऽहमहं त्यक्त्वाहमस्म्यहम् ।\nसर्वहीनस्वरूपोऽहं चिदाकाशमयोऽस्म्यहम् ॥ ३ ॥",
     "iast": "kevalaṃ sattvarūpo'hamahaṃ tyaktvāhamasmyaham |\nsarvahīnasvarūpo'haṃ cidākāśamayo'smyaham || 3 ||"

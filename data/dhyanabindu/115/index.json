@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 115
+    },
     "number": 115,
     "text": "कण्ठसङ्कोचनं कृत्वा लिङ्गसङ्कोचनं तथा ।\nमूलाधारात्सुषुम्ना च पद्मतन्तुनिभा शुभा ॥ १०१ ॥",
     "iast": "kaṇṭhasaṅkocanaṃ kṛtvā liṅgasaṅkocanaṃ tathā |\nmūlādhārātsuṣumnā ca padmatantunibhā śubhā || 101 ||"

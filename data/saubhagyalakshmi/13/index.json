@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "विचित्रघोषसंयुक्तानाहते श्रूयते ध्वनिः ।\nदिव्यदेहश्च तेजस्वी दिव्यगन्धोऽप्यरोगवान् ॥ ५॥",
     "iast": "vicitraghoṣasaṃyuktānāhate śrūyate dhvaniḥ |\ndivyadehaśca tejasvī divyagandho'pyarogavān || 5||"

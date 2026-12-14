@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 66
+    },
     "number": 66,
     "text": "द्विविधा वासनाव्यूहः शुभश्चैवाशुभश्च तौ ।\nवासनौघेन शुद्धेन तत्र चेदनुनीयसे ॥ ३॥",
     "iast": "dvividhā vāsanāvyūhaḥ śubhaścaivāśubhaśca tau |\nvāsanaughena śuddhena tatra cedanunīyase || 3||"

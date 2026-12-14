@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 315
+    },
     "number": 315,
     "text": "न म्रिये न च जीवामि नाहं सन्नाप्यसन्मयः ।\nअहं न किंचिच्चिदिति मत्वा धीरो न शोचति ॥ 91॥",
     "iast": "na mriye na ca jīvāmi nāhaṃ sannāpyasanmayaḥ |\nahaṃ na kiṃcicciditi matvā dhīro na śocati || 91||"

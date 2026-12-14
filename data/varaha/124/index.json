@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 124
+    },
     "number": 124,
     "text": "आदरेण यथा स्तौति धनवन्तं धनेच्छया ।\nतथा चेद्विश्वकर्तारं को न मुच्येत बन्धनात् ॥ १३॥",
     "iast": "ādareṇa yathā stauti dhanavantaṃ dhanecchayā |\ntathā cedviśvakartāraṃ ko na mucyeta bandhanāt || 13||"

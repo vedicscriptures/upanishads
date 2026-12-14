@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "तत्तद्रूपमनु प्राप्य ददाति नियमेन तु ।\nततश्चक्षुश्च वाक्चैव मनश्चान्यानि खानि च ॥ १४॥",
     "iast": "tattadrūpamanu prāpya dadāti niyamena tu |\ntataścakṣuśca vākcaiva manaścānyāni khāni ca || 14||"

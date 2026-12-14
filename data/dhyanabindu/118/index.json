@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 118
+    },
     "number": 118,
     "text": "तदात्मा राजते तत्र यथा व्योम्नि दिवाकरः ।\nकोदण्डद्वयमध्ये तु ब्रह्मरन्ध्रेषु शक्ति चा ॥ १०४ ॥",
     "iast": "tadātmā rājate tatra yathā vyomni divākaraḥ |\nkodaṇḍadvayamadhye tu brahmarandhreṣu śakti cā || 104 ||"

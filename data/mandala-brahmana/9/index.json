@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "विषयेभ्य इन्द्रियार्थेभ्यो मनोनिरोधनं प्रत्याहारः ॥७॥",
     "iast": "viṣayebhya indriyārthebhyo manonirodhanaṃ pratyāhāraḥ ||7||"

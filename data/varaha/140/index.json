@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 140
+    },
     "number": 140,
     "text": "द्रव्यमन्त्रक्रियाकालयुक्तयः साधुसिद्धिदाः ।\nपरमात्मपदप्राप्तौ नोपकुर्वन्ति काश्चन ॥ २९॥",
     "iast": "dravyamantrakriyākālayuktayaḥ sādhusiddhidāḥ |\nparamātmapadaprāptau nopakurvanti kāścana || 29||"

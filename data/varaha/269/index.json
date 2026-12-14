@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 269
+    },
     "number": 269,
     "text": "इति वराहोपनिषत्समाप्ता ॥",
     "iast": "iti varāhopaniṣatsamāptā ||"

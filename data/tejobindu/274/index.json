@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 274
+    },
     "number": 274,
     "text": "यत्र कालमकालं वा निश्चयः संशयो न हि ।\nयत्र मन्त्रममन्त्रं वा विद्याविद्ये न विद्यते ॥ १४ ॥",
     "iast": "yatra kālamakālaṃ vā niścayaḥ saṃśayo na hi |\nyatra mantramamantraṃ vā vidyāvidye na vidyate || 14 ||"

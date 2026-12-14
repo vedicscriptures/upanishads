@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 269
+    },
     "number": 269,
     "text": "मूलाधारत्रिकोणस्था सुषुम्ना द्वादशाङ्गुला ।\nमूलार्धच्छिन्नवंशाभा ब्रह्मनाडीति सा स्मृता ॥ १७॥",
     "iast": "mūlādhāratrikoṇasthā suṣumnā dvādaśāṅgulā |\nmūlārdhacchinnavaṃśābhā brahmanāḍīti sā smṛtā || 17||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 312
+    },
     "number": 312,
     "text": "संहारे रुद्र इत्येवं सर्वं मिथ्येति निश्चिनु ।\nस्नानं जपस्तपो होमः स्वाध्यायो देवपूजनम् ॥ ५२ ॥",
     "iast": "saṃhāre rudra ityevaṃ sarvaṃ mithyeti niścinu |\nsnānaṃ japastapo homaḥ svādhyāyo devapūjanam || 52 ||"

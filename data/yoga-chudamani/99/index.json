@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 99
+    },
     "number": 99,
     "text": "प्राणं चेदिडया पिबेन्नियमितं भूयोऽन्यथा रेचयेत्पीत्वा पिङ्गलया समीरणमथो बद्ध्वा त्यजेद्वामया ।\nसूर्याचन्द्रमसोरनेन विधिना बिन्दुद्वयं ध्यायतः शुद्धा नाडिगणा भवन्ति यमिनो मासद्वयादूर्ध्वतः ॥ ९८॥",
     "iast": "prāṇaṃ cediḍayā pibenniyamitaṃ bhūyo'nyathā recayetpītvā piṅgalayā samīraṇamatho baddhvā tyajedvāmayā |\nsūryācandramasoranena vidhinā bindudvayaṃ dhyāyataḥ śuddhā nāḍigaṇā bhavanti yamino māsadvayādūrdhvataḥ || 98||"

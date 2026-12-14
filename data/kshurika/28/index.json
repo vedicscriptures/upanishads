@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "॥ इति क्षुरिकोपनुषत्समाप्ता ॥",
     "iast": "|| iti kṣurikopanuṣatsamāptā ||"

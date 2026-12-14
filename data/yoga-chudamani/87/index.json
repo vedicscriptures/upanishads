@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 87
+    },
     "number": 87,
     "text": "क्रिया इच्छा तथा ज्ञानं ब्राह्मी रौद्री च वैष्णवी ।\nत्रिधा मात्रास्थितिर्यत्र तत्परं ज्योतिरोमिति ॥ ८६॥",
     "iast": "kriyā icchā tathā jñānaṃ brāhmī raudrī ca vaiṣṇavī |\ntridhā mātrāsthitiryatra tatparaṃ jyotiromiti || 86||"

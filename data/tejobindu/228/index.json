@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 228
+    },
     "number": 228,
     "text": "साक्ष्यसाक्षित्वहीनात्मा किञ्चित्किञ्चिन्न किञ्चन ।\nयस्य प्रपञ्चमानं न ब्रह्माकारमपीह न ॥ ५१ ॥",
     "iast": "sākṣyasākṣitvahīnātmā kiñcitkiñcinna kiñcana |\nyasya prapañcamānaṃ na brahmākāramapīha na || 51 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 200
+    },
     "number": 200,
     "text": "यमश्च नियमश्चैव तथा चासनमेव च ।\nप्राणायमस्तथा पश्चात्प्रत्याहारस्तथा परम् ॥ ११॥",
     "iast": "yamaśca niyamaścaiva tathā cāsanameva ca |\nprāṇāyamastathā paścātpratyāhārastathā param || 11||"

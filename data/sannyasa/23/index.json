@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "केवले द्रष्टरि क्षीणं रूपं नाहमचेतनम् ।\nनासया गन्धजडया क्षयिण्या परिकल्पितः ॥ १८॥",
     "iast": "kevale draṣṭari kṣīṇaṃ rūpaṃ nāhamacetanam |\nnāsayā gandhajaḍayā kṣayiṇyā parikalpitaḥ || 18||"

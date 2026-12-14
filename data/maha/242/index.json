@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 242
+    },
     "number": 242,
     "text": "यत्तु चञ्चलताहीनं तन्मनोऽमृतमुच्यते ।\nतदेव च तपः शास्त्रसिद्धान्ते मोक्ष उच्यते ॥ १०१॥",
     "iast": "yattu cañcalatāhīnaṃ tanmano'mṛtamucyate |\ntadeva ca tapaḥ śāstrasiddhānte mokṣa ucyate || 101||"

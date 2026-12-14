@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 134
+    },
     "number": 134,
     "text": "हठेन ग्रस्यते जाड्यं सर्वदोषसमुद्भवम् ।\nक्षेत्रज्ञः परमात्मा च तयोरैक्यं यदा भवेत् ॥ १३४॥",
     "iast": "haṭhena grasyate jāḍyaṃ sarvadoṣasamudbhavam |\nkṣetrajñaḥ paramātmā ca tayoraikyaṃ yadā bhavet || 134||"

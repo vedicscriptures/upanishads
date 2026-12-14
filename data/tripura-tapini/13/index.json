@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura-tapini",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "मन एव मनुष्याणां कारणं बन्धमोक्षयोः ।\nबन्धनं विषयासक्तं मुक्त्यै निर्विषयं मनः ॥ ३॥",
     "iast": "mana eva manuṣyāṇāṃ kāraṇaṃ bandhamokṣayoḥ |\nbandhanaṃ viṣayāsaktaṃ muktyai nirviṣayaṃ manaḥ || 3||"

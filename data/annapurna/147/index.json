@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 147
+    },
     "number": 147,
     "text": "मनस्तां मूढतां विद्धि यदा नश्यति सानघ ।\nचित्तनाशाभिधानं हि तत्स्वरूपमितीरितम् ॥ 16॥",
     "iast": "manastāṃ mūḍhatāṃ viddhi yadā naśyati sānagha |\ncittanāśābhidhānaṃ hi tatsvarūpamitīritam || 16||"

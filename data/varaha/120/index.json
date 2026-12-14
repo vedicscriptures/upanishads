@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 120
+    },
     "number": 120,
     "text": "केनाप्यबाधितत्वेन त्रिकालेऽप्येकरूपतः ।\nविद्यमानत्वमस्त्येतत्सद्रूपत्वं सदा मम ॥ ९॥",
     "iast": "kenāpyabādhitatvena trikāle'pyekarūpataḥ |\nvidyamānatvamastyetatsadrūpatvaṃ sadā mama || 9||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 342
+    },
     "number": 342,
     "text": "सर्ववर्णाश्रमाचारं मन्त्रतन्त्रादिसंग्रहम् ।\nविद्याविद्यादिरूपं च सर्ववेदं जडाजडम् ॥ ८२ ॥",
     "iast": "sarvavarṇāśramācāraṃ mantratantrādisaṃgraham |\nvidyāvidyādirūpaṃ ca sarvavedaṃ jaḍājaḍam || 82 ||"

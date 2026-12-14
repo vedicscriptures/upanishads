@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "ब्रह्मण्येव विलीनात्मा निर्विकारो विनिष्क्रियः ।\nब्रह्मात्मनोः शोधितयोरेकभावावगाहिनि ॥ ४३ ॥",
     "iast": "brahmaṇyeva vilīnātmā nirvikāro viniṣkriyaḥ |\nbrahmātmanoḥ śodhitayorekabhāvāvagāhini || 43 ||"

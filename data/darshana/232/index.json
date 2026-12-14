@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 232
+    },
     "number": 232,
     "text": "यस्यैवं परमात्मायं प्रत्यग्भूतः प्रकाशितः ।\nस तु याति च पुंभावं स्वयं साक्शात्परामृतम् ॥ ८॥",
     "iast": "yasyaivaṃ paramātmāyaṃ pratyagbhūtaḥ prakāśitaḥ |\nsa tu yāti ca puṃbhāvaṃ svayaṃ sākśātparāmṛtam || 8||"

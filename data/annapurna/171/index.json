@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 171
+    },
     "number": 171,
     "text": "भावाभावदशाकोशं दुःखरत्नसमुद्गकम् ।\nबीजमस्य शरीरस्य चित्तमाशावशानुगम् ॥ 4.40॥",
     "iast": "bhāvābhāvadaśākośaṃ duḥkharatnasamudgakam |\nbījamasya śarīrasya cittamāśāvaśānugam || 4.40||"

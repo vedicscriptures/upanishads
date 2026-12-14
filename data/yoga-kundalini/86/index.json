@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "मुखेन पुच्छं संगृह्य ब्रह्मरन्ध्रसमन्विता ।\nपद्मासनगतः स्वस्थो गुदमाकुञ्च्य साधकः ॥ ८३॥",
     "iast": "mukhena pucchaṃ saṃgṛhya brahmarandhrasamanvitā |\npadmāsanagataḥ svastho gudamākuñcya sādhakaḥ || 83||"

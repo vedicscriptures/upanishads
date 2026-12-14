@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandukya",
+        "veda": "Atharvaveda",
+        "unit": "mantra",
+        "passage": 11
+    },
     "number": 11,
     "text": "सुषुप्तस्थानः प्राज्ञो मकारस्तृतीया मात्रा मितेरपीतेर्वा\nमिनोति ह वा इदं सर्वमपीतिश्च भवति य एवं वेद ॥ ११॥",
     "iast": "suṣuptasthānaḥ prājño makārastṛtīyā mātrā miterapītervā\nminoti ha vā idaṃ sarvamapītiśca bhavati ya evaṃ veda || 11||"

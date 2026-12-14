@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "तप इति च ब्रह्म सत्यं जगन्मिथ्येत्यपरोक्षज्ञानाग्निना । ब्रह्माद्यैश्वर्याशासिद्धसङ्कल्पबीजसन्तापं तपः ॥ ३५ ॥",
     "iast": "tapa iti ca brahma satyaṃ jaganmithyetyaparokṣajñānāgninā | brahmādyaiśvaryāśāsiddhasaṅkalpabījasantāpaṃ tapaḥ || 35 ||"

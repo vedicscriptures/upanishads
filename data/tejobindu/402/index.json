@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 402
+    },
     "number": 402,
     "text": "एकं ब्रह्म द्वयं ब्रह्म मोहो ब्रह्म शमादिकम् ।\nदोषो ब्रह्म गुणो ब्रह्म दमः शान्तं विभुः प्रभुः ॥ ३६ ॥",
     "iast": "ekaṃ brahma dvayaṃ brahma moho brahma śamādikam |\ndoṣo brahma guṇo brahma damaḥ śāntaṃ vibhuḥ prabhuḥ || 36 ||"

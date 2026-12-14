@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "subala",
     "title": "Subala Upanishad",
     "name": "सुबालोपनिषत्",

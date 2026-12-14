@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 193
+    },
     "number": 193,
     "text": "ॐ यो ह वै श्रीरामचन्द्रः स भगवान् ये चाष्टौ वसवो\nभूर्भुवः सुवस्तस्मै वै नमो नमः ॥ ३२ ॥",
     "iast": "oṃ yo ha vai śrīrāmacandraḥ sa bhagavān ye cāṣṭau vasavo\nbhūrbhuvaḥ suvastasmai vai namo namaḥ || 32 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "साक्ष्यहमनपेक्षोऽहं निजमहिम्नि संस्थितोऽहमचलोऽहम् । अजरोऽहमव्ययोऽहं पक्षविपक्षादिभेदविधुरोऽहम् ॥ ३॥",
     "iast": "sākṣyahamanapekṣo'haṃ nijamahimni saṃsthito'hamacalo'ham | ajaro'hamavyayo'haṃ pakṣavipakṣādibhedavidhuro'ham || 3||"

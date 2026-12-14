@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 114
+    },
     "number": 114,
     "text": "एकाहमात्रं कुर्वाणः सर्वपापैः प्रमुच्यते । संवत्सरत्रयादूर्ध्वं प्राणायामपरो नरः ॥ १०२॥",
     "iast": "ekāhamātraṃ kurvāṇaḥ sarvapāpaiḥ pramucyate | saṃvatsaratrayādūrdhvaṃ prāṇāyāmaparo naraḥ || 102||"

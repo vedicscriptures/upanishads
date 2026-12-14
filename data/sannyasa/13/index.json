@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "ये च सन्तानजा दोषा ये दोषा देहसंभवाः ।\nप्रैषाग्निर्निर्दहेत्सर्वांस्तुषारिन्निव काञ्चनम् ॥ ८॥",
     "iast": "ye ca santānajā doṣā ye doṣā dehasaṃbhavāḥ |\npraiṣāgnirnirdahetsarvāṃstuṣārinniva kāñcanam || 8||"

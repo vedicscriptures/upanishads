@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "ऋजुकायः प्राञ्जलिश्च प्रणमेदिष्टदेवताम् ।\nततो दक्षिणहस्तस्य अङ्गुष्ठेनैव पिङ्गलाम् ॥ ३६ ॥",
     "iast": "ṛjukāyaḥ prāñjaliśca praṇamediṣṭadevatām |\ntato dakṣiṇahastasya aṅguṣṭhenaiva piṅgalām || 36 ||"

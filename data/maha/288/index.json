@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 288
+    },
     "number": 288,
     "text": "अयं सोऽहमिदं तन्म इति जन्मान्तरोदितः ।\nपीवरः प्रत्ययः प्रोक्तो महाजाग्रदिति स्फुटम् ॥ १३॥",
     "iast": "ayaṃ so'hamidaṃ tanma iti janmāntaroditaḥ |\npīvaraḥ pratyayaḥ prokto mahājāgraditi sphuṭam || 13||"

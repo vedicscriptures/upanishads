@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "turiyatita-avadhuta",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "ॐ तुरीयातीतोपनिषद्वेद्यं यत्परमाक्शरम् ।\nतत्तुर्यातीतचिन्मात्रं स्वमात्रं चिन्तयेऽन्वहम् ॥",
     "iast": "oṃ turīyātītopaniṣadvedyaṃ yatparamākśaram |\ntatturyātītacinmātraṃ svamātraṃ cintaye'nvaham ||"

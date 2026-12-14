@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 89
+    },
     "number": 89,
     "text": "तारं नमो भगवते रक्षोघ्नविशदाय च ।\nसर्वविघ्नान्त्समुच्चार्य निवारय पदद्वयम् ॥ ७८॥",
     "iast": "tāraṃ namo bhagavate rakṣoghnaviśadāya ca |\nsarvavighnāntsamuccārya nivāraya padadvayam || 78||"

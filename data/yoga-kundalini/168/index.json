@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 168
+    },
     "number": 168,
     "text": "सत्कर्मपरिपाकात्तु स्वविकारं चिकीर्षति ।\nकोऽहं कथमयं दोषः संसाराख्य उपागतः ॥ २८॥",
     "iast": "satkarmaparipākāttu svavikāraṃ cikīrṣati |\nko'haṃ kathamayaṃ doṣaḥ saṃsārākhya upāgataḥ || 28||"

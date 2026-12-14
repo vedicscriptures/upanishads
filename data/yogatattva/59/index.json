@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 59
+    },
     "number": 59,
     "text": "एतानि सर्वथा तस्य न जायन्ते ततः परम् ।\nततोऽधिकतराभ्यासाद्बलमुत्पद्यते बहु ॥ ५८ ॥",
     "iast": "etāni sarvathā tasya na jāyante tataḥ param |\ntato'dhikatarābhyāsādbalamutpadyate bahu || 58 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "कालत्रयमुपेक्षित्र्या हीनायाश्चैत्यबन्धनैः ।\nचितश्चैत्यमुपेक्षित्र्याः समतैवावशिष्यते ॥ २७॥",
     "iast": "kālatrayamupekṣitryā hīnāyāścaityabandhanaiḥ |\ncitaścaityamupekṣitryāḥ samataivāvaśiṣyate || 27||"

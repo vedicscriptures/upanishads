@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "कृत्वा संपुटितौ करौ दृढतरं बध्वा तु पद्मासनं गाढं वक्षसि संनिधाय चुबुकं ध्यानं च तच्चेष्टितम् ।\nवारंवारमपानमूर्ध्वमनिलं प्रोच्चारयेत्पूरितं मुञ्चन्प्राणमुपैति बोधमतुलं शक्तिप्रभावान्नरः ॥ ४०॥",
     "iast": "kṛtvā saṃpuṭitau karau dṛḍhataraṃ badhvā tu padmāsanaṃ gāḍhaṃ vakṣasi saṃnidhāya cubukaṃ dhyānaṃ ca tacceṣṭitam |\nvāraṃvāramapānamūrdhvamanilaṃ proccārayetpūritaṃ muñcanprāṇamupaiti bodhamatulaṃ śaktiprabhāvānnaraḥ || 40||"

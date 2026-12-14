@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "सजातीयप्रवाहश्च विजातीयतिरस्कृतिः ।\nनियमो हि परानन्दो नियमात्क्रियते बुधैः ॥ १८ ॥",
     "iast": "sajātīyapravāhaśca vijātīyatiraskṛtiḥ |\nniyamo hi parānando niyamātkriyate budhaiḥ || 18 ||"

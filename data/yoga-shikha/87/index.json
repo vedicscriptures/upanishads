@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 87
+    },
     "number": 87,
     "text": "विष्णुग्रन्थिं ततो भित्त्वा रुद्रग्रन्थौ च तिष्ठति ।\nततस्तु कुम्भकैर्गाढं पूरयित्वा पुनःपुनः ॥ ८७॥",
     "iast": "viṣṇugranthiṃ tato bhittvā rudragranthau ca tiṣṭhati |\ntatastu kumbhakairgāḍhaṃ pūrayitvā punaḥpunaḥ || 87||"

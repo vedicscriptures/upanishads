@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 119
+    },
     "number": 119,
     "text": "ऊर्ध्वपूर्णमधःपूर्णं मध्यपूर्णं शिवात्मकम् ।\nसाक्षाद्विधिमुखो ह्येष समाधिः पारमार्थिकः ॥ ५६॥",
     "iast": "ūrdhvapūrṇamadhaḥpūrṇaṃ madhyapūrṇaṃ śivātmakam |\nsākṣādvidhimukho hyeṣa samādhiḥ pāramārthikaḥ || 56||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "प्रधानाः प्राणवाहिन्यो भूयस्तासु दश स्मृताः ।\nइडा च पिङ्गला चैव सुषुम्ना च तृतीयगा ॥ १६॥",
     "iast": "pradhānāḥ prāṇavāhinyo bhūyastāsu daśa smṛtāḥ |\niḍā ca piṅgalā caiva suṣumnā ca tṛtīyagā || 16||"

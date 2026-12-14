@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 238
+    },
     "number": 238,
     "text": "कल्पान्तपवना वान्तु यान्तु चैकत्वमर्णवाः ।\nतपन्तु द्वादशादित्या नास्ति निर्मनसः क्षतिः ॥ ९७॥",
     "iast": "kalpāntapavanā vāntu yāntu caikatvamarṇavāḥ |\ntapantu dvādaśādityā nāsti nirmanasaḥ kṣatiḥ || 97||"

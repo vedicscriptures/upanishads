@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "रागद्वेषौ सुखं दुःखं धर्माधर्मौ फलाफले ।\nयः करोत्यनपेक्ष्यैव स जीवन्मुक्त उच्यते ॥ ४९॥",
     "iast": "rāgadveṣau sukhaṃ duḥkhaṃ dharmādharmau phalāphale |\nyaḥ karotyanapekṣyaiva sa jīvanmukta ucyate || 49||"

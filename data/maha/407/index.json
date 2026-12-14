@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 407
+    },
     "number": 407,
     "text": "क्वचिद्बन्ध इति ख्यातं क्वचित्पुर्यष्टकं स्मृतम् ।\nप्रोक्तं क्वचिदविद्येति क्वचिदिच्छेति संमतम् ॥ १३२॥",
     "iast": "kvacidbandha iti khyātaṃ kvacitpuryaṣṭakaṃ smṛtam |\nproktaṃ kvacidavidyeti kvacidiccheti saṃmatam || 132||"

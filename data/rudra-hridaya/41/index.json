@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "न तत्र चन्द्रार्कवपुः प्रकाशते\nन वान्ति वाताः सकला देवताश्च ।\nस एष देवः कृतभावभूतः\nस्वयं विशुद्धो विरजः प्रकाशते ॥ ४०॥",
     "iast": "na tatra candrārkavapuḥ prakāśate\nna vānti vātāḥ sakalā devatāśca |\nsa eṣa devaḥ kṛtabhāvabhūtaḥ\nsvayaṃ viśuddho virajaḥ prakāśate || 40||"

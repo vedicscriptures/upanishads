@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "स्वदेहे यो न जानाति तस्य सिद्धिः कथं भवेत् ।\nचतुर्दलं स्यादाधारं स्वाधिष्ठानं च षड्दलम् ॥ ४॥",
     "iast": "svadehe yo na jānāti tasya siddhiḥ kathaṃ bhavet |\ncaturdalaṃ syādādhāraṃ svādhiṣṭhānaṃ ca ṣaḍdalam || 4||"

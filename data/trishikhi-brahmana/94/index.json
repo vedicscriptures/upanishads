@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 94
+    },
     "number": 94,
     "text": "व्यानः श्रोत्रोरुकट्यां च गुल्फस्कन्धगलेषु च । नागादिवायवः पञ्च त्वगस्थादिषु संस्थिताः ॥ ८२॥",
     "iast": "vyānaḥ śrotrorukaṭyāṃ ca gulphaskandhagaleṣu ca | nāgādivāyavaḥ pañca tvagasthādiṣu saṃsthitāḥ || 82||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "हकारेण बहिर्याति सकारेण विशेत्पुनः।\nहंसहंसेत्यमुं मत्रं जीवो जपति सर्वदा  ॥ ३१॥",
     "iast": "hakāreṇa bahiryāti sakāreṇa viśetpunaḥ|\nhaṃsahaṃsetyamuṃ matraṃ jīvo japati sarvadā  || 31||"

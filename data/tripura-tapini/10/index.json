@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura-tapini",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "देवा ह वै भगवन्तमब्रुवन्स्वामिन्नः कथितं स्फुटं\nक्रियाकाण्डं सविषयं त्रैपुरमिति । अथ परमनिर्विशेषं\nकथयस्वेति । तान्होवाच भगवांस्तुरीयया माययान्त्यया\nनिर्दिष्टं परमं ब्रह्मेति । परमपुरुषं चिद्रूपं\nपरमात्मेति । श्रोता मन्ता द्रष्टादेष्टा स्प्रष्टाघोष्टा\nविज्ञाता प्रज्ञाता सर्वेषां पुरुषाणामन्तःपुरुषः\nस आत्मा स विज्ञेय इति । न तत्र लोका अलोका न तत्र देवा अदेवाः\nपशवोऽपशवस्तापसो न तापसः पौल्कसो न पौल्कसो\nविप्रा न विप्राः । स इत्येकमेव परं ब्रह्म विभ्राजते निर्वाणम् ।\nन तत्र देवा ऋषयः पितर ईशते प्रतिबुद्धः सर्वविद्येति ।\nतत्रैते श्लोका भवन्ति ।",
     "iast": "devā ha vai bhagavantamabruvansvāminnaḥ kathitaṃ sphuṭaṃ\nkriyākāṇḍaṃ saviṣayaṃ traipuramiti | atha paramanirviśeṣaṃ\nkathayasveti | tānhovāca bhagavāṃsturīyayā māyayāntyayā\nnirdiṣṭaṃ paramaṃ brahmeti | paramapuruṣaṃ cidrūpaṃ\nparamātmeti | śrotā mantā draṣṭādeṣṭā spraṣṭāghoṣṭā\nvijñātā prajñātā sarveṣāṃ puruṣāṇāmantaḥpuruṣaḥ\nsa ātmā sa vijñeya iti | na tatra lokā alokā na tatra devā adevāḥ\npaśavo'paśavastāpaso na tāpasaḥ paulkaso na paulkaso\nviprā na viprāḥ | sa ityekameva paraṃ brahma vibhrājate nirvāṇam |\nna tatra devā ṛṣayaḥ pitara īśate pratibuddhaḥ sarvavidyeti |\ntatraite ślokā bhavanti |"

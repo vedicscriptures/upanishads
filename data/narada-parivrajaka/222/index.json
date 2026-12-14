@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 222
+    },
     "number": 222,
     "text": "ज्ञातानुज्ञात्रननुज्ञातृविकल्पज्ञानसाधनम् ।\nविकल्पत्रयमत्रापि सुषुप्तं स्वप्नमान्तरम् ॥ १७॥",
     "iast": "jñātānujñātrananujñātṛvikalpajñānasādhanam |\nvikalpatrayamatrāpi suṣuptaṃ svapnamāntaram || 17||"

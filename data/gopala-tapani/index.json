@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda"
+    },
     "id": "gopala-tapani",
     "title": "Gopala Tapani Upanishad",
     "name": "गोपालतापिन्युपनिषत्",

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avyakta",
+        "veda": "Samaveda"
+    },
     "id": "avyakta",
     "title": "Avyakta Upanishad",
     "name": "अव्यक्तोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "भ्रुवोरन्तर्गता दृष्टिर्मुद्रा भवति खेचरी ।\nन रोगो मरणं तस्य न निद्रा न क्षुधा तृषा ॥ ८० ॥",
     "iast": "bhruvorantargatā dṛṣṭirmudrā bhavati khecarī |\nna rogo maraṇaṃ tasya na nidrā na kṣudhā tṛṣā || 80 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "एतस्मा एव पञ्चपदादभूव\nन्गोविन्दस्य मनवो मानवानाम् ।\nदशार्णाद्यास्तेऽपि संक्रन्दनाद्यै\nरभ्यस्यन्ते भूतिकामैर्यथावत् ॥ ८॥",
     "iast": "etasmā eva pañcapadādabhūva\nngovindasya manavo mānavānām |\ndaśārṇādyāste'pi saṃkrandanādyai\nrabhyasyante bhūtikāmairyathāvat || 8||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "surya",
+        "veda": "Samaveda"
+    },
     "id": "surya",
     "title": "Surya Upanishad",
     "name": "सूर्योपनिषत्",

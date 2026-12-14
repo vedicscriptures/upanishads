@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "एते नाडीसहस्रेषु वर्तन्ते जीवरूपिणः ।\nप्राणापानवशो जीवो ह्यधश्चोर्ध्वं प्रधावति ॥ ५८ ॥",
     "iast": "ete nāḍīsahasreṣu vartante jīvarūpiṇaḥ |\nprāṇāpānavaśo jīvo hyadhaścordhvaṃ pradhāvati || 58 ||"

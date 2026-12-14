@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 73
+    },
     "number": 73,
     "text": "अखण्डैकरसास्तारा अखण्डैकरसो रविः ।\nअखण्डैकरसं क्षेत्रमखण्डैकरसा क्षमा ॥ १७ ॥",
     "iast": "akhaṇḍaikarasāstārā akhaṇḍaikaraso raviḥ |\nakhaṇḍaikarasaṃ kṣetramakhaṇḍaikarasā kṣamā || 17 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "पञ्चाशत्स्वरवर्णाख्यमथर्ववेदस्वरूपकम् ।\nकोटिकोटिगणाध्यक्षं ब्रह्माण्डाखण्डविग्रहम् ॥ ११॥",
     "iast": "pañcāśatsvaravarṇākhyamatharvavedasvarūpakam |\nkoṭikoṭigaṇādhyakṣaṃ brahmāṇḍākhaṇḍavigraham || 11||"

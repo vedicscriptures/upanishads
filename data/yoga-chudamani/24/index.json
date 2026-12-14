@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "नागः कूर्मोऽथ कृकरो देवदत्तो धनञ्जयः ।\nहृदि प्राणः स्थितो नित्यमपानो गुदमण्डले ॥ २३॥",
     "iast": "nāgaḥ kūrmo'tha kṛkaro devadatto dhanañjayaḥ |\nhṛdi prāṇaḥ sthito nityamapāno gudamaṇḍale || 23||"

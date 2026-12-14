@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 61
+    },
     "number": 61,
     "text": "योगाभ्यासेन मे रोग उत्पन्न इति कथ्यते ।\nततोऽभ्यासं त्यजेदेवं प्रथमं विघ्नाच्यते ॥ ५८॥",
     "iast": "yogābhyāsena me roga utpanna iti kathyate |\ntato'bhyāsaṃ tyajedevaṃ prathamaṃ vighnācyate || 58||"

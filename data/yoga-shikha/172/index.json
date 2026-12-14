@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 172
+    },
     "number": 172,
     "text": "द्वादशारं महाचक्रं हृदये चाप्यनाहतम् ।\nतदेतत्पूर्णगिर्याख्यं पीठं कमलसंभव ॥ १७३॥",
     "iast": "dvādaśāraṃ mahācakraṃ hṛdaye cāpyanāhatam |\ntadetatpūrṇagiryākhyaṃ pīṭhaṃ kamalasaṃbhava || 173||"

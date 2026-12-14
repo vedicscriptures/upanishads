@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "अणिमाद्यष्टैश्वर्याशासिद्धसङ्कल्पो बन्धः ॥ २१ ॥",
     "iast": "aṇimādyaṣṭaiśvaryāśāsiddhasaṅkalpo bandhaḥ || 21 ||"

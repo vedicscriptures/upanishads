@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 210
+    },
     "number": 210,
     "text": "तद्ब्रह्मानन्दमद्वन्द्वं निर्गुणं सत्यचिद्घनम् ।\nविदित्वा स्वात्मनो रूपं न बिभेति कदाचन ॥ ४.७०॥",
     "iast": "tadbrahmānandamadvandvaṃ nirguṇaṃ satyacidghanam |\nviditvā svātmano rūpaṃ na bibheti kadācana || 4.70||"

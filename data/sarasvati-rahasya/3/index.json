@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "आविरावीर्म एधि वेदस्य म आणीस्थः\nशृतं मे मा प्रहासीः अनेनाधीतेनाहोरात्रान्सन्दधामि\nऋतं वदिष्यामि सत्यं वदिष्यामि ॥",
     "iast": "āvirāvīrma edhi vedasya ma āṇīsthaḥ\nśṛtaṃ me mā prahāsīḥ anenādhītenāhorātrānsandadhāmi\nṛtaṃ vadiṣyāmi satyaṃ vadiṣyāmi ||"

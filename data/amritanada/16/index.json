@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "अन्धवत्पश्य रूपाणि शब्दं बधिरवत् शृणु ।\nकाष्ठवत्पश्य ते देहं प्रशान्तस्येति लक्षणम् ॥ १५ ॥",
     "iast": "andhavatpaśya rūpāṇi śabdaṃ badhiravat śṛṇu |\nkāṣṭhavatpaśya te dehaṃ praśāntasyeti lakṣaṇam || 15 ||"

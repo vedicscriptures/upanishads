@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "ॐ क्षुरिकां सम्प्रवक्ष्यामि धारणां योगसिद्धये ।\nयं प्राप्य न पुनर्जन्म योगयुक्तस्य जायते ॥ १ ॥",
     "iast": "oṃ kṣurikāṃ sampravakṣyāmi dhāraṇāṃ yogasiddhaye |\nyaṃ prāpya na punarjanma yogayuktasya jāyate || 1 ||"

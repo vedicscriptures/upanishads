@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 351
+    },
     "number": 351,
     "text": "देहोऽहमिति सङ्कल्पस्तद्दुःखमिति चोच्यते ।\nदेहोऽहमिति यद्भानं तदेव नरकं स्मृतम् ॥ ९१ ॥",
     "iast": "deho'hamiti saṅkalpastadduḥkhamiti cocyate |\ndeho'hamiti yadbhānaṃ tadeva narakaṃ smṛtam || 91 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 325
+    },
     "number": 325,
     "text": "अजाग्रत्स्वप्ननिद्रस्य यत्ते रूपं सनातनम् ।\nअचेतनं चाजडं च तन्मयो भव सर्वदा ॥ ५.५०॥",
     "iast": "ajāgratsvapnanidrasya yatte rūpaṃ sanātanam |\nacetanaṃ cājaḍaṃ ca tanmayo bhava sarvadā || 5.50||"

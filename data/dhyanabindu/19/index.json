@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "हृत्पद्मकर्णिकामध्ये स्थिरदीपनिभाकृतिम् ।\nअङ्गुष्ठमात्रमचलं ध्याये दोंकारमीश्वरम् ॥ १९ ॥",
     "iast": "hṛtpadmakarṇikāmadhye sthiradīpanibhākṛtim |\naṅguṣṭhamātramacalaṃ dhyāye doṃkāramīśvaram || 19 ||"

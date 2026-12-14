@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": "सोमसूर्यद्वयोर्मध्ये निरालम्बतले पुनः । संस्थिता व्योमचक्रे सा मुद्रा नाम्ना च खेचरी ॥ १.७.४२॥",
     "iast": "somasūryadvayormadhye nirālambatale punaḥ | saṃsthitā vyomacakre sā mudrā nāmnā ca khecarī || 1.7.42||"

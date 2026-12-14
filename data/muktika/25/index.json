@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "सैव सालोक्यसारूप्यमुक्तिरत्यभिधीयते ।\nसदाचाररतो भूत्वा द्विजो नित्यमनन्यधीः ॥ २२॥",
     "iast": "saiva sālokyasārūpyamuktiratyabhidhīyate |\nsadācārarato bhūtvā dvijo nityamananyadhīḥ || 22||"

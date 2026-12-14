@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 444
+    },
     "number": 444,
     "text": "यैरेव जायते रागो मूर्खस्याधिकतां गतैः ।\nतैरेव भागैः प्राज्ञस्य विराग उपजायते ॥ १६९॥",
     "iast": "yaireva jāyate rāgo mūrkhasyādhikatāṃ gataiḥ |\ntaireva bhāgaiḥ prājñasya virāga upajāyate || 169||"

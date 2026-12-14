@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 197
+    },
     "number": 197,
     "text": "यतो वाचो निवर्तन्ते यो मुक्तैरवगम्यते ।\nयस्य चात्मादिकाः संज्ञाः कल्पिता न स्वभावतः ॥ ५७॥",
     "iast": "yato vāco nivartante yo muktairavagamyate |\nyasya cātmādikāḥ saṃjñāḥ kalpitā na svabhāvataḥ || 57||"

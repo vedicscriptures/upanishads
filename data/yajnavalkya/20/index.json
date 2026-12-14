@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "ज्वलना अतिदूरेऽपि सरसा अपि नीरसाः ।\nस्त्रियो हि नरकाग्नीनामिन्धनं चारु दारुणम् ॥ १९ ॥",
     "iast": "jvalanā atidūre'pi sarasā api nīrasāḥ |\nstriyo hi narakāgnīnāmindhanaṃ cāru dāruṇam || 19 ||"

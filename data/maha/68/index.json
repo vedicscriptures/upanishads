@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 68
+    },
     "number": 68,
     "text": "ततः स्तिमितगंभीरं न तेजो न तमस्ततम् ।\nअनाख्यमनभिव्यक्तं सत्किंचिदवशिष्यते ॥ ६५॥",
     "iast": "tataḥ stimitagaṃbhīraṃ na tejo na tamastatam |\nanākhyamanabhivyaktaṃ satkiṃcidavaśiṣyate || 65||"

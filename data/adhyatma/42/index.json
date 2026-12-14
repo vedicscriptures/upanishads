@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "वासनानुदयो भोग्ये वैराग्यस्य तदावधिः ।\nअहंभावोदयाभावो बोधस्य परमावधिः ॥ ४१ ॥",
     "iast": "vāsanānudayo bhogye vairāgyasya tadāvadhiḥ |\nahaṃbhāvodayābhāvo bodhasya paramāvadhiḥ || 41 ||"

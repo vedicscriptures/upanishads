@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 67
+    },
     "number": 67,
     "text": "पप्रच्छ ॥\nतत्रैते श्लोका भवन्ति ।\nत्रिपुण्ड्रं कारयेत्पश्चाद्ब्रह्मविष्णुशिवात्मकम् ।\nमध्याङ्गुलिभिरादाय तिसृभिर्मूलमन्त्रतः ॥ १०॥",
     "iast": "papraccha ||\ntatraite ślokā bhavanti |\ntripuṇḍraṃ kārayetpaścādbrahmaviṣṇuśivātmakam |\nmadhyāṅgulibhirādāya tisṛbhirmūlamantrataḥ || 10||"

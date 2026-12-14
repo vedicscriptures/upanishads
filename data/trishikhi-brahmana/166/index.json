@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 166
+    },
     "number": 166,
     "text": "अनेकाकार खचितमनेकवदनान्वितम् । अनेकभुजसंयुक्तमनेकायुधमण्डितम् ॥ १५४॥",
     "iast": "anekākāra khacitamanekavadanānvitam | anekabhujasaṃyuktamanekāyudhamaṇḍitam || 154||"

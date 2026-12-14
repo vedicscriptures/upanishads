@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "अथ सावित्री गायत्र्या यजुषा प्रोक्ता तया सर्वमिदं व्याप्तं घृणिरिति द्वे अक्षरे सूर्य इति त्रीणि आदित्य इति त्रीणि । एतद्वै सावित्रस्याष्टाक्षरं पदं श्रियाभिषिक्तं य एवं वेद श्रिया हैवाभिषिच्यते ॥ ८ ॥",
     "iast": "atha sāvitrī gāyatryā yajuṣā proktā tayā sarvamidaṃ vyāptaṃ ghṛṇiriti dve akṣare sūrya iti trīṇi āditya iti trīṇi | etadvai sāvitrasyāṣṭākṣaraṃ padaṃ śriyābhiṣiktaṃ ya evaṃ veda śriyā haivābhiṣicyate || 8 ||"

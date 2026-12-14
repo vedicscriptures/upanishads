@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "ध्यानस्य विस्मृतिः सम्यक्समाधिरभिधीयते । अहिंसा सत्यमस्तेयं ब्रह्मचर्यं दयार्जवम् ॥ ३२॥",
     "iast": "dhyānasya vismṛtiḥ samyaksamādhirabhidhīyate | ahiṃsā satyamasteyaṃ brahmacaryaṃ dayārjavam || 32||"

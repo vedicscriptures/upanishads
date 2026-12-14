@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "अयने द्वे च विषुवे सदा पश्यति मार्गवित्  । कृत्वायामं पुरा वत्स रेचपूरककुम्भकान्  ॥ ५५ ॥",
     "iast": "ayane dve ca viṣuve sadā paśyati mārgavit  | kṛtvāyāmaṃ purā vatsa recapūrakakumbhakān  || 55 ||"

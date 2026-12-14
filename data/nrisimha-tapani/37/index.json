@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "देवा ह वै प्रजापतिमब्रुवन्नानुष्टुभस्य मन्त्रराजस्य नारसिंहस्य शक्तिं बीजं नो ब्रूहि भगवन्निति ॥ १ ॥",
     "iast": "devā ha vai prajāpatimabruvannānuṣṭubhasya mantrarājasya nārasiṃhasya śaktiṃ bījaṃ no brūhi bhagavanniti || 1 ||"

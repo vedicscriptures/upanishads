@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "रहस्योपनिषद्ब्रह्म ध्यातं येन विपश्चिता । तीर्थैर्मन्त्रैः श्रुतैर्जप्यैस्तस्य किं पुण्यहेतुभिः ॥ १८ ॥",
     "iast": "rahasyopaniṣadbrahma dhyātaṃ yena vipaścitā | tīrthairmantraiḥ śrutairjapyaistasya kiṃ puṇyahetubhiḥ || 18 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 225
+    },
     "number": 225,
     "text": "अपरिच्छिन्नरूपात्मा अणुस्थूलादिवर्जितः ।\nतुर्यतुर्या परानन्दो वैदेही मुक्त एव सः ॥ ४८ ॥",
     "iast": "aparicchinnarūpātmā aṇusthūlādivarjitaḥ |\nturyaturyā parānando vaidehī mukta eva saḥ || 48 ||"

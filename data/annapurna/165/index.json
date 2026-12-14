@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 165
+    },
     "number": 165,
     "text": "तर्कतश्च प्रमाणाच्च चिदेकत्वव्यवस्थितेः ।\nचिदेकत्वपरिज्ञाने न शोचति न मुह्यति ॥ 34॥",
     "iast": "tarkataśca pramāṇācca cidekatvavyavasthiteḥ |\ncidekatvaparijñāne na śocati na muhyati || 34||"

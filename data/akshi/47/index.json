@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "समाधिकालात्प्रागेव विचिन्त्यातिप्रयत्नतः ।\nस्थुलसूक्ष्मक्रमात्सर्वं चिदात्मनि विलापयेत् ॥ 45॥",
     "iast": "samādhikālātprāgeva vicintyātiprayatnataḥ |\nsthulasūkṣmakramātsarvaṃ cidātmani vilāpayet || 45||"

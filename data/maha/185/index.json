@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 185
+    },
     "number": 185,
     "text": "ऋतमात्मा परंब्रह्म सत्यमित्यादिका बुधैः ।\nकल्पिता व्यवहारार्थं यस्य संज्ञा महात्मनः ॥ ४५॥",
     "iast": "ṛtamātmā paraṃbrahma satyamityādikā budhaiḥ |\nkalpitā vyavahārārthaṃ yasya saṃjñā mahātmanaḥ || 45||"

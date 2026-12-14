@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "तस्मिन्मनो विलीयते मनसि सङ्कल्पविकल्पे दग्धे पुण्यपापे सदाशिवः शक्त्यात्मा सर्वत्रावस्थितः स्वयंज्योतिः शुद्धो बुद्धो नित्यो निरञ्जनः शान्तः प्रकाशत इति वेदानुवचनं भवतीत्युपनिषत् ॥ २१ ॥",
     "iast": "tasminmano vilīyate manasi saṅkalpavikalpe dagdhe puṇyapāpe sadāśivaḥ śaktyātmā sarvatrāvasthitaḥ svayaṃjyotiḥ śuddho buddho nityo nirañjanaḥ śāntaḥ prakāśata iti vedānuvacanaṃ bhavatītyupaniṣat || 21 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "पूर्वं चोभयमुच्चार्य अर्चयेत्तु यथाक्रमम्  । नमस्कारेण योगेन मुद्रयारभ्य चार्चयेत् ॥ ५६ ॥",
     "iast": "pūrvaṃ cobhayamuccārya arcayettu yathākramam  | namaskāreṇa yogena mudrayārabhya cārcayet || 56 ||"

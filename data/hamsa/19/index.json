@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "प्रथमे चिञ्चिणीगात्रं द्वितीये गात्रभञ्जनम् । तृतीये खेदनं याति चतुर्थे कम्पते शिरः ॥ १८ ॥",
     "iast": "prathame ciñciṇīgātraṃ dvitīye gātrabhañjanam | tṛtīye khedanaṃ yāti caturthe kampate śiraḥ || 18 ||"

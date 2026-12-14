@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 84
+    },
     "number": 84,
     "text": "तारं नमो भगवते श्रीरामाय पदं वदेत् ।\nतारकब्रह्मणे चोक्त्वा मां तारय पदं वदेत् ॥ ७३॥",
     "iast": "tāraṃ namo bhagavate śrīrāmāya padaṃ vadet |\ntārakabrahmaṇe coktvā māṃ tāraya padaṃ vadet || 73||"

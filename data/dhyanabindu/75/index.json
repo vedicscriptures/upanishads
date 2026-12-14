@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 75
+    },
     "number": 75,
     "text": "उड्डियाणं तदेव स्यात्तत्र बन्धो विधीयते ।\nउदरे पश्चिमं ताणं नाभेरूर्ध्वं तु कारयेत् ॥ ७६ ॥",
     "iast": "uḍḍiyāṇaṃ tadeva syāttatra bandho vidhīyate |\nudare paścimaṃ tāṇaṃ nābherūrdhvaṃ tu kārayet || 76 ||"

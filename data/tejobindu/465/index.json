@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 465
+    },
     "number": 465,
     "text": "अजकुक्षौ जगन्नास्ति ह्यात्मकुक्षौ जगन्नहि ।\nसर्वथा भेदकलनं द्वैताद्वैतं न विद्यते ॥ ९९ ॥",
     "iast": "ajakukṣau jagannāsti hyātmakukṣau jagannahi |\nsarvathā bhedakalanaṃ dvaitādvaitaṃ na vidyate || 99 ||"

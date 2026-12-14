@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "सर्वं सत्यं परं ब्रह्म न चान्यदिति या मतिः ।\nतच्च सत्यं वरं प्रोक्तं वेदान्तज्ञानपारगैः ॥ १०॥",
     "iast": "sarvaṃ satyaṃ paraṃ brahma na cānyaditi yā matiḥ |\ntacca satyaṃ varaṃ proktaṃ vedāntajñānapāragaiḥ || 10||"

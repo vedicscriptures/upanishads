@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 73
+    },
     "number": 73,
     "text": "तत्र शीतांशुसंजातं द्रवं शोषयति स्वयम् ।\nचलिते प्राण वेगेन रक्तं पीतं रवेर्ग्रहात् ॥ ७०॥",
     "iast": "tatra śītāṃśusaṃjātaṃ dravaṃ śoṣayati svayam |\ncalite prāṇa vegena raktaṃ pītaṃ ravergrahāt || 70||"

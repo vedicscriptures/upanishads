@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "आकाशाद्वायुसंज्ञस्तु स्पर्शोऽपञ्चीकृतः पुनः ।\nवायोरग्निस्तथा चाग्नेराप अद्भ्यो वसुन्धरा ॥ १४॥",
     "iast": "ākāśādvāyusaṃjñastu sparśo'pañcīkṛtaḥ punaḥ |\nvāyoragnistathā cāgnerāpa adbhyo vasundharā || 14||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 73
+    },
     "number": 73,
     "text": "ईदृशे तु शरीरे वा मतिमान्नोपलक्षयेत् ।\nआदित्यमण्डलाकारं रश्मिज्वालासमाकुलम् ॥ ७३॥",
     "iast": "īdṛśe tu śarīre vā matimānnopalakṣayet |\nādityamaṇḍalākāraṃ raśmijvālāsamākulam || 73||"

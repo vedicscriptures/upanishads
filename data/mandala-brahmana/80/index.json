@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 80
+    },
     "number": 80,
     "text": "इति तृतीयं ब्राह्मणम् ॥",
     "iast": "iti tṛtīyaṃ brāhmaṇam ||"

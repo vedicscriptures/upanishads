@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "अमुना वासनाजाले निःशेषं प्रविलापिते ।\nसमूलोन्मूलिते पुण्यपापाख्ये कर्मसञ्चये ॥ ३९ ॥",
     "iast": "amunā vāsanājāle niḥśeṣaṃ pravilāpite |\nsamūlonmūlite puṇyapāpākhye karmasañcaye || 39 ||"

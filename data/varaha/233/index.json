@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 233
+    },
     "number": 233,
     "text": "उदानमूर्ध्वगं कृत्वा प्राणेन सह वेगतः ।\nबन्धोऽयं सर्वनाडीनामूर्ध्वं याति निरोधकः ॥ ४४॥",
     "iast": "udānamūrdhvagaṃ kṛtvā prāṇena saha vegataḥ |\nbandho'yaṃ sarvanāḍīnāmūrdhvaṃ yāti nirodhakaḥ || 44||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 103
+    },
     "number": 103,
     "text": "अप्यब्धिपानान्महतः सुमेरून्मूलनादपि ।\nअपि वह्न्यशनाद्ब्रह्मन्विषमश्चित्तनिग्रहः ॥ ३.२०॥",
     "iast": "apyabdhipānānmahataḥ sumerūnmūlanādapi |\napi vahnyaśanādbrahmanviṣamaścittanigrahaḥ || 3.20||"

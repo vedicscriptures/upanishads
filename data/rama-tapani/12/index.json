@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "शक्तिसेनाकल्पना च ब्रह्मण्येवं हि पञ्चधा ।\nकल्पितस्य शरीरस्य तस्य सेनादिकल्पना ॥ १०॥",
     "iast": "śaktisenākalpanā ca brahmaṇyevaṃ hi pañcadhā |\nkalpitasya śarīrasya tasya senādikalpanā || 10||"

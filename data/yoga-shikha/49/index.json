@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "देहान्ते ज्ञानिभिः पुण्यात्पापाच्च फलमाप्यते ।\nईदृशं तु भवेत्तत्तद्भुक्त्वा ज्ञानी पुनर्भवेत् ॥ ४९॥",
     "iast": "dehānte jñānibhiḥ puṇyātpāpācca phalamāpyate |\nīdṛśaṃ tu bhavettattadbhuktvā jñānī punarbhavet || 49||"

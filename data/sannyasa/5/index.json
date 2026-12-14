@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "संन्यासं पातयेद्यस्तु पतितं न्यासयेत्तु यः ।\nसंन्यासविघ्नकर्ता च त्रीनेतान्पतितान्विदुः ॥ २॥",
     "iast": "saṃnyāsaṃ pātayedyastu patitaṃ nyāsayettu yaḥ |\nsaṃnyāsavighnakartā ca trīnetānpatitānviduḥ || 2||"

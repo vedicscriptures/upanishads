@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 364
+    },
     "number": 364,
     "text": "दिक्पाला वसवो रुद्रा आदित्याश्च मनोमयाः ।\nदृश्यं जडं द्वन्द्वजातमज्ञानं मानसं स्मृतम् ॥ १०४ ॥",
     "iast": "dikpālā vasavo rudrā ādityāśca manomayāḥ |\ndṛśyaṃ jaḍaṃ dvandvajātamajñānaṃ mānasaṃ smṛtam || 104 ||"

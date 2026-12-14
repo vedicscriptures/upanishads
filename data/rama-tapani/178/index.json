@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 178
+    },
     "number": 178,
     "text": "ॐ यो ह वै श्रीरामचन्द्रः स भगवान् यानि च पञ्चमहाभूतानि\nभूर्भुवः सुवस्तस्मै वै नमो नमः ॥ १७ ॥",
     "iast": "oṃ yo ha vai śrīrāmacandraḥ sa bhagavān yāni ca pañcamahābhūtāni\nbhūrbhuvaḥ suvastasmai vai namo namaḥ || 17 ||"

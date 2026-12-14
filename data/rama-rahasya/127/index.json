@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 127
+    },
     "number": 127,
     "text": "भूमिशायी ब्रह्मचारी निष्कामो गुरुभक्तिमान् ।\nस्नानपूजाजपध्यानहोमतर्पणतत्परः ॥ ३॥",
     "iast": "bhūmiśāyī brahmacārī niṣkāmo gurubhaktimān |\nsnānapūjājapadhyānahomatarpaṇatatparaḥ || 3||"

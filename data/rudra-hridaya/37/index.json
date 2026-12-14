@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "गुरुस्तस्मै परां विद्यां दद्याद्ब्रह्मात्मबोधिनीम् ।\nगुहायां निहितं साक्षादक्षरं वेद चेन्नरः ॥ ३६॥",
     "iast": "gurustasmai parāṃ vidyāṃ dadyādbrahmātmabodhinīm |\nguhāyāṃ nihitaṃ sākṣādakṣaraṃ veda cennaraḥ || 36||"

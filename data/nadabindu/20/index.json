@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "तद्युक्तस्तन्मयो जन्तुः शनैर्मुञ्चेत्कलेवरम् ।\nसंस्थितो योगचारेण सर्वसङ्गविवर्जितः ॥ १९ ॥",
     "iast": "tadyuktastanmayo jantuḥ śanairmuñcetkalevaram |\nsaṃsthito yogacāreṇa sarvasaṅgavivarjitaḥ || 19 ||"

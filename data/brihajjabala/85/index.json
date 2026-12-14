@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 85
+    },
     "number": 85,
     "text": "उद्धूलनेऽप्यशक्तश्चेत्त्रिपुण्ड्रादीनि कारयेत् ।\nललाटे हृदये नाभौ गले च मणिबन्धयोः ॥ २८॥",
     "iast": "uddhūlane'pyaśaktaścettripuṇḍrādīni kārayet |\nlalāṭe hṛdaye nābhau gale ca maṇibandhayoḥ || 28||"

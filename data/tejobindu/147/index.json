@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 147
+    },
     "number": 147,
     "text": "न तापत्रयरूपोऽहं नेषणात्रयवानहम् ।\nश्रवणं नास्ति मे सिद्धेर्मननं च चिदात्मनि ॥ ४६ ॥",
     "iast": "na tāpatrayarūpo'haṃ neṣaṇātrayavānaham |\nśravaṇaṃ nāsti me siddhermananaṃ ca cidātmani || 46 ||"

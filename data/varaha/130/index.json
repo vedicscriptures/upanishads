@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 130
+    },
     "number": 130,
     "text": "न कर्ता नैव भोक्ता च न च भोजयिता तथा ।\nकेवलं चित्सदानन्दब्रह्मैवाहं जनार्दनः ॥ १९॥",
     "iast": "na kartā naiva bhoktā ca na ca bhojayitā tathā |\nkevalaṃ citsadānandabrahmaivāhaṃ janārdanaḥ || 19||"

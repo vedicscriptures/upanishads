@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 220
+    },
     "number": 220,
     "text": "अथवा सत्यमीशानं ज्ञानमानन्दमद्वयम् ।\nअत्यर्थमचलं नित्यमादिमध्यान्तवर्जितम् ॥ ३॥",
     "iast": "athavā satyamīśānaṃ jñānamānandamadvayam |\natyarthamacalaṃ nityamādimadhyāntavarjitam || 3||"

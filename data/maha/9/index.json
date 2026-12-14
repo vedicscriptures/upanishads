@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "चेतनोऽसौ प्रकाशत्वाद्वेद्याभावाच्छिलोपमः ।\nस्वात्मनि व्योमनि स्वस्थे जगदुन्मेषचित्रकृत् ॥ ६॥",
     "iast": "cetano'sau prakāśatvādvedyābhāvācchilopamaḥ |\nsvātmani vyomani svasthe jagadunmeṣacitrakṛt || 6||"

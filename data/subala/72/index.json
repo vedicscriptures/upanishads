@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 72
+    },
     "number": 72,
     "text": "॥ एकादशः खण्डः ॥",
     "iast": "|| ekādaśaḥ khaṇḍaḥ ||"

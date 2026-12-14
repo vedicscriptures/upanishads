@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 88
+    },
     "number": 88,
     "text": "उभयोः सङ्गमादेव प्राप्यते परमं वपुः ।\nवायुना शक्तिचालेन प्रेरितं खे यथा रजः ॥ ८९ ॥",
     "iast": "ubhayoḥ saṅgamādeva prāpyate paramaṃ vapuḥ |\nvāyunā śakticālena preritaṃ khe yathā rajaḥ || 89 ||"

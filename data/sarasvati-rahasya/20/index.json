@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "देवीं वाचमिति मन्त्रस्य भार्गव ऋषिः ।\nत्रिष्टुप् छन्दः ।\nसरस्वती देवता ।\nसौरिति बीजशक्तिः कीलकम् ।\nमन्त्रेण न्यासः ।\nव्यक्ताव्यक्तगिरः सर्वे वेदाद्या व्याहरन्ति याम् ।\nसर्वकामदुघा धेनुः सा मां पातु सरस्वती ॥\nसौः देवीं वाचमजनयन्त देवास्ता विश्वरूपाः पशवो वदन्ति ।\nसा नो मन्द्रेषमूर्जं दुहाना धेनुर्वागस्मानुपसुष्टुतैतु ॥२.८ ॥",
     "iast": "devīṃ vācamiti mantrasya bhārgava ṛṣiḥ |\ntriṣṭup chandaḥ |\nsarasvatī devatā |\nsauriti bījaśaktiḥ kīlakam |\nmantreṇa nyāsaḥ |\nvyaktāvyaktagiraḥ sarve vedādyā vyāharanti yām |\nsarvakāmadughā dhenuḥ sā māṃ pātu sarasvatī ||\nsauḥ devīṃ vācamajanayanta devāstā viśvarūpāḥ paśavo vadanti |\nsā no mandreṣamūrjaṃ duhānā dhenurvāgasmānupasuṣṭutaitu ||2.8 ||"

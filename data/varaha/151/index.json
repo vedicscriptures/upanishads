@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 151
+    },
     "number": 151,
     "text": "भूमिकापञ्चकाभ्यासात्स्वात्मारामतया भृशम् ।\nआभ्यन्तराणां बाह्यानां पदार्थानामभावनात् ॥ ८॥",
     "iast": "bhūmikāpañcakābhyāsātsvātmārāmatayā bhṛśam |\nābhyantarāṇāṃ bāhyānāṃ padārthānāmabhāvanāt || 8||"

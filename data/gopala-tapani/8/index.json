@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "मुनयो ह वै ब्राह्मणमूचुः । कः परमो देवः कुतो मृत्युर्बिभेति ।\nकस्य विज्ञानेनाखिलं विज्ञातं भवति । केनेदं विश्वं संसरतीति ।\nतदुहोवाच ब्राह्मणः । कृष्णो वै परमं दैवतम् ।\nगोविन्दान्मृत्युर्बिभेति । गोपीजनवल्लभज्ञानेनैतद्विज्ञातं भवति ।\nस्वाहेदं विश्वं संसरतीति । तदुहोचुः । कः कृष्णः । गोविन्दश्च\nकोऽसाविति । गोपीजनवल्लभश्च कः । का स्वाहेति । तानुवाच ब्राह्मणः ।\nपापकर्षणो गोभूमिवेदवेदितो गोपीजनविद्याकलापप्रेरकः ।\nतन्माया चेति सकलं परं ब्रह्मैव तत् । यो ध्यायति रसति भजति\nसोऽमृतो भवतीति । ते होचुः । किं तद्रूपं किं रसनं किमाहो\nतद्भजनं तत्सर्वं विविदिषतामाख्याहीति । तदुहोवाच हैरण्यो\nगोपवेषमभ्रामं कल्पद्रुमाश्रितम् । तदिह श्लोका भवन्ति ॥",
     "iast": "munayo ha vai brāhmaṇamūcuḥ | kaḥ paramo devaḥ kuto mṛtyurbibheti |\nkasya vijñānenākhilaṃ vijñātaṃ bhavati | kenedaṃ viśvaṃ saṃsaratīti |\ntaduhovāca brāhmaṇaḥ | kṛṣṇo vai paramaṃ daivatam |\ngovindānmṛtyurbibheti | gopījanavallabhajñānenaitadvijñātaṃ bhavati |\nsvāhedaṃ viśvaṃ saṃsaratīti | taduhocuḥ | kaḥ kṛṣṇaḥ | govindaśca\nko'sāviti | gopījanavallabhaśca kaḥ | kā svāheti | tānuvāca brāhmaṇaḥ |\npāpakarṣaṇo gobhūmivedavedito gopījanavidyākalāpaprerakaḥ |\ntanmāyā ceti sakalaṃ paraṃ brahmaiva tat | yo dhyāyati rasati bhajati\nso'mṛto bhavatīti | te hocuḥ | kiṃ tadrūpaṃ kiṃ rasanaṃ kimāho\ntadbhajanaṃ tatsarvaṃ vividiṣatāmākhyāhīti | taduhovāca hairaṇyo\ngopaveṣamabhrāmaṃ kalpadrumāśritam | tadiha ślokā bhavanti ||"

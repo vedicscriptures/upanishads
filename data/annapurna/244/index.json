@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 244
+    },
     "number": 244,
     "text": "ब्रह्म चिद्ब्रह्म भुवनं ब्रह्म भूतपरम्परा ।\nब्रह्माहं ब्रह्म चिच्छत्रुर्ब्रह्म चिन्मित्रबान्धवाः ॥ 5.20॥",
     "iast": "brahma cidbrahma bhuvanaṃ brahma bhūtaparamparā |\nbrahmāhaṃ brahma cicchatrurbrahma cinmitrabāndhavāḥ || 5.20||"

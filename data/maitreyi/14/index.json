@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "हृत्पुण्डरीकमध्ये तु भावयेत्परमेश्वरम् ।\nसाक्षिणं बुद्धिवृत्तस्य परमप्रेमगोचरम् ॥ १२ ॥",
     "iast": "hṛtpuṇḍarīkamadhye tu bhāvayetparameśvaram |\nsākṣiṇaṃ buddhivṛttasya paramapremagocaram || 12 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "मकारे लीयते रुद्रः प्रणवो हि प्रकाशते ।\nज्ञानिनामूर्ध्वगो भूयादज्ञाने स्यादधोमुखः ॥ ७८॥",
     "iast": "makāre līyate rudraḥ praṇavo hi prakāśate |\njñānināmūrdhvago bhūyādajñāne syādadhomukhaḥ || 78||"

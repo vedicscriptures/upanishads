@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "एवमन्तर्लक्ष्यदर्शनेन जीवन्मुक्तिदशायां स्वयमन्तर्लक्ष्यो भूत्वा परमाकाशाखण्ड-मण्डलो भवति ॥ ४ ॥",
     "iast": "evamantarlakṣyadarśanena jīvanmuktidaśāyāṃ svayamantarlakṣyo bhūtvā paramākāśākhaṇḍa-maṇḍalo bhavati || 4 ||"

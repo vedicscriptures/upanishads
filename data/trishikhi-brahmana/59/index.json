@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 59
+    },
     "number": 59,
     "text": "अवष्टभ्य धरां सम्यक्तलाभ्यां हस्तयोर्द्वयोः । कूर्परौ नाभिपार्श्वे तु स्थापयित्वा मयूरवत् ॥ ४७॥",
     "iast": "avaṣṭabhya dharāṃ samyaktalābhyāṃ hastayordvayoḥ | kūrparau nābhipārśve tu sthāpayitvā mayūravat || 47||"

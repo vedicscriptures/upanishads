@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "स्वप्रकाशापरोक्षत्वमयमित्युक्तितो मतम् । अहङ्कारादिदेहान्तं प्रत्यगात्मेति गीयते ॥ ३७ ॥",
     "iast": "svaprakāśāparokṣatvamayamityuktito matam | ahaṅkārādidehāntaṃ pratyagātmeti gīyate || 37 ||"

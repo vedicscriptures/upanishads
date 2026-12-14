@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda"
+    },
     "id": "annapurna",
     "title": "Annapurna Upanishad",
     "name": "अन्नपूर्णोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 317
+    },
     "number": 317,
     "text": "अहंमत्या विरहितः शुद्धो बुद्धोऽजरोऽमरः ।\nशान्तः शमसमाभास इति मत्वा न शोचति ॥ 93॥",
     "iast": "ahaṃmatyā virahitaḥ śuddho buddho'jaro'maraḥ |\nśāntaḥ śamasamābhāsa iti matvā na śocati || 93||"

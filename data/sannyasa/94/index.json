@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 94
+    },
     "number": 94,
     "text": "त्यक्तं संन्यासयोगेन गृहधर्मादिकं व्रतम् ।\nगोत्रादिचरणं सर्वं पितृमातृकुलं धनम् ।\nप्रतिषिद्धानि चैतानि सेवमानो व्रजेदधः ॥ ८९॥",
     "iast": "tyaktaṃ saṃnyāsayogena gṛhadharmādikaṃ vratam |\ngotrādicaraṇaṃ sarvaṃ pitṛmātṛkulaṃ dhanam |\npratiṣiddhāni caitāni sevamāno vrajedadhaḥ || 89||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "निरुपाधिकसंविदेव कामेश्वर ॥ २७॥",
     "iast": "nirupādhikasaṃvideva kāmeśvara || 27||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 499
+    },
     "number": 499,
     "text": "दर्शनाख्यं स्वमात्मानं सर्वदा भावयन्भव ।\nस्वाद्यस्वादकसंत्यक्तं स्वाद्यस्वादकमध्यगम् ॥ ३७॥",
     "iast": "darśanākhyaṃ svamātmānaṃ sarvadā bhāvayanbhava |\nsvādyasvādakasaṃtyaktaṃ svādyasvādakamadhyagam || 37||"

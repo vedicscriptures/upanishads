@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 90
+    },
     "number": 90,
     "text": "सप्तचत्वारिंशद्वर्णगुणान्तः सगुणः स्वयम् ।\nराज्याभिषिक्तस्य तस्य रामस्योक्तक्रमाल्लिखेत् ॥ ६४॥",
     "iast": "saptacatvāriṃśadvarṇaguṇāntaḥ saguṇaḥ svayam |\nrājyābhiṣiktasya tasya rāmasyoktakramāllikhet || 64||"

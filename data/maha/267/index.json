@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 267
+    },
     "number": 267,
     "text": "नाहं दुःखी न मे देहो बन्धः कोऽस्यात्मनि स्थितः ।\nइति भावानुरूपेण व्यवहारेण मुच्यते ॥ १२६॥",
     "iast": "nāhaṃ duḥkhī na me deho bandhaḥ ko'syātmani sthitaḥ |\niti bhāvānurūpeṇa vyavahāreṇa mucyate || 126||"

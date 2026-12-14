@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "आत्मविद्या मया लब्धा ब्रह्मणैव सनातनी ।\nब्रह्मत्वं मे सदा नित्यं सच्चिदानन्दरूपतः ॥ ११ ॥",
     "iast": "ātmavidyā mayā labdhā brahmaṇaiva sanātanī |\nbrahmatvaṃ me sadā nityaṃ saccidānandarūpataḥ || 11 ||"

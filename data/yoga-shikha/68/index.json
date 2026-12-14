@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 68
+    },
     "number": 68,
     "text": "योऽपानप्राणयोरैक्यं स्वरजोरेतसोस्तथा ।\nसूर्याचन्द्रमसोर्योगो जीवात्मपरमात्मनोः ॥ ६८॥",
     "iast": "yo'pānaprāṇayoraikyaṃ svarajoretasostathā |\nsūryācandramasoryogo jīvātmaparamātmanoḥ || 68||"

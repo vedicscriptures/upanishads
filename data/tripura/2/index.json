@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "ॐ तिस्रः पुरास्त्रिपथा विश्वचर्षणा अत्राकथा अक्षराः\nसन्निविष्टाः ।\nअधिष्ठायैना अजरा पुराणी महत्तरा महिमा देवतानाम् ॥ १॥",
     "iast": "oṃ tisraḥ purāstripathā viśvacarṣaṇā atrākathā akṣarāḥ\nsanniviṣṭāḥ |\nadhiṣṭhāyainā ajarā purāṇī mahattarā mahimā devatānām || 1||"

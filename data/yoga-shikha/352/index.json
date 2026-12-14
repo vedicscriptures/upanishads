@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 352
+    },
     "number": 352,
     "text": "तदा समरसं भावं यो जानाति स योगवित् ।\nसुषुम्नायां यदा यस्य म्रियते मनसो रयः ॥ ३७॥",
     "iast": "tadā samarasaṃ bhāvaṃ yo jānāti sa yogavit |\nsuṣumnāyāṃ yadā yasya mriyate manaso rayaḥ || 37||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "dhyanabindu",
     "title": "Dhyanabindu Upanishad",
     "name": "ध्यानबिन्दूपनिषत्",

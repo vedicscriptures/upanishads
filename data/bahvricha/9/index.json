@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bahvricha",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "ऋचो अक्षरे परमे व्योमन् ।\nयस्मिन् देवा अधि विश्वे निषेदुः ।\nयस्तन्न वेद किं ऋचा करिष्यति|\nय इत्तद्विदुस्त इमे समासते ।\nइत्युपनिषत्  ॥ ९ ॥",
     "iast": "ṛco akṣare parame vyoman |\nyasmin devā adhi viśve niṣeduḥ |\nyastanna veda kiṃ ṛcā kariṣyati|\nya ittadvidusta ime samāsate |\nityupaniṣat  || 9 ||"

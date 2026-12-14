@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 162
+    },
     "number": 162,
     "text": "पिण्डपातेन या मुक्तिः सा मुक्तिर्न तु हन्यते ।\nदेहे ब्रह्मत्वमायाते जलानां सैन्धवं यथा ॥ १६३॥",
     "iast": "piṇḍapātena yā muktiḥ sā muktirna tu hanyate |\ndehe brahmatvamāyāte jalānāṃ saindhavaṃ yathā || 163||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वमानशुः ।\nपरेण नाकं निहितं गुहायां विभ्राजते यद्यतयो विशन्ति ॥ ३ ॥",
     "iast": "na karmaṇā na prajayā dhanena tyāgenaike amṛtatvamānaśuḥ |\npareṇa nākaṃ nihitaṃ guhāyāṃ vibhrājate yadyatayo viśanti || 3 ||"

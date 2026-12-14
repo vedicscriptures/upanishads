@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 227
+    },
     "number": 227,
     "text": "अपवित्रमपथ्यं च विषसंसर्गदूषितम् ।\nभुक्तं जरयति ज्ञानी क्लिन्नं नष्ठं च मृष्टवत् ॥ 3॥",
     "iast": "apavitramapathyaṃ ca viṣasaṃsargadūṣitam |\nbhuktaṃ jarayati jñānī klinnaṃ naṣṭhaṃ ca mṛṣṭavat || 3||"

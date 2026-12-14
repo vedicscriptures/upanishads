@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "अजरोऽस्म्यमरोऽस्मीति य आत्मानं प्रपद्यते ।\nतदात्मना तिष्ठतोऽस्य कुतः प्रारब्धकल्पना ॥ ५५ ॥",
     "iast": "ajaro'smyamaro'smīti ya ātmānaṃ prapadyate |\ntadātmanā tiṣṭhato'sya kutaḥ prārabdhakalpanā || 55 ||"

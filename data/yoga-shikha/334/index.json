@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 334
+    },
     "number": 334,
     "text": "अत ऊर्ध्वं निरोधे तु मध्यमं मध्यमध्यमम् ।\nउच्चारयेत्परां शक्तिं ब्रह्मरन्ध्रनिवासिनीम् ।\nयदि भ्रमरसृष्टिः स्यात्संसारभ्रमणं त्यजेत् ॥ १९॥",
     "iast": "ata ūrdhvaṃ nirodhe tu madhyamaṃ madhyamadhyamam |\nuccārayetparāṃ śaktiṃ brahmarandhranivāsinīm |\nyadi bhramarasṛṣṭiḥ syātsaṃsārabhramaṇaṃ tyajet || 19||"

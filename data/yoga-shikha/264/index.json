@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 264
+    },
     "number": 264,
     "text": "उड्यानाख्यं महापीठमुपरिष्टात्प्रतिष्ठितम् ।\nस्थानान्येतानि देहेऽस्मिञ्छक्तिरूपं प्रकाशते ॥ १२॥",
     "iast": "uḍyānākhyaṃ mahāpīṭhamupariṣṭātpratiṣṭhitam |\nsthānānyetāni dehe'smiñchaktirūpaṃ prakāśate || 12||"

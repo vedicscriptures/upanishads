@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "निष्ठा वेदान्तवाक्यानामथ वाचामगोचरः ।\nअहं सच्चित्परानन्दब्रह्मैवास्मि न चेतरः ॥ ११॥",
     "iast": "niṣṭhā vedāntavākyānāmatha vācāmagocaraḥ |\nahaṃ saccitparānandabrahmaivāsmi na cetaraḥ || 11||"

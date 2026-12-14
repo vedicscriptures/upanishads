@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 355
+    },
     "number": 355,
     "text": "देहोऽहमिति सङ्कल्पः सत्यजीवः स एव हि ।\nदेहोऽहमिति यज्ज्ञानं परिच्छिन्नमितीरितम् ॥ ९५ ॥",
     "iast": "deho'hamiti saṅkalpaḥ satyajīvaḥ sa eva hi |\ndeho'hamiti yajjñānaṃ paricchinnamitīritam || 95 ||"

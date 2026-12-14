@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 59
+    },
     "number": 59,
     "text": "दिवा सुप्तिर्निशायां तु जागरादतिमैथुनात् ।\nबहुसंक्रमणं नित्यं रोधान्मूत्रपुरीषयोः ॥ ५६॥",
     "iast": "divā suptirniśāyāṃ tu jāgarādatimaithunāt |\nbahusaṃkramaṇaṃ nityaṃ rodhānmūtrapurīṣayoḥ || 56||"

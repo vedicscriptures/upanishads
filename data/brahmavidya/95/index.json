@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 95
+    },
     "number": 95,
     "text": "केवलोऽहं कविः कर्माध्यक्षोऽहं करणाधिपः ।  गुहाशयोऽहं गोप्ताहं चक्षुषश्चक्षुरस्म्यहम्  ॥ ९४ ॥",
     "iast": "kevalo'haṃ kaviḥ karmādhyakṣo'haṃ karaṇādhipaḥ |  guhāśayo'haṃ goptāhaṃ cakṣuṣaścakṣurasmyaham  || 94 ||"

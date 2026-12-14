@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "ब्रह्मादिलोकपर्यन्ताद्विरक्त्या यल्लभेत्प्रियम् ।\nसर्वत्र विगतस्नेहः सन्तोषं परमं विदुः ।\nश्रौते स्मार्ते च विश्वासो यत्तदास्तिक्यमुच्यते ॥ ६॥",
     "iast": "brahmādilokaparyantādviraktyā yallabhetpriyam |\nsarvatra vigatasnehaḥ santoṣaṃ paramaṃ viduḥ |\nśraute smārte ca viśvāso yattadāstikyamucyate || 6||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "ये हि वृत्तिं विहायैनां ब्रह्माख्यां पावनीं पराम् ।\nवृथैव ते तु जीवन्ति पशुभिश्च समा नराः ॥ ४३ ॥",
     "iast": "ye hi vṛttiṃ vihāyaināṃ brahmākhyāṃ pāvanīṃ parām |\nvṛthaiva te tu jīvanti paśubhiśca samā narāḥ || 43 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "समग्रीवशिरःकायः स्वस्तिकं नित्यमभ्यसेत् ।\nसव्ये दक्षिणगुल्फं तु पृष्ठपार्श्वे नियोजयेत् ॥ ३॥",
     "iast": "samagrīvaśiraḥkāyaḥ svastikaṃ nityamabhyaset |\nsavye dakṣiṇagulphaṃ tu pṛṣṭhapārśve niyojayet || 3||"

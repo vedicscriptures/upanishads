@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 239
+    },
     "number": 239,
     "text": "परिज्ञाय परित्यागो वासानानं य उत्तमः ।\nसत्तासामान्यरूपत्वात्तत्कैवल्यपदं विदुः ॥ 15॥",
     "iast": "parijñāya parityāgo vāsānānaṃ ya uttamaḥ |\nsattāsāmānyarūpatvāttatkaivalyapadaṃ viduḥ || 15||"

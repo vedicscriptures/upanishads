@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 185
+    },
     "number": 185,
     "text": "न मे देहः कदाचिद्वा न मे प्राणादयः क्वचित् ।\nन मे माया न मे कामो न मे क्रोधः परोऽस्म्यहम् ॥ ८ ॥",
     "iast": "na me dehaḥ kadācidvā na me prāṇādayaḥ kvacit |\nna me māyā na me kāmo na me krodhaḥ paro'smyaham || 8 ||"

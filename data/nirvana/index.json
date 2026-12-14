@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nirvana",
+        "veda": "Rigveda"
+    },
     "id": "nirvana",
     "title": "Nirvana Upanishad",
     "name": "निर्वाणोपनिषत्",

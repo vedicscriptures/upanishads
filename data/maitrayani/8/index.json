@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "इति प्रथमः\nप्रपाठकः ॥\nअथ भगवाञ्छाकायन्यः सुप्रीतोऽब्रवीद्राजानं महाराज\nबृहद्रथेक्ष्वाकुवंशध्वजशीर्षात्मजः कृतकृत्यस्त्वं\nमरुन्नाम्नो विश्रुतोऽसीत्ययं वा व खल्वात्मा ते कतमो\nभगवान्वर्ण्य इति तं होवाच इति ॥ १॥",
     "iast": "iti prathamaḥ\nprapāṭhakaḥ ||\natha bhagavāñchākāyanyaḥ suprīto'bravīdrājānaṃ mahārāja\nbṛhadrathekṣvākuvaṃśadhvajaśīrṣātmajaḥ kṛtakṛtyastvaṃ\nmarunnāmno viśruto'sītyayaṃ vā va khalvātmā te katamo\nbhagavānvarṇya iti taṃ hovāca iti || 1||"

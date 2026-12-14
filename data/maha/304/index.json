@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 304
+    },
     "number": 304,
     "text": "विचारणाशुभेच्छाभ्यामिन्द्रियार्थेषु रक्तता ।\nयत्र सा तनुतामेति प्रोच्यते तनुमानसी ॥ २९॥",
     "iast": "vicāraṇāśubhecchābhyāmindriyārtheṣu raktatā |\nyatra sā tanutāmeti procyate tanumānasī || 29||"

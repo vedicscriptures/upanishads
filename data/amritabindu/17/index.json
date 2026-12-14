@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "द्वे विद्ये वेदितव्ये तु शब्दब्रह्म परं च यत् ।\nशब्दब्रह्माणि निष्णातः परं ब्रह्माधिगच्छति ॥ 17॥",
     "iast": "dve vidye veditavye tu śabdabrahma paraṃ ca yat |\nśabdabrahmāṇi niṣṇātaḥ paraṃ brahmādhigacchati || 17||"

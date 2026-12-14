@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 136
+    },
     "number": 136,
     "text": "षण्मासावधिरेतस्य जीवितस्य स्थितिर्भवेत् । कूर्परे स्फुरणं यस्य तस्य त्रैमासिकी स्थितिः ॥ १२४॥",
     "iast": "ṣaṇmāsāvadhiretasya jīvitasya sthitirbhavet | kūrpare sphuraṇaṃ yasya tasya traimāsikī sthitiḥ || 124||"

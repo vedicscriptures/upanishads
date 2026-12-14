@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "vajrasuchika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "तर्हि देहो ब्राह्मण इति चेत् तन्न । आचाण्डालादिपर्यन्तानां मनुष्याणां पञ्चभौतिकत्वेन देहस्यैकरूपत्वात् जरामरणधर्माधर्मादिसाम्यदर्शनत् ब्राह्मणः श्वेतवर्णः क्षत्रियो रक्तवर्णो वैश्यः पीतवर्णः शूद्रः कृष्णवर्णः इति नियमाभावात् । पित्रादिशरीरदहने पुत्रादीनां ब्रह्महत्यादिदोषसंभवाच्च । तस्मात् न देहो ब्राह्मण इति ॥ ४ ॥",
     "iast": "tarhi deho brāhmaṇa iti cet tanna | ācāṇḍālādiparyantānāṃ manuṣyāṇāṃ pañcabhautikatvena dehasyaikarūpatvāt jarāmaraṇadharmādharmādisāmyadarśanat brāhmaṇaḥ śvetavarṇaḥ kṣatriyo raktavarṇo vaiśyaḥ pītavarṇaḥ śūdraḥ kṛṣṇavarṇaḥ iti niyamābhāvāt | pitrādiśarīradahane putrādīnāṃ brahmahatyādidoṣasaṃbhavācca | tasmāt na deho brāhmaṇa iti || 4 ||"

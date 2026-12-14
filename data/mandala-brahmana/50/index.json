@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "॥ 2.2 द्वितीय: खण्ड:॥\nतदा पश्चिमाभिमुखप्रकाशः स्फटिकधूम्रबिन्दुनादकलानक्षत्रखद्योतदीपनेत्रसवर्णनवरत्नादिप्रभा दृश्यन्ते ।\nतदेव प्रणवस्वरूपम् ॥१॥",
     "iast": "|| 2.2 dvitīya: khaṇḍa:||\ntadā paścimābhimukhaprakāśaḥ sphaṭikadhūmrabindunādakalānakṣatrakhadyotadīpanetrasavarṇanavaratnādiprabhā dṛśyante |\ntadeva praṇavasvarūpam ||1||"

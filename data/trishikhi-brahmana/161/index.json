@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 161
+    },
     "number": 161,
     "text": "सप्तजन्मार्जितं पापं तस्य नश्यति योगिनः ।नाभिकन्दात्समारभ्य यावद्धृदयगोचरम् ॥ १४९॥",
     "iast": "saptajanmārjitaṃ pāpaṃ tasya naśyati yoginaḥ |nābhikandātsamārabhya yāvaddhṛdayagocaram || 149||"

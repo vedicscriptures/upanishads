@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "ऐं ह्रीं सौं श्रीं क्लीमोन्नमो भगवत्यन्नपूर्णे\nममाभिलषितमन्नं देहि स्वाहा ।\nइति पित्रोपदिष्टोऽस्मि तदादिनियमः स्थितः ।\nकृतवान्स्वाश्रमाचारो मन्त्रानुष्ठानमन्वहम् ॥ 8॥",
     "iast": "aiṃ hrīṃ sauṃ śrīṃ klīmonnamo bhagavatyannapūrṇe\nmamābhilaṣitamannaṃ dehi svāhā |\niti pitropadiṣṭo'smi tadādiniyamaḥ sthitaḥ |\nkṛtavānsvāśramācāro mantrānuṣṭhānamanvaham || 8||"

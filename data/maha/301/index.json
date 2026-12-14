@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 301
+    },
     "number": 301,
     "text": "आसामन्तस्थिता मुक्तिर्यस्यां भूयो न शोचति ।\nएतासां भूमिकानां त्वमिदं निर्वचनं श्रुणु ॥ २६॥",
     "iast": "āsāmantasthitā muktiryasyāṃ bhūyo na śocati |\netāsāṃ bhūmikānāṃ tvamidaṃ nirvacanaṃ śruṇu || 26||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 53
+    },
     "number": 53,
     "text": "शनैः शनैर्यदा प्राणस्तुन्दसन्धिं निगच्छति ।\nतुन्ददोषं विनिर्धूय कर्तव्यं सततं शनैः ॥ ५०॥",
     "iast": "śanaiḥ śanairyadā prāṇastundasandhiṃ nigacchati |\ntundadoṣaṃ vinirdhūya kartavyaṃ satataṃ śanaiḥ || 50||"

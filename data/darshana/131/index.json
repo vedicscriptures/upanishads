@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 131
+    },
     "number": 131,
     "text": "पुनः पिङ्गलयापूर्य वह्निबीजमनुस्मरेत् ।\nपुनर्विरचयेद्धीमानिडयैव शनैः शनैः ॥ ९॥",
     "iast": "punaḥ piṅgalayāpūrya vahnibījamanusmaret |\npunarviracayeddhīmāniḍayaiva śanaiḥ śanaiḥ || 9||"

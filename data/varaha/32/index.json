@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "न प्रकाशोऽहमित्युक्तिर्यत्प्रकाशैकबन्धना ।\nस्वप्रकाशं तमात्मानमप्रकाशः कथं स्पृशेत् ॥ ९॥",
     "iast": "na prakāśo'hamityuktiryatprakāśaikabandhanā |\nsvaprakāśaṃ tamātmānamaprakāśaḥ kathaṃ spṛśet || 9||"

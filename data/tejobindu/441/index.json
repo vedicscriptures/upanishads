@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 441
+    },
     "number": 441,
     "text": "नरशृङ्गेण नष्टश्चेत्कश्चिदस्त्विदमेव हि ।\nगन्धर्वनगरे सत्ये जगद्भवति सर्वदा ॥ ७५ ॥",
     "iast": "naraśṛṅgeṇa naṣṭaścetkaścidastvidameva hi |\ngandharvanagare satye jagadbhavati sarvadā || 75 ||"

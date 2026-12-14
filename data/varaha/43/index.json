@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "तद्ब्रह्मानन्दमद्वन्द्वं निर्गुणं सत्यचिद्घनम् ।\nविदित्वा स्वात्मनो रूपं न बिभेति कुतश्चन ॥ २.२०॥",
     "iast": "tadbrahmānandamadvandvaṃ nirguṇaṃ satyacidghanam |\nviditvā svātmano rūpaṃ na bibheti kutaścana || 2.20||"

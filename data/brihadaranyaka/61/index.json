@@ -1,4 +1,15 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihadaranyaka",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 61,
+        "adhyaya": 1,
+        "brahmana": 5,
+        "number_in_adhyaya": 61,
+        "number_in_brahmana": 7
+    },
     "number": 61,
     "adhyaya": 1,
     "number_in_adhyaya": 61,

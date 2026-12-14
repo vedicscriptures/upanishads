@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "एवं महावाक्यषडङ्गान्युक्तानि ॥ २९ ॥",
     "iast": "evaṃ mahāvākyaṣaḍaṅgānyuktāni || 29 ||"

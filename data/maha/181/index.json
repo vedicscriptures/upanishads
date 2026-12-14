@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 181
+    },
     "number": 181,
     "text": "नाकृतेन कृतेनार्थो न श्रुतिस्मृतिविभ्रमैः ।\nनिर्मन्दर इवाम्बोधिः स तिष्ठति यथास्थितः ॥ ४१॥",
     "iast": "nākṛtena kṛtenārtho na śrutismṛtivibhramaiḥ |\nnirmandara ivāmbodhiḥ sa tiṣṭhati yathāsthitaḥ || 41||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "सप्तवक्त्रं तु रुद्राक्षं सप्तमाधिदैवतम् ।\nतद्धारणान्महाश्रीः स्यान्महदारोग्यमुत्तमम् ॥ ८॥",
     "iast": "saptavaktraṃ tu rudrākṣaṃ saptamādhidaivatam |\ntaddhāraṇānmahāśrīḥ syānmahadārogyamuttamam || 8||"

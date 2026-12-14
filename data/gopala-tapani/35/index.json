@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "कंसवंशविनाशाय केशिचाणूरघातिने ।\nवृषभध्वजवन्द्याय पार्थसारथये नमः ॥ ५॥",
     "iast": "kaṃsavaṃśavināśāya keśicāṇūraghātine |\nvṛṣabhadhvajavandyāya pārthasārathaye namaḥ || 5||"

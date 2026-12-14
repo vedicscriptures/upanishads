@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 196
+    },
     "number": 196,
     "text": "दन्तमूलात्तथा कण्ठे कण्ठादुरसि मारुतम् ।\nउरोदेशात्समाकृष्य नाभिदेशे निरोधयेत् ॥ ६॥",
     "iast": "dantamūlāttathā kaṇṭhe kaṇṭhādurasi mārutam |\nurodeśātsamākṛṣya nābhideśe nirodhayet || 6||"

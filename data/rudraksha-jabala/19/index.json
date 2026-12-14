@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "अष्टोत्तरशतैर्मालामुपवीतं प्रकल्पयेत् ।\nद्विसरं त्रिसरं वापि सराणां पञ्चकं तथा ॥ १७॥",
     "iast": "aṣṭottaraśatairmālāmupavītaṃ prakalpayet |\ndvisaraṃ trisaraṃ vāpi sarāṇāṃ pañcakaṃ tathā || 17||"

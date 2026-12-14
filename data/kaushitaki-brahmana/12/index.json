@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "अथात एकधनावरोधनं यदेकधनमभिध्यायात्पौर्णमास्यां वाऽमावास्यायां वा शुद्धपक्षे वा पुण्ये नक्षत्रेऽग्निमुपसमाधाय परिसमुह्य परिस्तीर्य पर्युक्ष्योपूर्वदक्षिणं जान्वाच्य स्रुवेण वा चमसेन वा कंसेन वैता आज्याहुतीर्जुहोति वाङ्नामदेवतावरोधिनी सा मेऽमुष्मादिदमवरुन्धां तस्यै स्वाहा । प्राणॊ नाम देवताऽवरॊधिनी सा मेमुष्मादिदमवरुन्धां तस्यै स्वाहा । चक्षुर्नाम देवतावरोधिनी सा मेऽमुष्मादिदमवरुन्धां तस्यै स्वाहा । श्रोत्रं नाम देवतावरोधिनी सा मेऽमुष्मादिदमवरुन्धां तस्यै स्वाहा । मनो नाम देवतावरोधिनी सा मेऽमुष्मादिदमवरुन्धां तस्यै स्वाह। प्रज्ञा नाम देवतावरोधिनी सा मेऽमुष्मादिदमवरुन्धां तस्यै स्वाहेत्यथ धूमगन्धं प्रजिघ्रायाज्यलेपेनाङ्गान्यनुविमृज्य वाचंयमोऽभिप्रवृज्यार्थं ब्रवीत दूतं वा प्रहिणुयाल्लभते हैव ॥ ३ ॥",
     "iast": "athāta ekadhanāvarodhanaṃ yadekadhanamabhidhyāyātpaurṇamāsyāṃ vā'māvāsyāyāṃ vā śuddhapakṣe vā puṇye nakṣatre'gnimupasamādhāya parisamuhya paristīrya paryukṣyopūrvadakṣiṇaṃ jānvācya sruveṇa vā camasena vā kaṃsena vaitā ājyāhutīrjuhoti vāṅnāmadevatāvarodhinī sā me'muṣmādidamavarundhāṃ tasyai svāhā | prāṇò nāma devatā'varòdhinī sā memuṣmādidamavarundhāṃ tasyai svāhā | cakṣurnāma devatāvarodhinī sā me'muṣmādidamavarundhāṃ tasyai svāhā | śrotraṃ nāma devatāvarodhinī sā me'muṣmādidamavarundhāṃ tasyai svāhā | mano nāma devatāvarodhinī sā me'muṣmādidamavarundhāṃ tasyai svāha| prajñā nāma devatāvarodhinī sā me'muṣmādidamavarundhāṃ tasyai svāhetyatha dhūmagandhaṃ prajighrāyājyalepenāṅgānyanuvimṛjya vācaṃyamo'bhipravṛjyārthaṃ bravīta dūtaṃ vā prahiṇuyāllabhate haiva || 3 ||"

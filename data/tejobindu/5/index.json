@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "दुःखाढ्यं च दुराराध्यं दुष्प्रेक्ष्यं मुक्तमव्ययम् ।\nदुर्लभं तत्स्वयं ध्यानं मुनीनां च मनीषिणाम् ॥ २ ॥",
     "iast": "duḥkhāḍhyaṃ ca durārādhyaṃ duṣprekṣyaṃ muktamavyayam |\ndurlabhaṃ tatsvayaṃ dhyānaṃ munīnāṃ ca manīṣiṇām || 2 ||"

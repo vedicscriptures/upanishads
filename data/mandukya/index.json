@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandukya",
+        "veda": "Atharvaveda"
+    },
     "id": "mandukya",
     "title": "Mandukya Upanishad",
     "name": "माण्डूक्योपनिषत्",

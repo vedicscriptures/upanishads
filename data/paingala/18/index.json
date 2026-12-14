@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "यथा जले जलं क्षिप्तं क्षीरे क्षीरं घृते घृतम् । अविशेषो भवेत्त्द्वज्जिवात्मपरमात्मनोः ॥ ४.१०॥",
     "iast": "yathā jale jalaṃ kṣiptaṃ kṣīre kṣīraṃ ghṛte ghṛtam | aviśeṣo bhavettdvajjivātmaparamātmanoḥ || 4.10||"

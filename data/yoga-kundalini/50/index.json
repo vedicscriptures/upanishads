@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "कुम्भकान्ते रेचकादौ कर्तव्यस्तूड्डियाणकः ।\nबन्धो येन सुषुम्नायां प्राणस्तूड्डीयते यतः ॥ ४७॥",
     "iast": "kumbhakānte recakādau kartavyastūḍḍiyāṇakaḥ |\nbandho yena suṣumnāyāṃ prāṇastūḍḍīyate yataḥ || 47||"

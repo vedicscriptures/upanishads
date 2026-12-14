@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 285
+    },
     "number": 285,
     "text": "त्वमित्यपि भवेच्चाहं त्वं नो चेदहमेव न ।\nइदं यदि तदेवास्ति तदभादिदं न च ॥ २५ ॥",
     "iast": "tvamityapi bhaveccāhaṃ tvaṃ no cedahameva na |\nidaṃ yadi tadevāsti tadabhādidaṃ na ca || 25 ||"

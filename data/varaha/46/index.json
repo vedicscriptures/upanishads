@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "अनन्ते सच्चिदानन्दे मयि वाराहरूपिणी ।\nस्थितेऽद्वितीयभावः स्यात्को बन्धः कश्च मुच्यते ॥ २३॥",
     "iast": "anante saccidānande mayi vārāharūpiṇī |\nsthite'dvitīyabhāvaḥ syātko bandhaḥ kaśca mucyate || 23||"

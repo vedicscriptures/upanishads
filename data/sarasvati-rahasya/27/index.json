@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "या श्रद्धा धारणा मेधा वाग्देवी विधिवल्लभा ।\nभक्तजिह्वाग्रसद्ना शमादिगुणदायिनी ॥ ३.५ ॥",
     "iast": "yā śraddhā dhāraṇā medhā vāgdevī vidhivallabhā |\nbhaktajihvāgrasadnā śamādiguṇadāyinī || 3.5 ||"

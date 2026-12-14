@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "सोऽब्रवीत् पुरा व्यासो महातेजाः सर्ववेदतपोनिधिः । प्रणिपत्य शिवं साम्बं कृताञ्जलिरुवाच ॥ ३ ॥",
     "iast": "so'bravīt purā vyāso mahātejāḥ sarvavedataponidhiḥ | praṇipatya śivaṃ sāmbaṃ kṛtāñjaliruvāca || 3 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 81
+    },
     "number": 81,
     "text": "व्यपगतकलनाकलङ्कशुद्धः",
     "iast": "vyapagatakalanākalaṅkaśuddhaḥ"

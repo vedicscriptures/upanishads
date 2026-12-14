@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "तं यथायथोपासते तथैव भवति ।\nतस्माद्ब्राह्मणः पुरुषरूपं परंब्रह्मैवाहमिति भावयेत् ।\nतद्रूपो भवति ।\nय एवं वेद ॥ ३॥",
     "iast": "taṃ yathāyathopāsate tathaiva bhavati |\ntasmādbrāhmaṇaḥ puruṣarūpaṃ paraṃbrahmaivāhamiti bhāvayet |\ntadrūpo bhavati |\nya evaṃ veda || 3||"

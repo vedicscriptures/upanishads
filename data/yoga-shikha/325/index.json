@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 325
+    },
     "number": 325,
     "text": "सर्वं प्रतिष्ठितं तस्मिन्सर्वगं विश्वतोमुखम् ।\nतस्य मध्यगताः सूर्यसोमाग्निपरमेश्वराः ॥ ६.१०॥",
     "iast": "sarvaṃ pratiṣṭhitaṃ tasminsarvagaṃ viśvatomukham |\ntasya madhyagatāḥ sūryasomāgniparameśvarāḥ || 6.10||"

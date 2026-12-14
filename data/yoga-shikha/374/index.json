@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 374
+    },
     "number": 374,
     "text": "चित्तं कारणमर्थानां तस्मिन्सति जगत्त्रयम् ।\nतस्मिन्क्षीणे जगत्क्षीणं तच्चिकित्स्यं प्रयत्नतः ॥ ५९॥",
     "iast": "cittaṃ kāraṇamarthānāṃ tasminsati jagattrayam |\ntasminkṣīṇe jagatkṣīṇaṃ taccikitsyaṃ prayatnataḥ || 59||"

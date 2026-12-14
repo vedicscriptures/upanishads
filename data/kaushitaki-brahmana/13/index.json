@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "अथातो दैवस्मरो यस्य प्रियो बुभूषेद्यस्यै वा एषां वै तेषामेवैकस्मिन्पर्वण्यग्निमुपसमाधायैतयैवावृतैता आज्याहुतीर्जुहोति वाचं मयि जुहॊम्यसौ स्वाहा । चक्षुस्ते मयि जुहोम्यसौ स्वाहा । श्रॊत्रं ते मयि जुहॊम्यसौ स्वाहा । मनस्ते मयि जुहॊम्यसौ स्वाहा । प्रज्ञां ते मयि जुहोम्यसौ स्वाहेत्यथ धूमगन्धं प्रजिघ्रायाज्यलेपेनाङ्गान्यनुविमृज्य वाचंयमोऽभिप्रवृज्य संस्पर्शं जिगमिषेदपि वाताद्वा सम्भाषमाणस्तिष्ठेत्प्रियो हैव भवति स्मरन्ति हैवास्य ॥ ४ ॥",
     "iast": "athāto daivasmaro yasya priyo bubhūṣedyasyai vā eṣāṃ vai teṣāmevaikasminparvaṇyagnimupasamādhāyaitayaivāvṛtaitā ājyāhutīrjuhoti vācaṃ mayi juhòmyasau svāhā | cakṣuste mayi juhomyasau svāhā | śròtraṃ te mayi juhòmyasau svāhā | manaste mayi juhòmyasau svāhā | prajñāṃ te mayi juhomyasau svāhetyatha dhūmagandhaṃ prajighrāyājyalepenāṅgānyanuvimṛjya vācaṃyamo'bhipravṛjya saṃsparśaṃ jigamiṣedapi vātādvā sambhāṣamāṇastiṣṭhetpriyo haiva bhavati smaranti haivāsya || 4 ||"

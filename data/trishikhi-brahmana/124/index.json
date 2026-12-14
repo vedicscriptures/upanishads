@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 124
+    },
     "number": 124,
     "text": "पिबतस्त्रिषु मासेषु वाक्सिद्धिर्महती भवेत् । अभ्यासतश्च षण्मासान्महारोगविनाशनम् ॥ ११२॥",
     "iast": "pibatastriṣu māseṣu vāksiddhirmahatī bhavet | abhyāsataśca ṣaṇmāsānmahārogavināśanam || 112||"

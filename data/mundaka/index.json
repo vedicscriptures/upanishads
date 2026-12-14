@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mundaka",
+        "veda": "Atharvaveda"
+    },
     "id": "mundaka",
     "title": "Mundaka Upanishad",
     "name": "मुण्डकोपनिषद्",

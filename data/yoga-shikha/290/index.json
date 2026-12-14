@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 290
+    },
     "number": 290,
     "text": "नाभौ लिङ्गस्य मध्ये तु उड्यानाख्यं च बन्धयेत् ।\nउड्डीय याति तेनैव शक्तितोड्यानपीठकम् ॥ ३८॥",
     "iast": "nābhau liṅgasya madhye tu uḍyānākhyaṃ ca bandhayet |\nuḍḍīya yāti tenaiva śaktitoḍyānapīṭhakam || 38||"

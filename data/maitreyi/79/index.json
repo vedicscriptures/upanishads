@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "॥ इति तृतीयोऽध्यायः ॥",
     "iast": "|| iti tṛtīyo'dhyāyaḥ ||"

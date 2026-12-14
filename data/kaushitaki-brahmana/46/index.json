@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "स होवाच बालाकिर्य एवैष प्रतिश्रुत्कायां पुरुषस्तमेवाहमुपास इति तं होवाचाजातशत्रुर्मा मैतस्मिन्समवादयिष्ठा द्वितीयोऽनपग इति वा अहमेतमुपास इति स यो हैतमेवमुपास्ते विन्दते द्वितीयाद्द्वितीयवान्भवति ॥ ११ ॥",
     "iast": "sa hovāca bālākirya evaiṣa pratiśrutkāyāṃ puruṣastamevāhamupāsa iti taṃ hovācājātaśatrurmā maitasminsamavādayiṣṭhā dvitīyo'napaga iti vā ahametamupāsa iti sa yo haitamevamupāste vindate dvitīyāddvitīyavānbhavati || 11 ||"

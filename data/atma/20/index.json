@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "दैवेन नीयते देहो यथा कालोपभुक्तिषु ।\nलक्ष्यालक्ष्यगतिं त्यक्त्वा यस्तिष्ठेत्केवलात्मना ॥ १९॥",
     "iast": "daivena nīyate deho yathā kālopabhuktiṣu |\nlakṣyālakṣyagatiṃ tyaktvā yastiṣṭhetkevalātmanā || 19||"

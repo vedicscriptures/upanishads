@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "वाक्यार्थस्य विचारेण यदाप्नोति शरच्छतम् । एकवारजपेनैव ऋष्यादिध्यानतश्च यत् ॥ १९ ॥",
     "iast": "vākyārthasya vicāreṇa yadāpnoti śaracchatam | ekavārajapenaiva ṛṣyādidhyānataśca yat || 19 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "कूर्मोऽङ्गानीव संहृत्य मनो हृदि निरुध्य च ।\nमात्राद्वादशयोगेन प्रणवेन शनैः शनैः ॥ ३ ॥",
     "iast": "kūrmo'ṅgānīva saṃhṛtya mano hṛdi nirudhya ca |\nmātrādvādaśayogena praṇavena śanaiḥ śanaiḥ || 3 ||"

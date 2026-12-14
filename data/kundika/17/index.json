@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "विश्वाय मनुसंयोगं मनसा भावयेत्सुधीः ।\nआकाशाद्वायुर्वायोर्ज्योतिर्ज्योतिष आपोऽद्भ्यः पृथिवी ।\nएषां भूतानां ब्रह्म प्रपद्ये । अजरममरमक्षरमव्ययं प्रपद्ये ।",
     "iast": "viśvāya manusaṃyogaṃ manasā bhāvayetsudhīḥ |\nākāśādvāyurvāyorjyotirjyotiṣa āpo'dbhyaḥ pṛthivī |\neṣāṃ bhūtānāṃ brahma prapadye | ajaramamaramakṣaramavyayaṃ prapadye |"

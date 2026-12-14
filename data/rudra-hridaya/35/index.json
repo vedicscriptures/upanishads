@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "सत्यवद्भाति तत्सर्वं रज्जुसर्पवदास्थितम् ।\nतदेतदक्षरं सत्यं तद्विज्ञाय विमुच्यते ॥ ३४॥",
     "iast": "satyavadbhāti tatsarvaṃ rajjusarpavadāsthitam |\ntadetadakṣaraṃ satyaṃ tadvijñāya vimucyate || 34||"

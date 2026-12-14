@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "एकादशमुखं त्वक्षं रुद्रैकादशदैवतम् ।\nतदिदं दैवतं प्राहुः सदा सौभाग्यवर्धनम् ॥ १३॥",
     "iast": "ekādaśamukhaṃ tvakṣaṃ rudraikādaśadaivatam |\ntadidaṃ daivataṃ prāhuḥ sadā saubhāgyavardhanam || 13||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 394
+    },
     "number": 394,
     "text": "न गोत्रं न कुलं सूत्रं न विभुत्वं न शून्यता ।\nन स्त्री न योषिन्नो वृद्धा न कन्या न वितन्तुता ॥ २८ ॥",
     "iast": "na gotraṃ na kulaṃ sūtraṃ na vibhutvaṃ na śūnyatā |\nna strī na yoṣinno vṛddhā na kanyā na vitantutā || 28 ||"

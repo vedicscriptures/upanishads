@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "नैवेह किञ्चनाग्र आसीदमूलमनाधारा इमाः प्रजाः प्रजायन्ते ॥ १ ॥",
     "iast": "naiveha kiñcanāgra āsīdamūlamanādhārā imāḥ prajāḥ prajāyante || 1 ||"

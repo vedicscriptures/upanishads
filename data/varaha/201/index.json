@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 201
+    },
     "number": 201,
     "text": "धारणा च तथा ध्यानं समधिश्चाष्टमो भवेत् ।\nअहिंसा सत्यमस्तेयं ब्रह्मचर्यं दयार्जवम् ॥ १२॥",
     "iast": "dhāraṇā ca tathā dhyānaṃ samadhiścāṣṭamo bhavet |\nahiṃsā satyamasteyaṃ brahmacaryaṃ dayārjavam || 12||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "ॐ शान्तिः शान्तिः शान्तिः ॥",
     "iast": "oṃ śāntiḥ śāntiḥ śāntiḥ ||"

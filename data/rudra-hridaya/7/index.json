@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "ये नमस्यन्ति गोविन्दं ते नमस्यन्ति शङ्करम् ।\nयेऽर्चयन्ति हरिं भक्त्या तेऽर्चयन्ति वृषध्वजम् ॥ ६॥",
     "iast": "ye namasyanti govindaṃ te namasyanti śaṅkaram |\nye'rcayanti hariṃ bhaktyā te'rcayanti vṛṣadhvajam || 6||"

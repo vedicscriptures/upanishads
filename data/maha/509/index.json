@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 509
+    },
     "number": 509,
     "text": "द्वावेतौ ब्रह्मतां यातौ द्वावेतौ विगतज्वरौ ।\nआपतत्सु यथाकालं सुखदुःखेष्वनारतौ ।\nसंन्यासियोगिनौ दान्तौ विद्धि शान्तौ मुनीश्वर ॥ ४७॥",
     "iast": "dvāvetau brahmatāṃ yātau dvāvetau vigatajvarau |\nāpatatsu yathākālaṃ sukhaduḥkheṣvanāratau |\nsaṃnyāsiyoginau dāntau viddhi śāntau munīśvara || 47||"

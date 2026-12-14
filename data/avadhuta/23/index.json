@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "विक्षेपो नास्ति यस्मान्मे न समाधिस्ततो मम ।\nविक्षेपो वा समाधिर्वा मनसः स्याद्विकारिणः ।\nनित्यानुभवरूपस्य को मेऽत्रानुभवः पृथक् ॥ २१॥",
     "iast": "vikṣepo nāsti yasmānme na samādhistato mama |\nvikṣepo vā samādhirvā manasaḥ syādvikāriṇaḥ |\nnityānubhavarūpasya ko me'trānubhavaḥ pṛthak || 21||"

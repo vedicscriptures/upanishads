@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 92
+    },
     "number": 92,
     "text": "रामभद्र महेश्वास रघुवीर नृपोत्तम ।\nभो दशास्यान्तकास्माकं श्रियं दापय देहि मे ॥ ८१॥",
     "iast": "rāmabhadra maheśvāsa raghuvīra nṛpottama |\nbho daśāsyāntakāsmākaṃ śriyaṃ dāpaya dehi me || 81||"

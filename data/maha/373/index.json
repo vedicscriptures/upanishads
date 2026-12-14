@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 373
+    },
     "number": 373,
     "text": "ज्ञमनो नाशमभ्येति मनोऽज्ञस्य हि शृङ्खला ।\nनानन्दं न निरानन्दं न चलं नाचलं स्थिरम् ।\nन सन्नासन्न चैतेषां मध्यं ज्ञानिमनो विदुः ॥ ९८॥",
     "iast": "jñamano nāśamabhyeti mano'jñasya hi śṛṅkhalā |\nnānandaṃ na nirānandaṃ na calaṃ nācalaṃ sthiram |\nna sannāsanna caiteṣāṃ madhyaṃ jñānimano viduḥ || 98||"

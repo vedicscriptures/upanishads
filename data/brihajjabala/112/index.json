@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 112
+    },
     "number": 112,
     "text": "येषां क्रोधो भवेद्भस्मधारणे तत्प्रमाणके ।\nते महापातकैर्युक्ता इति शास्त्रस्य निश्चयः ॥ १४॥",
     "iast": "yeṣāṃ krodho bhavedbhasmadhāraṇe tatpramāṇake |\nte mahāpātakairyuktā iti śāstrasya niścayaḥ || 14||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 61
+    },
     "number": 61,
     "text": "इदं सत्यमिदं सत्यं सत्यमेतदिहोच्यते ।\nअहं सत्यं परं ब्रह्म मत्तः किंचिन्न विद्यते ॥ ३८॥",
     "iast": "idaṃ satyamidaṃ satyaṃ satyametadihocyate |\nahaṃ satyaṃ paraṃ brahma mattaḥ kiṃcinna vidyate || 38||"

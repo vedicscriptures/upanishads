@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 360
+    },
     "number": 360,
     "text": "सुषुम्नैव परं तीर्थं सुषुम्नैव परं जपः ।\nसुषुम्नैव परं ध्यानं सुषुम्नैव परा गतिः ॥ ४५॥",
     "iast": "suṣumnaiva paraṃ tīrthaṃ suṣumnaiva paraṃ japaḥ |\nsuṣumnaiva paraṃ dhyānaṃ suṣumnaiva parā gatiḥ || 45||"

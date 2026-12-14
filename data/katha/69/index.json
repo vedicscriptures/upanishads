@@ -1,4 +1,14 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katha",
+        "veda": "Krishna Yajurveda",
+        "unit": "mantra",
+        "passage": 69,
+        "adhyaya": 1,
+        "valli": 3,
+        "number_in_valli": 15
+    },
     "number": 69,
     "adhyaya": 1,
     "valli": 3,

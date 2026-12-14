@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 207
+    },
     "number": 207,
     "text": "मनसा भाव्यमानो हि देहतां याति देहकः ।\nदेहवासनया मुक्तो देहधर्मैर्न लिप्यते ॥ ६७॥",
     "iast": "manasā bhāvyamāno hi dehatāṃ yāti dehakaḥ |\ndehavāsanayā mukto dehadharmairna lipyate || 67||"

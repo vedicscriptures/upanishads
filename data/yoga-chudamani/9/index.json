@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "तन्मध्ये प्रोच्यते योनिः कामाख्या सिद्धवन्दिता ।\nतस्य मध्ये महालिङ्गं पश्चिमाभिमुखं स्थितम् ॥ ८॥",
     "iast": "tanmadhye procyate yoniḥ kāmākhyā siddhavanditā |\ntasya madhye mahāliṅgaṃ paścimābhimukhaṃ sthitam || 8||"

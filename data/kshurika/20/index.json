@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "छिन्देन्नाडीशतं धीरः प्रभावादिह जन्मनि ।\nजातीपुष्पसमायोगैर्यथा वास्यति तैतिलम् ॥ १९ ॥",
     "iast": "chindennāḍīśataṃ dhīraḥ prabhāvādiha janmani |\njātīpuṣpasamāyogairyathā vāsyati taitilam || 19 ||"

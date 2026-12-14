@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 111
+    },
     "number": 111,
     "text": "ये भस्मधारिणं दृष्ट्वा नराः कुर्वन्ति ताडनम् ।\nतेषां चण्डालतो जन्म ब्रह्मन्नूह्यं विपश्चिता ॥ १३॥",
     "iast": "ye bhasmadhāriṇaṃ dṛṣṭvā narāḥ kurvanti tāḍanam |\nteṣāṃ caṇḍālato janma brahmannūhyaṃ vipaścitā || 13||"

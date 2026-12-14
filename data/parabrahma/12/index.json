@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "parabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "नाभ्यादिब्रह्मरन्ध्रान्तप्रमाणं धारयेत्सुधीः ।\nतेभिर्धार्यमिदं सूत्रं क्रियाङ्गं तन्तुनिर्मितम् ॥ ११॥",
     "iast": "nābhyādibrahmarandhrāntapramāṇaṃ dhārayetsudhīḥ |\ntebhirdhāryamidaṃ sūtraṃ kriyāṅgaṃ tantunirmitam || 11||"

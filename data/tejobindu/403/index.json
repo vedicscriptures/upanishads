@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 403
+    },
     "number": 403,
     "text": "लोको ब्रह्म गुरुर्ब्रह्म शिष्यो ब्रह्म सदाशिवः ।\nपूर्वं ब्रह्म परं ब्रह्म शुद्धं ब्रह्म शुभाशुभम् ॥ ३७ ॥",
     "iast": "loko brahma gururbrahma śiṣyo brahma sadāśivaḥ |\npūrvaṃ brahma paraṃ brahma śuddhaṃ brahma śubhāśubham || 37 ||"

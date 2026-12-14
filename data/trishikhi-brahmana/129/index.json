@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 129
+    },
     "number": 129,
     "text": "मनोवशात्प्राणवायुः स्ववशे स्थाप्यते सदा । नासिकापुटयोः प्राणः पर्यायेण प्रवर्तते ॥ ११७॥",
     "iast": "manovaśātprāṇavāyuḥ svavaśe sthāpyate sadā | nāsikāpuṭayoḥ prāṇaḥ paryāyeṇa pravartate || 117||"

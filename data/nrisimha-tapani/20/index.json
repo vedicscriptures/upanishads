@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "अष्टाक्षरः प्रथमः पादो भवत्यष्टाक्षरास्त्रयः पादा भवन्त्येवं द्वात्रिंशदक्षराणि संपद्यन्ते द्वात्रिंशदक्षरा वा अनुष्टुब्भवत्यनुष्टुभा सर्वमिदं सृष्टमनुष्टुभा सर्वमुपसंहृतम् ॥ ३ ॥",
     "iast": "aṣṭākṣaraḥ prathamaḥ pādo bhavatyaṣṭākṣarāstrayaḥ pādā bhavantyevaṃ dvātriṃśadakṣarāṇi saṃpadyante dvātriṃśadakṣarā vā anuṣṭubbhavatyanuṣṭubhā sarvamidaṃ sṛṣṭamanuṣṭubhā sarvamupasaṃhṛtam || 3 ||"

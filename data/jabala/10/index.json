@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "वीराध्वाने वाऽनाशके वाऽपां प्रवेशे वाऽग्निप्रवेशे वा महाप्रस्थाने वा । अथ परिव्राड्विवर्णवासा मुण्डोऽपरिग्रहः शुचिरद्रोही भैक्षणो ब्रह्मभूयाय भवतीति । यद्यातुरः स्यान्मनसा वाचा संन्यसेत् । एष पन्था ब्रह्मणा हानुवित्तस्तेनैति संन्यासी ब्रह्मविदित्येवमेवैष भगवन् वै याज्ञवल्क्यः ॥ ९ ॥",
     "iast": "vīrādhvāne vā'nāśake vā'pāṃ praveśe vā'gnipraveśe vā mahāprasthāne vā | atha parivrāḍvivarṇavāsā muṇḍo'parigrahaḥ śuciradrohī bhaikṣaṇo brahmabhūyāya bhavatīti | yadyāturaḥ syānmanasā vācā saṃnyaset | eṣa panthā brahmaṇā hānuvittastenaiti saṃnyāsī brahmavidityevamevaiṣa bhagavan vai yājñavalkyaḥ || 9 ||"

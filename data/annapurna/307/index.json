@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 307
+    },
     "number": 307,
     "text": "शुद्धसंविन्मनानन्दरूपा भवति पञ्चमी ।\nअर्धसुप्तप्रबुद्धाभो जीवन्मुक्तोऽत्र तिष्ठति ॥ 83॥",
     "iast": "śuddhasaṃvinmanānandarūpā bhavati pañcamī |\nardhasuptaprabuddhābho jīvanmukto'tra tiṣṭhati || 83||"

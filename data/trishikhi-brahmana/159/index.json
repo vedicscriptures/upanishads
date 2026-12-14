@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 159
+    },
     "number": 159,
     "text": "संयमेच्चेन्द्रियग्राममात्मबुद्ध्या विशुद्धया । चिन्तनं वासुदेवस्य परस्य परमात्मनः ॥ १४७॥",
     "iast": "saṃyameccendriyagrāmamātmabuddhyā viśuddhayā | cintanaṃ vāsudevasya parasya paramātmanaḥ || 147||"

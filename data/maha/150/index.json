@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 150
+    },
     "number": 150,
     "text": "सर्वं प्रशान्तमजमेकमनादिमध्य\nमाभास्वरं स्वदनमात्रमचैत्यचिह्नम् ।\nसर्वं प्रशान्तमिति शब्दमयी च दृष्टि\nर्बाधार्थमेव हि मुधैव तदोमितीदम् ॥ ४.१०॥",
     "iast": "sarvaṃ praśāntamajamekamanādimadhya\nmābhāsvaraṃ svadanamātramacaityacihnam |\nsarvaṃ praśāntamiti śabdamayī ca dṛṣṭi\nrbādhārthameva hi mudhaiva tadomitīdam || 4.10||"

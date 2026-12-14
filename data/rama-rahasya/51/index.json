@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "नवार्णो मन्त्रराजः स्याच्छेषं षड्वर्णवन्न्यसेत् ।\nजानकीवल्लभं ङेन्तं वह्नेर्जायाहुमादिकम् ॥ ४०॥",
     "iast": "navārṇo mantrarājaḥ syāccheṣaṃ ṣaḍvarṇavannyaset |\njānakīvallabhaṃ ṅentaṃ vahnerjāyāhumādikam || 40||"

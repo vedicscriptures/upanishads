@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "क्रियायोगमथेदानीं श्रुणु ब्राह्मणसत्तम । अव्याकुलस्य चित्तस्य बन्धनं विषये क्वचित् ॥ २४॥",
     "iast": "kriyāyogamathedānīṃ śruṇu brāhmaṇasattama | avyākulasya cittasya bandhanaṃ viṣaye kvacit || 24||"

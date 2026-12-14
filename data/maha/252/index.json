@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 252
+    },
     "number": 252,
     "text": "अनास्थैव हि निर्वाणं दुःखमास्थापरिग्रहः ॥ १११॥",
     "iast": "anāsthaiva hi nirvāṇaṃ duḥkhamāsthāparigrahaḥ || 111||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 48
+    },
     "number": 48,
     "text": "विरक्ता ज्ञानिनश्चान्ये देहेन विजिताः सदा ।\nते कथं योगिभिस्तुल्या मांसपिण्डाः कुदेहिनः ॥ ४८॥",
     "iast": "viraktā jñāninaścānye dehena vijitāḥ sadā |\nte kathaṃ yogibhistulyā māṃsapiṇḍāḥ kudehinaḥ || 48||"

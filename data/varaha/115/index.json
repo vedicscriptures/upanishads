@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 115
+    },
     "number": 115,
     "text": "सर्वं सुखं विद्धि सुदुःखनाशा\nत्सर्वं च सद्रूपमसत्यनाशात् ।\nचिद्रूपमेव प्रतिभानयुक्तं\nतस्मादखण्डं मम रूपमेतत् ॥ ४॥",
     "iast": "sarvaṃ sukhaṃ viddhi suduḥkhanāśā\ntsarvaṃ ca sadrūpamasatyanāśāt |\ncidrūpameva pratibhānayuktaṃ\ntasmādakhaṇḍaṃ mama rūpametat || 4||"

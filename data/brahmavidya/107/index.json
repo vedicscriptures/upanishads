@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 107
+    },
     "number": 107,
     "text": "सर्वान्तरः स्वयंज्योतिः सर्वाधिपतिरस्म्यहम्  । सर्वभूताधिवासोऽहं सर्वव्यापी स्वराडहम्  ॥ १०६ ॥",
     "iast": "sarvāntaraḥ svayaṃjyotiḥ sarvādhipatirasmyaham  | sarvabhūtādhivāso'haṃ sarvavyāpī svarāḍaham  || 106 ||"

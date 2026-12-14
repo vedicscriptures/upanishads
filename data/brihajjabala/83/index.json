@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "ब्रह्मा च ऋषयः सप्त देवताश्च प्रकीर्तिताः ।\nअथवा मस्तकं बाहू हृदयं नाभिरेव च ॥ २६॥",
     "iast": "brahmā ca ṛṣayaḥ sapta devatāśca prakīrtitāḥ |\nathavā mastakaṃ bāhū hṛdayaṃ nābhireva ca || 26||"

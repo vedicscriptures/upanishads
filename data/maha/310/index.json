@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 310
+    },
     "number": 310,
     "text": "एषा हि जीवन्मुक्तेषु तुर्यावस्थेति विद्यते ।\nविदेहमुक्तिविषयं तुर्यातीतमतः परम् ॥ ३५॥",
     "iast": "eṣā hi jīvanmukteṣu turyāvastheti vidyate |\nvidehamuktiviṣayaṃ turyātītamataḥ param || 35||"

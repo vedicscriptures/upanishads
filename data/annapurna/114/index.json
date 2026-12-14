@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 114
+    },
     "number": 114,
     "text": "स्वात्मन्येवावतिष्ठेऽहं तुर्यरूपपदेऽनिशम् ।\nअन्तरेव शशामास्य क्रमेण प्राणसन्ततिः ॥ 3.10॥",
     "iast": "svātmanyevāvatiṣṭhe'haṃ turyarūpapade'niśam |\nantareva śaśāmāsya krameṇa prāṇasantatiḥ || 3.10||"

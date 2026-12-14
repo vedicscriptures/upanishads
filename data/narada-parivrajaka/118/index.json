@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 118
+    },
     "number": 118,
     "text": "स्त्रीणामवाच्यदेशस्य क्लिन्ननाडीव्रणस्य च ।\nअभेदेऽपि मनोमेदाज्जनः प्रायेण वञ्च्यते ॥ २९॥",
     "iast": "strīṇāmavācyadeśasya klinnanāḍīvraṇasya ca |\nabhede'pi manomedājjanaḥ prāyeṇa vañcyate || 29||"

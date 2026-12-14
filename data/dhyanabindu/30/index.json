@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "अतसीपुष्पसंकाशं नाभिस्थाने प्रतिष्ठितम् ।\nचतुर्भुजं महाविष्णुं पूरकेण विचिन्तयेत् ॥ ३० ॥",
     "iast": "atasīpuṣpasaṃkāśaṃ nābhisthāne pratiṣṭhitam |\ncaturbhujaṃ mahāviṣṇuṃ pūrakeṇa vicintayet || 30 ||"

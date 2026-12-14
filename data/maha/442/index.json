@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 442
+    },
     "number": 442,
     "text": "गन्धर्वनगरस्यार्थे भूषितेऽभूषिते तथा ।\nअविद्यांशे सुतादौ वा कः क्रमः सुखदुःखयोः ॥ १६७॥",
     "iast": "gandharvanagarasyārthe bhūṣite'bhūṣite tathā |\navidyāṃśe sutādau vā kaḥ kramaḥ sukhaduḥkhayoḥ || 167||"

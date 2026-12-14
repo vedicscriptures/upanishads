@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "दिवा न पूजयेद्विष्णुं रात्रौ नैव प्रपूजयेत् । सततं पूजयेद्विष्णुं दिवारात्रं न पूजयेत् ॥ १.७.३८॥",
     "iast": "divā na pūjayedviṣṇuṃ rātrau naiva prapūjayet | satataṃ pūjayedviṣṇuṃ divārātraṃ na pūjayet || 1.7.38||"

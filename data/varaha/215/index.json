@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 215
+    },
     "number": 215,
     "text": "शङ्खिनी चैव गान्धारी तदनन्तरयोः स्थिते ।\nउत्तरे तु सुषुम्नाया इडाख्या निवसत्यसौ ॥ २६॥",
     "iast": "śaṅkhinī caiva gāndhārī tadanantarayoḥ sthite |\nuttare tu suṣumnāyā iḍākhyā nivasatyasau || 26||"

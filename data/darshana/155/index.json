@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 155
+    },
     "number": 155,
     "text": "देहश्चोत्तिष्ठते तेन किंचिज्ज्ञानाद्विमुक्तता ।\nरेचकं पूरकं मुक्त्वा कुम्भकं नित्यमभ्यसेत् ॥ १८॥",
     "iast": "dehaścottiṣṭhate tena kiṃcijjñānādvimuktatā |\nrecakaṃ pūrakaṃ muktvā kumbhakaṃ nityamabhyaset || 18||"

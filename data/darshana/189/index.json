@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 189
+    },
     "number": 189,
     "text": "इति॥",
     "iast": "iti||"

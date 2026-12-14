@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "गाढतामिस्रसंशान्त्यै गूढमर्थं निवेदयेत् ।\nमोहभानुजसंक्रान्तं विवेकाख्यं मृकण्डुजम् ॥ २९ ॥",
     "iast": "gāḍhatāmisrasaṃśāntyai gūḍhamarthaṃ nivedayet |\nmohabhānujasaṃkrāntaṃ vivekākhyaṃ mṛkaṇḍujam || 29 ||"

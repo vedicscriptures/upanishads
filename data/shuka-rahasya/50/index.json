@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "महावाक्यान्युपदिशेत्सषडङ्गानि देशिकः । केवलं न हि वाक्यानि ब्रह्मणो वचनं यथा ॥ ४५ ॥",
     "iast": "mahāvākyānyupadiśetsaṣaḍaṅgāni deśikaḥ | kevalaṃ na hi vākyāni brahmaṇo vacanaṃ yathā || 45 ||"

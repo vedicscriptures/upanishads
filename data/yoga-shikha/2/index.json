@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "सर्वसिद्धिकरं मार्गं मायाजालनिकृन्तनम् ।\nजन्ममृत्युजराव्याधिनाशनं सुखदं वद ॥ २॥",
     "iast": "sarvasiddhikaraṃ mārgaṃ māyājālanikṛntanam |\njanmamṛtyujarāvyādhināśanaṃ sukhadaṃ vada || 2||"

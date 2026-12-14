@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "वेदादेव विनिर्मोक्षः संसारस्य न चान्यथा ।\nइति विज्ञाननिष्पत्तिर्धृतिः प्रोक्ता हि वैदिकैः ।\nअहमात्मा न चान्योऽस्मीत्येवमप्रच्युता मतिः ॥ १८॥",
     "iast": "vedādeva vinirmokṣaḥ saṃsārasya na cānyathā |\niti vijñānaniṣpattirdhṛtiḥ proktā hi vaidikaiḥ |\nahamātmā na cānyo'smītyevamapracyutā matiḥ || 18||"

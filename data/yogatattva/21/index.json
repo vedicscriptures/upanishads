@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "आरम्भश्च घटश्चैव तथा परिचयः स्मृतः ।\nनिष्पत्तिश्चेत्यवस्था च सर्वत्र परिकीर्तिता ॥ २० ॥",
     "iast": "ārambhaśca ghaṭaścaiva tathā paricayaḥ smṛtaḥ |\nniṣpattiścetyavasthā ca sarvatra parikīrtitā || 20 ||"

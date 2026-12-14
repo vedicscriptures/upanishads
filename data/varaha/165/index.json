@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 165
+    },
     "number": 165,
     "text": "नोदेति नास्तमायाति सुखे दुःखे मनःप्रभा ।\nयथाप्राप्तस्थितिर्यस्य स जीवन्मुक्त उच्यते ॥ २२॥",
     "iast": "nodeti nāstamāyāti sukhe duḥkhe manaḥprabhā |\nyathāprāptasthitiryasya sa jīvanmukta ucyate || 22||"

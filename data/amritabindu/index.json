@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "amritabindu",
     "title": "Amritabindu Upanishad",
     "name": "अमृतबिन्दूपनिषद्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 173
+    },
     "number": 173,
     "text": "ब्रह्मरन्ध्रं गते वायौ नादश्चोत्पद्यतेऽनघ ।\nशङ्खध्वनिनिभश्चादौ मध्ये मेघध्वनिर्यथा ॥ ३६॥",
     "iast": "brahmarandhraṃ gate vāyau nādaścotpadyate'nagha |\nśaṅkhadhvaninibhaścādau madhye meghadhvaniryathā || 36||"

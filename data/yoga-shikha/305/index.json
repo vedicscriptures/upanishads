@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 305
+    },
     "number": 305,
     "text": "इन्द्ररूपिणमात्मानं भावयन्मर्त्यभोगवान् ।\nविष्णुरूपे महायोगी पालयेदखिलं जगत् ॥ ५३॥",
     "iast": "indrarūpiṇamātmānaṃ bhāvayanmartyabhogavān |\nviṣṇurūpe mahāyogī pālayedakhilaṃ jagat || 53||"

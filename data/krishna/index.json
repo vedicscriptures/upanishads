@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda"
+    },
     "id": "krishna",
     "title": "Krishna Upanishad",
     "name": "कृष्णोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 330
+    },
     "number": 330,
     "text": "अस्मात्पदार्थनिचयाद्यावत्स्थावरजङ्गमात् ।\nतृणादेर्देहपर्यन्तान्मा किंचित्तत्र रोचताम् ॥ 106॥",
     "iast": "asmātpadārthanicayādyāvatsthāvarajaṅgamāt |\ntṛṇāderdehaparyantānmā kiṃcittatra rocatām || 106||"

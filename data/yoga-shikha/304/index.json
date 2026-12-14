@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 304
+    },
     "number": 304,
     "text": "विराड्रूपे मनो युञ्जन्महिमानमवाप्नुयात् ।\nचतुर्मुखे मनो युञ्जञ्जगत्सृष्टिकरो भवेत् ॥ ५२॥",
     "iast": "virāḍrūpe mano yuñjanmahimānamavāpnuyāt |\ncaturmukhe mano yuñjañjagatsṛṣṭikaro bhavet || 52||"

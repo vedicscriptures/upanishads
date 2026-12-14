@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kalagnirudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "यास्य प्रथमा रेखा सा गार्हपत्यश्चाकारो रजो भूर्लोकः स्वात्मा क्रियाशक्तिर्ऋग्वेदः प्रातःसवनं महेश्वरो देवतेति ॥ ६ ॥",
     "iast": "yāsya prathamā rekhā sā gārhapatyaścākāro rajo bhūrlokaḥ svātmā kriyāśaktirṛgvedaḥ prātaḥsavanaṃ maheśvaro devateti || 6 ||"

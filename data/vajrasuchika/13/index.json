@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "vajrasuchika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "॥ भारतीरमणमुख्यप्राणंतर्गत श्रीकृष्णार्पणमस्तु ॥",
     "iast": "|| bhāratīramaṇamukhyaprāṇaṃtargata śrīkṛṣṇārpaṇamastu ||"

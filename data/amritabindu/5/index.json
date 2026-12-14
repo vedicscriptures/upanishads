@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "तावदेव निरोद्धव्यं यावद्धृति गतं क्षयम् ।\nएतज्ज्ञानं च ध्यानं च शेषो न्यायश्च विस्तरः ॥ 5॥",
     "iast": "tāvadeva niroddhavyaṃ yāvaddhṛti gataṃ kṣayam |\netajjñānaṃ ca dhyānaṃ ca śeṣo nyāyaśca vistaraḥ || 5||"

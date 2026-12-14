@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "ईप्सितानीप्सिते न स्तो यस्यान्तर्वर्तिदृष्टिषु ।\nसुषुप्तिवद्यश्चरति स जीवन्मुक्त उच्यते ॥ ४६॥",
     "iast": "īpsitānīpsite na sto yasyāntarvartidṛṣṭiṣu |\nsuṣuptivadyaścarati sa jīvanmukta ucyate || 46||"

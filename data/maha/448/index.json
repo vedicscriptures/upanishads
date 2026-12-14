@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 448
+    },
     "number": 448,
     "text": "यस्य चेच्छा तथानिच्छा ज्ञस्य कर्मणि तिष्ठतः ।\nन तस्य लिप्यते प्रज्ञा पद्मपत्रमिवाम्बुभिः ॥ १७३॥",
     "iast": "yasya cecchā tathānicchā jñasya karmaṇi tiṣṭhataḥ |\nna tasya lipyate prajñā padmapatramivāmbubhiḥ || 173||"

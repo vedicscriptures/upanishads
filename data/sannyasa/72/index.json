@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 72
+    },
     "number": 72,
     "text": "प्रातःकाले च पूर्वेद्युर्यद्भक्तैः प्राथितं मुहुः ।\nतद्भैक्षं प्राक्प्रणीतं स्यात्स्थितिं कुर्यात्तथापि वा ॥ ६७॥",
     "iast": "prātaḥkāle ca pūrvedyuryadbhaktaiḥ prāthitaṃ muhuḥ |\ntadbhaikṣaṃ prākpraṇītaṃ syātsthitiṃ kuryāttathāpi vā || 67||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "parabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "कर्मण्यधिकृतः ये तु वैदिके लौकिकेऽपि वा ।\nब्राह्मणाभासमात्रेण जीवन्ते कुक्षिपूरकाः ।\nव्रजन्ते निरयं ते तु पुनर्जन्मनि जन्मनि ॥ ९॥",
     "iast": "karmaṇyadhikṛtaḥ ye tu vaidike laukike'pi vā |\nbrāhmaṇābhāsamātreṇa jīvante kukṣipūrakāḥ |\nvrajante nirayaṃ te tu punarjanmani janmani || 9||"

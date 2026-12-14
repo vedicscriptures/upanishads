@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 177
+    },
     "number": 177,
     "text": "नात्मनो बोधरूपस्य मम ते सन्ति सर्वदा ।\nइति यो वेद वेदान्तैः सोऽतिवर्णाश्रमी भवेत् ॥ ११॥",
     "iast": "nātmano bodharūpasya mama te santi sarvadā |\niti yo veda vedāntaiḥ so'tivarṇāśramī bhavet || 11||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 62
+    },
     "number": 62,
     "text": "सुप्त्वा भुक्त्वा पयः पीत्वा कृत्वा चावश्यकादिकम् ।\nस्त्रियं नपुंसकं गृध्रं बिडालं बकमूषिकम् ॥ ६॥",
     "iast": "suptvā bhuktvā payaḥ pītvā kṛtvā cāvaśyakādikam |\nstriyaṃ napuṃsakaṃ gṛdhraṃ biḍālaṃ bakamūṣikam || 6||"

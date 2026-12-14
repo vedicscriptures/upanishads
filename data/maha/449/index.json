@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 449
+    },
     "number": 449,
     "text": "यदि ते नेन्द्रियार्थश्रीः स्पन्दते हृदि वै द्विज ।\nतदा विज्ञातविज्ञेया समुत्तीर्णो भवार्णवात् ॥ १७४॥",
     "iast": "yadi te nendriyārthaśrīḥ spandate hṛdi vai dvija |\ntadā vijñātavijñeyā samuttīrṇo bhavārṇavāt || 174||"

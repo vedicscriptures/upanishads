@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 161
+    },
     "number": 161,
     "text": "तेषां किं पिण्डपातेन मुक्तिर्भवति पद्मज ।\nन बहिः प्राण आयाति पिण्डस्य पतनं कुतः ॥ १६२॥",
     "iast": "teṣāṃ kiṃ piṇḍapātena muktirbhavati padmaja |\nna bahiḥ prāṇa āyāti piṇḍasya patanaṃ kutaḥ || 162||"

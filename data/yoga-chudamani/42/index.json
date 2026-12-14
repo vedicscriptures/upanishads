@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "अङ्गानां मर्दनं कृत्वा श्रमसंजातवारिणा ।\nकट्वम्ललवणत्यागी क्षीरभोजनमाचरेत् ॥४१॥",
     "iast": "aṅgānāṃ mardanaṃ kṛtvā śramasaṃjātavāriṇā |\nkaṭvamlalavaṇatyāgī kṣīrabhojanamācaret ||41||"

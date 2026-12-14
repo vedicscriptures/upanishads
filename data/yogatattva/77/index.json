@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "एते विघ्ना महासिद्धेर्न रमेत्तेषु बुद्धिमान् ।\nन दर्शयेत्स्वसामर्थ्यं यस्य कस्यापि योगिराट् ॥ ७६ ॥",
     "iast": "ete vighnā mahāsiddherna rametteṣu buddhimān |\nna darśayetsvasāmarthyaṃ yasya kasyāpi yogirāṭ || 76 ||"

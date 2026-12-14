@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "उत्तमा तत्त्वचिन्तैव मध्यमं शास्त्रचिन्तनम् ।\nअधमा मन्त्रचिन्ता च तीर्थभ्रान्त्यधमाधमा ॥ २१ ॥",
     "iast": "uttamā tattvacintaiva madhyamaṃ śāstracintanam |\nadhamā mantracintā ca tīrthabhrāntyadhamādhamā || 21 ||"

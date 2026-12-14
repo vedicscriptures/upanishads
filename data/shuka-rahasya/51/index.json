@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "ईश्वर उवाच । एवमुक्त्वा मुनिश्रेष्ठ रहस्योपनिषच्छुक । मया पित्रानुनीतेन व्यासेन ब्रह्मवादिना ॥ ४६ ॥",
     "iast": "īśvara uvāca | evamuktvā muniśreṣṭha rahasyopaniṣacchuka | mayā pitrānunītena vyāsena brahmavādinā || 46 ||"

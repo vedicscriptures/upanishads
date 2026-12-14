@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 139
+    },
     "number": 139,
     "text": "तिलमध्ये यथा तैलं पाषाणेष्विव काञ्चनम् ।\nहृदि स्थाने स्थितं पद्मं तस्य वक्त्रमधोमुखम् ॥ १३७ ॥",
     "iast": "tilamadhye yathā tailaṃ pāṣāṇeṣviva kāñcanam |\nhṛdi sthāne sthitaṃ padmaṃ tasya vaktramadhomukham || 137 ||"

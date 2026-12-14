@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 100
+    },
     "number": 100,
     "text": "पञ्च त्रीणि षडर्णैश्च त्रीणि चत्वारि वर्णकैः ।\nचत्वारि च चतुर्वर्णैरङ्गन्यासं प्रकल्पयेत् ॥ ८९॥",
     "iast": "pañca trīṇi ṣaḍarṇaiśca trīṇi catvāri varṇakaiḥ |\ncatvāri ca caturvarṇairaṅganyāsaṃ prakalpayet || 89||"

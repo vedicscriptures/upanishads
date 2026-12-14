@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 104
+    },
     "number": 104,
     "text": "पूरकं द्वादशं कुर्यात्कुम्भकं षोडशं भवेत् ।\nरेचकं दश चोङ्कारः प्राणायामः स उच्यते ॥ १०३॥",
     "iast": "pūrakaṃ dvādaśaṃ kuryātkumbhakaṃ ṣoḍaśaṃ bhavet |\nrecakaṃ daśa coṅkāraḥ prāṇāyāmaḥ sa ucyate || 103||"

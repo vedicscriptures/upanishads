@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 212
+    },
     "number": 212,
     "text": "ऐकत्वानन्दभोगाच्च सोऽयमात्मा चतुर्विधः ।\nचतुष्पाज्जागरितः स्थूलः स्थूलप्रज्ञो हि विश्वभुक् ॥ ७॥",
     "iast": "aikatvānandabhogācca so'yamātmā caturvidhaḥ |\ncatuṣpājjāgaritaḥ sthūlaḥ sthūlaprajño hi viśvabhuk || 7||"

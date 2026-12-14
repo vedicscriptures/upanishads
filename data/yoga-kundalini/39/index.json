@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "यथोदरं भवेत्पूर्णं पवनेन तथा लघु ।\nधारयन्नासिकामध्यं तर्जनीभ्यां विना दृढम् ॥ ३६॥",
     "iast": "yathodaraṃ bhavetpūrṇaṃ pavanena tathā laghu |\ndhārayannāsikāmadhyaṃ tarjanībhyāṃ vinā dṛḍham || 36||"

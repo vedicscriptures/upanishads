@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 177
+    },
     "number": 177,
     "text": "मोहजालकसंघातं विश्वं पश्यति स्वप्नवत् । सुषुप्तिवद्यश्चरति स्वभावपरिनिश्चलः ॥ १६५॥",
     "iast": "mohajālakasaṃghātaṃ viśvaṃ paśyati svapnavat | suṣuptivadyaścarati svabhāvapariniścalaḥ || 165||"

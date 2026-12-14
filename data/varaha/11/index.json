@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "आहत्य तत्त्वजातानां षट्त्रिंशन्मुनयो विदुः ।\nपूर्वोक्तैस्तत्त्वजातैस्तु समं तत्त्वानि योजयेत् ॥ ७॥",
     "iast": "āhatya tattvajātānāṃ ṣaṭtriṃśanmunayo viduḥ |\npūrvoktaistattvajātaistu samaṃ tattvāni yojayet || 7||"

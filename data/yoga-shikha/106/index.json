@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 106
+    },
     "number": 106,
     "text": "कुम्भकान्ते रेचकादौ कर्तव्यस्तूड्डियानकः ।\nबन्धो येन सुषुम्नायां प्राणस्तूड्डीयते यतः ॥१०६॥",
     "iast": "kumbhakānte recakādau kartavyastūḍḍiyānakaḥ |\nbandho yena suṣumnāyāṃ prāṇastūḍḍīyate yataḥ ||106||"

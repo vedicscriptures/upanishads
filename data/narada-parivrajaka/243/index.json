@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 243
+    },
     "number": 243,
     "text": "स्वेनावृतं सर्वमिदं प्रपञ्चं\nपञ्चात्मकं पञ्चसु वर्तमानम् ।\nपञ्चीकृतानन्तभवप्रपञ्चं\nपञ्चीकृतस्वावयवैरसंवृतम् ।\nपरात्परं यन्महतो महान्तं\nस्वरूपतेजोमयशाश्वतं शिवम् ॥ १७॥",
     "iast": "svenāvṛtaṃ sarvamidaṃ prapañcaṃ\npañcātmakaṃ pañcasu vartamānam |\npañcīkṛtānantabhavaprapañcaṃ\npañcīkṛtasvāvayavairasaṃvṛtam |\nparātparaṃ yanmahato mahāntaṃ\nsvarūpatejomayaśāśvataṃ śivam || 17||"

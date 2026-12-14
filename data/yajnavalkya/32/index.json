@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "यत्र सुप्ता जना नित्यं प्रबुद्धस्तत्र संयमी ।\nप्रबुद्धा यत्र ते विद्वान्सुषुप्तिं याति योगिराट् ॥ ३१ ॥",
     "iast": "yatra suptā janā nityaṃ prabuddhastatra saṃyamī |\nprabuddhā yatra te vidvānsuṣuptiṃ yāti yogirāṭ || 31 ||"

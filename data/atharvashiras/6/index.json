@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atharvashiras",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "यो वै रुद्रः स भगवान् यश्च विष्णुस्तस्मै वै नमोनमः ॥ २ ॥",
     "iast": "yo vai rudraḥ sa bhagavān yaśca viṣṇustasmai vai namonamaḥ || 2 ||"

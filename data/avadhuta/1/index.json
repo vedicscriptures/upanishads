@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "गौणमुख्यावधूतालिहृदयाम्बुजवर्ति यत् ।\nतत्त्रैपदं ब्रह्मतत्त्वं स्वमात्रमवशिष्यते ॥\nॐ सह नाववतु ॥ सह नौ भुनक्तु ॥ सह वीर्यं करवावहै ॥\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nहरिः ॐ अथ ह सांकृतिर्भगवन्तमवधूतं दत्तात्रेयं\nपरिसमेत्य पप्रच्छ भगवन्कोऽवधूतस्य का स्थितिः किं\nलक्ष्म किं संसरणमिति । तं होवाच भगवो दत्तात्रेयः\nपरमकारुणिकः ॥",
     "iast": "gauṇamukhyāvadhūtālihṛdayāmbujavarti yat |\ntattraipadaṃ brahmatattvaṃ svamātramavaśiṣyate ||\noṃ saha nāvavatu || saha nau bhunaktu || saha vīryaṃ karavāvahai ||\ntejasvināvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\nhariḥ oṃ atha ha sāṃkṛtirbhagavantamavadhūtaṃ dattātreyaṃ\nparisametya papraccha bhagavanko'vadhūtasya kā sthitiḥ kiṃ\nlakṣma kiṃ saṃsaraṇamiti | taṃ hovāca bhagavo dattātreyaḥ\nparamakāruṇikaḥ ||"

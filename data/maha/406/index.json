@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 406
+    },
     "number": 406,
     "text": "क्वचित्प्रकृतिरित्युक्तं क्वचिन्मायेति कल्पितम् ।\nक्वचिन्मलमिति प्रोक्तं क्वचित्कर्मेति संस्मृतम् ॥ १३१॥",
     "iast": "kvacitprakṛtirityuktaṃ kvacinmāyeti kalpitam |\nkvacinmalamiti proktaṃ kvacitkarmeti saṃsmṛtam || 131||"

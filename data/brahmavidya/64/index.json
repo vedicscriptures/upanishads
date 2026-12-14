@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 64
+    },
     "number": 64,
     "text": "कूटान्ता हंस एव स्यान्मातृकेति व्यवस्थिताः  । मातृकारहितं मन्त्रमादिशन्ते न कुत्रचित्  ॥ ६३ ॥",
     "iast": "kūṭāntā haṃsa eva syānmātṛketi vyavasthitāḥ  | mātṛkārahitaṃ mantramādiśante na kutracit  || 63 ||"

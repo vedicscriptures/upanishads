@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 171
+    },
     "number": 171,
     "text": "अहं ब्रह्मास्मि मन्त्रोऽयमप्रतर्क्यसुखप्रदः ।\nअहं ब्रह्मास्मि मन्त्रोऽयमजडत्वं प्रयच्छति ॥ ७० ॥",
     "iast": "ahaṃ brahmāsmi mantro'yamapratarkyasukhapradaḥ |\nahaṃ brahmāsmi mantro'yamajaḍatvaṃ prayacchati || 70 ||"

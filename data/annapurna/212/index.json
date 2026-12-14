@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 212
+    },
     "number": 212,
     "text": "तत्त्वज्ञानं मनोनाशो वासनाक्षय एव च ।\nमिथः कारणतां गत्वा दुःसाधानि स्थितान्यतः ॥ 81॥",
     "iast": "tattvajñānaṃ manonāśo vāsanākṣaya eva ca |\nmithaḥ kāraṇatāṃ gatvā duḥsādhāni sthitānyataḥ || 81||"

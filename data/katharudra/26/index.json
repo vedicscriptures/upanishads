@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "सर्वान्तरेण पूर्णश्च ब्रह्म नान्येन केनचित् ।\nयदिदं ब्रह्मपुच्छाख्यं सत्यज्ञानद्वयात्मकम् ॥ २२॥",
     "iast": "sarvāntareṇa pūrṇaśca brahma nānyena kenacit |\nyadidaṃ brahmapucchākhyaṃ satyajñānadvayātmakam || 22||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 458
+    },
     "number": 458,
     "text": "काको वा हंसवद्गच्छेज्जगद्भवतु निश्चलम् ।\nमहाखरो वा सिंहेन युध्यते चेज्जगत्स्थितिः ॥ ९२ ॥",
     "iast": "kāko vā haṃsavadgacchejjagadbhavatu niścalam |\nmahākharo vā siṃhena yudhyate cejjagatsthitiḥ || 92 ||"

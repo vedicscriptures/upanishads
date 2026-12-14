@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "उभयमपि मनोयुक्तमभ्यसेत् ।\nमनोयुक्तान्तरदृष्टिस्तारकप्रकाशाय भवति ॥२॥",
     "iast": "ubhayamapi manoyuktamabhyaset |\nmanoyuktāntaradṛṣṭistārakaprakāśāya bhavati ||2||"

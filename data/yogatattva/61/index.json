@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 61
+    },
     "number": 61,
     "text": "सिंहो वा योगिना तेन म्रियन्ते हस्तताडिताः ।\nकन्दर्पस्य यथा रूपं तथा स्यादपि योगिनः ॥ ६० ॥",
     "iast": "siṃho vā yoginā tena mriyante hastatāḍitāḥ |\nkandarpasya yathā rūpaṃ tathā syādapi yoginaḥ || 60 ||"

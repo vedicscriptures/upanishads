@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "तयोर्मध्ये वरं स्थानं यस्तं वेद स वेदवित् ।\nद्वासप्ततिसहस्राणि प्रतिनाडीषु तैतिलम् ॥ १७ ॥",
     "iast": "tayormadhye varaṃ sthānaṃ yastaṃ veda sa vedavit |\ndvāsaptatisahasrāṇi pratināḍīṣu taitilam || 17 ||"

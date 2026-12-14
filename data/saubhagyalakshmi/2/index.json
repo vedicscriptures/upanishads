@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "ॐ वाङ्मे मनसि प्रतिष्ठिता मनो मे वाचि\nप्रतिष्ठितमाविरावीर्म एधि ॥",
     "iast": "oṃ vāṅme manasi pratiṣṭhitā mano me vāci\npratiṣṭhitamāvirāvīrma edhi ||"

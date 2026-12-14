@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 97
+    },
     "number": 97,
     "text": "इति मण्डलब्राह्मणोपनिषत्समाप्ता ॥",
     "iast": "iti maṇḍalabrāhmaṇopaniṣatsamāptā ||"

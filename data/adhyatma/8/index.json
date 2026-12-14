@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "घटाकाशं महाकाश इवात्मानं परात्मनि ।\nविलाप्याखण्डभावेन तूष्णीं भव सदा मुने ॥ ७ ॥",
     "iast": "ghaṭākāśaṃ mahākāśa ivātmānaṃ parātmani |\nvilāpyākhaṇḍabhāvena tūṣṇīṃ bhava sadā mune || 7 ||"

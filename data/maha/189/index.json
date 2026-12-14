@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 189
+    },
     "number": 189,
     "text": "मनसैवेन्द्रजालश्रीर्जगति प्रवितन्यते ।\nयावदेतत्संभवति तावन्मोक्षो न विद्यते ॥ ४९॥",
     "iast": "manasaivendrajālaśrīrjagati pravitanyate |\nyāvadetatsaṃbhavati tāvanmokṣo na vidyate || 49||"

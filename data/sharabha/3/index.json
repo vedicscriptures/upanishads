@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sharabha",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "ममापि विष्णोर्जनकं देवमीड्यं\nयोऽन्तकाले सर्वलोकान्संजहार ॥ ३ ॥",
     "iast": "mamāpi viṣṇorjanakaṃ devamīḍyaṃ\nyo'ntakāle sarvalokānsaṃjahāra || 3 ||"

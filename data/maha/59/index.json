@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 59
+    },
     "number": 59,
     "text": "धर्माधर्मौ सुखं दुःखं तथा मरणजन्मनी ।\nधिया येन सुसंत्यक्तं स जीवन्मुक्त उच्यते ॥ ५६॥",
     "iast": "dharmādharmau sukhaṃ duḥkhaṃ tathā maraṇajanmanī |\ndhiyā yena susaṃtyaktaṃ sa jīvanmukta ucyate || 56||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tarasara",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "ॐ यो ह वै श्रीपरमात्मा नारायणः स भगवानुकारवाच्य\nउपेन्द्रस्वरूपो हरिनायको भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ २॥",
     "iast": "oṃ yo ha vai śrīparamātmā nārāyaṇaḥ sa bhagavānukāravācya\nupendrasvarūpo harināyako bhūrbhuvaḥ suvastasmai vai namonamaḥ || 2||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "vajrasuchika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "तत्र प्रथमो जीवो ब्राह्मण इति चेत् तन्न । अतीतानागतानेकदेहानां जीवस्यैकरूपत्वात् एकस्यापि कर्मवशादनेकदेहसंभवात् सर्वशरीराणां जीवस्यैकरूपत्वाच्च । तस्मात् न जीवो ब्राह्मण इति ॥ ३ ॥",
     "iast": "tatra prathamo jīvo brāhmaṇa iti cet tanna | atītānāgatānekadehānāṃ jīvasyaikarūpatvāt ekasyāpi karmavaśādanekadehasaṃbhavāt sarvaśarīrāṇāṃ jīvasyaikarūpatvācca | tasmāt na jīvo brāhmaṇa iti || 3 ||"

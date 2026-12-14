@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "दत्तात्रेयो महायोगी भगवान्भूतभावनः ।\nचतुर्भुजो महाविष्णुर्योगसाम्राज्यदीक्षितः ॥ १.१॥",
     "iast": "dattātreyo mahāyogī bhagavānbhūtabhāvanaḥ |\ncaturbhujo mahāviṣṇuryogasāmrājyadīkṣitaḥ || 1.1||"

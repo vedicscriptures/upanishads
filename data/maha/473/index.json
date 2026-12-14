@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 473
+    },
     "number": 473,
     "text": "न तदस्ति न यत्राहं न तदस्ति न तन्मयम् ।\nकिमन्यदभिवाञ्छामि सर्वं सच्चिन्मयं ततम् ॥ ११॥",
     "iast": "na tadasti na yatrāhaṃ na tadasti na tanmayam |\nkimanyadabhivāñchāmi sarvaṃ saccinmayaṃ tatam || 11||"

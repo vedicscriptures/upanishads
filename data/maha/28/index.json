@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "तत्रोन्मदाभिः कान्ताभिर्भोजनैर्भोगसंचयैः ।\nजनको लालयामास शुकं शशिनिभाननम् ॥ २५॥",
     "iast": "tatronmadābhiḥ kāntābhirbhojanairbhogasaṃcayaiḥ |\njanako lālayāmāsa śukaṃ śaśinibhānanam || 25||"

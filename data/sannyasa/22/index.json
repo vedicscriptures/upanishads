@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "स्वल्पस्यन्दो द्रव्यनिष्ठो रसो नाहमचेतनः ।\nदृश्यदर्शनयोर्लीनं क्षयिक्षणविनाशिनोः ॥ १७॥",
     "iast": "svalpasyando dravyaniṣṭho raso nāhamacetanaḥ |\ndṛśyadarśanayorlīnaṃ kṣayikṣaṇavināśinoḥ || 17||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "अनिर्वाच्यं पदं वक्तुं न शक्यं तैः सुरैरपि ।\nस्वात्मप्रकाशरूपं तत्किं शास्त्रेण प्रकाश्यते ॥ ७ ॥",
     "iast": "anirvācyaṃ padaṃ vaktuṃ na śakyaṃ taiḥ surairapi |\nsvātmaprakāśarūpaṃ tatkiṃ śāstreṇa prakāśyate || 7 ||"

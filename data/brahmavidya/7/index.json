@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "सामवेदस्तथा द्यौश्चाहवनीयस्तथैव च । ईश्वरः परमो देवो मकारः परिकीर्तितः ॥ ६ ॥",
     "iast": "sāmavedastathā dyauścāhavanīyastathaiva ca | īśvaraḥ paramo devo makāraḥ parikīrtitaḥ || 6 ||"

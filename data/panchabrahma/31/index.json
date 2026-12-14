@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "यस्य श्रवणमात्रेणाश्रुतमेव श्रुतं भवेत् ।\nअमतं च मतं ज्ञातमविज्ञातं च शाकल ॥ २८॥",
     "iast": "yasya śravaṇamātreṇāśrutameva śrutaṃ bhavet |\namataṃ ca mataṃ jñātamavijñātaṃ ca śākala || 28||"

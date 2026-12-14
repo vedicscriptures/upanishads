@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "भगवन्ब्रूहि मे योगं साष्टाङ्गं सप्रपञ्चकम् ।\nयेन विज्ञातमात्रेण जीवन्मुक्तो भवाम्यहम् ॥ ३॥",
     "iast": "bhagavanbrūhi me yogaṃ sāṣṭāṅgaṃ saprapañcakam |\nyena vijñātamātreṇa jīvanmukto bhavāmyaham || 3||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 360
+    },
     "number": 360,
     "text": "मन एव हि सङ्कल्पो मन एव हि जीवकः ।\nमन एव हि चित्तं च मनोऽहङ्कार एव च ॥ १०० ॥",
     "iast": "mana eva hi saṅkalpo mana eva hi jīvakaḥ |\nmana eva hi cittaṃ ca mano'haṅkāra eva ca || 100 ||"

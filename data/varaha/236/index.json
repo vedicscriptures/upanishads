@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 236
+    },
     "number": 236,
     "text": "वायावभ्यसिते वह्निः प्रत्यहं वर्धते तनौ ।\nवह्नौ विवर्धमाने तु सुखमन्नादि जीर्यते ॥ ४७॥",
     "iast": "vāyāvabhyasite vahniḥ pratyahaṃ vardhate tanau |\nvahnau vivardhamāne tu sukhamannādi jīryate || 47||"

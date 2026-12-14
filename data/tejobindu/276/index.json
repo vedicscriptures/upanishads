@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 276
+    },
     "number": 276,
     "text": "अनात्मेति जगद्वापि नास्ति नास्ति निश्चिनु ।\nसर्वसङ्कल्पशून्यत्वात्सर्वकार्यविवर्जनात् ॥ १६ ॥",
     "iast": "anātmeti jagadvāpi nāsti nāsti niścinu |\nsarvasaṅkalpaśūnyatvātsarvakāryavivarjanāt || 16 ||"

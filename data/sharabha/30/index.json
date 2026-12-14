@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sharabha",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "एक एव शिवो नित्यस्ततोऽन्यत्सकलं मृषा ।\nतस्मात्सर्वान्परित्यज्य ध्येयान्विष्ण्वादिकान्सुरान् ॥ ३० ॥",
     "iast": "eka eva śivo nityastato'nyatsakalaṃ mṛṣā |\ntasmātsarvānparityajya dhyeyānviṣṇvādikānsurān || 30 ||"

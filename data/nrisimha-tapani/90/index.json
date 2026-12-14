@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 90
+    },
     "number": 90,
     "text": "इति द्वात्रिंशत् इति तान्प्रजापतिरब्रवीदेतैर्मन्त्रैर्नित्यं देवं स्तुवध्वम् ॥ १५ ॥",
     "iast": "iti dvātriṃśat iti tānprajāpatirabravīdetairmantrairnityaṃ devaṃ stuvadhvam || 15 ||"

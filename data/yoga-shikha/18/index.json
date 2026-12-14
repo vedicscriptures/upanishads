@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "पश्चात्तस्य विधिः किंनु निषेधोऽपि कथं भवेत् ।\nविवेकी सर्वदा मुक्तः संसारभ्रमवर्जितः ॥ १८॥",
     "iast": "paścāttasya vidhiḥ kiṃnu niṣedho'pi kathaṃ bhavet |\nvivekī sarvadā muktaḥ saṃsārabhramavarjitaḥ || 18||"

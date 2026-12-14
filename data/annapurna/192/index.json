@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 192
+    },
     "number": 192,
     "text": "तदा जाड्यविनिर्मुक्तमसंवेदनमाततम् ।\nआश्रितं भवति प्राज्ञो यस्माद्भूयो न लिप्यते ॥ 61॥",
     "iast": "tadā jāḍyavinirmuktamasaṃvedanamātatam |\nāśritaṃ bhavati prājño yasmādbhūyo na lipyate || 61||"

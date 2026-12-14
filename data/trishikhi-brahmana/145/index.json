@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 145
+    },
     "number": 145,
     "text": "मूलं च करयोर्मूलं महान्त्येतानि वै द्विज । पञ्चभूतमये देहे भूतेष्वेतेषु पञ्चसु ॥ १३३॥",
     "iast": "mūlaṃ ca karayormūlaṃ mahāntyetāni vai dvija | pañcabhūtamaye dehe bhūteṣveteṣu pañcasu || 133||"

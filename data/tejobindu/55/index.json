@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "॥ द्वितीयॊऽध्यायः ॥",
     "iast": "|| dvitīyò'dhyāyaḥ ||"

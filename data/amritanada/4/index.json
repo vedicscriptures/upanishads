@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "तावद्रथेन गन्तव्यं यावद्रथपथि स्थितः ।\nस्थित्वा रथपथस्थानं रथमुत्सृज्य गच्छति ॥ ३ ॥",
     "iast": "tāvadrathena gantavyaṃ yāvadrathapathi sthitaḥ |\nsthitvā rathapathasthānaṃ rathamutsṛjya gacchati || 3 ||"

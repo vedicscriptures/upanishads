@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 118
+    },
     "number": 118,
     "text": "अपूर्वमपरं ब्रह्म स्वात्मानं सत्यमद्वयम् ।\nप्रज्ञानघनमानन्दं यः पश्यति स पश्यति ॥ ६०॥",
     "iast": "apūrvamaparaṃ brahma svātmānaṃ satyamadvayam |\nprajñānaghanamānandaṃ yaḥ paśyati sa paśyati || 60||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 113
+    },
     "number": 113,
     "text": "समानप्राण एकस्तु जीवः स एक एव हि ।\nरेचकादित्रयं कुर्याद्दृढचित्तः समाहितः ॥ ९९ ॥",
     "iast": "samānaprāṇa ekastu jīvaḥ sa eka eva hi |\nrecakāditrayaṃ kuryāddṛḍhacittaḥ samāhitaḥ || 99 ||"

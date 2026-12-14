@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 340
+    },
     "number": 340,
     "text": "तस्य विज्ञानमात्रेण नरः पापैः प्रमुच्यते ॥ २५॥",
     "iast": "tasya vijñānamātreṇa naraḥ pāpaiḥ pramucyate || 25||"

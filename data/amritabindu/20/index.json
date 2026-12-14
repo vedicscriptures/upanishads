@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "धृतमिव पयसि निगूढं भूते भूते च वसति विज्ञानम् ।\nसततं मनसि मन्थयितव्यं मनु मन्थानभूतेन ॥ 20॥",
     "iast": "dhṛtamiva payasi nigūḍhaṃ bhūte bhūte ca vasati vijñānam |\nsatataṃ manasi manthayitavyaṃ manu manthānabhūtena || 20||"

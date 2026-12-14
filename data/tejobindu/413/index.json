@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 413
+    },
     "number": 413,
     "text": "आत्मनोऽन्यत्तुषं नास्ति सर्वमात्ममयं जगत् ।\nब्रह्ममात्रमिदं सर्वं ब्रह्ममात्रमसन्न हि ॥ ४७ ॥",
     "iast": "ātmano'nyattuṣaṃ nāsti sarvamātmamayaṃ jagat |\nbrahmamātramidaṃ sarvaṃ brahmamātramasanna hi || 47 ||"

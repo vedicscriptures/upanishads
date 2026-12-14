@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 390
+    },
     "number": 390,
     "text": "इमां कथमहं हन्मीत्येषा तेऽस्तु विचारणा ।\nअस्तं गतायां क्षीणायामस्यां ज्ञास्यसि तत्पदम् ॥ ११५॥",
     "iast": "imāṃ kathamahaṃ hanmītyeṣā te'stu vicāraṇā |\nastaṃ gatāyāṃ kṣīṇāyāmasyāṃ jñāsyasi tatpadam || 115||"

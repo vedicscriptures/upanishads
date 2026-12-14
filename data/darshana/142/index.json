@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 142
+    },
     "number": 142,
     "text": "यावद्वा शक्यते तावद्धारयेज्जपतत्परः ।\nपूरितं रेचयेत्पश्चान्मकारेणानिलं बुधः ॥ ५॥",
     "iast": "yāvadvā śakyate tāvaddhārayejjapatatparaḥ |\npūritaṃ recayetpaścānmakāreṇānilaṃ budhaḥ || 5||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "त्रीणि धामानि कालः ॥।२४॥",
     "iast": "trīṇi dhāmāni kālaḥ |||24||"

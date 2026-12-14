@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 91
+    },
     "number": 91,
     "text": "अद्यास्तमेतु वपुराशशितारमास्तां\nकस्तावतापि मम चिद्वपुषो विशेषः ।\nकुम्भे विनश्यति चिरं समवस्थिते वा\nकुम्भाम्बरस्य नहि कोऽपि विशेषलेशः ॥ ६६॥",
     "iast": "adyāstametu vapurāśaśitāramāstāṃ\nkastāvatāpi mama cidvapuṣo viśeṣaḥ |\nkumbhe vinaśyati ciraṃ samavasthite vā\nkumbhāmbarasya nahi ko'pi viśeṣaleśaḥ || 66||"

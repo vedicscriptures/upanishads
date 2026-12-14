@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 476
+    },
     "number": 476,
     "text": "यदस्तीह तदेवास्ति विज्वरो भव सर्वदा ।\nयथाप्राप्तानुभवतः सर्वत्रानभिवाञ्छनात् ॥ १४॥",
     "iast": "yadastīha tadevāsti vijvaro bhava sarvadā |\nyathāprāptānubhavataḥ sarvatrānabhivāñchanāt || 14||"

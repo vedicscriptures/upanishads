@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "बिन्दुः क्षरति नो यस्य कामिन्यालिङ्गितस्य च ।\nयावद्बिन्दुः स्थितो देहे तावन्मृत्युभयं कुतः ॥ ८४ ॥",
     "iast": "binduḥ kṣarati no yasya kāminyāliṅgitasya ca |\nyāvadbinduḥ sthito dehe tāvanmṛtyubhayaṃ kutaḥ || 84 ||"

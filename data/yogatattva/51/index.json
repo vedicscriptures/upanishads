@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "यथेष्टधारणाद्वायोः सिद्ध्येत्केवलकुम्भकः ।\nकेवले कुम्भके सिद्धे रेचपूरविवर्जिते ॥ ५० ॥",
     "iast": "yatheṣṭadhāraṇādvāyoḥ siddhyetkevalakumbhakaḥ |\nkevale kumbhake siddhe recapūravivarjite || 50 ||"

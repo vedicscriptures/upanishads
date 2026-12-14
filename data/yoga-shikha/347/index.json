@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 347
+    },
     "number": 347,
     "text": "आधारपश्चिमे भागे चन्द्रसूर्यौ स्थिरौ यदि ।\nतत्र तिष्ठति विश्वेशो ध्यात्वा ब्रह्ममयो भवेत् ॥ ३२॥",
     "iast": "ādhārapaścime bhāge candrasūryau sthirau yadi |\ntatra tiṣṭhati viśveśo dhyātvā brahmamayo bhavet || 32||"

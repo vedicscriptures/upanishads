@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 304
+    },
     "number": 304,
     "text": "बन्धो मोक्षः सुखं दुःखं ध्यानं चित्तं सुरासुराः ।\nगौणं मुख्यं परं चान्यत्सर्वं मिथ्या न संशयः ॥ ४४ ॥",
     "iast": "bandho mokṣaḥ sukhaṃ duḥkhaṃ dhyānaṃ cittaṃ surāsurāḥ |\ngauṇaṃ mukhyaṃ paraṃ cānyatsarvaṃ mithyā na saṃśayaḥ || 44 ||"

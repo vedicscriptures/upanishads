@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "trishikhi-brahmana",
     "title": "Trishikhi Brahmana Upanishad",
     "name": "त्रिशिखिब्राह्मणोपनिषत्",

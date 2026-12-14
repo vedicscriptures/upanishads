@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "अथ हैनं देवा ऊचुस्तुरीयया मायया निर्दिष्टं\nतत्त्वं ब्रूहीति । तथेति स होवाच ।\nयोगेन योगो ज्ञातव्यो योगो योगात्प्रवर्धते ।\nयोऽप्रमत्तस्तु योगेन स योगी रमते चिरम् ॥ १॥",
     "iast": "atha hainaṃ devā ūcusturīyayā māyayā nirdiṣṭaṃ\ntattvaṃ brūhīti | tatheti sa hovāca |\nyogena yogo jñātavyo yogo yogātpravardhate |\nyo'pramattastu yogena sa yogī ramate ciram || 1||"

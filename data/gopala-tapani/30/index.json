@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "ततो विशुद्धं विमलं विशोक\nमशेषलोभादिनिरस्तसङ्गम् ।\nयत्तत्पदं पञ्चपदं तदेव\nस वासुदेवो न यतोऽन्यदस्ति ॥ ३॥",
     "iast": "tato viśuddhaṃ vimalaṃ viśoka\nmaśeṣalobhādinirastasaṅgam |\nyattatpadaṃ pañcapadaṃ tadeva\nsa vāsudevo na yato'nyadasti || 3||"

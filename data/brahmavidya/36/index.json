@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "तिलेषु च यथा तैलं पुष्पे गन्ध इवाश्रितः ।  पुरुषस्य शरीरेऽस्मिन्स बाह्याभ्यन्तरे तथा  ॥ ३५ ॥",
     "iast": "tileṣu ca yathā tailaṃ puṣpe gandha ivāśritaḥ |  puruṣasya śarīre'sminsa bāhyābhyantare tathā  || 35 ||"

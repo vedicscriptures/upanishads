@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 249
+    },
     "number": 249,
     "text": "आत्मानात्मविवेकोऽयं मुधैव क्रियते बुधैः ॥\nसर्पत्वेन यथा रज्जू रजतत्वेन शुक्तिका ॥ २२॥",
     "iast": "ātmānātmaviveko'yaṃ mudhaiva kriyate budhaiḥ ||\nsarpatvena yathā rajjū rajatatvena śuktikā || 22||"

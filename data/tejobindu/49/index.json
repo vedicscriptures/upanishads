@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "कुशला ब्रह्मवार्तायां वृत्तिहीनाः सुरागिणः ।\nतेऽप्यज्ञानतया नूनं पुनरायान्ति यान्ति च ॥ ४६ ॥",
     "iast": "kuśalā brahmavārtāyāṃ vṛttihīnāḥ surāgiṇaḥ |\nte'pyajñānatayā nūnaṃ punarāyānti yānti ca || 46 ||"

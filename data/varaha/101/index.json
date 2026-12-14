@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 101
+    },
     "number": 101,
     "text": "दुर्लभो विषयत्यागो दुर्लभं तत्त्वदर्शनम् ।\nदुर्लभा सहजावस्था सद्गुरोः करुणां विना ॥ ७६॥",
     "iast": "durlabho viṣayatyāgo durlabhaṃ tattvadarśanam |\ndurlabhā sahajāvasthā sadguroḥ karuṇāṃ vinā || 76||"

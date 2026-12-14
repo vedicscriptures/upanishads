@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "प्राणापानवशो जीवो ह्यधश्चोर्ध्वं च गछति ।\nवामदक्षिणमार्गाभ्यां चञ्चलत्वान्न दृश्यते ॥ २८॥",
     "iast": "prāṇāpānavaśo jīvo hyadhaścordhvaṃ ca gachati |\nvāmadakṣiṇamārgābhyāṃ cañcalatvānna dṛśyate || 28||"

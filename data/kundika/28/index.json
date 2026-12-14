@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "जले वापि स्थले वापि लुठत्वेष जडात्मकः ।\nनाहं विलिप्ये तद्धर्मैर्घटधर्मैर्नभो यथा ॥ २४॥",
     "iast": "jale vāpi sthale vāpi luṭhatveṣa jaḍātmakaḥ |\nnāhaṃ vilipye taddharmairghaṭadharmairnabho yathā || 24||"

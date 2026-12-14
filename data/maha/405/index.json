@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 405
+    },
     "number": 405,
     "text": "क्वचिन्मनः क्वचिद्बुद्धिः क्वचिज्ज्ञानं क्वचित्क्रिया ।\nक्वचिदेतदहंकारः क्वचिच्चित्तमिति स्मृतम् ॥ ५.१३०॥",
     "iast": "kvacinmanaḥ kvacidbuddhiḥ kvacijjñānaṃ kvacitkriyā |\nkvacidetadahaṃkāraḥ kvaciccittamiti smṛtam || 5.130||"

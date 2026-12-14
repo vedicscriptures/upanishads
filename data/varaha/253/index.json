@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 253
+    },
     "number": 253,
     "text": "मेरुमध्यगता देवाश्चलन्ते मेरुचालनात् ।\nआदौ संजायते क्षिप्रं वेधोऽस्य ब्रह्मग्रन्थितः ॥ ६४॥",
     "iast": "merumadhyagatā devāścalante merucālanāt |\nādau saṃjāyate kṣipraṃ vedho'sya brahmagranthitaḥ || 64||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 351
+    },
     "number": 351,
     "text": "मनसो विजयान्नान्या गतिरस्ति भवार्णवे ।\nमहानरकसाम्राज्ये मत्तदुष्कृतवारणाः ॥ ७६॥",
     "iast": "manaso vijayānnānyā gatirasti bhavārṇave |\nmahānarakasāmrājye mattaduṣkṛtavāraṇāḥ || 76||"

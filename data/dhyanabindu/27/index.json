@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "शशिमध्यगतो वह्निर्वह्निमध्यगता प्रभा ।\nप्रभामध्यगतं पीठं नानारत्नप्रवेष्टितम् ॥ २७ ॥",
     "iast": "śaśimadhyagato vahnirvahnimadhyagatā prabhā |\nprabhāmadhyagataṃ pīṭhaṃ nānāratnapraveṣṭitam || 27 ||"

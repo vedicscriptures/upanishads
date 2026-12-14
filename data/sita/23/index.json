@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "चातुर्होत्रप्रधानत्वाल्लिङ्गादित्रितयं त्रयी । अथर्वाङ्गिरसं रूपं सामऋग्यजुरात्मकम् ॥२३॥",
     "iast": "cāturhotrapradhānatvālliṅgāditritayaṃ trayī | atharvāṅgirasaṃ rūpaṃ sāmaṛgyajurātmakam ||23||"

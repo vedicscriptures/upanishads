@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "संख्यारूपेण संकल्प्य वैखानसऋषेः पुरा । उदितो यादृशः पूर्वं तादृशं शृणु मेऽखिलम् । शश्वद्ब्रह्ममयं रूपं क्रियाशक्तिरुदाहृता ॥३३॥",
     "iast": "saṃkhyārūpeṇa saṃkalpya vaikhānasaṛṣeḥ purā | udito yādṛśaḥ pūrvaṃ tādṛśaṃ śṛṇu me'khilam | śaśvadbrahmamayaṃ rūpaṃ kriyāśaktirudāhṛtā ||33||"

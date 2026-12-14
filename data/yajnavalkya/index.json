@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "yajnavalkya",
     "title": "Yajnavalkya Upanishad",
     "name": "याज्ञवल्क्योपनिषत्",

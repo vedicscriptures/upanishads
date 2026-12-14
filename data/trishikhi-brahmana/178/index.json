@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 178
+    },
     "number": 178,
     "text": "निर्वाणपदमाश्रित्य योगी कैवल्यमश्रुत इत्युपनिषत् ॥",
     "iast": "nirvāṇapadamāśritya yogī kaivalyamaśruta ityupaniṣat ||"

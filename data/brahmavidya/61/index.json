@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 61
+    },
     "number": 61,
     "text": "प्राणिनां देहमध्ये तु स्थितो हंसः सदाच्युतः  । हंस एव परं सत्यं हंस एव तु शक्तिकम्  ॥ ६० ॥",
     "iast": "prāṇināṃ dehamadhye tu sthito haṃsaḥ sadācyutaḥ  | haṃsa eva paraṃ satyaṃ haṃsa eva tu śaktikam  || 60 ||"

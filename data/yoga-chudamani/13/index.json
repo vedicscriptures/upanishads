@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "स्वाधिष्ठाश्रयादस्मान्मेढ्रमेवभिधीयते ।\nतन्तुना मणिवत्प्रोतो योऽत्र कन्दः सुषुम्नया ॥ १२॥",
     "iast": "svādhiṣṭhāśrayādasmānmeḍhramevabhidhīyate |\ntantunā maṇivatproto yo'tra kandaḥ suṣumnayā || 12||"

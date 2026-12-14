@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "सर्वभूतस्थितं देवं सर्वेशं नित्यमर्चयेत्  । आत्मरूपं तमालोक्य ज्ञानरूपं निरामयम्  ॥ ७७ ॥",
     "iast": "sarvabhūtasthitaṃ devaṃ sarveśaṃ nityamarcayet  | ātmarūpaṃ tamālokya jñānarūpaṃ nirāmayam  || 77 ||"

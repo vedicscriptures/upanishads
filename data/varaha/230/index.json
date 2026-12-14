@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 230
+    },
     "number": 230,
     "text": "यथैवापाङ्गतः सेतुः प्रवाहस्य निरोधकः ।\nतथा शरीरगा च्छाया ज्ञातव्या योगिभिः सदा ॥ ४१॥",
     "iast": "yathaivāpāṅgataḥ setuḥ pravāhasya nirodhakaḥ |\ntathā śarīragā cchāyā jñātavyā yogibhiḥ sadā || 41||"

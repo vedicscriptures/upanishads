@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 139
+    },
     "number": 139,
     "text": "सनकाद्या मुनयो हनूमन्तं पप्रच्छुः ।\nश्रीराममन्त्रार्थमनुब्रूहीति । हनूमान्होवाच ।\nसर्वेषु राममन्त्रेषु मन्त्रराजः षडक्षरः ।\nएकधाय द्विधा त्रेधा चतुर्धा पञ्चधा तथा ॥ १॥",
     "iast": "sanakādyā munayo hanūmantaṃ papracchuḥ |\nśrīrāmamantrārthamanubrūhīti | hanūmānhovāca |\nsarveṣu rāmamantreṣu mantrarājaḥ ṣaḍakṣaraḥ |\nekadhāya dvidhā tredhā caturdhā pañcadhā tathā || 1||"

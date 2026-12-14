@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 100
+    },
     "number": 100,
     "text": "यथेष्टधारणं वायोरनलस्य प्रदीपनम् ।\nनादाभिव्यक्तिरारोग्यं जायते नाडिशोधनात् ॥ ९९॥",
     "iast": "yatheṣṭadhāraṇaṃ vāyoranalasya pradīpanam |\nnādābhivyaktirārogyaṃ jāyate nāḍiśodhanāt || 99||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 104
+    },
     "number": 104,
     "text": "यदा नेत्रश्रमो भवति श्रमनिर्भरणार्थं प्रथमरेखावलयं कृत्वा मध्ये निमज्जनं कुरुते प्रथमरेखाबन्धूकपुष्पवर्णं तदा निद्रावस्था भवति ।\nनिद्रावस्थामध्ये स्वप्नावस्था भवति । स्वप्नावस्थामध्ये दृष्टं श्रुतमनुमानसंभववार्ता इत्यादिकल्पनां करोति तदादिश्रमो भवति ॥ ९३-१२ ॥",
     "iast": "yadā netraśramo bhavati śramanirbharaṇārthaṃ prathamarekhāvalayaṃ kṛtvā madhye nimajjanaṃ kurute prathamarekhābandhūkapuṣpavarṇaṃ tadā nidrāvasthā bhavati |\nnidrāvasthāmadhye svapnāvasthā bhavati | svapnāvasthāmadhye dṛṣṭaṃ śrutamanumānasaṃbhavavārtā ityādikalpanāṃ karoti tadādiśramo bhavati || 93-12 ||"

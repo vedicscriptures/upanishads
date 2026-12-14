@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "तस्माद्विराडित्यनया पादनारायणाद्धरेः ।\nप्रकृतेः पुरुषस्यापि समुत्पत्तिः प्रदर्शिता ॥ ५॥",
     "iast": "tasmādvirāḍityanayā pādanārāyaṇāddhareḥ |\nprakṛteḥ puruṣasyāpi samutpattiḥ pradarśitā || 5||"

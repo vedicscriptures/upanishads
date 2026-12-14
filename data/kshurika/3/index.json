@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "वेदतत्त्वार्थविहितं यथोक्तं हि स्वयम्भुवा ।\nनिःशब्दं देशमास्थाय तत्रासनमवस्थितः ॥ २ ॥",
     "iast": "vedatattvārthavihitaṃ yathoktaṃ hi svayambhuvā |\nniḥśabdaṃ deśamāsthāya tatrāsanamavasthitaḥ || 2 ||"

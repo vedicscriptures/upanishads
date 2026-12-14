@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "हंसात्ममालिकावर्णब्रह्मकालप्रचोदिता ।\nपरमात्मा पुमानिति ब्रह्मसंपत्तिकारिणी ॥ १॥",
     "iast": "haṃsātmamālikāvarṇabrahmakālapracoditā |\nparamātmā pumāniti brahmasaṃpattikāriṇī || 1||"

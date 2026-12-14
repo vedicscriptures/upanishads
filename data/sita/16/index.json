@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "अग्निरूपा अन्नपानादिप्राणिनां क्षुत्तृष्णात्मिका देवानां मुखरूपा वनौषधीनां शीतोष्णरूपा काष्ठेष्वन्तर्बहिश्च नित्यानित्यरूपा भवति ॥१५॥",
     "iast": "agnirūpā annapānādiprāṇināṃ kṣuttṛṣṇātmikā devānāṃ mukharūpā vanauṣadhīnāṃ śītoṣṇarūpā kāṣṭheṣvantarbahiśca nityānityarūpā bhavati ||15||"

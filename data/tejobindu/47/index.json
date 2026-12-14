@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "ये तु वृत्तिं विजानन्ति ज्ञात्वा वै वर्धयन्ति ये ।\nते वै सत्पुरुषा धन्या वन्द्यास्ते भुवनत्रये ॥ ४४ ॥",
     "iast": "ye tu vṛttiṃ vijānanti jñātvā vai vardhayanti ye |\nte vai satpuruṣā dhanyā vandyāste bhuvanatraye || 44 ||"

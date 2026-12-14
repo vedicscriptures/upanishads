@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 109
+    },
     "number": 109,
     "text": "सतीषु युक्तिष्वेतासु हठान्नियमन्ति ये ।\nचेतसो दीपमुत्सृज्य विचिन्वन्ति तमोऽञ्जनैः ॥ ४६॥",
     "iast": "satīṣu yuktiṣvetāsu haṭhānniyamanti ye |\ncetaso dīpamutsṛjya vicinvanti tamo'ñjanaiḥ || 46||"

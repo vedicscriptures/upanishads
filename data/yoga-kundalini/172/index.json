@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 172
+    },
     "number": 172,
     "text": "मनोमयज्ञानमयान्त्सम्यग्दग्ध्वा क्रमेण तु ।\nघटस्थदीपवच्छश्वदन्तरेव प्रकाशते ॥ ३२॥",
     "iast": "manomayajñānamayāntsamyagdagdhvā krameṇa tu |\nghaṭasthadīpavacchaśvadantareva prakāśate || 32||"

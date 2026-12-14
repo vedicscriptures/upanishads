@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 108
+    },
     "number": 108,
     "text": "महापातकयुक्तानां पूर्वजन्मार्जितागसाम् ।\nत्रिपुण्ड्रोद्धूलनद्वेषो जायते सुदृढं बुधाः ॥ १०॥",
     "iast": "mahāpātakayuktānāṃ pūrvajanmārjitāgasām |\ntripuṇḍroddhūlanadveṣo jāyate sudṛḍhaṃ budhāḥ || 10||"

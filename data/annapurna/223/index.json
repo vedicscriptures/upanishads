@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 223
+    },
     "number": 223,
     "text": "मनागपि विचारेण चेतसः स्वस्य निग्रहः ।\nपुरुषेण कृतो येन तेनाप्तं जन्मनः फलम् ॥ 92॥",
     "iast": "manāgapi vicāreṇa cetasaḥ svasya nigrahaḥ |\npuruṣeṇa kṛto yena tenāptaṃ janmanaḥ phalam || 92||"

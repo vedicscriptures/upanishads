@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "आत्मानं परमात्मानमन्तरात्मानमेव च ।\nज्ञात्वा त्रिविधमात्मानं परमात्मानमाश्रयेत् ॥ १२॥",
     "iast": "ātmānaṃ paramātmānamantarātmānameva ca |\njñātvā trividhamātmānaṃ paramātmānamāśrayet || 12||"

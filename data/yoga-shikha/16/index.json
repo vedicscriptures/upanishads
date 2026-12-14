@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "असौ दोषैर्विनिर्मुक्तः कामक्रोधभयादिभिः ।\nसर्वदोषैर्वृतो जीवः कथं ज्ञानेन मुच्यते ॥ १६॥",
     "iast": "asau doṣairvinirmuktaḥ kāmakrodhabhayādibhiḥ |\nsarvadoṣairvṛto jīvaḥ kathaṃ jñānena mucyate || 16||"

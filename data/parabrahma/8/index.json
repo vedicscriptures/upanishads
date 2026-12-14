@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "parabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "ये तु सूत्रविदो लोके ते च यज्ञोपवीतिनः ।\nज्ञानशिखिनो ज्ञाननिष्ठा ज्ञानयज्ञोपवीतिनः ।\nज्ञानमेव परं तेषां पवित्रं ज्ञानमीरितम् ॥ ७॥",
     "iast": "ye tu sūtravido loke te ca yajñopavītinaḥ |\njñānaśikhino jñānaniṣṭhā jñānayajñopavītinaḥ |\njñānameva paraṃ teṣāṃ pavitraṃ jñānamīritam || 7||"

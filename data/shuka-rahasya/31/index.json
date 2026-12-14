@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "ध्यानम् । जीवत्वं सर्वभूतानां सर्वत्राखण्डविग्रहम् । चित्ताहङ्कारयन्तारं जीवाख्यं त्वं पदं भजे ॥ २६ ॥",
     "iast": "dhyānam | jīvatvaṃ sarvabhūtānāṃ sarvatrākhaṇḍavigraham | cittāhaṅkārayantāraṃ jīvākhyaṃ tvaṃ padaṃ bhaje || 26 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "एकेन लोहमणिना सर्वं लोहमयं यथा ।\nविज्ञातं स्यादथैकेन नखानां कृन्तनेन च ॥ ३०॥",
     "iast": "ekena lohamaṇinā sarvaṃ lohamayaṃ yathā |\nvijñātaṃ syādathaikena nakhānāṃ kṛntanena ca || 30||"

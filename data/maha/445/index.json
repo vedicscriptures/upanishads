@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 445
+    },
     "number": 445,
     "text": "अतो निदाघ तत्त्वज्ञ व्यवहारेषु संसृतेः ।\nनष्टं नष्टमुपेक्षस्व प्राप्तं प्राप्तमुपाहर ॥ ५.१७०॥",
     "iast": "ato nidāgha tattvajña vyavahāreṣu saṃsṛteḥ |\nnaṣṭaṃ naṣṭamupekṣasva prāptaṃ prāptamupāhara || 5.170||"

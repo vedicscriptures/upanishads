@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 107
+    },
     "number": 107,
     "text": "तस्मादुड्डीयनाख्योऽयं योगिभिः समुदाहृतः ।\nउड्डियानं तु सहजं गुरुणा कथितं सदा ॥ १०७॥",
     "iast": "tasmāduḍḍīyanākhyo'yaṃ yogibhiḥ samudāhṛtaḥ |\nuḍḍiyānaṃ tu sahajaṃ guruṇā kathitaṃ sadā || 107||"

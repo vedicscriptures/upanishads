@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "आत्मानमात्मना साक्षाद्ब्रह्म बुद्ध्वा सुनिश्चलम् । देहजात्यादिसम्बन्धान्वर्णाश्रमसमन्वितान्  ॥ २९ ॥",
     "iast": "ātmānamātmanā sākṣādbrahma buddhvā suniścalam | dehajātyādisambandhānvarṇāśramasamanvitān  || 29 ||"

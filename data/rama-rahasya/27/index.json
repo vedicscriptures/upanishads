@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "स्वकामशक्तिवाग्लक्ष्मीस्तवाद्याः पञ्चवर्णकाः ।\nषडक्षरः षड्विधः स्याच्चतुर्वर्गफलप्रदः ॥ १६॥",
     "iast": "svakāmaśaktivāglakṣmīstavādyāḥ pañcavarṇakāḥ |\nṣaḍakṣaraḥ ṣaḍvidhaḥ syāccaturvargaphalapradaḥ || 16||"

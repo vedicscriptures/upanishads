@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 171
+    },
     "number": 171,
     "text": "अङ्गुष्ठाभ्यां मुने श्रोत्रे तर्जनीभ्यां तु चक्शुषी ।\nनासापुटवधानाभ्यां प्रच्छाद्य करणानि वै ॥ ३४॥",
     "iast": "aṅguṣṭhābhyāṃ mune śrotre tarjanībhyāṃ tu cakśuṣī |\nnāsāpuṭavadhānābhyāṃ pracchādya karaṇāni vai || 34||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 206
+    },
     "number": 206,
     "text": "चित्तमेव हि संसारो रोगादिक्लेशदूषितम् ।\nतदेव तैर्विनिर्मुक्तं भवान्त इति कथ्यते ॥ ६६॥",
     "iast": "cittameva hi saṃsāro rogādikleśadūṣitam |\ntadeva tairvinirmuktaṃ bhavānta iti kathyate || 66||"

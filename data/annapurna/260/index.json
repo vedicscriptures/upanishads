@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 260
+    },
     "number": 260,
     "text": "चिद्व्योमेव किलास्तीह परापरविवर्जितम् ।\nसर्वत्रासंभवच्चैत्यं यत्कल्पान्तेऽवशिष्यते ॥ 36॥",
     "iast": "cidvyomeva kilāstīha parāparavivarjitam |\nsarvatrāsaṃbhavaccaityaṃ yatkalpānte'vaśiṣyate || 36||"

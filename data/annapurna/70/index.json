@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 70
+    },
     "number": 70,
     "text": "अथवा तमपि त्यक्त्वा चैत्यांशं शान्तचिद्घनः ।\nजीवस्तिष्ठति संशान्तो ज्वलन्मणिरिवात्मनि ॥ 11॥",
     "iast": "athavā tamapi tyaktvā caityāṃśaṃ śāntacidghanaḥ |\njīvastiṣṭhati saṃśānto jvalanmaṇirivātmani || 11||"

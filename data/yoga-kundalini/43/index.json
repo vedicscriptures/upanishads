@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "चतुर्णामपि भेदानां कुम्भके समुपस्थिते ।\nबन्धत्रयमिदं कार्यं योगिभिर्वीतकल्मषैः ॥ ४०॥",
     "iast": "caturṇāmapi bhedānāṃ kumbhake samupasthite |\nbandhatrayamidaṃ kāryaṃ yogibhirvītakalmaṣaiḥ || 40||"

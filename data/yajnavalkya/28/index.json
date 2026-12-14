@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "न पाणिपादचपलो न नेत्रचपलो यतिः ।\nन च वाक्चपलश्चैव ब्रह्मभूतो जितेन्द्रियः ॥ २७ ॥",
     "iast": "na pāṇipādacapalo na netracapalo yatiḥ |\nna ca vākcapalaścaiva brahmabhūto jitendriyaḥ || 27 ||"

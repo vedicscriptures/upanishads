@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 118
+    },
     "number": 118,
     "text": "अधमे व्याधिपापानां नाशः स्यान्मध्यमे पुनः । पापरोगमहाव्याधिनाशः स्यादुत्तमे पुनः ॥ १०६॥",
     "iast": "adhame vyādhipāpānāṃ nāśaḥ syānmadhyame punaḥ | pāparogamahāvyādhināśaḥ syāduttame punaḥ || 106||"

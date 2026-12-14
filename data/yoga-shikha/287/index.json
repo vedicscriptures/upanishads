@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 287
+    },
     "number": 287,
     "text": "एतत्पञ्चाग्निरूपं यो भावयेद्बुद्धिमान्धिया ।\nतेन भुक्तं च पीतं च हुतमेव न संशयः ॥ ३५॥",
     "iast": "etatpañcāgnirūpaṃ yo bhāvayedbuddhimāndhiyā |\ntena bhuktaṃ ca pītaṃ ca hutameva na saṃśayaḥ || 35||"

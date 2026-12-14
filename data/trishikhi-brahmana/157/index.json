@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 157
+    },
     "number": 157,
     "text": "अचिरादेव तत्प्राप्तिर्युञ्जानस्य न संशयः । बध्वा योगासनं पूर्वं हृद्देशे हृदयाञ्जलिः ॥ १४५॥",
     "iast": "acirādeva tatprāptiryuñjānasya na saṃśayaḥ | badhvā yogāsanaṃ pūrvaṃ hṛddeśe hṛdayāñjaliḥ || 145||"

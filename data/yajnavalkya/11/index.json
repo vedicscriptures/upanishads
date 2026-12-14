@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "यो भवेत्पूर्वसंन्यासी तुल्यो वै धर्मतो यदि ।\nतस्मै प्रणामः कर्तव्यो नेतराय कदाचन ॥ १० ॥",
     "iast": "yo bhavetpūrvasaṃnyāsī tulyo vai dharmato yadi |\ntasmai praṇāmaḥ kartavyo netarāya kadācana || 10 ||"

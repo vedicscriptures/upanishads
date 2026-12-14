@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "स्वाधिष्ठानं ततश्चक्रं मेढ्रमेव निगद्यते ।\nमणिवत्तन्तुना यत्र वायुना पूरितं वपुः ॥ ४८ ॥",
     "iast": "svādhiṣṭhānaṃ tataścakraṃ meḍhrameva nigadyate |\nmaṇivattantunā yatra vāyunā pūritaṃ vapuḥ || 48 ||"

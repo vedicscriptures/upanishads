@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 61
+    },
     "number": 61,
     "text": "देहदेहिविभागैकपरित्यागेन भावना ।\nदेहमात्रे हि विश्वासः सङ्गो बन्धाय कथ्यते ॥ 2॥",
     "iast": "dehadehivibhāgaikaparityāgena bhāvanā |\ndehamātre hi viśvāsaḥ saṅgo bandhāya kathyate || 2||"

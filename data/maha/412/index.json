@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 412
+    },
     "number": 412,
     "text": "उत्पत्स्यन्तेऽपि चैवान्ये कणौघा इव निर्झरात् ।\nकेचित्प्रथमजन्मानः केचिज्जन्मशताधिकाः ॥ १३७॥",
     "iast": "utpatsyante'pi caivānye kaṇaughā iva nirjharāt |\nkecitprathamajanmānaḥ kecijjanmaśatādhikāḥ || 137||"

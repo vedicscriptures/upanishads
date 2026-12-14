@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "सुखेनैव भवेद्यस्मिन्नजस्रं ब्रह्मचिन्तनम् ।\nआसनं तद्विजानीयादन्यत्सुखविनाशनम् ॥ २५ ॥",
     "iast": "sukhenaiva bhavedyasminnajasraṃ brahmacintanam |\nāsanaṃ tadvijānīyādanyatsukhavināśanam || 25 ||"

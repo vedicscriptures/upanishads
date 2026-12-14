@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "अत्रैते मन्त्ररहस्यश्लोका भवन्ति ।\nमेधा दक्षिणामूर्तिमन्त्रस्य ब्रह्मा ऋषिः ।\nगायत्री छन्दः ।\nदेवता दक्षिणास्यः ।\nमन्त्रेणाङ्गन्यासः ॥६॥",
     "iast": "atraite mantrarahasyaślokā bhavanti |\nmedhā dakṣiṇāmūrtimantrasya brahmā ṛṣiḥ |\ngāyatrī chandaḥ |\ndevatā dakṣiṇāsyaḥ |\nmantreṇāṅganyāsaḥ ||6||"

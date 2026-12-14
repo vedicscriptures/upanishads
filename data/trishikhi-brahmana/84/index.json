@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 84
+    },
     "number": 84,
     "text": "पुरतः पृष्ठतस्तस्य वामेतरदृशौ प्रति । पूषायशस्विनीनाड्यौ तस्मादेव समुत्थिते ॥ ७२॥",
     "iast": "purataḥ pṛṣṭhatastasya vāmetaradṛśau prati | pūṣāyaśasvinīnāḍyau tasmādeva samutthite || 72||"

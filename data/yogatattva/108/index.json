@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 108
+    },
     "number": 108,
     "text": "दिनद्वादशकेनैव समाधिं समवाप्नुयात् ।\nवायुं निरुध्य मेधावी जीवन्मुक्तो भवत्ययम् ॥ १०६ ॥",
     "iast": "dinadvādaśakenaiva samādhiṃ samavāpnuyāt |\nvāyuṃ nirudhya medhāvī jīvanmukto bhavatyayam || 106 ||"

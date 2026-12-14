@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "अथ कस्मादुच्यते वीरमिति । यस्मात्स्वमहिम्ना सर्वांल्लोकान्सर्वान्देवान्सर्वानात्मनः सर्वाणि भूतानि विरमति विरामयत्यजस्रं सृजति विसृजति वासयति । यतो वीरः कर्मण्यः सुदृक्षो युक्तग्राव जायते देवकामस्तस्मादुच्यते वीरमिति ॥ ९ ॥",
     "iast": "atha kasmāducyate vīramiti | yasmātsvamahimnā sarvāṃllokānsarvāndevānsarvānātmanaḥ sarvāṇi bhūtāni viramati virāmayatyajasraṃ sṛjati visṛjati vāsayati | yato vīraḥ karmaṇyaḥ sudṛkṣo yuktagrāva jāyate devakāmastasmāducyate vīramiti || 9 ||"

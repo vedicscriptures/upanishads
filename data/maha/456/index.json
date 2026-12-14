@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 456
+    },
     "number": 456,
     "text": "संकल्पनं हि संकल्पः स्वयमेव प्रजायते ।\nवर्धते स्वयमेवाशु दुःखाय न सुखाय यत् ॥ १८१॥",
     "iast": "saṃkalpanaṃ hi saṃkalpaḥ svayameva prajāyate |\nvardhate svayamevāśu duḥkhāya na sukhāya yat || 181||"

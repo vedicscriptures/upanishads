@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 425
+    },
     "number": 425,
     "text": "मनस्ताद्दृग्गुणगतं रसतन्मात्रवेदनम् ।\nक्षणाच्चेतत्यपां शैत्यं जलसंवित्ततो भवेत् ॥ ५.१५०॥",
     "iast": "manastāddṛgguṇagataṃ rasatanmātravedanam |\nkṣaṇāccetatyapāṃ śaityaṃ jalasaṃvittato bhavet || 5.150||"

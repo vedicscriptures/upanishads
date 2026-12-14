@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 54
+    },
     "number": 54,
     "text": "भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयः ।\nक्षीयन्ते चास्य कर्माणि तस्मिन्दृष्टे परावरे ॥ ३२ ॥",
     "iast": "bhidyate hṛdayagranthiśchidyante sarvasaṃśayaḥ |\nkṣīyante cāsya karmāṇi tasmindṛṣṭe parāvare || 32 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "अहङ्कारसुतं वित्तभ्रातरं मोहमन्दिरम् ।\nआशापत्नीं त्यजेद्यावत्तावन्मुक्तो न संशयः ॥ १२ ॥",
     "iast": "ahaṅkārasutaṃ vittabhrātaraṃ mohamandiram |\nāśāpatnīṃ tyajedyāvattāvanmukto na saṃśayaḥ || 12 ||"

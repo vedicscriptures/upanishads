@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 281
+    },
     "number": 281,
     "text": "अक्षरोच्चारणं नास्ति गुरुशिष्यादि नास्त्यपि ।\nएकाभावे द्वितीयं न न द्वितीये न चैकता ॥ २१ ॥",
     "iast": "akṣaroccāraṇaṃ nāsti guruśiṣyādi nāstyapi |\nekābhāve dvitīyaṃ na na dvitīye na caikatā || 21 ||"

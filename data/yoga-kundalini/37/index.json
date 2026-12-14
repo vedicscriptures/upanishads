@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "पुनर्विरेचयेत्तद्वत्पूरयेच्च पुनः पुनः ।\nयथैव लोहकाराणां भस्त्रा वेगेन चाल्यते ॥ ३४॥",
     "iast": "punarvirecayettadvatpūrayecca punaḥ punaḥ |\nyathaiva lohakārāṇāṃ bhastrā vegena cālyate || 34||"

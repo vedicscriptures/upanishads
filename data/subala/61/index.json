@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 61
+    },
     "number": 61,
     "text": "पायुमेवाप्येति यः पायुमेवास्तमेति विसर्जयितव्यमेवाप्येति यो विसर्जयितव्यमेवास्तमेति मृत्युमेवाप्येति यो मृत्युमेवास्तमेति मध्यमामेवाप्येति यो मध्यमामेवास्तमेति प्रभञ्जनमेवाप्येति यः प्रभञ्जनमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ ९ ॥",
     "iast": "pāyumevāpyeti yaḥ pāyumevāstameti visarjayitavyamevāpyeti yo visarjayitavyamevāstameti mṛtyumevāpyeti yo mṛtyumevāstameti madhyamāmevāpyeti yo madhyamāmevāstameti prabhañjanamevāpyeti yaḥ prabhañjanamevāstameti vijñānamevāpyeti tadamṛtamabhayamaśokamanantanirbījamevāpyetīti hovāca || 9 ||"

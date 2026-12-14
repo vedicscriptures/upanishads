@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "विषयेष्वात्मतां दृष्ट्वा मनसश्चित्तरञ्जकम् ।\nप्रत्याहारः स विज्ञेयोऽभ्यसनीयो मुहुर्मुहुः ॥ ३४ ॥",
     "iast": "viṣayeṣvātmatāṃ dṛṣṭvā manasaścittarañjakam |\npratyāhāraḥ sa vijñeyo'bhyasanīyo muhurmuhuḥ || 34 ||"

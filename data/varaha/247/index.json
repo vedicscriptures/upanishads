@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 247
+    },
     "number": 247,
     "text": "बाह्यस्थविषयं सर्वं रेचकः समुदाहृतः ।\nपूरकं शास्त्रविज्ञानं कुम्भकं स्वगतं स्मृतम् ॥ ५८॥",
     "iast": "bāhyasthaviṣayaṃ sarvaṃ recakaḥ samudāhṛtaḥ |\npūrakaṃ śāstravijñānaṃ kumbhakaṃ svagataṃ smṛtam || 58||"

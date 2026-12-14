@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 483
+    },
     "number": 483,
     "text": "उत्थितानुत्थितानेतानिन्द्रियारीन्पुनः पुनः ।\nहन्याद्विवेकदण्डेन वज्रेणेव हरिर्गिरीन् ॥ २१॥",
     "iast": "utthitānutthitānetānindriyārīnpunaḥ punaḥ |\nhanyādvivekadaṇḍena vajreṇeva harirgirīn || 21||"

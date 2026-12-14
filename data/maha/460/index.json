@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 460
+    },
     "number": 460,
     "text": "तण्डुलस्य यथा चर्म यथा ताम्रस्य कालिमा ।\nनश्यति क्रियया विप्र पुरुषस्य तथा मलम् ॥ १८५॥",
     "iast": "taṇḍulasya yathā carma yathā tāmrasya kālimā |\nnaśyati kriyayā vipra puruṣasya tathā malam || 185||"

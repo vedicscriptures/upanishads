@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 67
+    },
     "number": 67,
     "text": "क्व गतं केन वा नीतं कुत्र लीनमिदं जगत् ।\nअधुनैव मया दृष्टं नास्ति किं महदद्भुतम् ॥ ६६ ॥",
     "iast": "kva gataṃ kena vā nītaṃ kutra līnamidaṃ jagat |\nadhunaiva mayā dṛṣṭaṃ nāsti kiṃ mahadadbhutam || 66 ||"

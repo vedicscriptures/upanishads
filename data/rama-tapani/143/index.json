@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 143
+    },
     "number": 143,
     "text": "स होवाच याज्ञवल्क्यः । सोऽविमुक्त उपास्योऽयम् ।\nएषोऽनन्तोऽव्यक्त आत्मा सोऽविमुक्ते प्रतिष्ठित इति ॥ २ ॥",
     "iast": "sa hovāca yājñavalkyaḥ | so'vimukta upāsyo'yam |\neṣo'nanto'vyakta ātmā so'vimukte pratiṣṭhita iti || 2 ||"

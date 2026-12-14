@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 97
+    },
     "number": 97,
     "text": "रेच्येत्पूरयेद्वायुमाश्रमं देहगं धिया ।\nयथा श्रमो भवेद्देहे तथा सूर्येण पूरयेत् ॥ ९७॥",
     "iast": "recyetpūrayedvāyumāśramaṃ dehagaṃ dhiyā |\nyathā śramo bhaveddehe tathā sūryeṇa pūrayet || 97||"

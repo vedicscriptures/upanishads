@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "अब्जकाण्डं जगत्बीजं धृतं पाणौ स्वलीलया  ।\nगरुडो वटभाण्डीरः सुदामा नारदो मुनिः   ॥ २४॥",
     "iast": "abjakāṇḍaṃ jagatbījaṃ dhṛtaṃ pāṇau svalīlayā  |\ngaruḍo vaṭabhāṇḍīraḥ sudāmā nārado muniḥ   || 24||"

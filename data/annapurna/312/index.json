@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 312
+    },
     "number": 312,
     "text": "आनन्दैकघनाकारा सुषुप्ताख्या तु पञ्चमी ।\nअसंवेदनरूपा तु षष्ठी तुर्यपदाभिधा ॥ 88॥",
     "iast": "ānandaikaghanākārā suṣuptākhyā tu pañcamī |\nasaṃvedanarūpā tu ṣaṣṭhī turyapadābhidhā || 88||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "अखण्डानन्दमात्मानं विज्ञाय स्वस्वरूपतः ।\nबहिरन्तः सदानन्दरसास्वादनमात्मनि ॥ २७ ॥",
     "iast": "akhaṇḍānandamātmānaṃ vijñāya svasvarūpataḥ |\nbahirantaḥ sadānandarasāsvādanamātmani || 27 ||"

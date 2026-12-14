@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 170
+    },
     "number": 170,
     "text": "मातरीव परं यान्ति विषमाणि मृदूनि च ।\nविश्वासमिह भूतानि सर्वाणि शमशालिनि ॥ ४.३०॥",
     "iast": "mātarīva paraṃ yānti viṣamāṇi mṛdūni ca |\nviśvāsamiha bhūtāni sarvāṇi śamaśālini || 4.30||"

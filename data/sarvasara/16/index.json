@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarvasara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "माया नाम अनादिरन्तवती प्रमाणाऽप्रमाणसाधारणा न सती नासती न सदसती स्वयमधिका विकाररहिता निरूप्यमाणा सतीतरलक्षणशून्या सा माया इति उच्यते । अज्ञानं तुच्छाप्यसती कालत्रयेऽपि पामराणां वास्तवी च सत्त्वबुद्धिर्लौकिकानामिइदमित्थमित्यनिर्वचनीया वक्तुं न शक्यते ॥ १५ ॥",
     "iast": "māyā nāma anādirantavatī pramāṇā'pramāṇasādhāraṇā na satī nāsatī na sadasatī svayamadhikā vikārarahitā nirūpyamāṇā satītaralakṣaṇaśūnyā sā māyā iti ucyate | ajñānaṃ tucchāpyasatī kālatraye'pi pāmarāṇāṃ vāstavī ca sattvabuddhirlaukikānāmiidamitthamityanirvacanīyā vaktuṃ na śakyate || 15 ||"

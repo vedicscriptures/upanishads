@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "ॐ सह नाववतु सह नौ भुनक्तु सह वीर्यं करवावहै ॥",
     "iast": "oṃ saha nāvavatu saha nau bhunaktu saha vīryaṃ karavāvahai ||"

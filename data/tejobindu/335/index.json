@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 335
+    },
     "number": 335,
     "text": "इदं प्रपञ्चं यत्किञ्चिद्यद्यज्जगति विद्यते ।\nदृश्यरूपं च दृग्रूपं सर्वं शशविषाणवत् ॥ ७५ ॥",
     "iast": "idaṃ prapañcaṃ yatkiñcidyadyajjagati vidyate |\ndṛśyarūpaṃ ca dṛgrūpaṃ sarvaṃ śaśaviṣāṇavat || 75 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 136
+    },
     "number": 136,
     "text": "भ्रमन्तो योनिजन्मानि श्रुत्वा लोकान्समश्नुते ।\nत्रयो लोकास्त्रयो वेदास्तिस्रः सन्ध्यास्त्रयः स्वराः ॥ १३४ ॥",
     "iast": "bhramanto yonijanmāni śrutvā lokānsamaśnute |\ntrayo lokāstrayo vedāstisraḥ sandhyāstrayaḥ svarāḥ || 134 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 116
+    },
     "number": 116,
     "text": "न हि जनिर्मरणं गमनागमौ\nन च मलं विमलं न च वेदनम् ।\nचिन्मयं हि सकलं विराजते\nस्फुटतरं परमस्य तु योगिनः ॥ ५॥",
     "iast": "na hi janirmaraṇaṃ gamanāgamau\nna ca malaṃ vimalaṃ na ca vedanam |\ncinmayaṃ hi sakalaṃ virājate\nsphuṭataraṃ paramasya tu yoginaḥ || 5||"

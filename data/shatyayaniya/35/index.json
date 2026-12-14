@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "त्रिंशत्परास्त्रिंशदपरांस्त्रिंशच्च परतः परान् ।\nउत्तरयति धर्मिष्ठः परिव्राडिति वै श्रुतिः ॥ ३१ ॥",
     "iast": "triṃśatparāstriṃśadaparāṃstriṃśacca parataḥ parān |\nuttarayati dharmiṣṭhaḥ parivrāḍiti vai śrutiḥ || 31 ||"

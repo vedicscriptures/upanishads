@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 203
+    },
     "number": 203,
     "text": "दृश्यासंभवबोधो हि ज्ञानं ज्ञेयं चिदात्मकम् ।\nतदेव केवलीभावं ततोऽन्यत्सकलं मृषा ॥ ६३॥",
     "iast": "dṛśyāsaṃbhavabodho hi jñānaṃ jñeyaṃ cidātmakam |\ntadeva kevalībhāvaṃ tato'nyatsakalaṃ mṛṣā || 63||"

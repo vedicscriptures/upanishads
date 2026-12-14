@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripadvibhuti-mahanarayana",
+        "veda": "Atharvaveda"
+    },
     "id": "tripadvibhuti-mahanarayana",
     "title": "Tripadvibhuti Mahanarayana Upanishad",
     "name": "त्रिपाद्विभूतिमहानारायणोपनिषत्",

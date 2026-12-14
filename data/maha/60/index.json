@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": "उद्वेगानन्दरहितः समया स्वच्छया धिया ।\nन शोचते न चोदेति स जीवन्मुक्त उच्यते ॥ ५७॥",
     "iast": "udvegānandarahitaḥ samayā svacchayā dhiyā |\nna śocate na codeti sa jīvanmukta ucyate || 57||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 117
+    },
     "number": 117,
     "text": "अयमेव महाबन्ध उभयत्रैवमभ्यसेत् ।\nमहाबन्धस्थितो योगी कृत्वा पूरकमेकधीः ॥ ११५ ॥",
     "iast": "ayameva mahābandha ubhayatraivamabhyaset |\nmahābandhasthito yogī kṛtvā pūrakamekadhīḥ || 115 ||"

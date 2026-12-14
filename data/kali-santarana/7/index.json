@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kali-santarana",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "इति षोडशकं नाम्नां कलिकल्मषनाशनम् ।\nनातः परतरोपायः सर्ववेदेषु दृश्यते ॥",
     "iast": "iti ṣoḍaśakaṃ nāmnāṃ kalikalmaṣanāśanam |\nnātaḥ parataropāyaḥ sarvavedeṣu dṛśyate ||"

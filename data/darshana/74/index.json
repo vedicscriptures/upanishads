@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 74
+    },
     "number": 74,
     "text": "यशस्विन्याः कुहोर्मध्ये वरुणा सुप्रतिष्ठिता ।\nपूषाश्च सरस्वत्या मध्ये प्रोक्ता यशस्विनी ॥ १६॥",
     "iast": "yaśasvinyāḥ kuhormadhye varuṇā supratiṣṭhitā |\npūṣāśca sarasvatyā madhye proktā yaśasvinī || 16||"

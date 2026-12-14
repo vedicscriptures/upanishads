@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 100
+    },
     "number": 100,
     "text": "रुद्राय नमः । आदित्याय नमः । विनायकाय नमः । सूर्याय नमः ।\nविद्यायै नमः । इन्द्राय नमः । अग्नये नमः । यमाय नमः ।\nनिरृतये नमः । वरुणाय नमः । वायवे नमः । कुबेराय नमः ।\nईशानाय नमः । सर्वेभ्यो देवेभ्यो नमः ।\nदत्त्वा स्तुतिं पुण्यतमां ब्रह्मणे स्वस्वरूपिणे ।\nकर्तृत्वं सर्वभूतानामन्तर्धानो बभूव सः ॥ १९॥",
     "iast": "rudrāya namaḥ | ādityāya namaḥ | vināyakāya namaḥ | sūryāya namaḥ |\nvidyāyai namaḥ | indrāya namaḥ | agnaye namaḥ | yamāya namaḥ |\nnirṛtaye namaḥ | varuṇāya namaḥ | vāyave namaḥ | kuberāya namaḥ |\nīśānāya namaḥ | sarvebhyo devebhyo namaḥ |\ndattvā stutiṃ puṇyatamāṃ brahmaṇe svasvarūpiṇe |\nkartṛtvaṃ sarvabhūtānāmantardhāno babhūva saḥ || 19||"

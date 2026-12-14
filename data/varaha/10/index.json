@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "देहत्रयं स्थूलसूक्ष्मकारणानि विदुर्बुधाः ।\nअवस्थात्रितयं चैव जाग्रत्स्वप्नसुषुप्तयः ॥ ६॥",
     "iast": "dehatrayaṃ sthūlasūkṣmakāraṇāni vidurbudhāḥ |\navasthātritayaṃ caiva jāgratsvapnasuṣuptayaḥ || 6||"

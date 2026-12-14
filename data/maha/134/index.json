@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 134
+    },
     "number": 134,
     "text": "परमेष्ठ्यपि निष्ठावान्हीयते हरिरप्यजः ।\nभावोऽप्यभावमायाति जीर्यन्ते वै दिगीश्वराः ॥ ५१॥",
     "iast": "parameṣṭhyapi niṣṭhāvānhīyate harirapyajaḥ |\nbhāvo'pyabhāvamāyāti jīryante vai digīśvarāḥ || 51||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 54
+    },
     "number": 54,
     "text": "तां दृष्ट्वा उदधीशेन सार्धं युद्धमकारयत् ।\nघटश्रोत्रसहस्राक्षजिद्भ्यां युक्तं तमाहवे॥ २८॥",
     "iast": "tāṃ dṛṣṭvā udadhīśena sārdhaṃ yuddhamakārayat |\nghaṭaśrotrasahasrākṣajidbhyāṃ yuktaṃ tamāhave|| 28||"

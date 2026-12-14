@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "परिपूर्णः परात्मास्मिन्देहे विद्याधिकारिणि । बुद्धेः साक्षितया स्थित्वा स्फुरन्नहमितीर्यते ॥ ३३ ॥",
     "iast": "paripūrṇaḥ parātmāsmindehe vidyādhikāriṇi | buddheḥ sākṣitayā sthitvā sphurannahamitīryate || 33 ||"

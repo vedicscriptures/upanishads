@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 226
+    },
     "number": 226,
     "text": "9\nअथ ब्रह्मस्वरूपं कथमिति नारदः पप्रच्छ।\nतं होवाच पितामहः किं ब्रह्मस्वरूपमिति ।\nअन्योसावन्योहमस्मीति ये विदुस्ते पशवो न स्वभाव\nपशवस्तमेवं ज्ञात्वा विद्वान्मृत्युमुखात्प्रमुच्यते\nनान्यः पन्था विद्यतेऽयनाय ।\nकालः स्वभावो नियतिर्यदृच्छा\nभूतानि योनिः पुरुष इति चिन्त्यम् ।\nसंयोग एषां नत्वात्मभावा\nदात्मा ह्यनीशः सुखदुःखहेतोः ॥ १॥",
     "iast": "9\natha brahmasvarūpaṃ kathamiti nāradaḥ papraccha|\ntaṃ hovāca pitāmahaḥ kiṃ brahmasvarūpamiti |\nanyosāvanyohamasmīti ye viduste paśavo na svabhāva\npaśavastamevaṃ jñātvā vidvānmṛtyumukhātpramucyate\nnānyaḥ panthā vidyate'yanāya |\nkālaḥ svabhāvo niyatiryadṛcchā\nbhūtāni yoniḥ puruṣa iti cintyam |\nsaṃyoga eṣāṃ natvātmabhāvā\ndātmā hyanīśaḥ sukhaduḥkhahetoḥ || 1||"

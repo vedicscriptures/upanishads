@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 375
+    },
     "number": 375,
     "text": "तुर्यातीतं न मे किञ्चित्सर्वं सच्चिन्मयं ततम् ।\nनाध्यात्मिकं नाधिभूतं नाधिदैवं न मायिकम् ॥ ९ ॥",
     "iast": "turyātītaṃ na me kiñcitsarvaṃ saccinmayaṃ tatam |\nnādhyātmikaṃ nādhibhūtaṃ nādhidaivaṃ na māyikam || 9 ||"

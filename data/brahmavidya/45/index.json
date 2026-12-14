@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "मनोऽप्यन्यत्र निक्षिप्तं चक्षुरन्यत्र पातितम्  । तथापि योगिनां योगो ह्यविच्छिन्नः प्रवर्तते ॥ ४४ ॥",
     "iast": "mano'pyanyatra nikṣiptaṃ cakṣuranyatra pātitam  | tathāpi yogināṃ yogo hyavicchinnaḥ pravartate || 44 ||"

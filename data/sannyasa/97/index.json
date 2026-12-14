@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 97
+    },
     "number": 97,
     "text": "नैवाददीत पाथेयं यतिः किंचिदनापदि ।\nपक्वमापत्सु गृण्हीयाद्यावदन्नं न लभ्यते ॥ ९२॥",
     "iast": "naivādadīta pātheyaṃ yatiḥ kiṃcidanāpadi |\npakvamāpatsu gṛṇhīyādyāvadannaṃ na labhyate || 92||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "मोक्ष इति च नित्यानित्यवस्तुविचारादनित्यसंसारसुखदुःखविषयसमस्तक्षेत्र ममताबन्धक्षयो मोक्षः ॥ २९ ॥",
     "iast": "mokṣa iti ca nityānityavastuvicārādanityasaṃsārasukhaduḥkhaviṣayasamastakṣetra mamatābandhakṣayo mokṣaḥ || 29 ||"

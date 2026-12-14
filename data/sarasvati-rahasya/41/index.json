@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "आवृणोत्यपरा शक्तिः सा संसारस्य कारणम् ।\nसाक्षिणः पुरतो भातं लिङ्गदेहेन संयुतम् ॥ १९ ॥",
     "iast": "āvṛṇotyaparā śaktiḥ sā saṃsārasya kāraṇam |\nsākṣiṇaḥ purato bhātaṃ liṅgadehena saṃyutam || 19 ||"

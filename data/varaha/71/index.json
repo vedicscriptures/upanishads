@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 71
+    },
     "number": 71,
     "text": "मच्चिन्तनं मत्कथनमन्योन्यं मत्प्रभाषणम् ।\nमदेकपरमो भूत्वा कालं नय महामते ॥ ४६॥",
     "iast": "maccintanaṃ matkathanamanyonyaṃ matprabhāṣaṇam |\nmadekaparamo bhūtvā kālaṃ naya mahāmate || 46||"

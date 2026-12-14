@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 368
+    },
     "number": 368,
     "text": "सच्चिदानन्दमात्रं हि सच्चिदानन्दमन्यकम् ।\nसच्चिदानन्दरूपोऽहं सच्चिदानन्दमेव खम् ॥ २ ॥",
     "iast": "saccidānandamātraṃ hi saccidānandamanyakam |\nsaccidānandarūpo'haṃ saccidānandameva kham || 2 ||"

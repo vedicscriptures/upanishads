@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 443
+    },
     "number": 443,
     "text": "धनदारेषु वृद्धेषु दुःखयुक्तं न तुष्टता ।\nवृद्धायां मोहमायायां कः समाश्वासवानिह ॥ १६८॥",
     "iast": "dhanadāreṣu vṛddheṣu duḥkhayuktaṃ na tuṣṭatā |\nvṛddhāyāṃ mohamāyāyāṃ kaḥ samāśvāsavāniha || 168||"

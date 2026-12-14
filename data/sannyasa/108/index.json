@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 108
+    },
     "number": 108,
     "text": "सर्वेषामेव पापानां सङ्घाते समुपस्थिते ।\nतारं द्वादशसाहस्रमभ्यसेच्छेदनं हि तत् ॥ १०३॥",
     "iast": "sarveṣāmeva pāpānāṃ saṅghāte samupasthite |\ntāraṃ dvādaśasāhasramabhyasecchedanaṃ hi tat || 103||"

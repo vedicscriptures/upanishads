@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "यमाद्यष्टाङ्गयोगसङ्कल्पो बन्धः ॥ २३ ॥",
     "iast": "yamādyaṣṭāṅgayogasaṅkalpo bandhaḥ || 23 ||"

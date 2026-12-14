@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 48
+    },
     "number": 48,
     "text": "भ्रष्टबीजोपमा भूयो जन्माङ्कुअरविवर्जिता ।\nहृदि जीवद्विमुक्तानां शुद्धा भवति वासना ॥ ४३॥",
     "iast": "bhraṣṭabījopamā bhūyo janmāṅkuaravivarjitā |\nhṛdi jīvadvimuktānāṃ śuddhā bhavati vāsanā || 43||"

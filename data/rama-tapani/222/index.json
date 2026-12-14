@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 222
+    },
     "number": 222,
     "text": "ब्रह्महत्यासहस्राणि ज्ञानाज्ञानकृतानि च ।\nस्वर्णस्तेय सुरापान गुरुतल्पायुतानि च ॥ १० ॥",
     "iast": "brahmahatyāsahasrāṇi jñānājñānakṛtāni ca |\nsvarṇasteya surāpāna gurutalpāyutāni ca || 10 ||"

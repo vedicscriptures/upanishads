@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 64
+    },
     "number": 64,
     "text": "अनया सदृशं पुण्यं न भूतं न भविष्यति ।\nयेन मार्गेण गन्तव्यं ब्रह्मस्थानं निरामयम् ॥ ६५ ॥",
     "iast": "anayā sadṛśaṃ puṇyaṃ na bhūtaṃ na bhaviṣyati |\nyena mārgeṇa gantavyaṃ brahmasthānaṃ nirāmayam || 65 ||"

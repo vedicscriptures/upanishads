@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "आपतत्सु यथाकालं सुखदुःखेष्वनारतः ।\nन हृष्यति ग्लायति यः स जीवन्मुक्त उच्यते ॥ ४३॥",
     "iast": "āpatatsu yathākālaṃ sukhaduḥkheṣvanārataḥ |\nna hṛṣyati glāyati yaḥ sa jīvanmukta ucyate || 43||"

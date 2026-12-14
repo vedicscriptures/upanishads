@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "आनन्देन सदा पूर्णः सदा ज्ञानमयः सुखम् ।\nतथानन्दमयश्चापि ब्रह्मणोऽन्येन साक्षिणा ॥ २१॥",
     "iast": "ānandena sadā pūrṇaḥ sadā jñānamayaḥ sukham |\ntathānandamayaścāpi brahmaṇo'nyena sākṣiṇā || 21||"

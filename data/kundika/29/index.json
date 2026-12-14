@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "निष्क्रियोऽस्म्यविकारोऽस्मि निष्कलोऽस्मि निराकृतिः ।\nनिर्विकल्पोऽस्मि नित्योऽस्मि निरालम्बोऽस्मि निर्द्वयः ॥ २५॥",
     "iast": "niṣkriyo'smyavikāro'smi niṣkalo'smi nirākṛtiḥ |\nnirvikalpo'smi nityo'smi nirālambo'smi nirdvayaḥ || 25||"

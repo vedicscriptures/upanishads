@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 192
+    },
     "number": 192,
     "text": "संकल्पनं मनो विद्धि संकल्पस्तन्न विद्यते ।\nयत्र संकल्पनं तत्र मनोऽस्तीत्यवगम्यताम् ॥ ५२॥",
     "iast": "saṃkalpanaṃ mano viddhi saṃkalpastanna vidyate |\nyatra saṃkalpanaṃ tatra mano'stītyavagamyatām || 52||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hayagriva",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "ब्रह्मात्रिरविसवितृभार्गवा ऋषयः ।\nगायत्रीत्रिष्टुबनुष्टुप् छन्दांसि ।\nश्रीमान् हयग्रीवः परमात्मा देवतेति ।\nल्हौमिति बीजम् ।\nसोऽहमिति शक्तिः ।\nल्हूमिति कीलकम् ।\nभोगमोक्षयोर्विनियोगः ।\nअकारोकारमकारैरङ्गन्यासः ।\nध्यानम् ।\nशङ्खचक्रमहामुद्रापुस्तकाढ्यं चतुर्भुजम् ।\nसंपूर्णचन्द्रसंकाशं हयग्रीवमुपास्महे ॥",
     "iast": "brahmātriravisavitṛbhārgavā ṛṣayaḥ |\ngāyatrītriṣṭubanuṣṭup chandāṃsi |\nśrīmān hayagrīvaḥ paramātmā devateti |\nlhaumiti bījam |\nso'hamiti śaktiḥ |\nlhūmiti kīlakam |\nbhogamokṣayorviniyogaḥ |\nakārokāramakārairaṅganyāsaḥ |\ndhyānam |\nśaṅkhacakramahāmudrāpustakāḍhyaṃ caturbhujam |\nsaṃpūrṇacandrasaṃkāśaṃ hayagrīvamupāsmahe ||"

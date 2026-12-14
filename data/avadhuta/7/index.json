@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "स्वैरं स्वैरविहरणं तत्संसरणम् । सांबरा वा दिगंबरा वा ।\nन तेषां धर्माधर्मौ न मेध्यामेधौ । सदा\nसांग्रहण्येष्ट्याश्वमेधमन्तयागं यजते ।\nस महामखो महायोगः । कृत्स्नमेतच्चित्रं कर्म।\nस्वैरं न विगायेत्तन्महाव्रतम् । न स मूढवल्लिप्यते ।",
     "iast": "svairaṃ svairaviharaṇaṃ tatsaṃsaraṇam | sāṃbarā vā digaṃbarā vā |\nna teṣāṃ dharmādharmau na medhyāmedhau | sadā\nsāṃgrahaṇyeṣṭyāśvamedhamantayāgaṃ yajate |\nsa mahāmakho mahāyogaḥ | kṛtsnametaccitraṃ karma|\nsvairaṃ na vigāyettanmahāvratam | na sa mūḍhavallipyate |"

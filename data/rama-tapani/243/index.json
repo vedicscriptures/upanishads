@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 243
+    },
     "number": 243,
     "text": "तदेतदृचाभ्युक्तम् -\nऋचो अक्षरे परमे व्योमन् यस्मिन् देवा अधि विश्वे निषेदुः ।\nयस्तन्न वेद किमृचा करिष्यति य इत्तद् विदुस्त इमे समासते ॥ ३१ ॥",
     "iast": "tadetadṛcābhyuktam -\nṛco akṣare parame vyoman yasmin devā adhi viśve niṣeduḥ |\nyastanna veda kimṛcā kariṣyati ya ittad vidusta ime samāsate || 31 ||"

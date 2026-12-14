@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 143
+    },
     "number": 143,
     "text": "अभयं सर्वभूतेभ्यो दत्त्वा चरति यो मुनिः ।\nन तस्य सर्वभूतेभ्यो भयमुत्पद्यते क्वचित् ॥ १६॥",
     "iast": "abhayaṃ sarvabhūtebhyo dattvā carati yo muniḥ |\nna tasya sarvabhūtebhyo bhayamutpadyate kvacit || 16||"

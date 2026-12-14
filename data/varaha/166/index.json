@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 166
+    },
     "number": 166,
     "text": "यो जागर्ति सुषुप्तिस्थो यस्य जाग्रन्न विद्यते ।\nयस्य निर्वासनो बोधः स जीवन्मुक्त उच्यते ॥ २३॥",
     "iast": "yo jāgarti suṣuptistho yasya jāgranna vidyate |\nyasya nirvāsano bodhaḥ sa jīvanmukta ucyate || 23||"

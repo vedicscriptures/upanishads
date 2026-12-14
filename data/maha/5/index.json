@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "तेनासौ स्वविवेकेन स्वयमेव महामनाः ।\nप्रविचार्य चिरं साधु स्वात्मनिश्चयमाप्तवान् ॥ २॥",
     "iast": "tenāsau svavivekena svayameva mahāmanāḥ |\npravicārya ciraṃ sādhu svātmaniścayamāptavān || 2||"

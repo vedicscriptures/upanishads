@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "तदनु विषयवासनाविनाश\nस्तदनु शुभः परमः स्फुटप्रकाशः ।\nतदनु च समतावशात्स्वरूपे\nपरिणमनं महतामचिन्त्यरूपम् ॥ 54॥",
     "iast": "tadanu viṣayavāsanāvināśa\nstadanu śubhaḥ paramaḥ sphuṭaprakāśaḥ |\ntadanu ca samatāvaśātsvarūpe\npariṇamanaṃ mahatāmacintyarūpam || 54||"

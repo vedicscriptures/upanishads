@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 271
+    },
     "number": 271,
     "text": "मा भवाज्ञो भव ज्ञस्त्वं जहि संसारभावनाम् ।\nअनात्मन्यात्मभावेन किमज्ञ इव रोदिषि ॥ ४.१३०॥",
     "iast": "mā bhavājño bhava jñastvaṃ jahi saṃsārabhāvanām |\nanātmanyātmabhāvena kimajña iva rodiṣi || 4.130||"

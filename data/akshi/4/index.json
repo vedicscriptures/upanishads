@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "सर्वमेकमजं शान्तमनन्तं ध्रुवमव्ययम् ।\nपश्यन्भूतार्थचिद्रूपं शान्त आस्व यथासुखम् ॥ 2॥",
     "iast": "sarvamekamajaṃ śāntamanantaṃ dhruvamavyayam |\npaśyanbhūtārthacidrūpaṃ śānta āsva yathāsukham || 2||"

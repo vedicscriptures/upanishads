@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "वामपार्श्वे उमा देवी विष्णुः सोमोऽपि ते त्रयः ।\nया उमा सा स्वयं विष्णुर्यो विष्णुः स हि चन्द्रमाः ॥ ५॥",
     "iast": "vāmapārśve umā devī viṣṇuḥ somo'pi te trayaḥ |\nyā umā sā svayaṃ viṣṇuryo viṣṇuḥ sa hi candramāḥ || 5||"

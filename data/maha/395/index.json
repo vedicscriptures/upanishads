@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 395
+    },
     "number": 395,
     "text": "तथैवात्मात्मशक्त्यैव स्वात्मन्येवैति लोलताम् ।\nक्षणं स्फुरति सा देवी सर्वशक्तितया तथा ॥ ५.१२०॥",
     "iast": "tathaivātmātmaśaktyaiva svātmanyevaiti lolatām |\nkṣaṇaṃ sphurati sā devī sarvaśaktitayā tathā || 5.120||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 246
+    },
     "number": 246,
     "text": "असंस्कृताध्वगालोके मनस्यन्यत्र संस्थिते ।\nया प्रतीतिरनागसका तच्चिद्ब्रह्मास्मि सर्वगम् ॥ 22॥",
     "iast": "asaṃskṛtādhvagāloke manasyanyatra saṃsthite |\nyā pratītiranāgasakā taccidbrahmāsmi sarvagam || 22||"

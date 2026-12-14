@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "गुदं नियम्य गुल्फाभ्यां व्युत्क्रमेण समाहितः । योगासनं भवेदेतदिति योगविदो विदुः ॥ ३८॥",
     "iast": "gudaṃ niyamya gulphābhyāṃ vyutkrameṇa samāhitaḥ | yogāsanaṃ bhavedetaditi yogavido viduḥ || 38||"

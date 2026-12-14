@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 238
+    },
     "number": 238,
     "text": "तस्माविराड्भूतं भव्यं\nभविष्यद्भवत्यनश्वरस्वरूपम् ।\nअणोरणीयान्महतो महीया\nनात्मास्य जन्तोर्निहितो गुहायाम् ।\nतमक्रतुं पश्यति वीतशोको\nधातुःप्रसादान्महिमानमीशम् ॥ १३॥",
     "iast": "tasmāvirāḍbhūtaṃ bhavyaṃ\nbhaviṣyadbhavatyanaśvarasvarūpam |\naṇoraṇīyānmahato mahīyā\nnātmāsya jantornihito guhāyām |\ntamakratuṃ paśyati vītaśoko\ndhātuḥprasādānmahimānamīśam || 13||"

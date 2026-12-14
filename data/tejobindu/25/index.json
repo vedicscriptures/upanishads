@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "इति वा तद्भवेन्मौनं सर्वं सहजसंज्ञितम् ।\nगिरां मौनं तु बालानामयुक्तं ब्रह्मवादिनाम् ॥ २२ ॥",
     "iast": "iti vā tadbhavenmaunaṃ sarvaṃ sahajasaṃjñitam |\ngirāṃ maunaṃ tu bālānāmayuktaṃ brahmavādinām || 22 ||"

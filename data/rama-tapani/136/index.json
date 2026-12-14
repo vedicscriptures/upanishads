@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 136
+    },
     "number": 136,
     "text": "इत्यात्मानमादाय मनसा ब्रह्मणैकीकुर्यात् ॥ १७ ॥",
     "iast": "ityātmānamādāya manasā brahmaṇaikīkuryāt || 17 ||"

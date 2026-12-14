@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "केशव क्लेशहरण नारायण जनार्दन ।\nगोविन्द परमानन्द मां समुद्धर माधव ॥ १२॥",
     "iast": "keśava kleśaharaṇa nārāyaṇa janārdana |\ngovinda paramānanda māṃ samuddhara mādhava || 12||"

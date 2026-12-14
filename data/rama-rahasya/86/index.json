@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "कामस्तारो नतिश्चैव ततो भगवतेपदम् ।\nरामचन्द्राय चोच्चार्य सकलेति पदं वदेत् ॥ ७५॥",
     "iast": "kāmastāro natiścaiva tato bhagavatepadam |\nrāmacandrāya coccārya sakaleti padaṃ vadet || 75||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 103
+    },
     "number": 103,
     "text": "रसस्य मनसश्चैव चञ्चलत्वं स्वभावतः ।\nरसो बद्धो मनो बद्धं किं न सिद्ध्यति भूतले ॥ ७८॥",
     "iast": "rasasya manasaścaiva cañcalatvaṃ svabhāvataḥ |\nraso baddho mano baddhaṃ kiṃ na siddhyati bhūtale || 78||"

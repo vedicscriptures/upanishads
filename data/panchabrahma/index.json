@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "panchabrahma",
     "title": "Panchabrahma Upanishad",
     "name": "पञ्चब्रह्मोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 58
+    },
     "number": 58,
     "text": "किं पुनर्बहुनोक्तेन मरणं नास्ति तस्य वै ।\nदेहीव दृश्यते लोके दग्धकर्पूरवत्स्वयम् ॥ ५८॥",
     "iast": "kiṃ punarbahunoktena maraṇaṃ nāsti tasya vai |\ndehīva dṛśyate loke dagdhakarpūravatsvayam || 58||"

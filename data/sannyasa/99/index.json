@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 99
+    },
     "number": 99,
     "text": "दैन्यभावात्तु भूतानां सौभगाय यतिश्चरेत् ।\nपक्वं वा यदि वाऽपक्वं याचमानो व्रजेदधः ॥ ९४॥",
     "iast": "dainyabhāvāttu bhūtānāṃ saubhagāya yatiścaret |\npakvaṃ vā yadi vā'pakvaṃ yācamāno vrajedadhaḥ || 94||"

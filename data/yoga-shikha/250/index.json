@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 250
+    },
     "number": 250,
     "text": "विनिर्णीता विमूढेन देहत्वेन तथात्मता ।\nघटत्वेन यथा पृथ्वी जलत्वेन मरीचिका ॥ २३॥",
     "iast": "vinirṇītā vimūḍhena dehatvena tathātmatā |\nghaṭatvena yathā pṛthvī jalatvena marīcikā || 23||"

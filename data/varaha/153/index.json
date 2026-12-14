@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 153
+    },
     "number": 153,
     "text": "षड्भूमिकाचिराभ्यासद्भेदस्यानुपलम्भनात् ।\nयत्स्वभावैकनिष्ठत्वं सा ज्ञेया तुर्यगा गतिः ॥ ४.१०॥",
     "iast": "ṣaḍbhūmikācirābhyāsadbhedasyānupalambhanāt |\nyatsvabhāvaikaniṣṭhatvaṃ sā jñeyā turyagā gatiḥ || 4.10||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 132
+    },
     "number": 132,
     "text": "सत्यानन्दस्वरूपोऽहं ज्ञानानन्दघनोऽस्म्यहम् ।\nविज्ञानमात्ररूपोऽहं सच्चिदानन्दलक्षणः ॥ ३१ ॥",
     "iast": "satyānandasvarūpo'haṃ jñānānandaghano'smyaham |\nvijñānamātrarūpo'haṃ saccidānandalakṣaṇaḥ || 31 ||"

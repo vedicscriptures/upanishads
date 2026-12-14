@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shariraka",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "शब्दः स्पर्शश्च रूपं च रसो गन्धस्तथैव च ।\nत्रयोविंशतिरेतानि तत्त्वानि प्रकृतानि तु ।\nचतुर्विंशतिरव्यक्तं प्रधानं पुरुषः परः ॥ ८॥",
     "iast": "śabdaḥ sparśaśca rūpaṃ ca raso gandhastathaiva ca |\ntrayoviṃśatiretāni tattvāni prakṛtāni tu |\ncaturviṃśatiravyaktaṃ pradhānaṃ puruṣaḥ paraḥ || 8||"

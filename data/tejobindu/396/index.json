@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 396
+    },
     "number": 396,
     "text": "सर्वचैतन्यमात्रत्वात्सर्वदोषः सदा न हि ।\nसर्वं सन्मात्ररूपत्वात्सच्चिदानन्दमात्रकम् ॥ ३० ॥",
     "iast": "sarvacaitanyamātratvātsarvadoṣaḥ sadā na hi |\nsarvaṃ sanmātrarūpatvātsaccidānandamātrakam || 30 ||"

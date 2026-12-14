@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 105
+    },
     "number": 105,
     "text": "तेनाधीतं श्रुतं तेन तेन सर्वमनुष्ठितम् ।\nयेन विप्रेण शिरसि त्रिपुण्ड्रं भस्मना धृतम् ॥ ७॥",
     "iast": "tenādhītaṃ śrutaṃ tena tena sarvamanuṣṭhitam |\nyena vipreṇa śirasi tripuṇḍraṃ bhasmanā dhṛtam || 7||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "यथा लगति कण्ठात्तु कपाले सस्वनं ततः ।\nवेगेन पूरयेत्किंचिद्हृत्पद्मावधि मारुतम् ॥ ३३॥",
     "iast": "yathā lagati kaṇṭhāttu kapāle sasvanaṃ tataḥ |\nvegena pūrayetkiṃcidhṛtpadmāvadhi mārutam || 33||"

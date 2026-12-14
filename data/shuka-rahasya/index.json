@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "shuka-rahasya",
     "title": "Shuka Rahasya Upanishad",
     "name": "शुकरहस्योपनिषत्",

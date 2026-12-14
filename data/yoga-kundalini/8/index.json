@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "ऊर्वोरुपरि चेद्धत्ते उभे पादतले यथा ।\nपद्मासनं भवेदेतत्सर्वपापप्रणाशनम् ॥ ५॥",
     "iast": "ūrvorupari ceddhatte ubhe pādatale yathā |\npadmāsanaṃ bhavedetatsarvapāpapraṇāśanam || 5||"

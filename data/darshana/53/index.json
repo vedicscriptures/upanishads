@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 53
+    },
     "number": 53,
     "text": "मेढ्रादुपरि निक्षिप्य सव्यं गुल्फं ततोपरि ।\nगुल्फान्तरं च सङ्क्षिप्य मुक्तासनमिदं मुने ॥ ९॥",
     "iast": "meḍhrādupari nikṣipya savyaṃ gulphaṃ tatopari |\ngulphāntaraṃ ca saṅkṣipya muktāsanamidaṃ mune || 9||"

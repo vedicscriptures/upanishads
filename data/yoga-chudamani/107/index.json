@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 107
+    },
     "number": 107,
     "text": "बद्धपद्मासनो योगी नमस्कृत्य गुरुं शिवम् ।\nनासाग्रदृष्टिरेकाकी प्राणायामं समभ्यसेत् ॥ १०६॥",
     "iast": "baddhapadmāsano yogī namaskṛtya guruṃ śivam |\nnāsāgradṛṣṭirekākī prāṇāyāmaṃ samabhyaset || 106||"

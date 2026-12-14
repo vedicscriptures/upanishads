@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 89
+    },
     "number": 89,
     "text": "अद्वैतोऽहमपूर्णोऽहमबाह्योऽहमनन्तरः ।  अश्रोतोऽहमदीर्घोऽहमव्यक्तोऽहमनामयः ॥ ८८ ॥",
     "iast": "advaito'hamapūrṇo'hamabāhyo'hamanantaraḥ |  aśroto'hamadīrgho'hamavyakto'hamanāmayaḥ || 88 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "प्रणम्य शिरसा पादौ शुको व्यासमुवाच ह ।\nको देवः सर्वदेवेषु कस्मिन्देवाश्च सर्वशः ॥ २॥",
     "iast": "praṇamya śirasā pādau śuko vyāsamuvāca ha |\nko devaḥ sarvadeveṣu kasmindevāśca sarvaśaḥ || 2||"

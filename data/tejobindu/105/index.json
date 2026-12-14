@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 105
+    },
     "number": 105,
     "text": "केवलं तुर्यरूपोऽस्मि तुर्यातीतोऽस्मि केवलः ।\nसदा चैतन्यरूपोऽस्मि चिदानन्दमयोऽस्म्यहम् ॥ ४ ॥",
     "iast": "kevalaṃ turyarūpo'smi turyātīto'smi kevalaḥ |\nsadā caitanyarūpo'smi cidānandamayo'smyaham || 4 ||"

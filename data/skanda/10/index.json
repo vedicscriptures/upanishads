@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "skanda",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "एवं बद्धस्तथा जीवः कर्मनाशे सदाशिवः ।\nपाशबद्धस्तथा जीवः पाशमुक्तः सदाशिवः ॥ ७॥",
     "iast": "evaṃ baddhastathā jīvaḥ karmanāśe sadāśivaḥ |\npāśabaddhastathā jīvaḥ pāśamuktaḥ sadāśivaḥ || 7||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "उद्गारे नाग आख्यातः कूर्म उन्मीलने तथा ।\nकृकरः क्षुत्करो ज्ञेयो देवदत्तो विजृम्भणे ॥ २५॥",
     "iast": "udgāre nāga ākhyātaḥ kūrma unmīlane tathā |\nkṛkaraḥ kṣutkaro jñeyo devadatto vijṛmbhaṇe || 25||"

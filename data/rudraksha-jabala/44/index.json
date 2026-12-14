@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "ग्रहणे विषुवे चैवमयने संक्रमेऽपि च ।\nदर्शेषु पूर्णमासे च पूर्णेषु दिवसेषु च ।\nरुद्राक्षधारणात्सद्यः सर्वपापैः प्रमुच्यते ॥ १८॥",
     "iast": "grahaṇe viṣuve caivamayane saṃkrame'pi ca |\ndarśeṣu pūrṇamāse ca pūrṇeṣu divaseṣu ca |\nrudrākṣadhāraṇātsadyaḥ sarvapāpaiḥ pramucyate || 18||"

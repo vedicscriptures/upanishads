@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 234
+    },
     "number": 234,
     "text": "सुवर्णाज्जायमानस्य सुवर्णत्वं च शाश्वतम् ।\nब्रह्मणो जायमानस्य ब्रह्मत्वं च तथा भवेत् ॥ ७॥",
     "iast": "suvarṇājjāyamānasya suvarṇatvaṃ ca śāśvatam |\nbrahmaṇo jāyamānasya brahmatvaṃ ca tathā bhavet || 7||"

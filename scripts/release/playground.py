@@ -11,7 +11,7 @@ def public(data):
         return {
             k: public(v)
             for k, v in data.items()
-            if k not in ("source", "sources", "revision_id")
+            if k not in ("source", "sources", "revision_id", "reference")
         }
     if isinstance(data, list):
         return [public(v) for v in data]

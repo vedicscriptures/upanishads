@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bahvricha",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "सैषा परा शक्तिः ।\nसैषा शांभवीविद्या\nकादिविद्येति वा हादिविद्येति वा सादिविद्येति वा ।\nरहस्यमोमों वाचि प्रतिष्ठा ॥ ३ ॥",
     "iast": "saiṣā parā śaktiḥ |\nsaiṣā śāṃbhavīvidyā\nkādividyeti vā hādividyeti vā sādividyeti vā |\nrahasyamomoṃ vāci pratiṣṭhā || 3 ||"

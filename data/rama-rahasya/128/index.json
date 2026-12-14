@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 128
+    },
     "number": 128,
     "text": "गुरूपदिष्टमार्गेण ध्यायन्राममनन्यधीः ।\nसूर्येन्दुगुरुदीपादिगोब्राह्मणसमीपतः ॥ ४॥",
     "iast": "gurūpadiṣṭamārgeṇa dhyāyanrāmamananyadhīḥ |\nsūryendugurudīpādigobrāhmaṇasamīpataḥ || 4||"

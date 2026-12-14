@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 313
+    },
     "number": 313,
     "text": "तुर्यातीतपदावस्था सप्तमी भूमिकोत्तमा ।\nमनोवचोभिरग्राह्या स्वप्रकाशसदात्मिका ॥ 89॥",
     "iast": "turyātītapadāvasthā saptamī bhūmikottamā |\nmanovacobhiragrāhyā svaprakāśasadātmikā || 89||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 263
+    },
     "number": 263,
     "text": "तस्मिन्नित्ये तते शुद्धे चिन्मात्रे निरुपद्रवे ।\nशान्ते शमसमाभोगे निर्विकारे चिदात्मनि ॥ १२२॥",
     "iast": "tasminnitye tate śuddhe cinmātre nirupadrave |\nśānte śamasamābhoge nirvikāre cidātmani || 122||"

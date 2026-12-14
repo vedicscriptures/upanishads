@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 164
+    },
     "number": 164,
     "text": "तत्रात्मायं तुरीयस्य तुर्यान्ते विष्णुरुच्यते । ध्यानेनैव समायुक्तो व्योम्नि चात्यन्तनिर्मले ॥ १५२॥",
     "iast": "tatrātmāyaṃ turīyasya turyānte viṣṇurucyate | dhyānenaiva samāyukto vyomni cātyantanirmale || 152||"

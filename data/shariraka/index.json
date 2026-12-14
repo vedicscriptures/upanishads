@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shariraka",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "shariraka",
     "title": "Shariraka Upanishad",
     "name": "शारीरकोपनिषत्",

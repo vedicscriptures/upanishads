@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 85
+    },
     "number": 85,
     "text": "अपानो वर्तते नित्यं गुदमध्योरुजानुषु ।\nउदरे सकले कट्यां नाभौ जङ्घे च सुव्रत ॥ २७॥",
     "iast": "apāno vartate nityaṃ gudamadhyorujānuṣu |\nudare sakale kaṭyāṃ nābhau jaṅghe ca suvrata || 27||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "॥ इति हंसोपनिषत्समाप्ता ॥",
     "iast": "|| iti haṃsopaniṣatsamāptā ||"

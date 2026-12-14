@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "॥ इत्यथर्ववेदीया जाबालोपनिषत्समाप्ता ॥",
     "iast": "|| ityatharvavedīyā jābālopaniṣatsamāptā ||"

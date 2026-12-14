@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 74
+    },
     "number": 74,
     "text": "अपानमूर्ध्वमुत्कृष्य मूलबन्धोऽयमुच्यते ।\nउड्याणं कुरुते यस्मादविश्रान्तमहाखगः ॥ ७५ ॥",
     "iast": "apānamūrdhvamutkṛṣya mūlabandho'yamucyate |\nuḍyāṇaṃ kurute yasmādaviśrāntamahākhagaḥ || 75 ||"

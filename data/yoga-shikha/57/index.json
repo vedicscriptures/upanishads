@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "व्याधयस्तस्य नश्यन्ति च्छेदखातादिकास्तथा ,\nतदासौ परमाकाशरूपो देह्यवतिष्ठति ॥ ५७॥",
     "iast": "vyādhayastasya naśyanti cchedakhātādikāstathā ,\ntadāsau paramākāśarūpo dehyavatiṣṭhati || 57||"

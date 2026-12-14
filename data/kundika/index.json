@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda"
+    },
     "id": "kundika",
     "title": "Kundika Upanishad",
     "name": "कुण्डिकोपनिषत्",

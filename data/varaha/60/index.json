@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": "अहिरिव जनयोगं सर्वदा वर्जयेद्यः\nकुणपमिव सुनारीं त्यक्तुकामो विरागी ।\nविषमिव विषयादीन्मन्यमानो दुरन्ता\nञ्जगति परमहंसो वासुदेवोऽहमेव ॥ ३७॥",
     "iast": "ahiriva janayogaṃ sarvadā varjayedyaḥ\nkuṇapamiva sunārīṃ tyaktukāmo virāgī |\nviṣamiva viṣayādīnmanyamāno durantā\nñjagati paramahaṃso vāsudevo'hameva || 37||"

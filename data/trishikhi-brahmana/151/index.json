@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 151
+    },
     "number": 151,
     "text": "स्मर्तव्यो नाडिकाः प्राणं कृत्वा कुम्भे तथेरितम् । नाभेरुपरि नासान्तं वायुस्थानं तु तत्र वै ॥ १३९॥",
     "iast": "smartavyo nāḍikāḥ prāṇaṃ kṛtvā kumbhe tatheritam | nābherupari nāsāntaṃ vāyusthānaṃ tu tatra vai || 139||"

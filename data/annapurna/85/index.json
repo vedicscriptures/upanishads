@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 85
+    },
     "number": 85,
     "text": "अध्यात्मरतिराशान्तः पूर्णपावनमानसः ।\nप्राप्तानुत्तमविश्रान्तिर्न किंचिदिह वाञ्छति ॥ 26॥",
     "iast": "adhyātmaratirāśāntaḥ pūrṇapāvanamānasaḥ |\nprāptānuttamaviśrāntirna kiṃcidiha vāñchati || 26||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "सिंहासने समासीनं पुष्पकोपरि राघवम् ।\nरक्षोभिर्हरिभिर्देवैर्दिव्ययानगतैः शुभैः ॥ ४५॥",
     "iast": "siṃhāsane samāsīnaṃ puṣpakopari rāghavam |\nrakṣobhirharibhirdevairdivyayānagataiḥ śubhaiḥ || 45||"

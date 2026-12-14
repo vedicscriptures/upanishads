@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 298
+    },
     "number": 298,
     "text": "बन्धमोक्षादिकं नास्ति सद्वाऽसद्वा सुखादि वा ।\nजातिर्नास्ति गतिर्नास्ति वर्णो नास्ति न लौकिकम् ॥ ३८ ॥",
     "iast": "bandhamokṣādikaṃ nāsti sadvā'sadvā sukhādi vā |\njātirnāsti gatirnāsti varṇo nāsti na laukikam || 38 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 132
+    },
     "number": 132,
     "text": "सोऽहंसोऽहमिति प्रोक्तो मन्त्रयोगः स उच्यते ।\nप्रतीतिर्मन्त्रयोगाच्च जायते पश्चिमे पथि ॥ १३२॥",
     "iast": "so'haṃso'hamiti prokto mantrayogaḥ sa ucyate |\npratītirmantrayogācca jāyate paścime pathi || 132||"

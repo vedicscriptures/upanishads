@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "अथ शैवपदं यत्र तद्ब्रह्म ब्रह्म तत्परम् ।\nतदभ्यासेन लभ्येत पूर्वजन्मार्जितात्मनाम् ॥ २०॥",
     "iast": "atha śaivapadaṃ yatra tadbrahma brahma tatparam |\ntadabhyāsena labhyeta pūrvajanmārjitātmanām || 20||"

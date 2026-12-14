@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 237
+    },
     "number": 237,
     "text": "छिन्नाभ्रमण्डलं व्योम्नि यथा शरदि धूयते ।\nवातेन कल्पकेनैव तथान्तर्धूयते मनः ॥ ९६॥",
     "iast": "chinnābhramaṇḍalaṃ vyomni yathā śaradi dhūyate |\nvātena kalpakenaiva tathāntardhūyate manaḥ || 96||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 68
+    },
     "number": 68,
     "text": "मासमेकं त्रिसन्ध्यं तु जिह्वयारोप्य मारुतम् । विभेद्य त्रिदशाहारं धारयेत्तुन्दमध्यमे ॥ १.७.५०॥",
     "iast": "māsamekaṃ trisandhyaṃ tu jihvayāropya mārutam | vibhedya tridaśāhāraṃ dhārayettundamadhyame || 1.7.50||"

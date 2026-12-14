@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 209
+    },
     "number": 209,
     "text": "ॐ यो ह वै श्रीरामचन्द्रः स भगवान् अद्वैतपरमानन्द आत्मा ।\nयः सच्चिदानन्द अद्वैतैकचिदात्मा भूर्भुवः सुवस्तस्मै वै नमो नमः ॥ इति ॥\nतान् ब्रह्माब्रवीत् । सप्तचत्वारिंशन्मन्त्रैर्नित्यं देवं स्तुवध्वम् ।\nततो देवः प्रीतो भवति । स्वात्मानं दर्शयति ।\nतस्माद्य एतैर्मन्त्रैर्नित्यं देवं स्तौति स देवं पश्यति ।\nसोऽमृतत्वं गच्छतीति महोपनिषत् ॥\nइति चतुर्थोखण्डः ॥",
     "iast": "oṃ yo ha vai śrīrāmacandraḥ sa bhagavān advaitaparamānanda ātmā |\nyaḥ saccidānanda advaitaikacidātmā bhūrbhuvaḥ suvastasmai vai namo namaḥ || iti ||\ntān brahmābravīt | saptacatvāriṃśanmantrairnityaṃ devaṃ stuvadhvam |\ntato devaḥ prīto bhavati | svātmānaṃ darśayati |\ntasmādya etairmantrairnityaṃ devaṃ stauti sa devaṃ paśyati |\nso'mṛtatvaṃ gacchatīti mahopaniṣat ||\niti caturthokhaṇḍaḥ ||"

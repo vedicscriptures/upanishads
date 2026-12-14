@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "ग्रस्त इत्युच्यते भ्रान्त्या ह्यज्ञात्वा वस्तुलक्षणम् ।\nतद्वद्देहादिबन्धेभ्यो विमुक्तं ब्रह्मवित्तमम् ॥ १६॥",
     "iast": "grasta ityucyate bhrāntyā hyajñātvā vastulakṣaṇam |\ntadvaddehādibandhebhyo vimuktaṃ brahmavittamam || 16||"

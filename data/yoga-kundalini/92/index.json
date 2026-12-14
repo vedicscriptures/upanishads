@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 92
+    },
     "number": 92,
     "text": "मृत्युव्याधिजराग्रस्तो दृष्ट्वा विद्यामिमां मुने ।\nबुद्धिं दृढतरां कृत्वा खेचरीं तु समभ्यसेत् ॥ २॥",
     "iast": "mṛtyuvyādhijarāgrasto dṛṣṭvā vidyāmimāṃ mune |\nbuddhiṃ dṛḍhatarāṃ kṛtvā khecarīṃ tu samabhyaset || 2||"

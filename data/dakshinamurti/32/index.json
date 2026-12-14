@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "शेमुषी दक्षिणा प्रोक्ता सा यस्याभीक्षणे मुखम् ।\nदक्षिणाभिमुखः प्रोक्तः शिवोऽसौ ब्रह्मवादिभिः ॥ ३१ ॥",
     "iast": "śemuṣī dakṣiṇā proktā sā yasyābhīkṣaṇe mukham |\ndakṣiṇābhimukhaḥ proktaḥ śivo'sau brahmavādibhiḥ || 31 ||"

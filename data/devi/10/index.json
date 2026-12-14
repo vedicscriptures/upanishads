@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "devi",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "ते देवा अब्रुवन् । नमो देव्यै महादेव्यै शिवायै सततं नमः ।\nनमः प्रकृत्यै भद्रायै नियताः प्रणताः स्म ताम् ॥ ८ ॥",
     "iast": "te devā abruvan | namo devyai mahādevyai śivāyai satataṃ namaḥ |\nnamaḥ prakṛtyai bhadrāyai niyatāḥ praṇatāḥ sma tām || 8 ||"

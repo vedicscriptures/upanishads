@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "गुदमवष्टभ्याधाराद्वायुमुत्थाप्यस्वाधिष्ठानं त्रिः प्रदक्षिणीकृत्य मणिपूरकं च गत्वा अनाहतमतिक्रम्य विशुद्धौ प्राणान्निरुध्याज्ञामनुध्यायन्ब्रह्मरन्ध्रं ध्यायन् त्रिमात्रोऽहमित्येव सर्वदा पश्यत्यनाकारश्च भवति ॥ ६ ॥",
     "iast": "gudamavaṣṭabhyādhārādvāyumutthāpyasvādhiṣṭhānaṃ triḥ pradakṣiṇīkṛtya maṇipūrakaṃ ca gatvā anāhatamatikramya viśuddhau prāṇānnirudhyājñāmanudhyāyanbrahmarandhraṃ dhyāyan trimātro'hamityeva sarvadā paśyatyanākāraśca bhavati || 6 ||"

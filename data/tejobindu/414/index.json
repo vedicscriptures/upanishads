@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 414
+    },
     "number": 414,
     "text": "ब्रह्ममात्रं श्रुतं सर्वं स्वयं ब्रह्मैव केवलम् ।\nब्रह्ममात्रं वृतं सर्वं ब्रह्ममात्रं रसं सुखम् ॥ ४८ ॥",
     "iast": "brahmamātraṃ śrutaṃ sarvaṃ svayaṃ brahmaiva kevalam |\nbrahmamātraṃ vṛtaṃ sarvaṃ brahmamātraṃ rasaṃ sukham || 48 ||"

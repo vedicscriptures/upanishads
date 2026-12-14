@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "बृहस्पतिरुवाच याज्ञवल्क्यं यदनु कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम् । अविमुक्तं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम् । तस्माद्यत्र क्वचन गच्छति तदेव मन्येत तदविमुक्तमेव । इदं वै कुरुक्षेत्रं देवानां देवयजनं सर्वेषां भूतानां ब्रह्मसदनम् । अत्र हि जन्तोः प्राणेषूत्क्रममाणेषु रुद्रस्तारकं ब्रह्म व्याचष्टे येनासावमृतीभूत्वा मोक्षीभवति । तस्मादविमुक्तमेव निषेवेत अविमुक्तं न विमुञ्चेदेवमेवैतद्याज्ञवल्क्यः ॥ १ ॥",
     "iast": "bṛhaspatiruvāca yājñavalkyaṃ yadanu kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanam | avimuktaṃ vai kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanam | tasmādyatra kvacana gacchati tadeva manyeta tadavimuktameva | idaṃ vai kurukṣetraṃ devānāṃ devayajanaṃ sarveṣāṃ bhūtānāṃ brahmasadanam | atra hi jantoḥ prāṇeṣūtkramamāṇeṣu rudrastārakaṃ brahma vyācaṣṭe yenāsāvamṛtībhūtvā mokṣībhavati | tasmādavimuktameva niṣeveta avimuktaṃ na vimuñcedevamevaitadyājñavalkyaḥ || 1 ||"

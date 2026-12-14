@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 80
+    },
     "number": 80,
     "text": "सर्वव्यापारमुत्सृज्य योगनिष्टो भवेध्यतिः ।\nअविस्मृत्य गुरोर्वाक्यमभ्यसेत्तदहर्निशम् ॥ ७९ ॥",
     "iast": "sarvavyāpāramutsṛjya yoganiṣṭo bhavedhyatiḥ |\navismṛtya gurorvākyamabhyasettadaharniśam || 79 ||"

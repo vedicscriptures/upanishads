@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 170
+    },
     "number": 170,
     "text": "निवातदीपसदृशमकृत्रिममणिप्रभम् । ध्यायतो योगिनस्तस्य मुक्तिः करतले स्थिता ॥ १५८॥",
     "iast": "nivātadīpasadṛśamakṛtrimamaṇiprabham | dhyāyato yoginastasya muktiḥ karatale sthitā || 158||"

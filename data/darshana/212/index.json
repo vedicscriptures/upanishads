@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 212
+    },
     "number": 212,
     "text": "अग्न्यंशे चे महेशानमीश्वरं चानिलांशके ।\nआकाशांशे महाप्राज्ञ धारयेत्तु सदाशिवम् ॥ ६॥",
     "iast": "agnyaṃśe ce maheśānamīśvaraṃ cānilāṃśake |\nākāśāṃśe mahāprājña dhārayettu sadāśivam || 6||"

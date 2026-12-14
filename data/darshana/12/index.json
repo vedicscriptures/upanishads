@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "अन्यदीये तृणे रत्ने काञ्चने मौक्तिकेऽपि च ।\nमनसा विनिवृत्तिर्या तदस्तेयं विदुर्बुधाः ॥ ११॥",
     "iast": "anyadīye tṛṇe ratne kāñcane mauktike'pi ca |\nmanasā vinivṛttiryā tadasteyaṃ vidurbudhāḥ || 11||"

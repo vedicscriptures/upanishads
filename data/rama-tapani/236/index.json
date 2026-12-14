@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 236
+    },
     "number": 236,
     "text": "आत्मतुल्यसुवर्णादि दानैर्बहुविधैरपि ।\nकिंचिदप्यपरिक्षीणं तदप्याशु विनाशयेत् ॥ २४ ॥",
     "iast": "ātmatulyasuvarṇādi dānairbahuvidhairapi |\nkiṃcidapyaparikṣīṇaṃ tadapyāśu vināśayet || 24 ||"

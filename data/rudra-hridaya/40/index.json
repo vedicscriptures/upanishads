@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "लक्ष्यं सर्वगतं चैव शरः सर्वगतो मुखः ।\nवेद्धा सर्वगतश्चैव शिवलक्ष्यं न संशयः ॥ ३९॥",
     "iast": "lakṣyaṃ sarvagataṃ caiva śaraḥ sarvagato mukhaḥ |\nveddhā sarvagataścaiva śivalakṣyaṃ na saṃśayaḥ || 39||"

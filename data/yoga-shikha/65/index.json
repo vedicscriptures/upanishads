@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 65
+    },
     "number": 65,
     "text": "शुद्धे चेतसि तस्यैव स्वात्मज्ञानं प्रकाशते ।\nतस्माज्ज्ञानं भवेद्योगाज्जन्मनैकेन पद्मज ॥ ६५॥",
     "iast": "śuddhe cetasi tasyaiva svātmajñānaṃ prakāśate |\ntasmājjñānaṃ bhavedyogājjanmanaikena padmaja || 65||"

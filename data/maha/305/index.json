@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 305
+    },
     "number": 305,
     "text": "भूमिकात्रितयाभ्यासाच्चित्ते तु विरतेर्वशात् ।\nसत्त्वात्मनि स्थिते शुद्धे सत्त्वापत्तिरुदाहृता ॥ ५.३०॥",
     "iast": "bhūmikātritayābhyāsāccitte tu viratervaśāt |\nsattvātmani sthite śuddhe sattvāpattirudāhṛtā || 5.30||"

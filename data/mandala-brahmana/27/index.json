@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "एवमभ्यासात्तन्मयो भवति य एवं वेद ॥ १४ ॥",
     "iast": "evamabhyāsāttanmayo bhavati ya evaṃ veda || 14 ||"

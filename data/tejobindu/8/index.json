@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "परं गुह्यतमं विद्धि ह्यस्ततन्द्रो निराश्रयः ।\nसोमरूपकला सूक्ष्मा विष्णोस्तत्परमं पदम् ॥ ५ ॥",
     "iast": "paraṃ guhyatamaṃ viddhi hyastatandro nirāśrayaḥ |\nsomarūpakalā sūkṣmā viṣṇostatparamaṃ padam || 5 ||"

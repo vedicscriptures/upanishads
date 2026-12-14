@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 161
+    },
     "number": 161,
     "text": "काषायवासाः सततं ध्यानयोगपरायणः ।\nग्रामान्ते वृक्षमूले वा वसेद्देवालयेऽपि वा ॥ ३४॥",
     "iast": "kāṣāyavāsāḥ satataṃ dhyānayogaparāyaṇaḥ |\ngrāmānte vṛkṣamūle vā vaseddevālaye'pi vā || 34||"

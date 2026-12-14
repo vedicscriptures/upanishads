@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "साक्षाच्छक्तिर्भगवतः स्मरणमात्ररूपाविर्भावप्रादुर्भावात्मिका निग्रहानुग्रहरूपा शान्तितेजोरुपा व्यक्ताव्यक्तकारणचरणसमग्रावयवमुखवर्णभेदरुपा भगवत्सहचारिणी अनपायिनी अनवरतसहाश्रयिणी उदितानुदिताकारानिमेषोन्मेषसृष्टिस्थितिसंहारतिरोधानानुग्रहादिसर्वशक्तिसामर्थ्यात्साक्षाच्छक्तिरिति गीयते ॥३४॥",
     "iast": "sākṣācchaktirbhagavataḥ smaraṇamātrarūpāvirbhāvaprādurbhāvātmikā nigrahānugraharūpā śāntitejorupā vyaktāvyaktakāraṇacaraṇasamagrāvayavamukhavarṇabhedarupā bhagavatsahacāriṇī anapāyinī anavaratasahāśrayiṇī uditānuditākārānimeṣonmeṣasṛṣṭisthitisaṃhāratirodhānānugrahādisarvaśaktisāmarthyātsākṣācchaktiriti gīyate ||34||"

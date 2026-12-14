@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "अनुव्रजन्नाजुहाव पुत्रविश्लेषकातरः । प्रतिनेदुस्तदा सर्वे जगत्स्थावरजङ्गमाः ॥ ५१ ॥",
     "iast": "anuvrajannājuhāva putraviśleṣakātaraḥ | pratinedustadā sarve jagatsthāvarajaṅgamāḥ || 51 ||"

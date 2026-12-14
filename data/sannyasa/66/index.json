@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 66
+    },
     "number": 66,
     "text": "पञ्चसप्तगृहाणां तु भिक्षामिच्छेत्क्रियावताम् ।\nगोदोहमात्रमाकाङ्क्षेन्निष्क्रान्तो न पुनर्व्रजेत् ॥ ६१॥",
     "iast": "pañcasaptagṛhāṇāṃ tu bhikṣāmicchetkriyāvatām |\ngodohamātramākāṅkṣenniṣkrānto na punarvrajet || 61||"

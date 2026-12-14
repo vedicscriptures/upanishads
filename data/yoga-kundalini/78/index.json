@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "इत्यधोर्ध्वरजः शुक्लं शिवे तदनु मारुतः ।\nप्राणापानौ समौ याति सदा जातौ तथैव च ॥ ७५॥",
     "iast": "ityadhordhvarajaḥ śuklaṃ śive tadanu mārutaḥ |\nprāṇāpānau samau yāti sadā jātau tathaiva ca || 75||"

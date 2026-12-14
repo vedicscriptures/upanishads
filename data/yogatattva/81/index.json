@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 81
+    },
     "number": 81,
     "text": "एवं भवेद्धठावस्था सन्तताभ्यासयोगतः ।\nअनभ्यासवतश्चैव वृथागोष्ठ्या न सिद्ध्यति ॥ ८० ॥",
     "iast": "evaṃ bhaveddhaṭhāvasthā santatābhyāsayogataḥ |\nanabhyāsavataścaiva vṛthāgoṣṭhyā na siddhyati || 80 ||"

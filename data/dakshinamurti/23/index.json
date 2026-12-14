@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "चित्ते तदेकतानता परिकरः ॥२२॥",
     "iast": "citte tadekatānatā parikaraḥ ||22||"

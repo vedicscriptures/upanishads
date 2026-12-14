@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 106
+    },
     "number": 106,
     "text": "त्यक्तवर्णाश्रमाचारो लुप्तसर्वक्रियोऽपि यः ।\nसकृत्तिर्यक्त्रिपुण्ड्राङ्कधारणात्सोऽपि पूज्यते ॥ ८॥",
     "iast": "tyaktavarṇāśramācāro luptasarvakriyo'pi yaḥ |\nsakṛttiryaktripuṇḍrāṅkadhāraṇātso'pi pūjyate || 8||"

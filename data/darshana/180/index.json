@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 180
+    },
     "number": 180,
     "text": "एवमभ्यासतस्तस्य जितो वायुर्भवेद्भृशम् ।\nप्रस्वेदः प्रथमः पश्चात्कम्पनं मुनिपुङ्गव ॥ ४३॥",
     "iast": "evamabhyāsatastasya jito vāyurbhavedbhṛśam |\nprasvedaḥ prathamaḥ paścātkampanaṃ munipuṅgava || 43||"

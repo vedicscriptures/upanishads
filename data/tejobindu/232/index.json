@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 232
+    },
     "number": 232,
     "text": "ईषन्मात्रं स्मृतं चेद्यस्तदा सर्वसमन्वितः ।\nपरैरदृष्टबाह्यात्मा परमानन्दचिद्धनः ॥ ५५ ॥",
     "iast": "īṣanmātraṃ smṛtaṃ cedyastadā sarvasamanvitaḥ |\nparairadṛṣṭabāhyātmā paramānandaciddhanaḥ || 55 ||"

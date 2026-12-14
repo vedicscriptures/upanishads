@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 190
+    },
     "number": 190,
     "text": "आधारशक्तिरव्यक्ता यया विश्वं प्रवर्तते ।\nसूक्ष्माभा बिन्दुरूपेण पीठरूपेण वर्तते ॥ १२॥",
     "iast": "ādhāraśaktiravyaktā yayā viśvaṃ pravartate |\nsūkṣmābhā bindurūpeṇa pīṭharūpeṇa vartate || 12||"

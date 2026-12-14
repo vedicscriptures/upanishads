@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 72
+    },
     "number": 72,
     "text": "तत्र चक्रं द्वादशारं तेषु विष्ण्वादिमूर्तयः । अहं तत्र स्थितश्चक्रं भ्रामयामि स्वमायया ॥ २.६०॥",
     "iast": "tatra cakraṃ dvādaśāraṃ teṣu viṣṇvādimūrtayaḥ | ahaṃ tatra sthitaścakraṃ bhrāmayāmi svamāyayā || 2.60||"

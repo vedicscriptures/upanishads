@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 287
+    },
     "number": 287,
     "text": "नवप्रसूतस्य परादयं चाहमिदं मम ।\nइति यः प्रत्ययः स्वस्थस्तज्जाग्रत्प्रागभावनात् ॥ १२॥",
     "iast": "navaprasūtasya parādayaṃ cāhamidaṃ mama |\niti yaḥ pratyayaḥ svasthastajjāgratprāgabhāvanāt || 12||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "सूक्ष्मनाडिषु संचारो बुद्धेः स्वप्नः प्रजायते ।\nसंचारधर्मरहिते मयि स्वप्नो न विद्यते ॥ ६१॥",
     "iast": "sūkṣmanāḍiṣu saṃcāro buddheḥ svapnaḥ prajāyate |\nsaṃcāradharmarahite mayi svapno na vidyate || 61||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 287
+    },
     "number": 287,
     "text": "चित्ते त्यक्ते लयं याति द्वैतमेतच्च सर्वतः ।\nशिष्यते परमं शान्तमेकमगच्छमनामयम् ॥ 63॥",
     "iast": "citte tyakte layaṃ yāti dvaitametacca sarvataḥ |\nśiṣyate paramaṃ śāntamekamagacchamanāmayam || 63||"

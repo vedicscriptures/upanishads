@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 181
+    },
     "number": 181,
     "text": "विदित्वा स्वात्मनो रूपं संप्रज्ञातसमाधितः ।\nशुकमार्गेण विरजाः प्रयान्ति परमं पदम् ॥ ३८॥",
     "iast": "viditvā svātmano rūpaṃ saṃprajñātasamādhitaḥ |\nśukamārgeṇa virajāḥ prayānti paramaṃ padam || 38||"

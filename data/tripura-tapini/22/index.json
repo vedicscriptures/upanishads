@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura-tapini",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "एक एव हि भूतात्मा भूतेभूते व्यवस्थितः ।\nएकधा बहुधा चैव दृश्यते जलचन्द्रवत् ॥ १२॥",
     "iast": "eka eva hi bhūtātmā bhūtebhūte vyavasthitaḥ |\nekadhā bahudhā caiva dṛśyate jalacandravat || 12||"

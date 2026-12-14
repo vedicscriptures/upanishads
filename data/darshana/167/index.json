@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 167
+    },
     "number": 167,
     "text": "वातजाः पित्तजा दोषा नश्यन्त्येव न संशयः ।\nनासाभ्यां वायुमाकृष्य नेत्रद्वन्द्वे निरोधयेत् ॥ ३०॥",
     "iast": "vātajāḥ pittajā doṣā naśyantyeva na saṃśayaḥ |\nnāsābhyāṃ vāyumākṛṣya netradvandve nirodhayet || 30||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "स्वस्वरूपं तु चिन्मात्रं सर्वदा सर्वदेहिनाम् ।\nनैव देहादिसङ्घातो घटवद्दृशिगोचरः ॥ २४॥",
     "iast": "svasvarūpaṃ tu cinmātraṃ sarvadā sarvadehinām |\nnaiva dehādisaṅghāto ghaṭavaddṛśigocaraḥ || 24||"

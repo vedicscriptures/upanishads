@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 74
+    },
     "number": 74,
     "text": "तस्य मध्यगतं वह्निं प्रज्वलेद्दीपवर्तिवत् ।\nदीपशिखा तु या मात्रा सा मात्रा परमेश्वरे ॥ ७४॥",
     "iast": "tasya madhyagataṃ vahniṃ prajvaleddīpavartivat |\ndīpaśikhā tu yā mātrā sā mātrā parameśvare || 74||"

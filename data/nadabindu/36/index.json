@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "अन्ते तु किण्किणीवंशवीणाभ्रमरनिःस्वनः ।\nइति नानाविधा नादाः श्रूयन्ते सूक्ष्मसूक्ष्मतः ॥ ३५ ॥",
     "iast": "ante tu kiṇkiṇīvaṃśavīṇābhramaraniḥsvanaḥ |\niti nānāvidhā nādāḥ śrūyante sūkṣmasūkṣmataḥ || 35 ||"

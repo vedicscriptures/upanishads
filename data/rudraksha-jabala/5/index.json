@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "तत्राश्रुबिन्दवो जाता महारुद्राक्षवृक्षकाः ।\nस्थावरत्वमनुप्राप्य भक्तानुग्रहकारणात् ॥ ३॥",
     "iast": "tatrāśrubindavo jātā mahārudrākṣavṛkṣakāḥ |\nsthāvaratvamanuprāpya bhaktānugrahakāraṇāt || 3||"

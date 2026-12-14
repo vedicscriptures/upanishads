@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "मुनीनां संप्रयुक्तं च न देवा न परं विदुः ।\nलोभं मोहं भयं दर्पं कामं क्रोधं च किल्बिषम् ॥ १२ ॥",
     "iast": "munīnāṃ saṃprayuktaṃ ca na devā na paraṃ viduḥ |\nlobhaṃ mohaṃ bhayaṃ darpaṃ kāmaṃ krodhaṃ ca kilbiṣam || 12 ||"

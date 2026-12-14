@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 359
+    },
     "number": 359,
     "text": "मन एव महद्दुःखं मन एव जरादिकम् ।\nमन एव हि कालश्च मन एव मलं तथा ॥ ९९ ॥",
     "iast": "mana eva mahadduḥkhaṃ mana eva jarādikam |\nmana eva hi kālaśca mana eva malaṃ tathā || 99 ||"

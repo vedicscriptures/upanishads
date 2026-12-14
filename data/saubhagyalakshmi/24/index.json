@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "यत्समत्वं तयोरत्र जीवात्मपरमात्मनोः ।\nसमस्तनष्टसङ्कल्पः समाधिरभिधीयते ॥ १६॥",
     "iast": "yatsamatvaṃ tayoratra jīvātmaparamātmanoḥ |\nsamastanaṣṭasaṅkalpaḥ samādhirabhidhīyate || 16||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 84
+    },
     "number": 84,
     "text": "वायुना सह चित्तं च प्रविशेच्च महापथम् ।\nयस्य चित्तं स्वपवनं सुषुम्नां प्रविशेदिह ॥ ८३ ॥",
     "iast": "vāyunā saha cittaṃ ca praviśecca mahāpatham |\nyasya cittaṃ svapavanaṃ suṣumnāṃ praviśediha || 83 ||"

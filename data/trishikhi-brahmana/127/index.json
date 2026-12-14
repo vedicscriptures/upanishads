@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 127
+    },
     "number": 127,
     "text": "करणानि समाहृत्य विषयेभ्यः समाहितः । अपानमूर्ध्वमाकृष्येदुदरोपरि धारयेत् ॥ ११५॥",
     "iast": "karaṇāni samāhṛtya viṣayebhyaḥ samāhitaḥ | apānamūrdhvamākṛṣyedudaropari dhārayet || 115||"

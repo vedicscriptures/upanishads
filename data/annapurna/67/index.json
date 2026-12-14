@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 67
+    },
     "number": 67,
     "text": "न सक्तमिह चेष्टासु न चिन्तासु न वस्तुषु ।\nन गमागमचेष्टासु न कालकलनासु च ॥ 8॥",
     "iast": "na saktamiha ceṣṭāsu na cintāsu na vastuṣu |\nna gamāgamaceṣṭāsu na kālakalanāsu ca || 8||"

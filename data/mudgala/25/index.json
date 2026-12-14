@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "तद्ब्रह्म तापत्रयातीतं षट्कोशविनिर्मुक्तं षडूर्मिवर्जितं पञ्चकोशातीतं षड्भावविकारशून्यमेवमादि सर्वविलक्षणं भवति ॥१॥",
     "iast": "tadbrahma tāpatrayātītaṃ ṣaṭkośavinirmuktaṃ ṣaḍūrmivarjitaṃ pañcakośātītaṃ ṣaḍbhāvavikāraśūnyamevamādi sarvavilakṣaṇaṃ bhavati ||1||"

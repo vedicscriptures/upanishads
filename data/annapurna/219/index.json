@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 219
+    },
     "number": 219,
     "text": "निःसङ्गव्यवहारत्वाद्भवभावनवर्जनात् ।\nशरीरनाशदर्शित्वाद्वासना न प्रवर्तते ॥ 88॥",
     "iast": "niḥsaṅgavyavahāratvādbhavabhāvanavarjanāt |\nśarīranāśadarśitvādvāsanā na pravartate || 88||"

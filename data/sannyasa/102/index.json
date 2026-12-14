@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 102
+    },
     "number": 102,
     "text": "वाग्दण्डे मौनमातिष्ठेत्कायदण्डे त्वभोजनम् ।\nमानसे तु कृते दण्डे प्राणायामो विधीयते ॥ ९७॥",
     "iast": "vāgdaṇḍe maunamātiṣṭhetkāyadaṇḍe tvabhojanam |\nmānase tu kṛte daṇḍe prāṇāyāmo vidhīyate || 97||"

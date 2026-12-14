@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 104
+    },
     "number": 104,
     "text": "बध्वा प्रागासनं विप्रो ऋजुकायः समाहितः । नासाग्रन्यस्तनयनो दन्तैर्दन्तानसंस्पृशन् ॥ ९२॥",
     "iast": "badhvā prāgāsanaṃ vipro ṛjukāyaḥ samāhitaḥ | nāsāgranyastanayano dantairdantānasaṃspṛśan || 92||"

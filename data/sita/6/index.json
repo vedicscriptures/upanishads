@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "ईकाररूपिणी सोमाऽमृतावयवदिव्यालङ्कारस्रङ्मौक्तिकाद्याभरणलङ्कृता महामायाऽव्यक्त-रूपिणी व्यक्ता भवति ॥५॥",
     "iast": "īkārarūpiṇī somā'mṛtāvayavadivyālaṅkārasraṅmauktikādyābharaṇalaṅkṛtā mahāmāyā'vyakta-rūpiṇī vyaktā bhavati ||5||"

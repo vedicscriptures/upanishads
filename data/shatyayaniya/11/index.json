@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "त्रिदण्डमुपवीतं च वासः कौपीनवेष्टनम् ।\nशिक्यं पवित्रमित्येतद्विभृयाद्यावदायुषम् ॥ ७ ॥",
     "iast": "tridaṇḍamupavītaṃ ca vāsaḥ kaupīnaveṣṭanam |\nśikyaṃ pavitramityetadvibhṛyādyāvadāyuṣam || 7 ||"

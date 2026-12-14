@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "योगेन योगं संरोध्य भावं भावेन चाञ्जसा ।\nनिर्विकल्पं परं तत्त्वं सदा भूत्वा परं भवेत् ॥ १२॥",
     "iast": "yogena yogaṃ saṃrodhya bhāvaṃ bhāvena cāñjasā |\nnirvikalpaṃ paraṃ tattvaṃ sadā bhūtvā paraṃ bhavet || 12||"

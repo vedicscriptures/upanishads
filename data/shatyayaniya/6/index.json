@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "समासक्तं सदा चित्तं जन्तोर्विषयगोचरे ।\nयद्येवं ब्रह्मणि स्यात्तत्को न मुच्येत बन्धनात् ॥ २ ॥",
     "iast": "samāsaktaṃ sadā cittaṃ jantorviṣayagocare |\nyadyevaṃ brahmaṇi syāttatko na mucyeta bandhanāt || 2 ||"

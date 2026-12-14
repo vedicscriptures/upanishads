@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 101
+    },
     "number": 101,
     "text": "यावन्न लभ्यते शास्त्रं तावद्गां पर्यटेद्यतिः ।\nयदा संलभ्यते शास्त्रं तदा सिद्धिः करे स्थिता ॥ ११॥",
     "iast": "yāvanna labhyate śāstraṃ tāvadgāṃ paryaṭedyatiḥ |\nyadā saṃlabhyate śāstraṃ tadā siddhiḥ kare sthitā || 11||"

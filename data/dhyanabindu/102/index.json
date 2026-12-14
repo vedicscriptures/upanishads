@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 102
+    },
     "number": 102,
     "text": "यदा सन्धिसन्धिषु मतिर्भवति तदा वातपित्तश्लेष्ममहाव्याधिप्रकोपो भवति ॥ ९३-१० ॥",
     "iast": "yadā sandhisandhiṣu matirbhavati tadā vātapittaśleṣmamahāvyādhiprakopo bhavati || 93-10 ||"

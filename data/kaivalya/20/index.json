@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "मय्येव सकलं जातं मयि सर्वं प्रतिष्ठितम् ।\nमयि सर्वं लयं याति तद्ब्रह्माद्वयमस्म्यहम् ॥ १९ ॥",
     "iast": "mayyeva sakalaṃ jātaṃ mayi sarvaṃ pratiṣṭhitam |\nmayi sarvaṃ layaṃ yāti tadbrahmādvayamasmyaham || 19 ||"

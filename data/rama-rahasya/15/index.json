@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "श्यामं विरासनासीनं ज्ञानमुद्रोपशोभितम् ।\nवामोरुन्यस्ततद्धस्तं सीतालक्ष्मणसंयुतम् ॥ ४॥",
     "iast": "śyāmaṃ virāsanāsīnaṃ jñānamudropaśobhitam |\nvāmorunyastataddhastaṃ sītālakṣmaṇasaṃyutam || 4||"

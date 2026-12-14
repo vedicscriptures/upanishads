@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "कामक्रोधलोभभयविषादेर्ष्येष्टवियोगानिष्टसंप्रयोगक्षु\nत्पिपासाजरामृत्युरोगशोकाद्यैरभिहतेऽस्मिञ्छरीरे किं\nकामोपभोगैः ॥ ३॥",
     "iast": "kāmakrodhalobhabhayaviṣāderṣyeṣṭaviyogāniṣṭasaṃprayogakṣu\ntpipāsājarāmṛtyurogaśokādyairabhihate'smiñcharīre kiṃ\nkāmopabhogaiḥ || 3||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": "येन भूचर सिद्धिः स्याद्भूचराणां जये क्षमः ।\nव्याघ्रो वा शरभो वापि गजो गवय एव वा ॥ ५९ ॥",
     "iast": "yena bhūcara siddhiḥ syādbhūcarāṇāṃ jaye kṣamaḥ |\nvyāghro vā śarabho vāpi gajo gavaya eva vā || 59 ||"

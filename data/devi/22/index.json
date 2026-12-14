@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "devi",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "वियदाकारसंयुक्तं वीतिहोत्रसमन्वितम् ।\nअर्धेन्दुलसितं देव्या बीजं सर्वार्थसाधकम् ॥ २० ॥",
     "iast": "viyadākārasaṃyuktaṃ vītihotrasamanvitam |\nardhendulasitaṃ devyā bījaṃ sarvārthasādhakam || 20 ||"

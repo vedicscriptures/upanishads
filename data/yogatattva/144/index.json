@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 144
+    },
     "number": 144,
     "text": "घटमध्ये यथा दीपो निवातं कुम्भकं विदुः ।\nनिषिद्धैर्नवभिर्द्वारैर्निर्जने निरुपद्रवे ॥ १४२ ॥",
     "iast": "ghaṭamadhye yathā dīpo nivātaṃ kumbhakaṃ viduḥ |\nniṣiddhairnavabhirdvārairnirjane nirupadrave || 142 ||"

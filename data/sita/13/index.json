@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "इच्छाशक्तिस्त्रिविधा भवति । श्रीभूमिनीलात्मिका भद्ररूपिणी प्रभावरूपिणी सोमसूर्याग्निरूपा भवति ॥१२॥",
     "iast": "icchāśaktistrividhā bhavati | śrībhūminīlātmikā bhadrarūpiṇī prabhāvarūpiṇī somasūryāgnirūpā bhavati ||12||"

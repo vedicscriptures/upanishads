@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "समासक्तं यदा चित्तं जन्तोर्विषयगोचरम् ।\nयद्येवं ब्रह्मणि स्यात्तत्को न मुच्येत बन्धनात् ॥ ११ ॥",
     "iast": "samāsaktaṃ yadā cittaṃ jantorviṣayagocaram |\nyadyevaṃ brahmaṇi syāttatko na mucyeta bandhanāt || 11 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 188
+    },
     "number": 188,
     "text": "न मे तुरीयमिति यः स जीवन्मुक्त उच्यते ।\nइदं सर्वं न मे किञ्चिदयं सर्वं न मे क्वचित् ॥ ११ ॥",
     "iast": "na me turīyamiti yaḥ sa jīvanmukta ucyate |\nidaṃ sarvaṃ na me kiñcidayaṃ sarvaṃ na me kvacit || 11 ||"

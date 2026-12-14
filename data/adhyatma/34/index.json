@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "इत्थं वाक्यैस्तदर्थानुसन्धानं श्रवणं भवेत् ।\nयुक्त्या संभावितत्वानुसन्धानं मननं तु तत् ॥ ३३ ॥",
     "iast": "itthaṃ vākyaistadarthānusandhānaṃ śravaṇaṃ bhavet |\nyuktyā saṃbhāvitatvānusandhānaṃ mananaṃ tu tat || 33 ||"

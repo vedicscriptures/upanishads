@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "पिङ्गला चोत्थिता तस्माद्दक्षनासापुटावधि । गान्धारी हस्तिजिह्वा च द्वे चान्ये नाडिके स्थिते ॥ ७१॥",
     "iast": "piṅgalā cotthitā tasmāddakṣanāsāpuṭāvadhi | gāndhārī hastijihvā ca dve cānye nāḍike sthite || 71||"

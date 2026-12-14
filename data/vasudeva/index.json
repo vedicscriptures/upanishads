@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "vasudeva",
+        "veda": "Samaveda"
+    },
     "id": "vasudeva",
     "title": "Vasudeva Upanishad",
     "name": "वासुदेवोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "स एव सर्वं यद्भूतं यच्च भव्यं सनातनम् ।\nज्ञात्वा तं मृत्युमत्येति नान्यः पन्था विमुक्तये ॥ ९ ॥",
     "iast": "sa eva sarvaṃ yadbhūtaṃ yacca bhavyaṃ sanātanam |\njñātvā taṃ mṛtyumatyeti nānyaḥ panthā vimuktaye || 9 ||"

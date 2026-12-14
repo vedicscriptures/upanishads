@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "yoga-shikha",
     "title": "Yoga Shikha Upanishad",
     "name": "योगशिखोपनिषत्",

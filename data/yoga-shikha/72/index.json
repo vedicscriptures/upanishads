@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 72
+    },
     "number": 72,
     "text": "ध्यायते सततं प्राज्ञो हृत्कृत्वा परमेश्वरम् ।\nएकस्तम्भे नवद्वारे त्रिस्थूणे पञ्चदैवते ॥ ७२॥",
     "iast": "dhyāyate satataṃ prājño hṛtkṛtvā parameśvaram |\nekastambhe navadvāre tristhūṇe pañcadaivate || 72||"

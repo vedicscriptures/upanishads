@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "यावती दृश्यकलना सकलेयं विलोक्यते ।\nसा येन सुष्ठु संत्यक्ता स जीवन्मुक्त उच्यते ॥ ५३॥",
     "iast": "yāvatī dṛśyakalanā sakaleyaṃ vilokyate |\nsā yena suṣṭhu saṃtyaktā sa jīvanmukta ucyate || 53||"

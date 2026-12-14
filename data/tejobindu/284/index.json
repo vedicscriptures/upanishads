@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 284
+    },
     "number": 284,
     "text": "बन्धत्वमपि चेन्मोक्षो बन्धाभावे क्व मोक्षता ।\nमरणं यदि चेज्जन्म जन्माभावे मृतिर्न च ॥ २४ ॥",
     "iast": "bandhatvamapi cenmokṣo bandhābhāve kva mokṣatā |\nmaraṇaṃ yadi cejjanma janmābhāve mṛtirna ca || 24 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 151
+    },
     "number": 151,
     "text": "जीवन्मुक्तो महायोगी जायते नात्र संशयः ।\nद्विविधाः सिद्धयो लोके कल्पिताऽकल्पितास्तथा ॥ १५१॥",
     "iast": "jīvanmukto mahāyogī jāyate nātra saṃśayaḥ |\ndvividhāḥ siddhayo loke kalpitā'kalpitāstathā || 151||"

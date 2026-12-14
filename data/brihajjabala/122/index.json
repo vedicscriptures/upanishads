@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 122
+    },
     "number": 122,
     "text": "उदतिष्ठत्तदा जन्तुर्भस्मनोऽस्य प्रभावतः ।\nततो वर्षशते पूर्णे ज्ञातिरेको ह्यमारयत् ॥ २॥",
     "iast": "udatiṣṭhattadā janturbhasmano'sya prabhāvataḥ |\ntato varṣaśate pūrṇe jñātireko hyamārayat || 2||"

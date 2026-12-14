@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "यावच्चोपाधिपर्यन्तं तावच्छुश्रूषयेद्गुरुम् । गुरुवद्गुरुभार्यायां तत्पुत्रेषु च वर्तनम् ॥ ४.८॥",
     "iast": "yāvaccopādhiparyantaṃ tāvacchuśrūṣayedgurum | guruvadgurubhāryāyāṃ tatputreṣu ca vartanam || 4.8||"

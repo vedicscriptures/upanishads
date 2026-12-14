@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 137
+    },
     "number": 137,
     "text": "अनात्मविदमुक्तोऽपि सिद्धिजालानि वाञ्छति ।\nद्रव्यमन्त्रक्रियाकालयुक्त्याप्नोति मुनीश्वर ॥ २६॥",
     "iast": "anātmavidamukto'pi siddhijālāni vāñchati |\ndravyamantrakriyākālayuktyāpnoti munīśvara || 26||"

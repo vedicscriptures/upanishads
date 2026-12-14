@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 110
+    },
     "number": 110,
     "text": "कण्ठसंकोचरूपोऽसौ वायुर्मार्गनिरोधकः ।\nकण्ठमाकुञ्च्य हृदये स्थापयेद्दृढमिच्छया ॥ १.११०॥",
     "iast": "kaṇṭhasaṃkocarūpo'sau vāyurmārganirodhakaḥ |\nkaṇṭhamākuñcya hṛdaye sthāpayeddṛḍhamicchayā || 1.110||"

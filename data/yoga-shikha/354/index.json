@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 354
+    },
     "number": 354,
     "text": "सुषुम्नायां यदा योगी सुलग्नो लवणाम्बुवत् ।\nसुषुम्नायां यदा योगी लीयते क्षीरनीरवत् ॥ ३९॥",
     "iast": "suṣumnāyāṃ yadā yogī sulagno lavaṇāmbuvat |\nsuṣumnāyāṃ yadā yogī līyate kṣīranīravat || 39||"

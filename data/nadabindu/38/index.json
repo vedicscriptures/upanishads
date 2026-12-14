@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "घनमुत्सृज्य वा सूक्ष्मे सूक्ष्ममुत्सृज्य वा घने ।\nरममाणमपि क्षिप्तं मनो नान्यत्र चालयेत् ॥ ३७ ॥",
     "iast": "ghanamutsṛjya vā sūkṣme sūkṣmamutsṛjya vā ghane |\nramamāṇamapi kṣiptaṃ mano nānyatra cālayet || 37 ||"

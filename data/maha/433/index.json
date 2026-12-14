@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 433
+    },
     "number": 433,
     "text": "स एव भगवान्ब्रह्मा सर्वलोकपितामहः ।\nअवलोक्य वपुर्ब्रह्मा कान्तमात्मीयमुत्तमम् ॥ १५८॥",
     "iast": "sa eva bhagavānbrahmā sarvalokapitāmahaḥ |\navalokya vapurbrahmā kāntamātmīyamuttamam || 158||"

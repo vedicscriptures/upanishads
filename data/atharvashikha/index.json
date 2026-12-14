@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atharvashikha",
+        "veda": "Atharvaveda"
+    },
     "id": "atharvashikha",
     "title": "Atharvashikha Upanishad",
     "name": "अथर्वशिखउपनिषद्",

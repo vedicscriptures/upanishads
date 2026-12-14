@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 84
+    },
     "number": 84,
     "text": "संत्यक्तवासनान्मौनादृते नास्त्युत्तमं पदम् ॥ २१॥",
     "iast": "saṃtyaktavāsanānmaunādṛte nāstyuttamaṃ padam || 21||"

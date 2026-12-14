@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "isha",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "isha",
     "title": "Isha Upanishad",
     "name": "ईशोपनिषत्",

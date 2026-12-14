@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda"
+    },
     "id": "sita",
     "title": "Sita Upanishad",
     "name": "सीतोपनिषत्",

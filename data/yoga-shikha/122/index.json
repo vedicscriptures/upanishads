@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 122
+    },
     "number": 122,
     "text": "प्रविशेत्सर्वगात्रेषु वायुः पश्चिममार्गतः ।\nरेचितः क्षीणतां याति पूरितः पोषयेत्ततः ॥ १२२॥",
     "iast": "praviśetsarvagātreṣu vāyuḥ paścimamārgataḥ |\nrecitaḥ kṣīṇatāṃ yāti pūritaḥ poṣayettataḥ || 122||"

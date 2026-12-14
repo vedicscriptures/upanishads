@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 129
+    },
     "number": 129,
     "text": "अजममरमनाद्यमाद्यमेकं",
     "iast": "ajamamaramanādyamādyamekaṃ"

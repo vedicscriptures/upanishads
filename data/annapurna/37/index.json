@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "भवत्यखिलजन्तूनां यदन्तस्तद्बहिः स्थितम् ॥ 36॥",
     "iast": "bhavatyakhilajantūnāṃ yadantastadbahiḥ sthitam || 36||"

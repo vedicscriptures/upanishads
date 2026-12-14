@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "विवेकयुक्तिबुद्ध्याहं जानाम्यात्मानमद्वयम् । तथापि बन्धमोक्षादिव्यवहारः प्रतीयते ॥ ११॥",
     "iast": "vivekayuktibuddhyāhaṃ jānāmyātmānamadvayam | tathāpi bandhamokṣādivyavahāraḥ pratīyate || 11||"

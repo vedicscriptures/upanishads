@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "niralamba",
     "title": "Niralamba Upanishad",
     "name": "निरालम्बोपनिषत्",

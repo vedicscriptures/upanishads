@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 66
+    },
     "number": 66,
     "text": "द्वे वाव ब्रह्मणो रुपे कालश्चाकालश्चाथ यः\nप्रागादित्यात्सोऽकालोऽकालोऽथ\nय आदित्यद्यः स कालः  सकलः  सकलस्य वा एतद्रूपं यत्संवत्सरः\nसंवत्सरात्खल्वेवेमाः प्रजाः प्रजायन्ते  संवत्सरेणेह वै जाता\nविवर्धन्ते\nसंवत्सरे प्रत्यस्तं यन्ति  तस्मात्संवत्सरो वै प्रजापतिः कालोऽन्नं\nब्रह्मनीडमात्मा\nचेत्येवं ह्याह\nकालः पचति भूतानि सर्वाण्येव महात्मनि ।\nयस्मिन् तु पच्यते कालो यस्तं वेद स वेदवित् ॥     ॥ १५॥",
     "iast": "dve vāva brahmaṇo rupe kālaścākālaścātha yaḥ\nprāgādityātso'kālo'kālo'tha\nya ādityadyaḥ sa kālaḥ  sakalaḥ  sakalasya vā etadrūpaṃ yatsaṃvatsaraḥ\nsaṃvatsarātkhalvevemāḥ prajāḥ prajāyante  saṃvatsareṇeha vai jātā\nvivardhante\nsaṃvatsare pratyastaṃ yanti  tasmātsaṃvatsaro vai prajāpatiḥ kālo'nnaṃ\nbrahmanīḍamātmā\ncetyevaṃ hyāha\nkālaḥ pacati bhūtāni sarvāṇyeva mahātmani |\nyasmin tu pacyate kālo yastaṃ veda sa vedavit ||     || 15||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hayagriva",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "स्वज्ञोऽपि यत्प्रसादेन ज्ञानं तत्फलमाप्नुयात् ।\nसोऽयं हयास्यो भगवान्हृदि मे भातु सर्वदा ॥",
     "iast": "svajño'pi yatprasādena jñānaṃ tatphalamāpnuyāt |\nso'yaṃ hayāsyo bhagavānhṛdi me bhātu sarvadā ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "प्रारब्धं सिद्ध्यति तदा यदा देहात्मना स्थितिः ।\nदेहात्मभावो नैवेष्टः प्रारब्धं त्यज्यतामतः ॥ ५६ ॥",
     "iast": "prārabdhaṃ siddhyati tadā yadā dehātmanā sthitiḥ |\ndehātmabhāvo naiveṣṭaḥ prārabdhaṃ tyajyatāmataḥ || 56 ||"

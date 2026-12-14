@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 70
+    },
     "number": 70,
     "text": "अङ्गानां मर्दनं कृत्वा श्रमजातेन वारिणा ।\nकट्वम्ललवणत्यागी क्षीरपानरतः सुखी ॥ ७१ ॥",
     "iast": "aṅgānāṃ mardanaṃ kṛtvā śramajātena vāriṇā |\nkaṭvamlalavaṇatyāgī kṣīrapānarataḥ sukhī || 71 ||"

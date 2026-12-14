@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 231
+    },
     "number": 231,
     "text": "महापातकपापिष्ठ सङ्गत्या संचितं च यत् ।\nनाशयेत् तत्कथालाप शयनासनभोजनैः ॥ १९ ॥",
     "iast": "mahāpātakapāpiṣṭha saṅgatyā saṃcitaṃ ca yat |\nnāśayet tatkathālāpa śayanāsanabhojanaiḥ || 19 ||"

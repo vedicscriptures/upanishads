@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 88
+    },
     "number": 88,
     "text": "आदौ तारेण संयुक्तो मन्त्रः षड्विंशदक्षरः ।\nअन्तेऽपि तारसंयुक्तः सप्तविंशतिवर्णकः ॥ ७७॥",
     "iast": "ādau tāreṇa saṃyukto mantraḥ ṣaḍviṃśadakṣaraḥ |\nante'pi tārasaṃyuktaḥ saptaviṃśativarṇakaḥ || 77||"

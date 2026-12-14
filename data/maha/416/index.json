@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 416
+    },
     "number": 416,
     "text": "केचिन्महेन्द्रमलयसह्यमन्दरमेरवः ।\nकेचित्क्षारोदधिक्षीरघृतेक्षुजलराशयः ॥ १४१॥",
     "iast": "kecinmahendramalayasahyamandarameravaḥ |\nkecitkṣārodadhikṣīraghṛtekṣujalarāśayaḥ || 141||"

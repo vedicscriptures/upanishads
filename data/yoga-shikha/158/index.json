@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 158
+    },
     "number": 158,
     "text": "परीक्षकैः स्वर्णकारैर्हेम संप्रोच्यते यथा ।\nसिधिभिर्लक्षयेत्सिद्धं जीवन्मुक्तं तथैव च ॥ १५९॥",
     "iast": "parīkṣakaiḥ svarṇakārairhema saṃprocyate yathā |\nsidhibhirlakṣayetsiddhaṃ jīvanmuktaṃ tathaiva ca || 159||"

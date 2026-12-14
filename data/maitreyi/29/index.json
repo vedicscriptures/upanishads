@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "मातृसूतकसम्बन्धं सूतके सह जायते ।\nमृतसूतकजं देहं स्पृष्ट्वा स्नानं विधीयते ॥ ७ ॥",
     "iast": "mātṛsūtakasambandhaṃ sūtake saha jāyate |\nmṛtasūtakajaṃ dehaṃ spṛṣṭvā snānaṃ vidhīyate || 7 ||"

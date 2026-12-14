@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 218
+    },
     "number": 218,
     "text": "उत्पन्नशक्तिर्बोधस्य त्यक्तनिःशेषकर्मणः ।\nयोगिनः सहजावस्था स्वयमेवोपजायते ॥ ७८॥",
     "iast": "utpannaśaktirbodhasya tyaktaniḥśeṣakarmaṇaḥ |\nyoginaḥ sahajāvasthā svayamevopajāyate || 78||"

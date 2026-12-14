@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 73
+    },
     "number": 73,
     "text": "धरो ध्रुवश्च सोमश्च कृपश्चैवानिलोऽनलः ।\nप्रत्यूपश्च प्रभासश्च वसवोऽष्टावितीरिताः ॥ १६॥",
     "iast": "dharo dhruvaśca somaśca kṛpaścaivānilo'nalaḥ |\npratyūpaśca prabhāsaśca vasavo'ṣṭāvitīritāḥ || 16||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "आक्षिप्तो भुजदण्डेन यथा चलति कन्दुकः ।\nप्राणापानसमाक्षिप्तस्तथा जीवो न तिष्ठति ॥ २७॥",
     "iast": "ākṣipto bhujadaṇḍena yathā calati kandukaḥ |\nprāṇāpānasamākṣiptastathā jīvo na tiṣṭhati || 27||"

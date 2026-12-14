@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 202
+    },
     "number": 202,
     "text": "न मे मज्जा न मेऽस्थिर्वा न मे त्वग्धातुसप्तकम् ।\nन मे शुक्लं न मे रक्तं न मे नीलं नमे पृथक् ॥ २५ ॥",
     "iast": "na me majjā na me'sthirvā na me tvagdhātusaptakam |\nna me śuklaṃ na me raktaṃ na me nīlaṃ name pṛthak || 25 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 85
+    },
     "number": 85,
     "text": "वर्षाभ्योऽन्यत्र यत्स्थानमासनं तदुदाहृतम् ।\nउत्कालाब्वादिपात्राणामेकस्यापीह संग्रहः ॥ ८०॥",
     "iast": "varṣābhyo'nyatra yatsthānamāsanaṃ tadudāhṛtam |\nutkālābvādipātrāṇāmekasyāpīha saṃgrahaḥ || 80||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "तस्मात्सौम्य प्रयत्नेन पौरुषेण विवेकिना ।\nभोगेच्छां दूरतस्त्यक्त्वा त्रयमेव समाश्रय ॥ १५॥",
     "iast": "tasmātsaumya prayatnena pauruṣeṇa vivekinā |\nbhogecchāṃ dūratastyaktvā trayameva samāśraya || 15||"

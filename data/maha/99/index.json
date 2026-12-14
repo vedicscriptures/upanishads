@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 99
+    },
     "number": 99,
     "text": "अहंकारवशादापदहंकाराद्दुराधयः ।\nअहंकारवशादीहा नाहंकारात्परो रिपुः ॥ १६॥",
     "iast": "ahaṃkāravaśādāpadahaṃkārāddurādhayaḥ |\nahaṃkāravaśādīhā nāhaṃkārātparo ripuḥ || 16||"

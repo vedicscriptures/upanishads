@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "देवकी ब्रह्मपुत्र सा या वेदैरुपगीयते  ।\nनिगमो वसुदेवो यो वेदार्थः कृष्णरामयोः  ॥ ६॥",
     "iast": "devakī brahmaputra sā yā vedairupagīyate  |\nnigamo vasudevo yo vedārthaḥ kṛṣṇarāmayoḥ  || 6||"

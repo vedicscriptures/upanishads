@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "अस्य बीजं तमःपिण्डं मोहरूपं जडं घनम् । वर्तते कण्ठमाश्रित्य मिश्रीभूतमिदं जगत् ॥ ८॥",
     "iast": "asya bījaṃ tamaḥpiṇḍaṃ moharūpaṃ jaḍaṃ ghanam | vartate kaṇṭhamāśritya miśrībhūtamidaṃ jagat || 8||"

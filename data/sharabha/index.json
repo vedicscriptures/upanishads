@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sharabha",
+        "veda": "Atharvaveda"
+    },
     "id": "sharabha",
     "title": "Sharabha Upanishad",
     "name": "शरभोपनिषत्",

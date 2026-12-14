@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabala",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "jabala",
     "title": "Jabala Upanishad",
     "name": "जाबालोपनिषत्",

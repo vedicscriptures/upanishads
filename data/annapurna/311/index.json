@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 311
+    },
     "number": 311,
     "text": "पूर्वावस्थात्रयं तत्र जाग्रदित्येव संस्थितम् ।\nचतुर्थी स्वप्न इत्युक्ता स्वप्नाभं यत्र वै जगत् ॥ 87॥",
     "iast": "pūrvāvasthātrayaṃ tatra jāgradityeva saṃsthitam |\ncaturthī svapna ityuktā svapnābhaṃ yatra vai jagat || 87||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 120
+    },
     "number": 120,
     "text": "य एवं वेद पुरुषः स कैवल्यं समश्नुत इत्युपनिषत् ॥ १०६ ॥",
     "iast": "ya evaṃ veda puruṣaḥ sa kaivalyaṃ samaśnuta ityupaniṣat || 106 ||"

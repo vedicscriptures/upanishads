@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "त्रिशतं त्वधमं पञ्चशतं मध्यममुच्यते ।\nसहस्रमुत्तमं प्रोक्तमेवं भेदेन धारयेत् ॥ २०॥",
     "iast": "triśataṃ tvadhamaṃ pañcaśataṃ madhyamamucyate |\nsahasramuttamaṃ proktamevaṃ bhedena dhārayet || 20||"

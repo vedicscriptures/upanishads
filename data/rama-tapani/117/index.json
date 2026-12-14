@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 117
+    },
     "number": 117,
     "text": "अकारः प्रथमाक्षरो भवति ।\nउकारो द्वितीयाक्षरो भवति ।\nमकारस्तृतीयाक्षरो भवति ।\nअर्धमात्रश्चतुर्थाक्षरो भवति ।\nबिन्दुः पञ्चमाक्षरो भवति ।\nनादः षष्ठाक्षरो भवति ।\nतारकत्वात्तारको भवति ।\nतदेव तारकं ब्रह्म त्वं विद्धि ।\nतदेवोपासितव्यमिति ज्ञेयम् ।\nगर्भजन्मजरामरणसंसारमहद्भयात् संतारयतीति ।\nतस्मादुच्यते षडक्षरं तारकमिति ॥ ३ ॥",
     "iast": "akāraḥ prathamākṣaro bhavati |\nukāro dvitīyākṣaro bhavati |\nmakārastṛtīyākṣaro bhavati |\nardhamātraścaturthākṣaro bhavati |\nbinduḥ pañcamākṣaro bhavati |\nnādaḥ ṣaṣṭhākṣaro bhavati |\ntārakatvāttārako bhavati |\ntadeva tārakaṃ brahma tvaṃ viddhi |\ntadevopāsitavyamiti jñeyam |\ngarbhajanmajarāmaraṇasaṃsāramahadbhayāt saṃtārayatīti |\ntasmāducyate ṣaḍakṣaraṃ tārakamiti || 3 ||"

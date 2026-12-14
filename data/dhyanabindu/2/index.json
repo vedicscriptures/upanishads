@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "बीजाक्षरं परं बिन्दुं नादं तस्योपरि स्थितम् ।\nसशब्दं चाक्षरे क्षीणे निःशब्दं परमं पदम् ॥ २ ॥",
     "iast": "bījākṣaraṃ paraṃ binduṃ nādaṃ tasyopari sthitam |\nsaśabdaṃ cākṣare kṣīṇe niḥśabdaṃ paramaṃ padam || 2 ||"

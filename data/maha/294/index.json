@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 294
+    },
     "number": 294,
     "text": "भविष्यद्दुःखबोधाढ्या सौषुप्तिः सोच्यते गतिः ।\nजगत्तस्यामवस्थायामन्तस्तमसि लीयते ॥ १९॥",
     "iast": "bhaviṣyadduḥkhabodhāḍhyā sauṣuptiḥ socyate gatiḥ |\njagattasyāmavasthāyāmantastamasi līyate || 19||"

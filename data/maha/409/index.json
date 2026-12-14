@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 409
+    },
     "number": 409,
     "text": "चिन्तानलशिखादग्धं कोपाजगरचर्वितम् ।\nकामाब्धिकल्लोलरतं विस्मृतात्मपितामहम् ॥ १३४॥",
     "iast": "cintānalaśikhādagdhaṃ kopājagaracarvitam |\nkāmābdhikallolarataṃ vismṛtātmapitāmaham || 134||"

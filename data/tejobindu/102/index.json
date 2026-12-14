@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 102
+    },
     "number": 102,
     "text": "परब्रह्मस्वरूपोऽहं परमानन्दमस्म्यहम् ।\nकेवलं ज्ञानरूपोऽहं केवलं परमोऽस्म्यहम् ॥ १ ॥",
     "iast": "parabrahmasvarūpo'haṃ paramānandamasmyaham |\nkevalaṃ jñānarūpo'haṃ kevalaṃ paramo'smyaham || 1 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 208
+    },
     "number": 208,
     "text": "स्वयमेव स्वयं हंसः स्वयमेव स्वयं स्थितः ।\nस्वयमेव स्वयं पश्येत्स्वात्मराज्ये सुखं वसेत् ॥ ३१ ॥",
     "iast": "svayameva svayaṃ haṃsaḥ svayameva svayaṃ sthitaḥ |\nsvayameva svayaṃ paśyetsvātmarājye sukhaṃ vaset || 31 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 54
+    },
     "number": 54,
     "text": "ततोऽधिकतराभ्यासाद्दार्दुरी स्वेन जायते ।\nयथा च दर्दुरो भाव उत्प्लुन्योत्प्लुत्य गच्छति ॥ ५३ ॥",
     "iast": "tato'dhikatarābhyāsāddārdurī svena jāyate |\nyathā ca darduro bhāva utplunyotplutya gacchati || 53 ||"

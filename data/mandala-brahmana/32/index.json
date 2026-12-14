@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "लक्ष्येऽन्तर्बाह्यायां दृष्टौ निमेषोन्मेषवर्जितायां च इयं शाम्भवी मुद्रा भवति ।\nसर्वतन्त्रेषु गोप्यमहाविद्या भवति ।\nतज्ज्ञानेन संसारनिवृत्तिः ।\nतत्पूजनं मोक्षफलदम् ॥५॥",
     "iast": "lakṣye'ntarbāhyāyāṃ dṛṣṭau nimeṣonmeṣavarjitāyāṃ ca iyaṃ śāmbhavī mudrā bhavati |\nsarvatantreṣu gopyamahāvidyā bhavati |\ntajjñānena saṃsāranivṛttiḥ |\ntatpūjanaṃ mokṣaphaladam ||5||"

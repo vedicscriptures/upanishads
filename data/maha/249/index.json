@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 249
+    },
     "number": 249,
     "text": "या योदेति मनोनाम्नी वासना वासितान्तरा ।\nतां तां परिहरेत्प्राज्ञस्ततोऽविद्याक्षयो भवेत् ॥ १०८॥",
     "iast": "yā yodeti manonāmnī vāsanā vāsitāntarā |\ntāṃ tāṃ pariharetprājñastato'vidyākṣayo bhavet || 108||"

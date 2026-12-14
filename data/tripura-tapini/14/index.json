@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura-tapini",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "निरस्तविषयासङ्गं संनिरुध्य मनो हृदि ।\nयदा यात्यमनीभावस्तदा तत्परमं पदम् ॥ ४॥",
     "iast": "nirastaviṣayāsaṅgaṃ saṃnirudhya mano hṛdi |\nyadā yātyamanībhāvastadā tatparamaṃ padam || 4||"

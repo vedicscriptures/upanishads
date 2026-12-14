@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "मस्तके मणिवद्भिन्नं यो जानाति स योगवित् ।\nतप्तचामीकराकारं तडिल्लेखेव विस्फुरत् ॥ ४६ ॥",
     "iast": "mastake maṇivadbhinnaṃ yo jānāti sa yogavit |\ntaptacāmīkarākāraṃ taḍillekheva visphurat || 46 ||"

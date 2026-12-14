@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 134
+    },
     "number": 134,
     "text": "त्वमित्येतत्तदित्येतन्मत्तोऽन्यन्नास्ति किञ्चन ।\nचिच्चैतन्यस्वरूपोऽहमहमेव शिवः परः ॥ ३३ ॥",
     "iast": "tvamityetattadityetanmatto'nyannāsti kiñcana |\nciccaitanyasvarūpo'hamahameva śivaḥ paraḥ || 33 ||"

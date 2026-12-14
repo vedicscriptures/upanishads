@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": "निदाघ उवाच ॥\nसङ्गः कीदृश इत्युक्तः कश्च बन्धाय देहिनाम् ।\nकश्च मोक्षाय कथितः कथं त्वेष चिकित्स्यते ॥ 1॥",
     "iast": "nidāgha uvāca ||\nsaṅgaḥ kīdṛśa ityuktaḥ kaśca bandhāya dehinām |\nkaśca mokṣāya kathitaḥ kathaṃ tveṣa cikitsyate || 1||"

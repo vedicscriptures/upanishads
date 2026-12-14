@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 237
+    },
     "number": 237,
     "text": "अवस्थात्रितयेष्वेवं बुद्धिपूर्वमघं च यत् ।\nतन्मन्त्रस्मरणेनैव निःशेषं प्रविलीयते ॥ २५ ॥",
     "iast": "avasthātritayeṣvevaṃ buddhipūrvamaghaṃ ca yat |\ntanmantrasmaraṇenaiva niḥśeṣaṃ pravilīyate || 25 ||"

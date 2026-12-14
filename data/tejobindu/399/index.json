@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 399
+    },
     "number": 399,
     "text": "ब्रह्मैवाहं न देहोऽहं ब्रह्मैवाहं न गोचरः ।\nब्रह्मैवाहं न जीवोऽहं ब्रह्मैवाहं न भेदभूः ॥ ३३ ॥",
     "iast": "brahmaivāhaṃ na deho'haṃ brahmaivāhaṃ na gocaraḥ |\nbrahmaivāhaṃ na jīvo'haṃ brahmaivāhaṃ na bhedabhūḥ || 33 ||"

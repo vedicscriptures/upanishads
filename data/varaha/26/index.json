@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "नित्यानित्यविवेकश्च इहामुत्र विरागता ।\nशमादिषट्कसंपत्तिर्मुमुक्षा तां समभ्यसेत् ॥ ३॥",
     "iast": "nityānityavivekaśca ihāmutra virāgatā |\nśamādiṣaṭkasaṃpattirmumukṣā tāṃ samabhyaset || 3||"

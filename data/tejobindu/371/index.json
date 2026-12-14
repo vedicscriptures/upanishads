@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 371
+    },
     "number": 371,
     "text": "न मध्यं नादि नान्तं वा न सत्यं न निबन्धनम् ।\nन दुःखं न सुखं भावं न माया प्रकृतिस्तथा ॥ ५ ॥",
     "iast": "na madhyaṃ nādi nāntaṃ vā na satyaṃ na nibandhanam |\nna duḥkhaṃ na sukhaṃ bhāvaṃ na māyā prakṛtistathā || 5 ||"

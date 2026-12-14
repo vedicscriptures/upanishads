@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sharabha",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "यो विस्फुलिङ्गेन ललाटजेन सर्वं जगद्भस्मसात्संकरोति ।\nपुनश्च सृष्ट्वा पुनरप्यरक्षदेवं स्वतन्त्रं प्रकटीकरोति ।\nतस्मै रुद्राय नमो अस्तु ॥ ८ ॥",
     "iast": "yo visphuliṅgena lalāṭajena sarvaṃ jagadbhasmasātsaṃkaroti |\npunaśca sṛṣṭvā punarapyarakṣadevaṃ svatantraṃ prakaṭīkaroti |\ntasmai rudrāya namo astu || 8 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "तमेकं गोविन्दं सच्चिदानन्दविग्रहं पञ्चपदं\nवृन्दावनसुरभूरुहतलासीनं सततं मरुद्गणोऽहं\nपरमया स्तुत्या स्तोष्यामि ॥\nॐ नमो विश्वस्वरूपाय विश्वस्थित्यन्तहेतवे ।\nविश्वेश्वराय विश्वाय गोविन्दाय नमोनमः ॥ १॥",
     "iast": "tamekaṃ govindaṃ saccidānandavigrahaṃ pañcapadaṃ\nvṛndāvanasurabhūruhatalāsīnaṃ satataṃ marudgaṇo'haṃ\nparamayā stutyā stoṣyāmi ||\noṃ namo viśvasvarūpāya viśvasthityantahetave |\nviśveśvarāya viśvāya govindāya namonamaḥ || 1||"

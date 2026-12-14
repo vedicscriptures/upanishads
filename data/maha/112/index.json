@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 112
+    },
     "number": 112,
     "text": "पङ्क्तिबद्धेन्द्रियपशुं वल्गत्तृष्णागृहाङ्गणम् ।\nचित्तभृत्यजनाकीर्णं नेष्टं देहगृहं मम ॥ २९॥",
     "iast": "paṅktibaddhendriyapaśuṃ valgattṛṣṇāgṛhāṅgaṇam |\ncittabhṛtyajanākīrṇaṃ neṣṭaṃ dehagṛhaṃ mama || 29||"

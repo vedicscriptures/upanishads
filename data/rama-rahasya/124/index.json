@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 124
+    },
     "number": 124,
     "text": "सनकाद्या मुनयो हनूमन्तं पप्रच्छुः ।\nश्रीराममन्त्राणां पुरश्चरणविधिमनुब्रूहीति ।\nहनूमान्होवाच ।",
     "iast": "sanakādyā munayo hanūmantaṃ papracchuḥ |\nśrīrāmamantrāṇāṃ puraścaraṇavidhimanubrūhīti |\nhanūmānhovāca |"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "पुनः पुनरिदं कार्यं सूर्यभेदमुदाहृतम् ।\nमुखं संयम्य नाडिभ्यामाकृष्य पवनं शनैः ॥ २६॥",
     "iast": "punaḥ punaridaṃ kāryaṃ sūryabhedamudāhṛtam |\nmukhaṃ saṃyamya nāḍibhyāmākṛṣya pavanaṃ śanaiḥ || 26||"

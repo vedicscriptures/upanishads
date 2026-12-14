@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "स होवाचाश्वलायनः ।\nअस्य श्रीसरस्वतीदशश्लोकीमहामन्त्रस्य ।\nअहमाश्वलायन ऋषिः ।\nअनुष्टुप् छन्दः ।\nश्रीवागीश्वरी देवता ।\nयद्वागिति बीजम् ।\nदेवीं वाचमिति\nशक्तिः ।",
     "iast": "sa hovācāśvalāyanaḥ |\nasya śrīsarasvatīdaśaślokīmahāmantrasya |\nahamāśvalāyana ṛṣiḥ |\nanuṣṭup chandaḥ |\nśrīvāgīśvarī devatā |\nyadvāgiti bījam |\ndevīṃ vācamiti\nśaktiḥ |"

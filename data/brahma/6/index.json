@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "इत्यथर्ववेदे ब्रह्मोपनिषत्समाप्ता ॥",
     "iast": "ityatharvavede brahmopaniṣatsamāptā ||"

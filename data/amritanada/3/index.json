@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "ओङ्काररथमारुह्य विष्णुं कृत्वाथ सारथिम् ।\nब्रह्मलोकपदान्वेषी रुद्राराधनतत्परः ॥ २ ॥",
     "iast": "oṅkārarathamāruhya viṣṇuṃ kṛtvātha sārathim |\nbrahmalokapadānveṣī rudrārādhanatatparaḥ || 2 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 189
+    },
     "number": 189,
     "text": "न मे कालो न मे देशो न मे वस्तु न मे मतिः ।\nन मे स्नानं न मे सन्ध्या न मे दैवं न मे स्थलम् ॥ १२ ॥",
     "iast": "na me kālo na me deśo na me vastu na me matiḥ |\nna me snānaṃ na me sandhyā na me daivaṃ na me sthalam || 12 ||"

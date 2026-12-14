@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 71
+    },
     "number": 71,
     "text": "स्वमुखेन समावेष्ट्य ब्रह्मरन्ध्रमुखं मुने ।\nसुषुम्नाया इडा सव्ये दक्षिणे पिङ्गला स्थिता ॥ १३॥",
     "iast": "svamukhena samāveṣṭya brahmarandhramukhaṃ mune |\nsuṣumnāyā iḍā savye dakṣiṇe piṅgalā sthitā || 13||"

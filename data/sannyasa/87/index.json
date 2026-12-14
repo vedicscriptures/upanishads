@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 87
+    },
     "number": 87,
     "text": "कालान्तरोपभोगार्थं संचयः परिकीर्तितः ।\nशुश्रूषालाभपूजार्थं यशोर्थं वा परिग्रहः ॥ ८२॥",
     "iast": "kālāntaropabhogārthaṃ saṃcayaḥ parikīrtitaḥ |\nśuśrūṣālābhapūjārthaṃ yaśorthaṃ vā parigrahaḥ || 82||"

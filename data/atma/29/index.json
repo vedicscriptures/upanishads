@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "नावृत्तिर्ब्रह्मणः क्वाचिदन्याभावादनावृतम् ।\nअस्तीति प्रत्ययो यश्च यश्च नास्तीति वस्तुनि ॥ २८॥",
     "iast": "nāvṛttirbrahmaṇaḥ kvācidanyābhāvādanāvṛtam |\nastīti pratyayo yaśca yaśca nāstīti vastuni || 28||"

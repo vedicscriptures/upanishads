@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "॥ इति अमृतनादोपनिषत्समाप्ता ॥",
     "iast": "|| iti amṛtanādopaniṣatsamāptā ||"

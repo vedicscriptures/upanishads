@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "त्वं वहमस्मि भगवो देवतेऽहं वै त्वमसि ।\nतुभ्यं मह्यमनन्ताय मह्यं तुभ्यं चिदात्मने ॥ ३४॥",
     "iast": "tvaṃ vahamasmi bhagavo devate'haṃ vai tvamasi |\ntubhyaṃ mahyamanantāya mahyaṃ tubhyaṃ cidātmane || 34||"

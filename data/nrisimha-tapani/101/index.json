@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 101
+    },
     "number": 101,
     "text": "तदेतदृचाभ्युक्तम् ऋचो अक्षरे परमे व्योमन्यस्मिन्देवा अधिविश्वे निषेदुः । यस्तन्न वेद किमृचा करिष्यति य इत्तद्विदुस्त इमे समासत इति ॥ ९ ॥",
     "iast": "tadetadṛcābhyuktam ṛco akṣare parame vyomanyasmindevā adhiviśve niṣeduḥ | yastanna veda kimṛcā kariṣyati ya ittadvidusta ime samāsata iti || 9 ||"

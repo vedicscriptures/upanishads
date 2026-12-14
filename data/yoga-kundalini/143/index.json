@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 143
+    },
     "number": 143,
     "text": "कामेन विषयाकाङ्क्षी विषयात्काममोहितः ।\nद्वावेव संत्यजेन्नित्यं निरञ्जनमुपाश्रयेत् ॥ ३॥",
     "iast": "kāmena viṣayākāṅkṣī viṣayātkāmamohitaḥ |\ndvāveva saṃtyajennityaṃ nirañjanamupāśrayet || 3||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "समापय्य निद्रां सिजीर्णेऽल्पभोजी\nश्रमत्याज्यबाधे विविक्ते प्रदेशे ।\nसदा शीतनिस्तृष्ण एष प्रयत्नोऽथ\nवा प्राणरोधो निजाभ्यासमार्गात् ॥ २॥",
     "iast": "samāpayya nidrāṃ sijīrṇe'lpabhojī\nśramatyājyabādhe vivikte pradeśe |\nsadā śītanistṛṣṇa eṣa prayatno'tha\nvā prāṇarodho nijābhyāsamārgāt || 2||"

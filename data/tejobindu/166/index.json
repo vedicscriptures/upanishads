@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 166
+    },
     "number": 166,
     "text": "अहं ब्रह्मास्मि मन्त्रोऽयं सर्वव्याधीन्विनाशयेत् ।\nअहं ब्रह्मास्मि मन्त्रोऽयं सर्वशोकं विनाशयेत् ॥ ६५ ॥",
     "iast": "ahaṃ brahmāsmi mantro'yaṃ sarvavyādhīnvināśayet |\nahaṃ brahmāsmi mantro'yaṃ sarvaśokaṃ vināśayet || 65 ||"

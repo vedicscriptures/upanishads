@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 70
+    },
     "number": 70,
     "text": "यदानुध्यायते मन्त्रं गात्रकम्पोऽथ जायते ।\nआसनं पद्मकं बद्ध्वा यच्चान्यदपि रोचते ॥ १.७०॥",
     "iast": "yadānudhyāyate mantraṃ gātrakampo'tha jāyate |\nāsanaṃ padmakaṃ baddhvā yaccānyadapi rocate || 1.70||"

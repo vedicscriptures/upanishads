@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "दशलक्षणकं धर्ममनुतिष्ठन्समाहितः ।\nवेदान्तान्विधिवच्छ्रुत्वा संन्यस्तेदनृणो द्विजः ॥ २३॥",
     "iast": "daśalakṣaṇakaṃ dharmamanutiṣṭhansamāhitaḥ |\nvedāntānvidhivacchrutvā saṃnyastedanṛṇo dvijaḥ || 23||"

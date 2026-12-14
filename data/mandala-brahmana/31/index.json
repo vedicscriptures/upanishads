@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "उत्तरं त्वमनस्कम् ।\nतालुमूलोर्ध्वभागे महाज्योतिर्विद्यते ।\nतद्दर्शनादणिमादिसिद्धिः ॥४॥",
     "iast": "uttaraṃ tvamanaskam |\ntālumūlordhvabhāge mahājyotirvidyate |\ntaddarśanādaṇimādisiddhiḥ ||4||"

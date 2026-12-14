@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "अन्यैर्नानाविधैर्जीवैः शस्त्राग्निजलमारुतैः ।\nशरीरं पीड्यते तैस्तैश्चित्तं संक्षुभ्यते ततः ॥ २९॥",
     "iast": "anyairnānāvidhairjīvaiḥ śastrāgnijalamārutaiḥ |\nśarīraṃ pīḍyate taistaiścittaṃ saṃkṣubhyate tataḥ || 29||"

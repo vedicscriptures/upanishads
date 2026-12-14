@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "जन्मान्तशताभ्यस्ता मिथ्या संसारवासना ।\nसा चिराभ्यासयोगेन विना न क्षीयते क्वचित् ॥ १४॥",
     "iast": "janmāntaśatābhyastā mithyā saṃsāravāsanā |\nsā cirābhyāsayogena vinā na kṣīyate kvacit || 14||"

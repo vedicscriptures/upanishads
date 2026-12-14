@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kalagnirudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "॥ इति कालाग्निरुद्रोपनिषत्समाप्ता ॥",
     "iast": "|| iti kālāgnirudropaniṣatsamāptā ||"

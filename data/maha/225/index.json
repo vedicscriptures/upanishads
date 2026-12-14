@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 225
+    },
     "number": 225,
     "text": "लक्ष्यालक्ष्यमतिं त्यक्त्वा यस्तिष्ठेत्केवलात्मना ।\nशिव एव स्वयं साक्षादयं ब्रह्मविदुत्तमः ॥ ८५॥",
     "iast": "lakṣyālakṣyamatiṃ tyaktvā yastiṣṭhetkevalātmanā |\nśiva eva svayaṃ sākṣādayaṃ brahmaviduttamaḥ || 85||"

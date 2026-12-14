@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 349
+    },
     "number": 349,
     "text": "वामदक्षे निरुन्धन्ति प्रविशन्ति सुषुम्नया ।\nब्रह्मरन्ध्रं प्रविश्यान्तस्ते यान्ति परमां गतिम् ॥ ३४॥",
     "iast": "vāmadakṣe nirundhanti praviśanti suṣumnayā |\nbrahmarandhraṃ praviśyāntaste yānti paramāṃ gatim || 34||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 124
+    },
     "number": 124,
     "text": "अधश्च चुबुकं मूलं प्रयाति क्रमचारिता ।\nपुनः संवत्सराणां तु तृतीयादेव लीलया ॥ ३४॥",
     "iast": "adhaśca cubukaṃ mūlaṃ prayāti kramacāritā |\npunaḥ saṃvatsarāṇāṃ tu tṛtīyādeva līlayā || 34||"

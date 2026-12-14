@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 188
+    },
     "number": 188,
     "text": "द्रष्टा दृश्यवशाद्बद्धो दृश्याभावे विमुच्यते ।\nजगत्त्वमहमित्यादिसर्गात्मा दृश्यमुच्यते ॥ ४८॥",
     "iast": "draṣṭā dṛśyavaśādbaddho dṛśyābhāve vimucyate |\njagattvamahamityādisargātmā dṛśyamucyate || 48||"

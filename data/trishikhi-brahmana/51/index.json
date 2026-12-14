@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "ऊर्वोरुपरिवै धत्ते यदा पादतले उभे । पद्मासनं भवेदेतत्सर्वव्याधिविषापहम् ॥ ३९॥",
     "iast": "ūrvoruparivai dhatte yadā pādatale ubhe | padmāsanaṃ bhavedetatsarvavyādhiviṣāpaham || 39||"

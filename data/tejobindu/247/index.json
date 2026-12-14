@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 247
+    },
     "number": 247,
     "text": "अखिलात्मा ह्यमेयात्मा मानात्मा मानवर्जितः ।\nनित्यप्रत्यक्षरूपात्मा नित्यप्रत्यक्षनिर्णयः ॥ ७० ॥",
     "iast": "akhilātmā hyameyātmā mānātmā mānavarjitaḥ |\nnityapratyakṣarūpātmā nityapratyakṣanirṇayaḥ || 70 ||"

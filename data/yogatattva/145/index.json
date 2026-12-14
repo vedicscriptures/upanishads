@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 145
+    },
     "number": 145,
     "text": "निश्चितं त्वात्ममात्रेणावशिष्टं योगसेवयेत्युपनिषत् ॥ १४३ ॥",
     "iast": "niścitaṃ tvātmamātreṇāvaśiṣṭaṃ yogasevayetyupaniṣat || 143 ||"

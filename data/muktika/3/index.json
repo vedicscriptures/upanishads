@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "सनकाद्यैर्मुनिगणैर्वसिष्ठाद्यैः शुकादिभिः ।\nअन्यैर्भागवतैश्चापि स्तूयमानमहर्निशम् ॥ २॥",
     "iast": "sanakādyairmunigaṇairvasiṣṭhādyaiḥ śukādibhiḥ |\nanyairbhāgavataiścāpi stūyamānamaharniśam || 2||"

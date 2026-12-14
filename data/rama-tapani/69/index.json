@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 69
+    },
     "number": 69,
     "text": "दीर्घभाजि षडस्रे तु लिखेद्बीजं हृदादिभिः ।\nकोणपार्श्वे रमामाये तदग्रेऽनङ्गमालिखेत् ॥ ४३॥",
     "iast": "dīrghabhāji ṣaḍasre tu likhedbījaṃ hṛdādibhiḥ |\nkoṇapārśve ramāmāye tadagre'naṅgamālikhet || 43||"

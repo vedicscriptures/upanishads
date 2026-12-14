@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 123
+    },
     "number": 123,
     "text": "भस्मैव जीवयामास काश्यां पञ्च तदाभवन् ।\nदेवानपि तथाभूतान्मामप्येतादृशं पुरा ॥ ३॥",
     "iast": "bhasmaiva jīvayāmāsa kāśyāṃ pañca tadābhavan |\ndevānapi tathābhūtānmāmapyetādṛśaṃ purā || 3||"

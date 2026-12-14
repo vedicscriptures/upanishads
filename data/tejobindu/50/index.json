@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "निमिषार्धं न तिष्ठन्ति वृत्तिं ब्रह्ममयीं विना ।\nयथा तिष्ठन्ति ब्रह्माद्याः सनकाद्याः शुकादयः ॥ ४७ ॥",
     "iast": "nimiṣārdhaṃ na tiṣṭhanti vṛttiṃ brahmamayīṃ vinā |\nyathā tiṣṭhanti brahmādyāḥ sanakādyāḥ śukādayaḥ || 47 ||"

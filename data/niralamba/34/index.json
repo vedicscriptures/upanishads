@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "विद्वानिति च सर्वान्तरस्थस्वसंविद्रूपविद्विद्वान् ॥ ३२ ॥",
     "iast": "vidvāniti ca sarvāntarasthasvasaṃvidrūpavidvidvān || 32 ||"

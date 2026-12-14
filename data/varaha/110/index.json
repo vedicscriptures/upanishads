@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 110
+    },
     "number": 110,
     "text": "सर्वचिन्तां परित्यज्य सावधानेन चेतसा ।\nनाद एवानुसन्धेयो योगसाम्राज्यमिच्छता ॥ ८३॥",
     "iast": "sarvacintāṃ parityajya sāvadhānena cetasā |\nnāda evānusandheyo yogasāmrājyamicchatā || 83||"

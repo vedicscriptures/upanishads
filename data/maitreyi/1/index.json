@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "श्रुत्याचार्योपदेशेन मुनयो यत्पदं ययुः ।\nतत्स्वानुभूतिसंसिद्धं स्वमात्रं ब्रह्म भावये ॥",
     "iast": "śrutyācāryopadeśena munayo yatpadaṃ yayuḥ |\ntatsvānubhūtisaṃsiddhaṃ svamātraṃ brahma bhāvaye ||"

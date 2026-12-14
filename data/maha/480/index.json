@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 480
+    },
     "number": 480,
     "text": "द्रष्टृदर्शनदृश्यानि त्यक्त्वा वासनया सह ।\nदर्शनप्रत्ययाभासमात्मानं समुपास्महे ॥ १८॥",
     "iast": "draṣṭṛdarśanadṛśyāni tyaktvā vāsanayā saha |\ndarśanapratyayābhāsamātmānaṃ samupāsmahe || 18||"

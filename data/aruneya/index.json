@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "aruneya",
+        "veda": "Samaveda"
+    },
     "id": "aruneya",
     "title": "Aruneya Upanishad",
     "name": "आरुणेयोपनिषद्",

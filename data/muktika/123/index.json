@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 123
+    },
     "number": 123,
     "text": "वासनावेगवैचित्र्यात्स्वरूपं न जहाति तत् ।\nभ्रान्तं पश्यति दुर्दृष्टिः सर्वं मदवशादिव ॥ २.६०॥",
     "iast": "vāsanāvegavaicitryātsvarūpaṃ na jahāti tat |\nbhrāntaṃ paśyati durdṛṣṭiḥ sarvaṃ madavaśādiva || 2.60||"

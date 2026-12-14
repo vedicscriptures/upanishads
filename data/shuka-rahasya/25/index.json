@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "ॐ तत्त्वमसि ॥ ३ ॥",
     "iast": "oṃ tattvamasi || 3 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "नवम्यां तु महर्लोकं दशम्यां तु जनं व्रजेत् ।\nएकादश्यां तपोलोकं द्वादश्यां ब्रह्म शाश्वतम् ॥ १६ ॥",
     "iast": "navamyāṃ tu maharlokaṃ daśamyāṃ tu janaṃ vrajet |\nekādaśyāṃ tapolokaṃ dvādaśyāṃ brahma śāśvatam || 16 ||"

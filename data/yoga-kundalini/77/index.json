@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "प्रकृत्यष्टकरूपं च स्थानं गच्छति कुण्डली ।\nक्रोडीकृत्य शिवं याति क्रोडीकृत्य विलीयते ॥ ७४॥",
     "iast": "prakṛtyaṣṭakarūpaṃ ca sthānaṃ gacchati kuṇḍalī |\nkroḍīkṛtya śivaṃ yāti kroḍīkṛtya vilīyate || 74||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 376
+    },
     "number": 376,
     "text": "न विश्वतैजसः प्राज्ञो विराट्सूत्रात्मकेश्वरः ।\nन गमागमचेष्टा च न नष्टं न प्रयोजनम् ॥ १० ॥",
     "iast": "na viśvataijasaḥ prājño virāṭsūtrātmakeśvaraḥ |\nna gamāgamaceṣṭā ca na naṣṭaṃ na prayojanam || 10 ||"

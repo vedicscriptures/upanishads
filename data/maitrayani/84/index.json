@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 84
+    },
     "number": 84,
     "text": "अथ यथार्द्रैधाग्नेरभ्याहितस्य पृथग्धूमा निश्चरन्त्येवं वा\nएतस्य महतो\nभूतस्य निःश्वसितमेतद्यदृग्वेदो यजुर्वेदः सामवेदोऽथर्वाङ्गिरसा\nइतिहासः\nपुराणम्  विद्या उपनिषदः  श्लोकाः  सूत्राण्यनुव्याख्यानानि\nव्याख्यानान्यस्यैवैतानि विश्वा भूतानि ॥ ३२॥",
     "iast": "atha yathārdraidhāgnerabhyāhitasya pṛthagdhūmā niścarantyevaṃ vā\netasya mahato\nbhūtasya niḥśvasitametadyadṛgvedo yajurvedaḥ sāmavedo'tharvāṅgirasā\nitihāsaḥ\npurāṇam  vidyā upaniṣadaḥ  ślokāḥ  sūtrāṇyanuvyākhyānāni\nvyākhyānānyasyaivaitāni viśvā bhūtāni || 32||"

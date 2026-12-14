@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 53
+    },
     "number": 53,
     "text": "छन्दोऽस्य देवता रामः सीतापाणिपरिग्रहः ।\nआद्यो बीजं द्विठः शक्तिः कामेनाङ्गक्रिया मता ॥ ४२॥",
     "iast": "chando'sya devatā rāmaḥ sītāpāṇiparigrahaḥ |\nādyo bījaṃ dviṭhaḥ śaktiḥ kāmenāṅgakriyā matā || 42||"

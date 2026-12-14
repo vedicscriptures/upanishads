@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "देवमनुष्याद्युपासनाकामसङ्कल्पो बन्धः ॥ २२ ॥",
     "iast": "devamanuṣyādyupāsanākāmasaṅkalpo bandhaḥ || 22 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "स एतं देवयानं पन्थानमासाद्याग्निलोकमागच्छति स वायुलोकं स वरुणलोकं स आदित्यलोकं स इन्द्रलोकं स प्रजापतिलोकं स ब्रह्मलोकं तस्य ह वा एतस्य ब्रह्मलोकस्यारोहृदो मुहूर्तॊऽन्वेष्टिहा विरजा नदील्यो वृक्षः सालज्यं संस्थानमपराजितमायतनमिन्द्रप्रजापती द्वारगोपौ । विभुप्रमितं विचक्षणाऽऽसन्द्यमितौजाः पर्यङ्कः प्रिया च मानसी प्रतिरूपा च चाक्षुषी पुष्पाण्यावयतौ वै च जगान्यम्बाश्चाम्बावयवीश्चाप्सरसः । अम्बया नद्यस्तमित्थंविदागच्छति तं ब्रह्मा हाभिधावत मम यशसा विजरां वा अयं नदीं प्रापन्न वा अयं जरयिष्यतीति ॥ ३ ॥",
     "iast": "sa etaṃ devayānaṃ panthānamāsādyāgnilokamāgacchati sa vāyulokaṃ sa varuṇalokaṃ sa ādityalokaṃ sa indralokaṃ sa prajāpatilokaṃ sa brahmalokaṃ tasya ha vā etasya brahmalokasyārohṛdo muhūrtò'nveṣṭihā virajā nadīlyo vṛkṣaḥ sālajyaṃ saṃsthānamaparājitamāyatanamindraprajāpatī dvāragopau | vibhupramitaṃ vicakṣaṇā''sandyamitaujāḥ paryaṅkaḥ priyā ca mānasī pratirūpā ca cākṣuṣī puṣpāṇyāvayatau vai ca jagānyambāścāmbāvayavīścāpsarasaḥ | ambayā nadyastamitthaṃvidāgacchati taṃ brahmā hābhidhāvata mama yaśasā vijarāṃ vā ayaṃ nadīṃ prāpanna vā ayaṃ jarayiṣyatīti || 3 ||"

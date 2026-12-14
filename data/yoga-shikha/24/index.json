@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "ज्ञानं चेदीदृशं ज्ञातमज्ञानं कीदृशं पुनः ।\nज्ञाननिष्ठो विरक्तोऽपि धर्मज्ञो विजितेन्द्रियः ॥ २४॥",
     "iast": "jñānaṃ cedīdṛśaṃ jñātamajñānaṃ kīdṛśaṃ punaḥ |\njñānaniṣṭho virakto'pi dharmajño vijitendriyaḥ || 24||"

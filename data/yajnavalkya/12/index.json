@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "प्रमादिनो बहिश्चित्ताः पिशुनाः कलहोत्सुकाः ।\nसंन्यासिनोऽपि दृश्यन्ते देवसंदूषिताशयाः ॥ ११ ॥",
     "iast": "pramādino bahiścittāḥ piśunāḥ kalahotsukāḥ |\nsaṃnyāsino'pi dṛśyante devasaṃdūṣitāśayāḥ || 11 ||"

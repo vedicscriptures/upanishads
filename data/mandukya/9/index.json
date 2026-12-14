@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandukya",
+        "veda": "Atharvaveda",
+        "unit": "mantra",
+        "passage": 9
+    },
     "number": 9,
     "text": "जागरितस्थानो वैश्वानरोऽकारः प्रथमा मात्राऽऽप्तेरादिमत्त्वाद्\nवाऽऽप्नोति ह वै सर्वान् कामानादिश्च भवति य एवं वेद ॥ ९॥",
     "iast": "jāgaritasthāno vaiśvānaro'kāraḥ prathamā mātrā''pterādimattvād\nvā''pnoti ha vai sarvān kāmānādiśca bhavati ya evaṃ veda || 9||"

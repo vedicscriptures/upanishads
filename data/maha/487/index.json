@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 487
+    },
     "number": 487,
     "text": "येषां निमेषणामेषौ जगतः प्रलयोदयौ ।\nतादृशाः पुरुषा यान्ति मादृशां गणनैव का ॥ २५॥",
     "iast": "yeṣāṃ nimeṣaṇāmeṣau jagataḥ pralayodayau |\ntādṛśāḥ puruṣā yānti mādṛśāṃ gaṇanaiva kā || 25||"

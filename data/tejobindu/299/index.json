@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 299
+    },
     "number": 299,
     "text": "सर्वं ब्रह्मेति नास्त्येव ब्रह्म इत्यपि नास्ति हि ।\nचिदित्येवेति नास्त्येव चिदहंभाषणं न हि ॥ ३९ ॥",
     "iast": "sarvaṃ brahmeti nāstyeva brahma ityapi nāsti hi |\ncidityeveti nāstyeva cidahaṃbhāṣaṇaṃ na hi || 39 ||"

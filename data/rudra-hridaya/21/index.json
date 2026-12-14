@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "रुद्रो दिवा उमा रात्रिस्तस्मै तस्यै नमो नमः ।\nरुद्रो यज्ञ उमा वेदिस्तस्मै तस्यै नमो नमः ॥ २०॥",
     "iast": "rudro divā umā rātristasmai tasyai namo namaḥ |\nrudro yajña umā vedistasmai tasyai namo namaḥ || 20||"

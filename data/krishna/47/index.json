@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "स एष सर्वात्मकः ।",
     "iast": "sa eṣa sarvātmakaḥ |"

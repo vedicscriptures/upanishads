@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shvetashvatara",
+        "veda": "Krishna Yajurveda",
+        "unit": "mantra",
+        "passage": 82,
+        "adhyaya": 5,
+        "number_in_adhyaya": 6
+    },
     "number": 82,
     "adhyaya": 5,
     "number_in_adhyaya": 6,

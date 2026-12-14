@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 195
+    },
     "number": 195,
     "text": "अनुज्ञाप्य गुरूंश्चैव चरेद्धि पृथिवीमिमाम् ।\nत्यक्तसङ्गो जितक्रोधो लघ्वाहारो जितेन्द्रियः ॥ २९॥",
     "iast": "anujñāpya gurūṃścaiva careddhi pṛthivīmimām |\ntyaktasaṅgo jitakrodho laghvāhāro jitendriyaḥ || 29||"

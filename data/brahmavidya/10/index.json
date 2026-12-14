@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "शिखा तु दीपसंकाशा तस्मिन्नुपरि वर्तते । अर्धमात्र तथा ज्ञेया प्रणवस्योपरि स्थिता ॥ ९ ॥",
     "iast": "śikhā tu dīpasaṃkāśā tasminnupari vartate | ardhamātra tathā jñeyā praṇavasyopari sthitā || 9 ||"

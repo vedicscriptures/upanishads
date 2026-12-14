@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "त्रिदण्डं कमण्डलुं शिक्यं पात्रं जलपवित्रं शिखां यज्ञोपवीतं च इत्येतत्सर्वं भूःस्वाहेत्यप्सु परित्यज्यात्मानमन्विच्छेत् ॥ ११ ॥",
     "iast": "tridaṇḍaṃ kamaṇḍaluṃ śikyaṃ pātraṃ jalapavitraṃ śikhāṃ yajñopavītaṃ ca ityetatsarvaṃ bhūḥsvāhetyapsu parityajyātmānamanvicchet || 11 ||"

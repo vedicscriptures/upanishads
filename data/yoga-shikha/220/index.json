@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 220
+    },
     "number": 220,
     "text": "अस्थूलमनणुह्रस्वमदीर्घमजमव्ययम् ।\nअशब्दमस्पर्शरूपमचक्षुःश्रोत्रनामकम् ॥ १९॥",
     "iast": "asthūlamanaṇuhrasvamadīrghamajamavyayam |\naśabdamasparśarūpamacakṣuḥśrotranāmakam || 19||"

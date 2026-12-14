@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 156
+    },
     "number": 156,
     "text": "क्षेत्रेऽस्मिन् योऽर्चयेत् भक्त्या मन्त्रेणानेन मां शिव ।\nब्रह्महत्याऽऽदिपापेभ्यो मोक्षयिष्यामि मा शुचः ॥ १४ ॥",
     "iast": "kṣetre'smin yo'rcayet bhaktyā mantreṇānena māṃ śiva |\nbrahmahatyā''dipāpebhyo mokṣayiṣyāmi mā śucaḥ || 14 ||"

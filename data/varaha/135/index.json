@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 135
+    },
     "number": 135,
     "text": "उत्पाद्यमाना रागाद्या विवेकज्ञानवह्निना ।\nयदा तदैव दह्यन्ते कुतस्तेषां प्ररोहणम् ॥ २४॥",
     "iast": "utpādyamānā rāgādyā vivekajñānavahninā |\nyadā tadaiva dahyante kutasteṣāṃ prarohaṇam || 24||"

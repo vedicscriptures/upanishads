@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "ॐ वाङ्मे मनसि प्रतिष्ठिता । मनो मे वाचि प्रतिष्ठितम् । आविरावीर्म एधि । वेदस्य मा आणीस्थः । श्रुतं मे माप्रहासीः ।\nअनेनाधीतेनाहोरात्रान्सन्दधामि । ऋतं वदिष्यामि। सत्यं वदिष्यामि । तन्मामवतु । तद्वक्तारमवतु । अवतु मामवतुवक्तारम् ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
     "iast": "oṃ vāṅme manasi pratiṣṭhitā | mano me vāci pratiṣṭhitam | āvirāvīrma edhi | vedasya mā āṇīsthaḥ | śrutaṃ me māprahāsīḥ |\nanenādhītenāhorātrānsandadhāmi | ṛtaṃ vadiṣyāmi| satyaṃ vadiṣyāmi | tanmāmavatu | tadvaktāramavatu | avatu māmavatuvaktāram ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||"

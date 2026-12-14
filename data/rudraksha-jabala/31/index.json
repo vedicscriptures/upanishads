@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "पञ्चवक्त्रं तु रुद्राक्षं पञ्चब्रह्मस्वरूपकम् ।\nपञ्चवक्त्रः स्वयं ब्रह्म पुंहत्यां च व्यपोहति ॥ ५॥",
     "iast": "pañcavaktraṃ tu rudrākṣaṃ pañcabrahmasvarūpakam |\npañcavaktraḥ svayaṃ brahma puṃhatyāṃ ca vyapohati || 5||"

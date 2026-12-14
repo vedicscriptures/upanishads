@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "नवमं परित्यज्य दशममेवाभ्यसेत् ॥ १७ ॥",
     "iast": "navamaṃ parityajya daśamamevābhyaset || 17 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "मोक्षो मेऽस्त्विति चिन्तान्तर्जाता चेदुत्थितं मनः ।\nमननोत्थे मनस्यैष बन्धः सांसारिको दृढः ॥ 24॥",
     "iast": "mokṣo me'stviti cintāntarjātā cedutthitaṃ manaḥ |\nmananotthe manasyaiṣa bandhaḥ sāṃsāriko dṛḍhaḥ || 24||"

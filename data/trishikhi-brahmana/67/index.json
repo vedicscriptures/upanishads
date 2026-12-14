@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 67
+    },
     "number": 67,
     "text": "देहस्थमनिलं देहसमुद्भूतेन वह्निना । न्यूनं समं वा योगेन कुर्वन्ब्रह्मविदिष्यते ॥ ५५॥",
     "iast": "dehasthamanilaṃ dehasamudbhūtena vahninā | nyūnaṃ samaṃ vā yogena kurvanbrahmavidiṣyate || 55||"

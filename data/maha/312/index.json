@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 312
+    },
     "number": 312,
     "text": "जीवन्मुक्ता न मज्जन्ति सुखदुःखरसस्थिते ।\nप्रकृतेनाथ कार्येण किंचित्कुर्वन्ति वा न वा ॥ ३७॥",
     "iast": "jīvanmuktā na majjanti sukhaduḥkharasasthite |\nprakṛtenātha kāryeṇa kiṃcitkurvanti vā na vā || 37||"

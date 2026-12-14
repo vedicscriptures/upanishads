@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "एक एव चरेन्नित्यं सिद्ध्यर्थमसहायकः ।\nसिद्धिमेकस्य पश्यन्हि न जहाति न हीयते ॥ ५३॥",
     "iast": "eka eva carennityaṃ siddhyarthamasahāyakaḥ |\nsiddhimekasya paśyanhi na jahāti na hīyate || 53||"

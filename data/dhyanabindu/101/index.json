@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 101
+    },
     "number": 101,
     "text": "यदेशानदले विश्रमते तदीशानदलं वैडूर्यवर्णं तदा दानादिकृपामतिर्भवति ॥ ९३-९ ॥",
     "iast": "yadeśānadale viśramate tadīśānadalaṃ vaiḍūryavarṇaṃ tadā dānādikṛpāmatirbhavati || 93-9 ||"

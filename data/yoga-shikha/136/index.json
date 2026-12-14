@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 136
+    },
     "number": 136,
     "text": "लयात्संप्राप्यते सौख्यं स्वात्मानदं परं पदम् ।\nयोनिमध्ये महाक्षेत्रे जपाबन्धूकसंनिभम् ॥ १३६॥",
     "iast": "layātsaṃprāpyate saukhyaṃ svātmānadaṃ paraṃ padam |\nyonimadhye mahākṣetre japābandhūkasaṃnibham || 136||"

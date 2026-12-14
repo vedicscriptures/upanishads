@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "बुद्धेरेव गुणावेतौ न तु नित्यस्य वस्तुनः ।\nअतस्तौ मायया क्लृप्तौ बन्धमोक्षौ न चात्मनि ॥ २९॥",
     "iast": "buddhereva guṇāvetau na tu nityasya vastunaḥ |\natastau māyayā klṛptau bandhamokṣau na cātmani || 29||"

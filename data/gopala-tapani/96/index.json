@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 96
+    },
     "number": 96,
     "text": "ॐ योऽसौ ब्रह्म परं वै ब्रह्म ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ १५॥",
     "iast": "oṃ yo'sau brahma paraṃ vai brahma oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 15||"

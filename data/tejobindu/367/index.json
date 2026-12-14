@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 367
+    },
     "number": 367,
     "text": "ऋभुः॥सर्वं सच्चिन्मयं विद्धि सर्वं सच्चिन्मयं ततम् ।\nसच्चिदानन्दमद्वैतं सच्चिदानन्दमद्वयम् ॥ १ ॥",
     "iast": "ṛbhuḥ||sarvaṃ saccinmayaṃ viddhi sarvaṃ saccinmayaṃ tatam |\nsaccidānandamadvaitaṃ saccidānandamadvayam || 1 ||"

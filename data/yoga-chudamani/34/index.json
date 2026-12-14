@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "अजपानाम गायत्री योगिनां मोक्षदा सदा ।\nअस्याः सङ्कल्पमात्रेण सर्वपापैः प्रमुच्यते ॥ ३३॥",
     "iast": "ajapānāma gāyatrī yogināṃ mokṣadā sadā |\nasyāḥ saṅkalpamātreṇa sarvapāpaiḥ pramucyate || 33||"

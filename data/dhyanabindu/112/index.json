@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 112
+    },
     "number": 112,
     "text": "द्विसप्ततिसहस्राणि नाडीमार्गेषु वर्तते ।\nअष्टाविंशतिकोटीषु रोमकूपेषु संस्थिताः ॥ ९८ ॥",
     "iast": "dvisaptatisahasrāṇi nāḍīmārgeṣu vartate |\naṣṭāviṃśatikoṭīṣu romakūpeṣu saṃsthitāḥ || 98 ||"

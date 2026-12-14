@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "धातुबद्धं महारोगं पापमन्दिरमध्रुवम् ।\nविकाराकारविस्तीर्णं स्पृष्ट्वा स्नानं विधीयते ॥ ५ ॥",
     "iast": "dhātubaddhaṃ mahārogaṃ pāpamandiramadhruvam |\nvikārākāravistīrṇaṃ spṛṣṭvā snānaṃ vidhīyate || 5 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "सूर्योज्जायी शीतली च भस्त्री चैव चतुर्थिका ।\nभेदैरेव समं कुम्भो यः स्यात्सहितकुम्भकः ॥ २१॥",
     "iast": "sūryojjāyī śītalī ca bhastrī caiva caturthikā |\nbhedaireva samaṃ kumbho yaḥ syātsahitakumbhakaḥ || 21||"

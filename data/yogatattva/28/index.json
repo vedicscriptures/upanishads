@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "दीर्घप्रणवसन्धानं सिद्धान्तश्रवणं परम् ।\nवज्रोली चामरोली च सहजोली त्रिधा मता ॥ २७ ॥",
     "iast": "dīrghapraṇavasandhānaṃ siddhāntaśravaṇaṃ param |\nvajrolī cāmarolī ca sahajolī tridhā matā || 27 ||"

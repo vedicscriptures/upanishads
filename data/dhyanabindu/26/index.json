@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "अष्टपत्रं तु हृत्पद्मं द्वात्रिंशत्केसरान्वितम् ।\nतस्य मध्ये स्थितो भानुर्भानुमध्यगतः शशी ॥ २६ ॥",
     "iast": "aṣṭapatraṃ tu hṛtpadmaṃ dvātriṃśatkesarānvitam |\ntasya madhye sthito bhānurbhānumadhyagataḥ śaśī || 26 ||"

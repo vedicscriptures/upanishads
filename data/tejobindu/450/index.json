@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 450
+    },
     "number": 450,
     "text": "ज्वालावह्निः शीतलश्चेदस्तिरूपमिदं जगत् ।\nज्वालाग्निमण्डले पद्मवृद्धिश्चेज्जगदस्त्विदम् ॥ ८४ ॥",
     "iast": "jvālāvahniḥ śītalaścedastirūpamidaṃ jagat |\njvālāgnimaṇḍale padmavṛddhiścejjagadastvidam || 84 ||"

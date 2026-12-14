@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 68
+    },
     "number": 68,
     "text": "त्रयोदशार्ण ऋष्यादि पूर्ववत्सर्वकामदः ।\nपदद्वयद्विरावृत्तेरङ्गं ध्यानं दशार्णवत् ॥ ५७॥",
     "iast": "trayodaśārṇa ṛṣyādi pūrvavatsarvakāmadaḥ |\npadadvayadvirāvṛtteraṅgaṃ dhyānaṃ daśārṇavat || 57||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 204
+    },
     "number": 204,
     "text": "मत्त ऐरावतो बद्धः सर्षपीकोणकोटरे ।\nमशकेन कृतं युद्धं सिंहौघैरेणुकोटरे ॥ ६४॥",
     "iast": "matta airāvato baddhaḥ sarṣapīkoṇakoṭare |\nmaśakena kṛtaṃ yuddhaṃ siṃhaughaireṇukoṭare || 64||"

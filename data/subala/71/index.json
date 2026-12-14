@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 71
+    },
     "number": 71,
     "text": "एवमेतान् लोकानात्मनि प्रतिष्ठितान्वेदात्मैव स भवतीत्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥ २ ॥",
     "iast": "evametān lokānātmani pratiṣṭhitānvedātmaiva sa bhavatītyetannirvāṇānuśāsanamiti vedānuśāsanamiti vedānuśāsanam || 2 ||"

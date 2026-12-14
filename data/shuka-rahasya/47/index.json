@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "कार्योपाधिरयं जीवः कारणोपाधिरीश्वरः । कार्यकारणतां हित्वा पूर्णबोधोऽवशिष्यते ॥ ४२ ॥",
     "iast": "kāryopādhirayaṃ jīvaḥ kāraṇopādhirīśvaraḥ | kāryakāraṇatāṃ hitvā pūrṇabodho'vaśiṣyate || 42 ||"

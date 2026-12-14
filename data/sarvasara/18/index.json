@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarvasara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "अप्राणो ह्यमनाः शुभ्रो बुद्ध्यादीनां हि सर्वदा । साक्ष्यहं सर्वदा नित्यश्चिन्मात्रोऽहं न संशयः ॥ १७ ॥",
     "iast": "aprāṇo hyamanāḥ śubhro buddhyādīnāṃ hi sarvadā | sākṣyahaṃ sarvadā nityaścinmātro'haṃ na saṃśayaḥ || 17 ||"

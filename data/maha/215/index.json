@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 215
+    },
     "number": 215,
     "text": "तस्मान्मुमुक्षिभिर्नैव मतिर्जीवेशवादयोः ।\nकार्या किंतु ब्रह्मतत्त्वं निश्चलेन विचार्यताम् ॥ ७५॥",
     "iast": "tasmānmumukṣibhirnaiva matirjīveśavādayoḥ |\nkāryā kiṃtu brahmatattvaṃ niścalena vicāryatām || 75||"

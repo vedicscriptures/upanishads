@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "तदेके प्राजापत्यामेवेष्टिं कुर्वन्ति । अथ वा न कुर्यादाग्नेय्यामेव कुर्यात् । अग्निर्हि प्राणः । प्राणमेवैतया करोति । त्रैधातवीयामेव कुर्यात् । एतयैव त्रयो धातवो यदुत सत्त्वं रजस्तम इति । अयं ते योनिर्ऋत्विजो यतो जातो अरोचथाः । तं जानन्नग्न आरोहाथानो वर्धया रयिमित्यनेन मन्त्रेणाग्निमाजिघ्रेत् । एष वा अग्नेर्योनिर्यः प्राणं गच्छ स्वां योनिं गच्छ स्वाहेत्येवमेवैतदाह ॥ २ ॥",
     "iast": "tadeke prājāpatyāmeveṣṭiṃ kurvanti | atha vā na kuryādāgneyyāmeva kuryāt | agnirhi prāṇaḥ | prāṇamevaitayā karoti | traidhātavīyāmeva kuryāt | etayaiva trayo dhātavo yaduta sattvaṃ rajastama iti | ayaṃ te yonirṛtvijo yato jāto arocathāḥ | taṃ jānannagna ārohāthāno vardhayā rayimityanena mantreṇāgnimājighret | eṣa vā agneryoniryaḥ prāṇaṃ gaccha svāṃ yoniṃ gaccha svāhetyevamevaitadāha || 2 ||"

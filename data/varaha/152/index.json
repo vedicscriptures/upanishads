@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 152
+    },
     "number": 152,
     "text": "परप्रयुक्तेन चिरं प्रत्ययेनावबोधनम् ।\nपदार्थभावनानाम षष्ठी भवति भूमिका ॥ ९॥",
     "iast": "paraprayuktena ciraṃ pratyayenāvabodhanam |\npadārthabhāvanānāma ṣaṣṭhī bhavati bhūmikā || 9||"

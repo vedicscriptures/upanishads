@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "सहस्रदलसङ्ख्यातं ब्रह्मरन्ध्रे महापथि ।\nआधारं प्रथमं चक्रं स्वाधिष्ठानं द्वितीयकम् ॥ ६॥",
     "iast": "sahasradalasaṅkhyātaṃ brahmarandhre mahāpathi |\nādhāraṃ prathamaṃ cakraṃ svādhiṣṭhānaṃ dvitīyakam || 6||"

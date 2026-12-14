@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "देहावसानसमये चित्ते यद्यद्विभावयेत् ।\nतत्तदेव भवेज्जीव इत्येवं जन्मकारणम् ॥ ३१॥",
     "iast": "dehāvasānasamaye citte yadyadvibhāvayet |\ntattadeva bhavejjīva ityevaṃ janmakāraṇam || 31||"

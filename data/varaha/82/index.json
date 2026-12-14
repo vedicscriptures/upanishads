@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 82
+    },
     "number": 82,
     "text": "अद्वितीयब्रह्मतत्त्वं न जानन्ति यथा तथा ।\nभ्रान्ता एवाखिलास्तेषां क्व मुक्तिः क्वेह वा सुखम् ॥ ५७॥",
     "iast": "advitīyabrahmatattvaṃ na jānanti yathā tathā |\nbhrāntā evākhilāsteṣāṃ kva muktiḥ kveha vā sukham || 57||"

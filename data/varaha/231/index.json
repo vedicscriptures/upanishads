@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 231
+    },
     "number": 231,
     "text": "सर्वासामेव नाडीनामेष बन्धः प्रकीर्तितः ।\nबन्धस्यास्य प्रसादेन स्फुटीभवति देवता ॥ ४२॥",
     "iast": "sarvāsāmeva nāḍīnāmeṣa bandhaḥ prakīrtitaḥ |\nbandhasyāsya prasādena sphuṭībhavati devatā || 42||"

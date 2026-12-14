@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 161
+    },
     "number": 161,
     "text": "शब्दैरुच्चावचैर्नीचैर्भाषितोऽपि न लिप्यते ।\nविश्वश्च तैजसश्चैव प्राज्ञश्चेति च ते त्रयः ॥ २१॥",
     "iast": "śabdairuccāvacairnīcairbhāṣito'pi na lipyate |\nviśvaśca taijasaścaiva prājñaśceti ca te trayaḥ || 21||"

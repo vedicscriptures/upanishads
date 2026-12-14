@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 63
+    },
     "number": 63,
     "text": "नासाग्रे वायुविजयं भवति । नाभिमध्ये सर्वरोगविनाशः । पादाङ्गुष्ठधारणाच्छरीरलघुता भवति । रसनाद्वायुमाकृष्य यः पिबेत्सतततं नरः । श्रमदाहौ तु न स्यातां नश्यन्ति व्याधयस्तथा ॥ १.७.४५॥",
     "iast": "nāsāgre vāyuvijayaṃ bhavati | nābhimadhye sarvarogavināśaḥ | pādāṅguṣṭhadhāraṇāccharīralaghutā bhavati | rasanādvāyumākṛṣya yaḥ pibetsatatataṃ naraḥ | śramadāhau tu na syātāṃ naśyanti vyādhayastathā || 1.7.45||"

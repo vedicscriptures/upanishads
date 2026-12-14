@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "श्रोतुर्देहेन्द्रियातीतं वस्त्वत्र त्वंपदेरितम् । एकता ग्राह्यतेऽसीति तदैक्यमनुभूयताम् ॥ ३६ ॥",
     "iast": "śroturdehendriyātītaṃ vastvatra tvaṃpaderitam | ekatā grāhyate'sīti tadaikyamanubhūyatām || 36 ||"

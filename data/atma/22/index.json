@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "उपाधिनाशाद्ब्रह्मैव सद्ब्रह्माप्येति निर्द्वयम् ।\nशैलूषो वेषसद्भावाभावयोश्च यथा पुमान् ॥ २१॥",
     "iast": "upādhināśādbrahmaiva sadbrahmāpyeti nirdvayam |\nśailūṣo veṣasadbhāvābhāvayośca yathā pumān || 21||"

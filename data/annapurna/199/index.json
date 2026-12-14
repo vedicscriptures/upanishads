@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 199
+    },
     "number": 199,
     "text": "सत्तासामान्यपर्यन्ते यत्तत्कलनयोज्झितम् ।\nपदमाद्यमनाद्यन्तं तस्य बीजं न विद्यते ॥ 68॥",
     "iast": "sattāsāmānyaparyante yattatkalanayojjhitam |\npadamādyamanādyantaṃ tasya bījaṃ na vidyate || 68||"

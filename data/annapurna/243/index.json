@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 243
+    },
     "number": 243,
     "text": "एतावदेवाविद्यात्वं नेदं ब्रह्मेति निश्चयः ।\nएष एव क्षयस्तस्या ब्रह्मेदमिति निश्चयः ॥ 19॥",
     "iast": "etāvadevāvidyātvaṃ nedaṃ brahmeti niścayaḥ |\neṣa eva kṣayastasyā brahmedamiti niścayaḥ || 19||"

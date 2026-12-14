@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 451
+    },
     "number": 451,
     "text": "संसाराम्बुनिधावस्मिन्वासनाम्बुपरिप्लुते ।\nये प्रज्ञानावमारूढास्ते तीर्णाः पण्डिताः परे ॥ १७६॥",
     "iast": "saṃsārāmbunidhāvasminvāsanāmbupariplute |\nye prajñānāvamārūḍhāste tīrṇāḥ paṇḍitāḥ pare || 176||"

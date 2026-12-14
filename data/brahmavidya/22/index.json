@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "स्वप्रकाशचिदानन्दं स हंस इति गीयते । रेचकं पूरकं मुक्त्वा कुम्भकेन स्थितः सुधीः  ॥ २१ ॥",
     "iast": "svaprakāśacidānandaṃ sa haṃsa iti gīyate | recakaṃ pūrakaṃ muktvā kumbhakena sthitaḥ sudhīḥ  || 21 ||"

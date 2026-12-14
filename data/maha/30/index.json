@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "केवलं सुसमः स्वच्छो मौनी मुदितमानसः ।\nसंपूर्ण इव शीतांशुरतिष्ठदमलः शुकः ॥ २७॥",
     "iast": "kevalaṃ susamaḥ svaccho maunī muditamānasaḥ |\nsaṃpūrṇa iva śītāṃśuratiṣṭhadamalaḥ śukaḥ || 27||"

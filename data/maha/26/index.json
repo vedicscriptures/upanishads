@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "ततः प्रवेशयामास जनकः शुकमङ्गणे ।\nतत्राहानि स सप्तैव तथैवावसदुन्मनाः ॥ २३॥",
     "iast": "tataḥ praveśayāmāsa janakaḥ śukamaṅgaṇe |\ntatrāhāni sa saptaiva tathaivāvasadunmanāḥ || 23||"

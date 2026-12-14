@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "अशनायापिपासाशोकमोहजरामरणानीति षडूर्मयः ॥७॥",
     "iast": "aśanāyāpipāsāśokamohajarāmaraṇānīti ṣaḍūrmayaḥ ||7||"

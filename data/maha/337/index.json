@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 337
+    },
     "number": 337,
     "text": "मननं त्यजतो नित्यं किंचित्परिणतं मनः ।\nदृश्यं सन्त्यजतो हेयमुपादेयमुपेयुषः ॥ ६२॥",
     "iast": "mananaṃ tyajato nityaṃ kiṃcitpariṇataṃ manaḥ |\ndṛśyaṃ santyajato heyamupādeyamupeyuṣaḥ || 62||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "तस्मादन्योन्यमाश्रित्य ह्योतं प्रोतमनुक्रमात् । पञ्चभूतमयी भूमिः सा चेतनसमन्विता ॥ ४॥",
     "iast": "tasmādanyonyamāśritya hyotaṃ protamanukramāt | pañcabhūtamayī bhūmiḥ sā cetanasamanvitā || 4||"

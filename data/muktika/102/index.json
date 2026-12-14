@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 102
+    },
     "number": 102,
     "text": "मनसोऽभ्युदयो नाशो मनोनाशो महोदयः ।\nज्ञमनो नाशमभ्येति मनो ज्ञस्य हि शृङ्खला ॥ ३९॥",
     "iast": "manaso'bhyudayo nāśo manonāśo mahodayaḥ |\njñamano nāśamabhyeti mano jñasya hi śṛṅkhalā || 39||"

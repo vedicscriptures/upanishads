@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "ऋषयः ऊचुः ।\nकथं सारस्वतप्राप्तिः केन ध्यानेन सुव्रत ।\nमहासरस्वती येन तुष्टा भगवती वद ॥ १.३ ॥",
     "iast": "ṛṣayaḥ ūcuḥ |\nkathaṃ sārasvataprāptiḥ kena dhyānena suvrata |\nmahāsarasvatī yena tuṣṭā bhagavatī vada || 1.3 ||"

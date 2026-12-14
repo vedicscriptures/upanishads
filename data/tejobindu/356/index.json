@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 356
+    },
     "number": 356,
     "text": "देहोऽहमिति सङ्कल्पो महापापमिति स्फुटम् ।\nदेहोऽहमिति या बुद्धिस्तृष्णा दोषामयः किल ॥ ९६ ॥",
     "iast": "deho'hamiti saṅkalpo mahāpāpamiti sphuṭam |\ndeho'hamiti yā buddhistṛṣṇā doṣāmayaḥ kila || 96 ||"

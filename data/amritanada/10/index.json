@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "किल्बिषं हि क्षयं नीत्वा रुचिरं चैव चिन्तयेत् ॥ ९ ॥",
     "iast": "kilbiṣaṃ hi kṣayaṃ nītvā ruciraṃ caiva cintayet || 9 ||"

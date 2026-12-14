@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 343
+    },
     "number": 343,
     "text": "बन्धमोक्षविभागं च ज्ञानविज्ञानरूपकम् ।\nबोधाबोधस्वरूपं वा द्वैताद्वैतादिभाषणम् ॥ ८३ ॥",
     "iast": "bandhamokṣavibhāgaṃ ca jñānavijñānarūpakam |\nbodhābodhasvarūpaṃ vā dvaitādvaitādibhāṣaṇam || 83 ||"

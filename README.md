@@ -16,6 +16,8 @@ The [translation source index](TRANSLATION_SOURCES.md) links the API identifiers
 
 This repository holds the Sanskrit texts used by the [Vedic Scriptures Upanishads API](https://vedicscriptures.github.io/upanishads/). Each work has metadata at `data/<work>/index.json` and one JSON file per passage at `data/<work>/<passage>/index.json`. The order of works is stored in `catalog.json`.
 
+The `reference` identifies the Upanishad and its Veda. For passages, it also gives the continuous passage number and the edition’s available subdivisions and local numbers.
+
 See the [edition table for positions 10–108](#editions-for-catalogue-positions-10108) for record counts and Vedic affiliations.
 
 ## Isha Upanishad

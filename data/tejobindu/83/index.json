@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "आकाशो भूर्जलं वायुरग्निर्ब्रह्मा हरिः शिवः ।\nयत्किञ्चिद्यन्न किञ्चिच्च सर्वं चिन्मात्रमेव हि ॥ २७ ॥",
     "iast": "ākāśo bhūrjalaṃ vāyuragnirbrahmā hariḥ śivaḥ |\nyatkiñcidyanna kiñcicca sarvaṃ cinmātrameva hi || 27 ||"

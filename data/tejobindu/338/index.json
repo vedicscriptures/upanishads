@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 338
+    },
     "number": 338,
     "text": "गुरुशिष्योपदेशादिरादिरन्तं शमं शुभम् ।\nभूतं भव्यं वर्तमानं लक्ष्यं लक्षणमद्वयम् ॥ ७८ ॥",
     "iast": "guruśiṣyopadeśādirādirantaṃ śamaṃ śubham |\nbhūtaṃ bhavyaṃ vartamānaṃ lakṣyaṃ lakṣaṇamadvayam || 78 ||"

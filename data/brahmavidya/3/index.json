@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "ओमित्येकाक्षरं ब्रह्म यदुक्तं ब्रह्मवादिभिः । शरीरं तस्य वक्ष्यामि स्थानं कालत्रयं तथा ॥ २ ॥",
     "iast": "omityekākṣaraṃ brahma yaduktaṃ brahmavādibhiḥ | śarīraṃ tasya vakṣyāmi sthānaṃ kālatrayaṃ tathā || 2 ||"

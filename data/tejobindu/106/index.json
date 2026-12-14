@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 106
+    },
     "number": 106,
     "text": "केवलाकाररूपोऽस्मि शुद्धरूपोऽस्म्यहं सदा ।\nकेवलं ज्ञानरूपोऽस्मि केवलं प्रियमस्म्यहम् ॥ ५ ॥",
     "iast": "kevalākārarūpo'smi śuddharūpo'smyahaṃ sadā |\nkevalaṃ jñānarūpo'smi kevalaṃ priyamasmyaham || 5 ||"

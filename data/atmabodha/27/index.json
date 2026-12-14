@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "विषयानन्दवाञ्छा मे मा भूदानन्दरूपतः। दारिद्र्याशा यथा नास्ति संपन्नस्य तथा मम ॥ १६॥",
     "iast": "viṣayānandavāñchā me mā bhūdānandarūpataḥ| dāridryāśā yathā nāsti saṃpannasya tathā mama || 16||"

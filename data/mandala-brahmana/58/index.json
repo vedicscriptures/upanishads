@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 58
+    },
     "number": 58,
     "text": "समाधौ मृदिततमोविकारस्य तदाकाराकारिताखण्डाकारवृत्त्यात्मकसाक्षिचैतन्ये प्रपञ्चलयः संपद्यते प्रपञ्चस्य मनःकल्पितत्वात् ॥४॥",
     "iast": "samādhau mṛditatamovikārasya tadākārākāritākhaṇḍākāravṛttyātmakasākṣicaitanye prapañcalayaḥ saṃpadyate prapañcasya manaḥkalpitatvāt ||4||"

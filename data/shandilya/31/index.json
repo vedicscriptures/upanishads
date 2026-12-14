@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "अधस्तात्कुञ्चनेमाशु कण्ठसङ्कोचने कृते । मध्ये पश्चिमतानेन स्यात्प्राणो ब्रह्मनाडिगः ॥ १.७.१२॥",
     "iast": "adhastātkuñcanemāśu kaṇṭhasaṅkocane kṛte | madhye paścimatānena syātprāṇo brahmanāḍigaḥ || 1.7.12||"

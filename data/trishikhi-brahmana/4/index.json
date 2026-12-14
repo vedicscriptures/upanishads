@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "स होवाच सर्वमिदं शिव एव विजानीहि । किंतु नित्यः शुद्धो निरञ्जनो विभुरद्वयानन्द: शिव एकः स्वेन भासेदं सर्वं दृष्ट्वा तप्तायः पिण्डवदेकं भिन्नवदवभासते । तद्भासकं किमिति चेदुच्यते । सच्छब्दवाच्यमविद्याशबलं ब्रह्म ॥२॥",
     "iast": "sa hovāca sarvamidaṃ śiva eva vijānīhi | kiṃtu nityaḥ śuddho nirañjano vibhuradvayānanda: śiva ekaḥ svena bhāsedaṃ sarvaṃ dṛṣṭvā taptāyaḥ piṇḍavadekaṃ bhinnavadavabhāsate | tadbhāsakaṃ kimiti ceducyate | sacchabdavācyamavidyāśabalaṃ brahma ||2||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 69
+    },
     "number": 69,
     "text": "नाभिकन्दादधः स्थानं कुण्डल्या द्व्यङ्गुलं मुने ।\nअष्टप्रकृतिरूपा सा कुण्डली मुनिसत्तम ॥ ११॥",
     "iast": "nābhikandādadhaḥ sthānaṃ kuṇḍalyā dvyaṅgulaṃ mune |\naṣṭaprakṛtirūpā sā kuṇḍalī munisattama || 11||"

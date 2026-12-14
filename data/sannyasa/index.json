@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda"
+    },
     "id": "sannyasa",
     "title": "Sannyasa Upanishad",
     "name": "संन्यासोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "महाभूतानि तत्त्वानि संहृतानि क्रमेण च ।\nसप्तधातुमयो देहो दग्धा योगाग्निना शनैः ॥ १.४०॥",
     "iast": "mahābhūtāni tattvāni saṃhṛtāni krameṇa ca |\nsaptadhātumayo deho dagdhā yogāgninā śanaiḥ || 1.40||"

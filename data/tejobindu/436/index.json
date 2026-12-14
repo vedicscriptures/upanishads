@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 436
+    },
     "number": 436,
     "text": "अहं ब्रह्म चिदाकाशं नित्यं ब्रह्म निरञ्जनम् ।\nशुद्धं बुद्धं सदामुक्तमनामकमरूपकम् ॥ ७० ॥",
     "iast": "ahaṃ brahma cidākāśaṃ nityaṃ brahma nirañjanam |\nśuddhaṃ buddhaṃ sadāmuktamanāmakamarūpakam || 70 ||"

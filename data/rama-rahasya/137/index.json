@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 137
+    },
     "number": 137,
     "text": "वाञ्छितार्थं प्रदास्यामि भक्तानां राघवस्य तु ।\nसर्वथा जागरूकोऽस्मि रामकार्यधुरन्धरः ॥ १३॥",
     "iast": "vāñchitārthaṃ pradāsyāmi bhaktānāṃ rāghavasya tu |\nsarvathā jāgarūko'smi rāmakāryadhurandharaḥ || 13||"

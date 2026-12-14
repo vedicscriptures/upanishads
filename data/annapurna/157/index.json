@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 157
+    },
     "number": 157,
     "text": "यज्जगद्भासकं भानं नित्यं भाति स्वतः स्फुरत् ।\nस एव जगतः साक्षी सर्वात्मा विमलाकृतिः ॥ 26॥",
     "iast": "yajjagadbhāsakaṃ bhānaṃ nityaṃ bhāti svataḥ sphurat |\nsa eva jagataḥ sākṣī sarvātmā vimalākṛtiḥ || 26||"

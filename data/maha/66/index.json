@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 66
+    },
     "number": 66,
     "text": "जीवन्मुक्तपदं त्यक्त्वा स्वदेहे कालसात्कृते ।\nविशत्यदेहमुक्तत्वं पवनोऽस्पन्दतामिव ॥ ६३॥",
     "iast": "jīvanmuktapadaṃ tyaktvā svadehe kālasātkṛte |\nviśatyadehamuktatvaṃ pavano'spandatāmiva || 63||"

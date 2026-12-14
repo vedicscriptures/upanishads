@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "yogatattva",
     "title": "Yogatattva Upanishad",
     "name": "योगतत्त्वोपनिषत्",

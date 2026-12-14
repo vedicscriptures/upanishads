@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mantrika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "ब्रह्माद्यं स्थावरान्तं च पश्यन्ति ज्ञानचक्षुषः ।\nतमेकमेव पश्यन्ति परिशुभ्रं विभुं द्विजाः ॥ १६॥",
     "iast": "brahmādyaṃ sthāvarāntaṃ ca paśyanti jñānacakṣuṣaḥ |\ntamekameva paśyanti pariśubhraṃ vibhuṃ dvijāḥ || 16||"

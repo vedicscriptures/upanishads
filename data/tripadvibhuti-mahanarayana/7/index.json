@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripadvibhuti-mahanarayana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "इत्याथर्वणत्रिपाद्विभूतिमहानारायणोपनिषत्सु मूलाविद्याप्रलयस्वरूपणंनाम तृतीयोऽध्यायः  ॥३॥",
     "iast": "ityātharvaṇatripādvibhūtimahānārāyaṇopaniṣatsu mūlāvidyāpralayasvarūpaṇaṃnāma tṛtīyo'dhyāyaḥ  ||3||"

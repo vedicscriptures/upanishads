@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 69
+    },
     "number": 69,
     "text": "ज्वराः सर्वेऽपि नश्यन्ति विषाणि विविधानि च । मुहूर्तमपि यो नित्यं नासाग्रे मनसा सह ॥ १.७.५१॥",
     "iast": "jvarāḥ sarve'pi naśyanti viṣāṇi vividhāni ca | muhūrtamapi yo nityaṃ nāsāgre manasā saha || 1.7.51||"

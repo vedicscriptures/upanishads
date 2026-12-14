@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 115
+    },
     "number": 115,
     "text": "देहभावविहीनोऽस्मि चिन्ताहीनोऽस्मि सर्वदा ।\nचित्तवृत्तिविहीनोऽहं चिदात्मैकरसोऽस्म्यहम् ॥ १४ ॥",
     "iast": "dehabhāvavihīno'smi cintāhīno'smi sarvadā |\ncittavṛttivihīno'haṃ cidātmaikaraso'smyaham || 14 ||"

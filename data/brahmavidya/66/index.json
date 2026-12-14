@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 66
+    },
     "number": 66,
     "text": "सदा समाधिं कुर्वीत हंसमन्त्रमनुस्मरन्  ।  निर्मलस्फटिकाकारं दिव्यरूपमनुत्तमम्  ॥ ६५ ॥",
     "iast": "sadā samādhiṃ kurvīta haṃsamantramanusmaran  |  nirmalasphaṭikākāraṃ divyarūpamanuttamam  || 65 ||"

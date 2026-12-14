@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 225
+    },
     "number": 225,
     "text": "यथा देहान्तरप्राप्तेः कारणं भावना नृणाम् ।\nविषयं ध्यायतः पुंसो विषये रमते मनः ॥ २४॥",
     "iast": "yathā dehāntaraprāpteḥ kāraṇaṃ bhāvanā nṛṇām |\nviṣayaṃ dhyāyataḥ puṃso viṣaye ramate manaḥ || 24||"

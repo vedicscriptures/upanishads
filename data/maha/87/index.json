@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 87
+    },
     "number": 87,
     "text": "जायते म्रियते लोको म्रियते जननाय च ।\nअस्थिरः सर्व एवेमे सचराचरचेष्टिताः ।\nसर्वापदां पदं पापा भावा विभवभूमयः ॥ ४॥",
     "iast": "jāyate mriyate loko mriyate jananāya ca |\nasthiraḥ sarva eveme sacarācaraceṣṭitāḥ |\nsarvāpadāṃ padaṃ pāpā bhāvā vibhavabhūmayaḥ || 4||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "अदृश्योऽहमवर्णोऽहमखण्डोऽस्म्यहमद्भुतः  । अश्रुतोऽहमदृष्टोऽहमन्वेष्टव्योऽमरोऽस्म्यहम्  ॥ ८५ ॥",
     "iast": "adṛśyo'hamavarṇo'hamakhaṇḍo'smyahamadbhutaḥ  | aśruto'hamadṛṣṭo'hamanveṣṭavyo'maro'smyaham  || 85 ||"

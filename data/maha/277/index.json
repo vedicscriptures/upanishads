@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 277
+    },
     "number": 277,
     "text": "पदान्तराण्यसंख्यानि प्रभवन्त्यन्यथैतयोः ।\nस्वरूपावस्थितिर्मुक्तिस्तद्भ्रंशोऽहंत्ववेदनम् ॥ २॥",
     "iast": "padāntarāṇyasaṃkhyāni prabhavantyanyathaitayoḥ |\nsvarūpāvasthitirmuktistadbhraṃśo'haṃtvavedanam || 2||"

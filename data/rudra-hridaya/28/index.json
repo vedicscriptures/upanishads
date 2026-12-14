@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "तस्मिन्सुविदिते सर्वं विज्ञातं स्यादिदं शुक ।\nतदात्मकत्वात्सर्वस्य तस्माद्भिन्नं नहि क्वचित् ॥ २७॥",
     "iast": "tasminsuvidite sarvaṃ vijñātaṃ syādidaṃ śuka |\ntadātmakatvātsarvasya tasmādbhinnaṃ nahi kvacit || 27||"

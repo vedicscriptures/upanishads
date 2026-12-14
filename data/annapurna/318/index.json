@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 318
+    },
     "number": 318,
     "text": "तृणाग्रेष्वम्बरे भानौ नरनागामरेषु च ।\nयत्तिष्ठति तदेवाहमिति मत्वा न शोचति ॥ 94॥",
     "iast": "tṛṇāgreṣvambare bhānau naranāgāmareṣu ca |\nyattiṣṭhati tadevāhamiti matvā na śocati || 94||"

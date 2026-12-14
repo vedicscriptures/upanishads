@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "धन्योऽहं धन्योऽहं दुःखं सांसारिकं न वीक्षेऽद्य ।\nधन्योऽहं धन्योऽहं स्वस्याज्ञानं पलायितं क्वापि ॥ २८॥",
     "iast": "dhanyo'haṃ dhanyo'haṃ duḥkhaṃ sāṃsārikaṃ na vīkṣe'dya |\ndhanyo'haṃ dhanyo'haṃ svasyājñānaṃ palāyitaṃ kvāpi || 28||"

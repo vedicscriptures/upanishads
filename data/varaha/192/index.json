@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 192
+    },
     "number": 192,
     "text": "षट्शतान्यधिकान्यत्र सहस्राण्येकविंशतिः ।\nअहोरात्रवहिः श्वासैर्वायुमण्डलघाततः ॥ ३॥",
     "iast": "ṣaṭśatānyadhikānyatra sahasrāṇyekaviṃśatiḥ |\nahorātravahiḥ śvāsairvāyumaṇḍalaghātataḥ || 3||"

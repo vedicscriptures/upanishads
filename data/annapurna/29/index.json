@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "इमं गुणसमाहारमनात्मत्वेन पश्यतः ।\nअन्तःशीतलया याऽसौ समाधिरिति कथ्यते ॥ 28॥",
     "iast": "imaṃ guṇasamāhāramanātmatvena paśyataḥ |\nantaḥśītalayā yā'sau samādhiriti kathyate || 28||"

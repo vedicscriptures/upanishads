@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "स्वशरीरे स्वयं ज्योतिःस्वरूपं सर्वसाक्षिणम् ।\nक्षीणदोषाः प्रपश्यन्ति नेतरे माययावृताः ॥ ४९॥",
     "iast": "svaśarīre svayaṃ jyotiḥsvarūpaṃ sarvasākṣiṇam |\nkṣīṇadoṣāḥ prapaśyanti netare māyayāvṛtāḥ || 49||"

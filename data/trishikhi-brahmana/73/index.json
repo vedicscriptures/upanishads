@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 73
+    },
     "number": 73,
     "text": "अरेषु भ्रमते जीवः क्रमेण द्विजसत्तम । तन्तुपञ्जरमध्यस्था यथा भ्रमति लूतिका ॥ ६१॥",
     "iast": "areṣu bhramate jīvaḥ krameṇa dvijasattama | tantupañjaramadhyasthā yathā bhramati lūtikā || 61||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "॥ प्रथमः खण्डः ॥",
     "iast": "|| prathamaḥ khaṇḍaḥ ||"

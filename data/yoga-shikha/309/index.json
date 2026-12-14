@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 309
+    },
     "number": 309,
     "text": "दिव्यज्ञानोपदेष्टारं देशिकं परमेश्वरम् ।\nपूजयेत्परया भक्त्या तस्य ज्ञानफलं भवेत् ॥ ५७॥",
     "iast": "divyajñānopadeṣṭāraṃ deśikaṃ parameśvaram |\npūjayetparayā bhaktyā tasya jñānaphalaṃ bhavet || 57||"

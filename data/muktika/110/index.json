@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 110
+    },
     "number": 110,
     "text": "विमूढाः कर्तुमुद्युक्ता ये हठाच्चेतसो जयम् ।\nते निबध्नन्ति नागेन्द्रमुन्मत्तं बिसतन्तुभिः ॥ ४७॥",
     "iast": "vimūḍhāḥ kartumudyuktā ye haṭhāccetaso jayam |\nte nibadhnanti nāgendramunmattaṃ bisatantubhiḥ || 47||"

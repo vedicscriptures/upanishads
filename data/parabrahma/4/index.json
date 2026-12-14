@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "parabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "तत्सूत्रं विदितं येन स मुमुक्षुः स भिक्षुकः ।\nस वेदवित्सदाचारः स विप्रः पङ्क्तिपावनः ॥ ३॥",
     "iast": "tatsūtraṃ viditaṃ yena sa mumukṣuḥ sa bhikṣukaḥ |\nsa vedavitsadācāraḥ sa vipraḥ paṅktipāvanaḥ || 3||"

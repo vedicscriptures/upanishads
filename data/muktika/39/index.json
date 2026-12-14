@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "तुरीयातीतसंन्यासपरिव्राजाक्षमालिका ।\nअव्यक्तैकाक्षरं पूर्णा सूर्याक्ष्यध्यात्मकुण्डिका ॥ ३६॥",
     "iast": "turīyātītasaṃnyāsaparivrājākṣamālikā |\navyaktaikākṣaraṃ pūrṇā sūryākṣyadhyātmakuṇḍikā || 36||"

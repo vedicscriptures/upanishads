@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 473
+    },
     "number": 473,
     "text": "अहं ब्रह्म न सन्देहो ह्यहं ब्रह्म चिदात्मकम् ।\nसच्चिदानन्दमात्रोऽहमिति निश्चित्य तत्त्यज ॥ १०७ ॥",
     "iast": "ahaṃ brahma na sandeho hyahaṃ brahma cidātmakam |\nsaccidānandamātro'hamiti niścitya tattyaja || 107 ||"

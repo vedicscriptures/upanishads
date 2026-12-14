@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 287
+    },
     "number": 287,
     "text": "द्वैतं यदि तदाऽद्वैतं द्वैताभावे द्वयं न च ।\nदृश्यं यदि दृगप्यस्ति दृश्याभावे दृगेन न ॥ २७ ॥",
     "iast": "dvaitaṃ yadi tadā'dvaitaṃ dvaitābhāve dvayaṃ na ca |\ndṛśyaṃ yadi dṛgapyasti dṛśyābhāve dṛgena na || 27 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 265
+    },
     "number": 265,
     "text": "शान्ताशान्तादिहीनात्मा नादान्तर्ज्योतिरूपकः ।\nमहावाक्यार्थतो दूरो ब्रह्मास्मीत्यतिदूरतः ॥ ५ ॥",
     "iast": "śāntāśāntādihīnātmā nādāntarjyotirūpakaḥ |\nmahāvākyārthato dūro brahmāsmītyatidūrataḥ || 5 ||"

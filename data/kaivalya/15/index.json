@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "पुनश्च जन्मान्तरकर्मयोगात्स एव जीवः स्वपिति प्रबुद्धः ।\nपुरत्रये क्रीडति यश्च जीवस्ततस्तु जातं सकलं विचित्रम् ।\nआधारमानन्दमखण्डबोधं यस्मिँल्लयं याति पुरत्रयं च ॥ १४ ॥",
     "iast": "punaśca janmāntarakarmayogātsa eva jīvaḥ svapiti prabuddhaḥ |\npuratraye krīḍati yaśca jīvastatastu jātaṃ sakalaṃ vicitram |\nādhāramānandamakhaṇḍabodhaṃ yasmim̐llayaṃ yāti puratrayaṃ ca || 14 ||"

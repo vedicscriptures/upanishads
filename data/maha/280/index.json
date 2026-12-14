@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 280
+    },
     "number": 280,
     "text": "अर्थादर्थान्तरं चित्ते याति मध्ये तु या स्थितिः ।\nसा ध्वस्तमननाकारा स्वरूपस्थितिरुच्यते ॥ ५॥",
     "iast": "arthādarthāntaraṃ citte yāti madhye tu yā sthitiḥ |\nsā dhvastamananākārā svarūpasthitirucyate || 5||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "अत्रैते श्लोका भवन्ति ॥\nयथा निरिन्धनो वह्निः स्वयोनावुपशाम्यति ।\nतथा वृत्तिक्षयाच्चित्तं स्वयोनावुपशाम्यति ॥ १॥",
     "iast": "atraite ślokā bhavanti ||\nyathā nirindhano vahniḥ svayonāvupaśāmyati |\ntathā vṛttikṣayāccittaṃ svayonāvupaśāmyati || 1||"

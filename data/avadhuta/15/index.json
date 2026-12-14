@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "व्याचक्षतां ते शास्त्राणि वेदानध्यापयन्तु वा ।\nयेऽत्राधिकारिणो मे तु नाधिकारोऽक्रियत्वतः ॥ १३॥",
     "iast": "vyācakṣatāṃ te śāstrāṇi vedānadhyāpayantu vā |\nye'trādhikāriṇo me tu nādhikāro'kriyatvataḥ || 13||"

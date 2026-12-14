@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 301
+    },
     "number": 301,
     "text": "यथाकाशो घटाकाशो महाकाश इतीरितः ।\nतथा भ्रान्तेर्द्विधा प्रोक्तो ह्यात्मा जीवेश्वरात्मना ॥ 77॥",
     "iast": "yathākāśo ghaṭākāśo mahākāśa itīritaḥ |\ntathā bhrānterdvidhā prokto hyātmā jīveśvarātmanā || 77||"

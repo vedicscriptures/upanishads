@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 195
+    },
     "number": 195,
     "text": "न मे ध्याता न मे ध्येयं न मे ध्यानं न मे मनुः ।\nन मे शीतं न मे चोष्णं न मे तृष्णा न मे क्षुधा ॥ १८ ॥",
     "iast": "na me dhyātā na me dhyeyaṃ na me dhyānaṃ na me manuḥ |\nna me śītaṃ na me coṣṇaṃ na me tṛṣṇā na me kṣudhā || 18 ||"

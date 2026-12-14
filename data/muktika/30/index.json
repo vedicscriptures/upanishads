@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "तथाप्यसिद्धं चेज्ज्ञानं दशोपनिषदं पठ ।\nज्ञानं लब्ध्वा चिरादेव मामकं धाम यास्यसि ॥ २७॥",
     "iast": "tathāpyasiddhaṃ cejjñānaṃ daśopaniṣadaṃ paṭha |\njñānaṃ labdhvā cirādeva māmakaṃ dhāma yāsyasi || 27||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "muktika",
     "title": "Muktika Upanishad",
     "name": "मुक्तिकोपनिषत्",

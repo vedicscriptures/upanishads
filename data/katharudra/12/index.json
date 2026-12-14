@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "स एव जगतः साक्षी सर्वात्मा विमलाकृतिः ।\nप्रतिष्ठा सर्वभूतानां प्रज्ञानघनलक्षणः ॥ ८॥",
     "iast": "sa eva jagataḥ sākṣī sarvātmā vimalākṛtiḥ |\npratiṣṭhā sarvabhūtānāṃ prajñānaghanalakṣaṇaḥ || 8||"

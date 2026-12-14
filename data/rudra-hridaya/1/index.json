@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "यद्ब्रह्म रुद्रहृदयमहाविद्याप्रकाशितम् ।\nतद्ब्रह्ममात्रावस्थानपदवीमधुना भजे ॥\nॐ सह नाववतु ॥ सह नौ भुनक्तु ॥ सह वीर्यं करवावहै ॥\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
     "iast": "yadbrahma rudrahṛdayamahāvidyāprakāśitam |\ntadbrahmamātrāvasthānapadavīmadhunā bhaje ||\noṃ saha nāvavatu || saha nau bhunaktu || saha vīryaṃ karavāvahai ||\ntejasvināvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 200
+    },
     "number": 200,
     "text": "न मे दीर्घं न मे ह्रस्वं न मे वृद्धिर्न मे क्षयः ।\nअध्यारोपोऽपवादो वा न मे चैकं न मे बहु ॥ २३ ॥",
     "iast": "na me dīrghaṃ na me hrasvaṃ na me vṛddhirna me kṣayaḥ |\nadhyāropo'pavādo vā na me caikaṃ na me bahu || 23 ||"

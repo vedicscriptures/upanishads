@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 146
+    },
     "number": 146,
     "text": "स्वानुभूतेश्च शास्त्रस्य गुरोश्चेवैकवाक्यता ।\nयस्याभ्यासेन तेनात्म सततं चावलोक्यते ॥ ५॥",
     "iast": "svānubhūteśca śāstrasya guroścevaikavākyatā |\nyasyābhyāsena tenātma satataṃ cāvalokyate || 5||"

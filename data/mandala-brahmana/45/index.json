@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "तद्दर्शने तिस्रो दृष्टयः अमा प्रतिपत्पूर्णिमा चेति ।\nनिमीलितदर्शनममादृष्टिः ।\nअर्धोन्मीलितं प्रतिपत् ।\nसर्वोन्मीलनं पूर्णिमा भवति ।\nतासु पूर्णिमाभ्यासः कर्तव्यः ॥६॥",
     "iast": "taddarśane tisro dṛṣṭayaḥ amā pratipatpūrṇimā ceti |\nnimīlitadarśanamamādṛṣṭiḥ |\nardhonmīlitaṃ pratipat |\nsarvonmīlanaṃ pūrṇimā bhavati |\ntāsu pūrṇimābhyāsaḥ kartavyaḥ ||6||"

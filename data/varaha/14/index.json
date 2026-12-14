@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "त्वक्च रक्तं मांसमेदोमज्जास्थीनि निबोधत ।\nकामक्रोधौ लोभमोहौ मदो मात्सर्यमेव च ॥ १.१०॥",
     "iast": "tvakca raktaṃ māṃsamedomajjāsthīni nibodhata |\nkāmakrodhau lobhamohau mado mātsaryameva ca || 1.10||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda"
+    },
     "id": "atma",
     "title": "Atma Upanishad",
     "name": "आत्मोपनिषत्",

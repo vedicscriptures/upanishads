@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 102
+    },
     "number": 102,
     "text": "रक्षोघ्नविशदं तद्वन्मधुरेति वदेत्ततः ।\nप्रसन्नवदनं ङेन्तं वदेदमिततेजसे ॥ ९१॥",
     "iast": "rakṣoghnaviśadaṃ tadvanmadhureti vadettataḥ |\nprasannavadanaṃ ṅentaṃ vadedamitatejase || 91||"

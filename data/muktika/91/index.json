@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 91
+    },
     "number": 91,
     "text": "असङ्गव्यवहारत्वाद्भवभावनवर्जनात् ।\nशरीरनाशदर्शित्वाद्वासना न प्रवर्तते ।\nवासनासंपरित्यागाच्चितं गच्छत्यचित्तताम् ॥ २८॥",
     "iast": "asaṅgavyavahāratvādbhavabhāvanavarjanāt |\nśarīranāśadarśitvādvāsanā na pravartate |\nvāsanāsaṃparityāgāccitaṃ gacchatyacittatām || 28||"

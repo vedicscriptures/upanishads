@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 521
+    },
     "number": 521,
     "text": "एतेषां प्रथमः प्रोक्तस्तृष्णया बन्धयोग्यया ।\nशुद्धतृष्णास्त्रयः स्वच्छा जीवन्मुक्ता विलासिनः ॥ ५९॥",
     "iast": "eteṣāṃ prathamaḥ proktastṛṣṇayā bandhayogyayā |\nśuddhatṛṣṇāstrayaḥ svacchā jīvanmuktā vilāsinaḥ || 59||"

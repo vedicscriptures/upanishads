@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "अथ शुद्धं भवेद्वस्तु यद्वै वाचामगोचरम् ।\nउदेति शुद्धचित्तानां वृत्तिज्ञानं ततः परम् ॥ ४९ ॥",
     "iast": "atha śuddhaṃ bhavedvastu yadvai vācāmagocaram |\nudeti śuddhacittānāṃ vṛttijñānaṃ tataḥ param || 49 ||"

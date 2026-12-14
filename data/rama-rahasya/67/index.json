@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 67
+    },
     "number": 67,
     "text": "श्रीरामेति पदं चोक्त्वा जयराम ततः परम् ।\nजयद्वयं वदेत्प्राज्ञो रामेति मनुराजकः ॥ ५६॥",
     "iast": "śrīrāmeti padaṃ coktvā jayarāma tataḥ param |\njayadvayaṃ vadetprājño rāmeti manurājakaḥ || 56||"

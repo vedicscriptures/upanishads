@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 64
+    },
     "number": 64,
     "text": "अकारोकाररूपोऽस्मि मकरोऽस्मि सनातनः ।\nध्यातृध्यानविहीनोऽस्मि ध्येयहीनोऽस्मि सोऽस्म्यहम् ॥ ११ ॥",
     "iast": "akārokārarūpo'smi makaro'smi sanātanaḥ |\ndhyātṛdhyānavihīno'smi dhyeyahīno'smi so'smyaham || 11 ||"

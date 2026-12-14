@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "अस्य मध्येऽस्ति हृदयं सनालं पद्मकोशवत् । सत्त्वान्तर्वर्तिनो देवाः कर्त्रहङ्कारचेतनाः ॥ ७॥",
     "iast": "asya madhye'sti hṛdayaṃ sanālaṃ padmakośavat | sattvāntarvartino devāḥ kartrahaṅkāracetanāḥ || 7||"

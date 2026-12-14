@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "अपाणिपादोऽहमचिन्त्यशक्तिः पश्याम्यचक्षुः स शृणोम्यकर्णः ।\nअहं विजानामि विविक्तरूपो न चास्ति वेत्ता मम चित्सदाऽहम् ॥ २१ ॥",
     "iast": "apāṇipādo'hamacintyaśaktiḥ paśyāmyacakṣuḥ sa śṛṇomyakarṇaḥ |\nahaṃ vijānāmi viviktarūpo na cāsti vettā mama citsadā'ham || 21 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 230
+    },
     "number": 230,
     "text": "स्वपौरुषेकसाध्येन स्वेप्सितत्यागरूपिणा ।\nमनःप्रशममात्रेण विना नास्ति शुभा गतिः ॥ ४.९०॥",
     "iast": "svapauruṣekasādhyena svepsitatyāgarūpiṇā |\nmanaḥpraśamamātreṇa vinā nāsti śubhā gatiḥ || 4.90||"

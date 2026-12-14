@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "ब्रह्मभावे मनश्चारं ब्रह्मचर्यं परन्तप ॥ १४॥",
     "iast": "brahmabhāve manaścāraṃ brahmacaryaṃ parantapa || 14||"

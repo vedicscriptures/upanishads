@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 243
+    },
     "number": 243,
     "text": "तस्य चञ्चलता यैषा त्वविद्या वासनात्मिका ।\nवासनापरनाम्नीं तां विचारेण विनाशय ॥ १०२॥",
     "iast": "tasya cañcalatā yaiṣā tvavidyā vāsanātmikā |\nvāsanāparanāmnīṃ tāṃ vicāreṇa vināśaya || 102||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "स्वस्वरूपं स्वयं भुङ्क्ते नास्ति भोज्यं पृथक् स्वतः ।\nअस्ति चेदस्तितारूपं ब्रह्मैवास्तित्वलक्षणम् ॥ २६॥",
     "iast": "svasvarūpaṃ svayaṃ bhuṅkte nāsti bhojyaṃ pṛthak svataḥ |\nasti cedastitārūpaṃ brahmaivāstitvalakṣaṇam || 26||"

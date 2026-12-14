@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 69
+    },
     "number": 69,
     "text": ".......याशतस्रोऽर्धमात्राः....... ॥ १२ ॥",
     "iast": ".......yāśatasro'rdhamātrāḥ....... || 12 ||"

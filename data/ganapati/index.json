@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ganapati",
+        "veda": "Atharvaveda"
+    },
     "id": "ganapati",
     "title": "Ganapati Upanishad",
     "name": "गणपत्यथर्वशीर्षोपनिषत्",

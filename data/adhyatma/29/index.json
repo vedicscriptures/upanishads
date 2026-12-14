@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "वैराग्यस्य फलं बोधो बोधस्योपरतिः फलम् ।\nस्वानन्दानुभवच्छान्तिरेषैवोपरतेः फलम् ॥ २८ ॥",
     "iast": "vairāgyasya phalaṃ bodho bodhasyoparatiḥ phalam |\nsvānandānubhavacchāntireṣaivoparateḥ phalam || 28 ||"

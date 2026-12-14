@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 122
+    },
     "number": 122,
     "text": "तादृग्रूपो हि पुरुषो वासनाविवशीकृतः ।\nसंपश्यति यदैवैतत्सद्वस्त्विति विमुह्यति ॥ ५९॥",
     "iast": "tādṛgrūpo hi puruṣo vāsanāvivaśīkṛtaḥ |\nsaṃpaśyati yadaivaitatsadvastviti vimuhyati || 59||"

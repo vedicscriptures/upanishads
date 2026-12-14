@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 205
+    },
     "number": 205,
     "text": "न मे ज्ञाता न मे ज्ञानं न मे ज्ञेयं न मे स्वयम् ।\nन मे तुभ्यं नमे मह्यं न मे त्वं च न मे त्वहम् ॥ २८ ॥",
     "iast": "na me jñātā na me jñānaṃ na me jñeyaṃ na me svayam |\nna me tubhyaṃ name mahyaṃ na me tvaṃ ca na me tvaham || 28 ||"

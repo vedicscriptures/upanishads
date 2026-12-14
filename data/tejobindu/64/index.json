@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 64
+    },
     "number": 64,
     "text": "अखण्डैकरसा विद्या अखण्डैकरसोऽव्ययः ।\nअखण्डैकरसं नित्यमखण्डैकरसं परम् ॥ ८ ॥",
     "iast": "akhaṇḍaikarasā vidyā akhaṇḍaikaraso'vyayaḥ |\nakhaṇḍaikarasaṃ nityamakhaṇḍaikarasaṃ param || 8 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "स बाह्याभ्यन्तरमन्धकारमयमाकाशम् ।\nस बाह्यस्याभ्यन्तरे कालानलसदृशं पराकाशम् ।\nसबाह्याभ्यन्तरेऽपरिमितद्युतिनिभं तत्त्वं महाकाशम् ।\nसबाह्याभ्यन्तरे सूर्यनिभं सूर्याकाशम् ।\nअनिर्वचनीयज्योतिः सर्वव्यापकं निरतिशयानन्दलक्षणं परमाकाशम् ॥३॥",
     "iast": "sa bāhyābhyantaramandhakāramayamākāśam |\nsa bāhyasyābhyantare kālānalasadṛśaṃ parākāśam |\nsabāhyābhyantare'parimitadyutinibhaṃ tattvaṃ mahākāśam |\nsabāhyābhyantare sūryanibhaṃ sūryākāśam |\nanirvacanīyajyotiḥ sarvavyāpakaṃ niratiśayānandalakṣaṇaṃ paramākāśam ||3||"

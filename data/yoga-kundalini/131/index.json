@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 131
+    },
     "number": 131,
     "text": "तदा ब्रह्मार्गलं ब्रह्मन्दुर्भेद्यं त्रिदशैरपि ।\nअङ्गुल्यग्रेण संघृष्य जिह्वामात्रं निवेशयेत् ॥ ४१॥",
     "iast": "tadā brahmārgalaṃ brahmandurbhedyaṃ tridaśairapi |\naṅgulyagreṇa saṃghṛṣya jihvāmātraṃ niveśayet || 41||"

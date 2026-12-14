@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 292
+    },
     "number": 292,
     "text": "चित्तं प्रपञ्चमित्याहुर्नास्ति नास्त्येव सर्वदा ।\nन प्रपञ्चं न चित्तादि नाहङ्कारो न जीवकः ॥ ३२ ॥",
     "iast": "cittaṃ prapañcamityāhurnāsti nāstyeva sarvadā |\nna prapañcaṃ na cittādi nāhaṅkāro na jīvakaḥ || 32 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 468
+    },
     "number": 468,
     "text": "अनात्मरूपचोरश्चेदात्मरत्नस्य रक्षणम् ।\nनित्यानन्दमयं ब्रह्म केवलं सर्वदा स्वयम् ॥ १०२ ॥",
     "iast": "anātmarūpacoraścedātmaratnasya rakṣaṇam |\nnityānandamayaṃ brahma kevalaṃ sarvadā svayam || 102 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 129
+    },
     "number": 129,
     "text": "स्वदेहाशुचिगन्धेन न विरज्येत यः पुमान् ।\nविरागकारणं तस्य किमन्यदुपदिश्यते ॥ ६६॥",
     "iast": "svadehāśucigandhena na virajyeta yaḥ pumān |\nvirāgakāraṇaṃ tasya kimanyadupadiśyate || 66||"

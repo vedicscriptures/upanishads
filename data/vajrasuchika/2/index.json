@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "vajrasuchika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "ॐ वज्रसूचीं प्रवक्ष्यामि शास्त्रमज्ञानभेदनम्  । दूषणं ज्ञानहीनानां भूषणं ज्ञानचक्षुषाम्  ॥ १ ॥",
     "iast": "oṃ vajrasūcīṃ pravakṣyāmi śāstramajñānabhedanam  | dūṣaṇaṃ jñānahīnānāṃ bhūṣaṇaṃ jñānacakṣuṣām  || 1 ||"

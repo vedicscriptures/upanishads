@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 212
+    },
     "number": 212,
     "text": "ब्रह्मरन्ध्रं सुषुम्णा या वदनेन पिधाय सा ।\nअलम्बुसा सुषुम्णायाः कुहूर्नाडी वसत्यसौ ॥ २३॥",
     "iast": "brahmarandhraṃ suṣumṇā yā vadanena pidhāya sā |\nalambusā suṣumṇāyāḥ kuhūrnāḍī vasatyasau || 23||"

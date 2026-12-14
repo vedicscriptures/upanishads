@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 105
+    },
     "number": 105,
     "text": "हस्तं हस्तेन संपीड्य दन्तैर्दन्तान्विचूर्ण्य च ।\nअङ्गान्यङ्गैः समाक्रम्य जयेदादौ स्वकं मनः ॥ ४२॥",
     "iast": "hastaṃ hastena saṃpīḍya dantairdantānvicūrṇya ca |\naṅgānyaṅgaiḥ samākramya jayedādau svakaṃ manaḥ || 42||"

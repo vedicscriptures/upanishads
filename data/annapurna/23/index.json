@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "अविनाशि चिदाकाशं सर्वात्मकमखण्डितम् ।\nनीरन्ध्रं भूरिवाशेषं तदस्मीति विभावय ॥ 22॥",
     "iast": "avināśi cidākāśaṃ sarvātmakamakhaṇḍitam |\nnīrandhraṃ bhūrivāśeṣaṃ tadasmīti vibhāvaya || 22||"

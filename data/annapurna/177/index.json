@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 177
+    },
     "number": 177,
     "text": "दृढभावनया त्यक्तपूर्वापरविचारणम् ।\nयदादानं पदार्थस्य वासना सा प्रकीर्तिता ॥ 46॥",
     "iast": "dṛḍhabhāvanayā tyaktapūrvāparavicāraṇam |\nyadādānaṃ padārthasya vāsanā sā prakīrtitā || 46||"

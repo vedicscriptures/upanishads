@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "ऋभुर्नाम महायोगी क्रोडरूपं रमापतिम् ।\nवरिष्ठां ब्रह्मविद्यां त्वमधीहि भगवन्मम ।\nएवं स स्पृष्टो भगवान्प्राह भक्तार्तिभञ्जनः ॥ २.१॥",
     "iast": "ṛbhurnāma mahāyogī kroḍarūpaṃ ramāpatim |\nvariṣṭhāṃ brahmavidyāṃ tvamadhīhi bhagavanmama |\nevaṃ sa spṛṣṭo bhagavānprāha bhaktārtibhañjanaḥ || 2.1||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 374
+    },
     "number": 374,
     "text": "यथा सौक्ष्म्याच्चिदाभास्य आकाशो नोपलक्ष्यते ।\nतथा निरंशश्चिद्भावः सर्वगोऽपि न लक्ष्यते ॥ ९९॥",
     "iast": "yathā saukṣmyāccidābhāsya ākāśo nopalakṣyate |\ntathā niraṃśaścidbhāvaḥ sarvago'pi na lakṣyate || 99||"

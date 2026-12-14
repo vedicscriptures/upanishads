@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 170
+    },
     "number": 170,
     "text": "यः समस्तार्थजालेषु व्यवहार्यपि शीतलः ।\nपरार्थेष्विव पूर्णात्मा स जीवन्मुक्त उच्यते ॥ २७॥",
     "iast": "yaḥ samastārthajāleṣu vyavahāryapi śītalaḥ |\nparārtheṣviva pūrṇātmā sa jīvanmukta ucyate || 27||"

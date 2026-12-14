@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "तत्त्वमसीत्यभेदवाचकमिदं ये जपन्ति ते शिवस्सायुज्यमुक्तिभाजो भवन्ति ॥ २२ ॥",
     "iast": "tattvamasītyabhedavācakamidaṃ ye japanti te śivassāyujyamuktibhājo bhavanti || 22 ||"

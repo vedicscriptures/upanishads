@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pranagnihotra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "शरीरयज्ञसंशुद्धचित्तसंजातबोधतः ।\nमुनयो यत्पदं यान्ति तद्रामपदमाश्रये ॥",
     "iast": "śarīrayajñasaṃśuddhacittasaṃjātabodhataḥ |\nmunayo yatpadaṃ yānti tadrāmapadamāśraye ||"

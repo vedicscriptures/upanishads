@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 315
+    },
     "number": 315,
     "text": "इत्युपनिषत् ॥\nइति पञ्चमोऽध्यायः ॥ ५॥",
     "iast": "ityupaniṣat ||\niti pañcamo'dhyāyaḥ || 5||"

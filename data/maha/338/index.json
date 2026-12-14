@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 338
+    },
     "number": 338,
     "text": "द्रष्टारं पश्यतो नित्यमद्रष्टारमपश्यतः ।\nविज्ञातव्ये परे तत्त्वे जागरूकस्य जीवतः ॥ ६३॥",
     "iast": "draṣṭāraṃ paśyato nityamadraṣṭāramapaśyataḥ |\nvijñātavye pare tattve jāgarūkasya jīvataḥ || 63||"

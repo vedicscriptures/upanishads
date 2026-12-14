@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "अखिलमिदमनन्तमनन्तमात्मतत्त्वं\nदृढपरिणामिनि चेतसि स्थितोऽन्तः ।\nबहिरुपशमिते चराचरात्मा\nस्वयमनुभूयत एव देवदेवः ॥ 55॥",
     "iast": "akhilamidamanantamanantamātmatattvaṃ\ndṛḍhapariṇāmini cetasi sthito'ntaḥ |\nbahirupaśamite carācarātmā\nsvayamanubhūyata eva devadevaḥ || 55||"

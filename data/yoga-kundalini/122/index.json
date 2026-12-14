@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 122
+    },
     "number": 122,
     "text": "अथ वागीश्वरीधाम शिरो वस्त्रेण वेष्टयेत् ।\nशनैरुत्कर्षयेद्योगी कालवेलाविधानवित् ॥ ३२॥",
     "iast": "atha vāgīśvarīdhāma śiro vastreṇa veṣṭayet |\nśanairutkarṣayedyogī kālavelāvidhānavit || 32||"

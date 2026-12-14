@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "उत्थाप्य गां प्रयत्नेन गायत्र्या मूत्रमाहरेत् ।\nसौवर्णे राजते ताम्रे धारयेन्मृण्मये घटे ॥ ६॥",
     "iast": "utthāpya gāṃ prayatnena gāyatryā mūtramāharet |\nsauvarṇe rājate tāmre dhārayenmṛṇmaye ghaṭe || 6||"

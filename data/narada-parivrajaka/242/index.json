@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 242
+    },
     "number": 242,
     "text": "कविं पुराणं पुरुषोत्तमोत्तमं\nसर्वेश्वरं सर्वदेवैरुपास्यम् ।\nअनादि मध्यान्तमनन्तमव्ययं\nशिवाच्युताम्भोरुहगर्भभूधरम् ॥ १७॥",
     "iast": "kaviṃ purāṇaṃ puruṣottamottamaṃ\nsarveśvaraṃ sarvadevairupāsyam |\nanādi madhyāntamanantamavyayaṃ\nśivācyutāmbhoruhagarbhabhūdharam || 17||"

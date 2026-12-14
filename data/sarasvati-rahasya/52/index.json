@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "समाधिराद्यसन्मात्रान्नामरूपपृथक्कृतिः ।\nस्तब्धीभावो रसास्वादात्तृतीयः पूर्ववन्मतः ॥ ३.३० ॥",
     "iast": "samādhirādyasanmātrānnāmarūpapṛthakkṛtiḥ |\nstabdhībhāvo rasāsvādāttṛtīyaḥ pūrvavanmataḥ || 3.30 ||"

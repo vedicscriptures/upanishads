@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "मत्स्वरूपपरिज्ञानात्कर्मभिर्न स बध्यते ॥ २८॥",
     "iast": "matsvarūpaparijñānātkarmabhirna sa badhyate || 28||"

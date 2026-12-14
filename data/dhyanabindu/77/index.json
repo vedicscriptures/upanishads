@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "ततो जालन्धरो बन्धः कर्मदुःखौघनाशनः ।\nजालन्धरे कृते बन्धे कण्टसंकोचलक्षणे ॥ ७८ ॥",
     "iast": "tato jālandharo bandhaḥ karmaduḥkhaughanāśanaḥ |\njālandhare kṛte bandhe kaṇṭasaṃkocalakṣaṇe || 78 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 109
+    },
     "number": 109,
     "text": "षाण्मासमभ्यसेन्मृत्युं जयत्येव न संशयः ।\nपूरकान्ते तु कर्तव्यो बन्धो जालन्धराभिधः ॥ १०९॥",
     "iast": "ṣāṇmāsamabhyasenmṛtyuṃ jayatyeva na saṃśayaḥ |\npūrakānte tu kartavyo bandho jālandharābhidhaḥ || 109||"

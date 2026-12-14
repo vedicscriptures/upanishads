@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "यस्मिन्विलीयते शब्दस्तत्परं ब्रह्म गीयते । धियं हि लीयते ब्रह्म सोऽमृतत्वाय कल्पते ॥ १३ ॥",
     "iast": "yasminvilīyate śabdastatparaṃ brahma gīyate | dhiyaṃ hi līyate brahma so'mṛtatvāya kalpate || 13 ||"

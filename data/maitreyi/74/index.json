@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 74
+    },
     "number": 74,
     "text": "सर्वप्रकाशरूपोऽस्मि चिन्मात्रज्योतिरस्म्यहम् ।\nकालत्रयविमुक्तोऽस्मि कामादिरहितोऽस्म्यहम् ॥ २१ ॥",
     "iast": "sarvaprakāśarūpo'smi cinmātrajyotirasmyaham |\nkālatrayavimukto'smi kāmādirahito'smyaham || 21 ||"

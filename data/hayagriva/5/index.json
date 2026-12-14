@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hayagriva",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "हरिः ॐ ॥ नारदो ब्रह्माणमुपसमेत्योवाचाधीहि भगवन्\nब्रह्मविद्यां वरिष्ठां यया चिरात्सर्वपापं व्यपोह्य\nब्रह्मविद्यां लब्ध्वैश्वर्यवान्भवति ।\nब्रह्मोवाच\nहयग्रीवदैवत्यान्मन्त्रान्यो वेद स श्रुतिस्मृतीतिहासपुराणानि वेद ।\nस सर्वैश्वर्यवान्भवति ।\nत एते मन्त्राः ।\nविश्वोत्तीर्णस्वरूपाय चिन्मयानन्दरूपिणे ।\nतुभ्यं नमो हयग्रीव विद्याराजाय स्वाहा स्वाहा नमः ॥ १ ॥",
     "iast": "hariḥ oṃ || nārado brahmāṇamupasametyovācādhīhi bhagavan\nbrahmavidyāṃ variṣṭhāṃ yayā cirātsarvapāpaṃ vyapohya\nbrahmavidyāṃ labdhvaiśvaryavānbhavati |\nbrahmovāca\nhayagrīvadaivatyānmantrānyo veda sa śrutismṛtītihāsapurāṇāni veda |\nsa sarvaiśvaryavānbhavati |\nta ete mantrāḥ |\nviśvottīrṇasvarūpāya cinmayānandarūpiṇe |\ntubhyaṃ namo hayagrīva vidyārājāya svāhā svāhā namaḥ || 1 ||"

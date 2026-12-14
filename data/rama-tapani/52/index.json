@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "सीतां दृष्ट्वाऽसुरान्हत्वा पुरं दग्ध्वा तथा स्वयम् ।\nआगत्य रामेण सह न्यवेदयत तत्त्वतः ॥ २६॥",
     "iast": "sītāṃ dṛṣṭvā'surānhatvā puraṃ dagdhvā tathā svayam |\nāgatya rāmeṇa saha nyavedayata tattvataḥ || 26||"

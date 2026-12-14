@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "सीता भगवती ज्ञेया मूलप्रकृतिसंज्ञिता । प्रणवत्वात्प्रकृरिति वदन्ति ब्रह्मवादिन इति ॥८॥",
     "iast": "sītā bhagavatī jñeyā mūlaprakṛtisaṃjñitā | praṇavatvātprakṛriti vadanti brahmavādina iti ||8||"

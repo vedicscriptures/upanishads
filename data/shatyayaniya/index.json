@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "shatyayaniya",
     "title": "Shatyayaniya Upanishad",
     "name": "शाट्यायनीयोपनिषत्",

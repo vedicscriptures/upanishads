@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "विज्ञानोऽस्मि विशेषोऽस्मि सोमोऽस्मि सकलोऽस्म्यहम् ।\nशुभोऽस्मि शोकहीनोऽस्मि चैतन्योऽस्मि समोऽस्म्यहम् ॥ ३ ॥",
     "iast": "vijñāno'smi viśeṣo'smi somo'smi sakalo'smyaham |\nśubho'smi śokahīno'smi caitanyo'smi samo'smyaham || 3 ||"

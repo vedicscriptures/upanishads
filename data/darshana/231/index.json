@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 231
+    },
     "number": 231,
     "text": "समुद्रे लीयते तद्वज्जगन्मय्यनुलीयते ।\nतस्मान्मनः पृथङ् नास्ति जगन्माया च नास्ति हि ॥ ७॥",
     "iast": "samudre līyate tadvajjaganmayyanulīyate |\ntasmānmanaḥ pṛthaṅ nāsti jaganmāyā ca nāsti hi || 7||"

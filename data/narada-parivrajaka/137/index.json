@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 137
+    },
     "number": 137,
     "text": "अब्धिवद्धृतमर्यादा भवन्ति विशादाशयाः ।\nनियतिं न विमुञ्चन्ति महान्तो भास्करा एव ॥ ५.१०॥",
     "iast": "abdhivaddhṛtamaryādā bhavanti viśādāśayāḥ |\nniyatiṃ na vimuñcanti mahānto bhāskarā eva || 5.10||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 396
+    },
     "number": 396,
     "text": "देशकालक्रियाशक्तिर्न यस्याः संप्रकर्षणे ।\nस्वस्वभावं विदित्वोच्चैरप्यनन्तपदे स्थिता ॥ १२१॥",
     "iast": "deśakālakriyāśaktirna yasyāḥ saṃprakarṣaṇe |\nsvasvabhāvaṃ viditvoccairapyanantapade sthitā || 121||"

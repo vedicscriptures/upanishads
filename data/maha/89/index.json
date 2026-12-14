@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 89
+    },
     "number": 89,
     "text": "भावेष्वरतिरायाता पथिकस्य मरुष्विव ।\nशाम्यतीदं कथं दुःखमिति तप्तोऽस्मि चेतसा ॥ ६॥",
     "iast": "bhāveṣvaratirāyātā pathikasya maruṣviva |\nśāmyatīdaṃ kathaṃ duḥkhamiti tapto'smi cetasā || 6||"

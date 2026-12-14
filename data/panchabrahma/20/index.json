@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "स्वमायावैभवान्सर्वान्संहृत्य स्वात्मनि स्थितः ।\nपञ्चब्रह्मात्मकातीतो भासते स्वस्वतेजसा ॥ १७॥",
     "iast": "svamāyāvaibhavānsarvānsaṃhṛtya svātmani sthitaḥ |\npañcabrahmātmakātīto bhāsate svasvatejasā || 17||"

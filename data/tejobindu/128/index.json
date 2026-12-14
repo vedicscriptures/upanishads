@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 128
+    },
     "number": 128,
     "text": "सर्वदा सर्वशून्योऽहं सर्वात्मानन्दवानहम् ।\nनित्यानन्दस्वरूपोऽहमात्माकाशोऽस्मि नित्यदा ॥ २७ ॥",
     "iast": "sarvadā sarvaśūnyo'haṃ sarvātmānandavānaham |\nnityānandasvarūpo'hamātmākāśo'smi nityadā || 27 ||"

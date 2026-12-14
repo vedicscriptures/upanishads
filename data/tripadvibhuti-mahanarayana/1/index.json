@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripadvibhuti-mahanarayana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "यत्रापह्नवतां याति स्वाविद्यापदविभ्रमः  ।\nतत्त्रिपान्नारायणाख्यं स्वमात्रमवशिष्यते  ॥\nॐ भद्रं कर्णेभिरिति शान्तिः  ॥",
     "iast": "yatrāpahnavatāṃ yāti svāvidyāpadavibhramaḥ  |\ntattripānnārāyaṇākhyaṃ svamātramavaśiṣyate  ||\noṃ bhadraṃ karṇebhiriti śāntiḥ  ||"

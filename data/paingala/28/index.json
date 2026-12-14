@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "ममेति बध्यते जन्तुर्निर्ममेति विमुच्यते । मनसो ह्युन्मनी भावे द्वैतं नैवोपलभ्यते ॥ ४.२०॥",
     "iast": "mameti badhyate janturnirmameti vimucyate | manaso hyunmanī bhāve dvaitaṃ naivopalabhyate || 4.20||"

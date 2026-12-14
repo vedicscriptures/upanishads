@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 467
+    },
     "number": 467,
     "text": "अथवा सर्वकर्तृत्वमकर्तृत्वं च वै मुने ।\nसर्वं त्यक्त्वा मनः पीत्वा योऽसि सोऽसि स्थिरो भव ॥ ५॥",
     "iast": "athavā sarvakartṛtvamakartṛtvaṃ ca vai mune |\nsarvaṃ tyaktvā manaḥ pītvā yo'si so'si sthiro bhava || 5||"

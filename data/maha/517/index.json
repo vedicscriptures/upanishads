@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 517
+    },
     "number": 517,
     "text": "आपादमस्तकमहं मातापितृविनिर्मितः ।\nइत्येको निश्चयो ब्रह्मन्बन्धायासविलोकनात् ॥ ५५॥",
     "iast": "āpādamastakamahaṃ mātāpitṛvinirmitaḥ |\nityeko niścayo brahmanbandhāyāsavilokanāt || 55||"

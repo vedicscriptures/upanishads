@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "ततः कालवशादेव ह्यात्मज्ञानविवेकतः । उत्तराभिमुखो भूत्वा स्थानात्स्थानान्तरं क्रमात् ॥ १८॥",
     "iast": "tataḥ kālavaśādeva hyātmajñānavivekataḥ | uttarābhimukho bhūtvā sthānātsthānāntaraṃ kramāt || 18||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 61
+    },
     "number": 61,
     "text": "अखण्डैकरसो ब्रह्मा अखण्डैकरसो हरिः ।\nअखण्डैकरसो रुद्र अखण्डैकरसोऽस्म्यहम् ॥ ५ ॥",
     "iast": "akhaṇḍaikaraso brahmā akhaṇḍaikaraso hariḥ |\nakhaṇḍaikaraso rudra akhaṇḍaikaraso'smyaham || 5 ||"

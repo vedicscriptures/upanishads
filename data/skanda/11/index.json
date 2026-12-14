@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "skanda",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "शिवाय विष्णुरूपाय शिवरूपाय विष्णवे ।\nशिवस्य हृदयं विष्णुः विष्णोश्च हृदयं शिवः ॥ ८॥",
     "iast": "śivāya viṣṇurūpāya śivarūpāya viṣṇave |\nśivasya hṛdayaṃ viṣṇuḥ viṣṇośca hṛdayaṃ śivaḥ || 8||"

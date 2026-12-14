@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 90
+    },
     "number": 90,
     "text": "एकाकिना समुपगम्य विविक्तदेशं प्राणादिरूपममृतं परमार्थतत्त्वम् ।\nलघ्वाशिना धृतिमता परिभावितव्यं संसाररोगहरमौषधमद्वितीयम् ॥ १.९०॥",
     "iast": "ekākinā samupagamya viviktadeśaṃ prāṇādirūpamamṛtaṃ paramārthatattvam |\nlaghvāśinā dhṛtimatā paribhāvitavyaṃ saṃsārarogaharamauṣadhamadvitīyam || 1.90||"

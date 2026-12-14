@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "chandogya",
+        "veda": "Samaveda"
+    },
     "id": "chandogya",
     "title": "Chandogya Upanishad",
     "name": "छान्दोग्योपनिषद्",

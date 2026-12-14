@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kali-santarana",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "सा नव्यभक्तिर्भवति तद्रामपदमाश्रये ।।",
     "iast": "sā navyabhaktirbhavati tadrāmapadamāśraye ||"

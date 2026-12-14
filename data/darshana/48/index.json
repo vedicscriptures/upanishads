@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 48
+    },
     "number": 48,
     "text": "दक्षिणेऽपि तथा सव्यं गोमुखं तत्प्रचक्षते ।\nअङ्गुष्ठावधि गृह्णीयाद्धस्ताभ्यां व्युत्क्रमेण तु ॥ ४॥",
     "iast": "dakṣiṇe'pi tathā savyaṃ gomukhaṃ tatpracakṣate |\naṅguṣṭhāvadhi gṛhṇīyāddhastābhyāṃ vyutkrameṇa tu || 4||"

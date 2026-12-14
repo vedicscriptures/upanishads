@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 328
+    },
     "number": 328,
     "text": "सुषुम्नान्तर्गतं विश्वं तस्मिन्सर्वं प्रतिष्ठितम् ।\nनानानाडीप्रसवगं सर्वभूतान्तरात्मनि ॥ १३॥",
     "iast": "suṣumnāntargataṃ viśvaṃ tasminsarvaṃ pratiṣṭhitam |\nnānānāḍīprasavagaṃ sarvabhūtāntarātmani || 13||"

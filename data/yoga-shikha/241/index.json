@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 241
+    },
     "number": 241,
     "text": "यथा मृदि घटो नाम कनके कुण्डलाभिधा ।\nशुक्तौ हि रजतख्यातिर्जीवशब्दस्तथा परे ॥ १४॥",
     "iast": "yathā mṛdi ghaṭo nāma kanake kuṇḍalābhidhā |\nśuktau hi rajatakhyātirjīvaśabdastathā pare || 14||"

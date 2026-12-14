@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "स होवाच प्रजापतिः सा सीतेति। मूलप्रकृतिरूपत्वात्सा सीता प्रकृतिः स्मृता। प्रणवप्रकृतिरूपत्वात्सा सीता प्रकृतिरुच्यते ॥२॥",
     "iast": "sa hovāca prajāpatiḥ sā sīteti| mūlaprakṛtirūpatvātsā sītā prakṛtiḥ smṛtā| praṇavaprakṛtirūpatvātsā sītā prakṛtirucyate ||2||"

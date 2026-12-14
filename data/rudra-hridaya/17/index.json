@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "धर्मो रुद्रो जगद्विष्णुः सर्वज्ञानं पितामहः ।\nश्रीरुद्र रुद्र रुद्रेति यस्तं ब्रूयाद्विचक्षणः ॥ १६॥",
     "iast": "dharmo rudro jagadviṣṇuḥ sarvajñānaṃ pitāmahaḥ |\nśrīrudra rudra rudreti yastaṃ brūyādvicakṣaṇaḥ || 16||"

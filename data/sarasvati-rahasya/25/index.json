@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "अक्षसूत्राङ्कुशधरा पाशपुस्तकधारिणी ।\nमुक्ताहारसमायुक्ता वाचि तिष्ठतु मे सदा ॥ ३ ॥",
     "iast": "akṣasūtrāṅkuśadharā pāśapustakadhāriṇī |\nmuktāhārasamāyuktā vāci tiṣṭhatu me sadā || 3 ||"

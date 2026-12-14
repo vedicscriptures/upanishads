@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura-tapini",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "अतो निर्विषयं नित्यं मनः कार्यं मुमुक्षुणा ।\nयतो निर्विषयो नाम मनसो मुक्तिरिष्यते ॥ १॥",
     "iast": "ato nirviṣayaṃ nityaṃ manaḥ kāryaṃ mumukṣuṇā |\nyato nirviṣayo nāma manaso muktiriṣyate || 1||"

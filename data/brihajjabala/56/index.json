@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "इति तृतीयं ब्राह्मणम् ॥ ३॥",
     "iast": "iti tṛtīyaṃ brāhmaṇam || 3||"

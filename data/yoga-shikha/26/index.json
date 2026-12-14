@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "अपक्वा योगहीनास्तु पक्वा योगेन देहिनः ।\nसर्वो योगाग्निना देहो ह्यजडः शोकवर्जितः ॥ २६॥",
     "iast": "apakvā yogahīnāstu pakvā yogena dehinaḥ |\nsarvo yogāgninā deho hyajaḍaḥ śokavarjitaḥ || 26||"

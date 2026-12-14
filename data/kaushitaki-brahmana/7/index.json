@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "स आगच्छतील्यं वृक्षं तं ब्रह्मगन्धः प्रविशति, स आगच्छति सालज्यं संस्थानं तं ब्रह्मरसः प्रविशति, आगच्छत्यपराजितमायतनं तं ब्रह्मतेजः प्रविशति स आगच्छति । इन्द्रप्रजापती द्वारगोपौ तावस्मादपद्रवतः स आगच्छति विभुप्रमितं तं ब्रह्मयशः प्रविशति स आगच्छति विचक्षणामासन्दीं बृहद्रथन्तरे सामनी पूर्वौ पादौ श्यैत नौधसे चापरौ वैरूपवैराजे अनूच्येते शाक्वररैवते तिरश्ची सा प्रज्ञा प्रज्ञया हि विपश्यति स आगच्छ्त्यमितौजसं पर्यङ्कं स प्राणस्तस्य भूतं च भविष्यच्च पूर्वौ पादौ श्रीश्चेरा चापरौ बृहद्रथन्तरे अनूच्ये भद्रयज्ञायज्ञीये शीर्षण्यमृचश्च सामानि च प्राचीनातानानि यजूंषि तिरश्चीनानि सोमांशव उपस्तरणमुद्गीथ उपश्रीः श्रीरुपबर्हणं तस्मिन्ब्रह्मास्ते तमित्थंवित्पादेनैवाग्र आरोहति । तं ब्रह्माह कोऽसीति तं प्रतिब्रूयात् ॥ ५ ॥",
     "iast": "sa āgacchatīlyaṃ vṛkṣaṃ taṃ brahmagandhaḥ praviśati, sa āgacchati sālajyaṃ saṃsthānaṃ taṃ brahmarasaḥ praviśati, āgacchatyaparājitamāyatanaṃ taṃ brahmatejaḥ praviśati sa āgacchati | indraprajāpatī dvāragopau tāvasmādapadravataḥ sa āgacchati vibhupramitaṃ taṃ brahmayaśaḥ praviśati sa āgacchati vicakṣaṇāmāsandīṃ bṛhadrathantare sāmanī pūrvau pādau śyaita naudhase cāparau vairūpavairāje anūcyete śākvararaivate tiraścī sā prajñā prajñayā hi vipaśyati sa āgacchtyamitaujasaṃ paryaṅkaṃ sa prāṇastasya bhūtaṃ ca bhaviṣyacca pūrvau pādau śrīścerā cāparau bṛhadrathantare anūcye bhadrayajñāyajñīye śīrṣaṇyamṛcaśca sāmāni ca prācīnātānāni yajūṃṣi tiraścīnāni somāṃśava upastaraṇamudgītha upaśrīḥ śrīrupabarhaṇaṃ tasminbrahmāste tamitthaṃvitpādenaivāgra ārohati | taṃ brahmāha ko'sīti taṃ pratibrūyāt || 5 ||"

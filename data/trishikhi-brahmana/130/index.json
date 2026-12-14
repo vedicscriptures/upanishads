@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 130
+    },
     "number": 130,
     "text": "तिस्रश्च नाडिकास्तासु स यावन्तं चरत्ययम् । शङ्खिनीविवरे याम्ये प्राणः प्राणभृतां सताम् ॥ ११८॥",
     "iast": "tisraśca nāḍikāstāsu sa yāvantaṃ caratyayam | śaṅkhinīvivare yāmye prāṇaḥ prāṇabhṛtāṃ satām || 118||"

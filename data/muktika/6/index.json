@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "इदानीं त्वां रघुश्रेष्ठ प्रणमामि मुहुर्मुहुः ।\nत्वद्रूपं ज्ञातुमिच्छामि तत्त्वतो राम मुक्तये ॥ ५॥",
     "iast": "idānīṃ tvāṃ raghuśreṣṭha praṇamāmi muhurmuhuḥ |\ntvadrūpaṃ jñātumicchāmi tattvato rāma muktaye || 5||"

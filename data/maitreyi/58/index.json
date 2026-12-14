@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 58
+    },
     "number": 58,
     "text": "भावाभावविहीनोऽस्मि भासाहीनोऽस्मि भास्म्यहम् ।\nशून्याशून्यप्रभावोऽस्मि शोभनाशोभनोऽस्म्यहम् ॥ ५ ॥",
     "iast": "bhāvābhāvavihīno'smi bhāsāhīno'smi bhāsmyaham |\nśūnyāśūnyaprabhāvo'smi śobhanāśobhano'smyaham || 5 ||"

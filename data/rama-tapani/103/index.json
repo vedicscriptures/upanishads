@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 103
+    },
     "number": 103,
     "text": "एवंभूतं जगदाधारभूतं रामं वन्दे सच्चिदानन्दरूपम् ।\nगदारिशङ्खाब्जधरं भवारिं स यो ध्यायेन्मोक्षमाप्नोति सर्वः ॥ ८॥",
     "iast": "evaṃbhūtaṃ jagadādhārabhūtaṃ rāmaṃ vande saccidānandarūpam |\ngadāriśaṅkhābjadharaṃ bhavāriṃ sa yo dhyāyenmokṣamāpnoti sarvaḥ || 8||"

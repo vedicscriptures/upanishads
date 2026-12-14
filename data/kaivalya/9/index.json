@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "स ब्रह्मा स शिवः सेन्द्रः सोऽक्षरः परमः स्वराट् ।\nस एव विष्णुः स प्राणः स कालोऽग्निः स चन्द्रमाः ॥ ८ ॥",
     "iast": "sa brahmā sa śivaḥ sendraḥ so'kṣaraḥ paramaḥ svarāṭ |\nsa eva viṣṇuḥ sa prāṇaḥ sa kālo'gniḥ sa candramāḥ || 8 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 109
+    },
     "number": 109,
     "text": "पूरितं कुम्भयेत्पश्चाच्चतुःषष्ट्या तु मात्रया । द्वात्रिंशन्मात्रया सम्यग्रेचयेत्पिङ्गलानिलम् ॥ ९७॥",
     "iast": "pūritaṃ kumbhayetpaścāccatuḥṣaṣṭyā tu mātrayā | dvātriṃśanmātrayā samyagrecayetpiṅgalānilam || 97||"

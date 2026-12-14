@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "त्वमेवाहं न भेदोऽस्ति पूर्णत्वात्परमात्मनः ।\nइत्युच्चरन्त्समालिङ्ग्य शिष्यं ज्ञप्तिमनीनयत् ॥ २ ॥",
     "iast": "tvamevāhaṃ na bhedo'sti pūrṇatvātparamātmanaḥ |\nityuccarantsamāliṅgya śiṣyaṃ jñaptimanīnayat || 2 ||"

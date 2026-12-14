@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 107
+    },
     "number": 107,
     "text": "स्वावगम्यो लयः कोऽपि मनसां वागगोचरः ॥ ८१॥",
     "iast": "svāvagamyo layaḥ ko'pi manasāṃ vāgagocaraḥ || 81||"

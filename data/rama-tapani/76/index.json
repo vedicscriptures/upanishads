@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 76
+    },
     "number": 76,
     "text": "ह्रं स्रं भ्रं व्रं लू अं श्रं ज्रं च लिखेत्सम्यक्ततो बहिः ।\nद्वात्रिंशारं महापद्मं नादबिन्दुसमायुतम् ॥ ५०॥",
     "iast": "hraṃ sraṃ bhraṃ vraṃ lū aṃ śraṃ jraṃ ca likhetsamyaktato bahiḥ |\ndvātriṃśāraṃ mahāpadmaṃ nādabindusamāyutam || 50||"

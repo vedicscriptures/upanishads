@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 121
+    },
     "number": 121,
     "text": "बन्धो जालन्धराख्योऽयं मृत्युमातङ्गकेसरी ।\nबन्धो येन सुषुम्नायां प्राणस्तूड्डीयते यतः ॥ ११९ ॥",
     "iast": "bandho jālandharākhyo'yaṃ mṛtyumātaṅgakesarī |\nbandho yena suṣumnāyāṃ prāṇastūḍḍīyate yataḥ || 119 ||"

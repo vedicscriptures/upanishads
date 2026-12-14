@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "प्रपञ्चाधाररूपेण वर्ततेऽतो जगन्न हि । यथेक्षुरससंव्याप्ता शर्करा वर्तते तथा । ॥ १३॥",
     "iast": "prapañcādhārarūpeṇa vartate'to jaganna hi | yathekṣurasasaṃvyāptā śarkarā vartate tathā | || 13||"

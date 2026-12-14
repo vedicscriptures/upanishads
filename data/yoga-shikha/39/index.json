@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "इन्द्रियाणि मनो बुद्धिः कामक्रोधादिकं जितम् ।\nतेनैव विजितं सर्वं नासौ केनापि बाध्यते ॥ ३९॥",
     "iast": "indriyāṇi mano buddhiḥ kāmakrodhādikaṃ jitam |\ntenaiva vijitaṃ sarvaṃ nāsau kenāpi bādhyate || 39||"

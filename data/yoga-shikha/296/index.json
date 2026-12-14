@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 296
+    },
     "number": 296,
     "text": "ततः पङ्कजमध्यस्थं चन्द्रमण्डलमध्यगम् ।\nनारायणमनुध्यायेत्स्रवतममृतं सदा ॥ ४४॥",
     "iast": "tataḥ paṅkajamadhyasthaṃ candramaṇḍalamadhyagam |\nnārāyaṇamanudhyāyetsravatamamṛtaṃ sadā || 44||"

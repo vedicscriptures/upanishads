@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 53
+    },
     "number": 53,
     "text": "तदा रामः क्रोधरूपी तानाहूयाथ वानरान् ।\nतैः सार्धमादायास्त्राणि पुरीं लङ्कां समाययौ ॥ २७॥",
     "iast": "tadā rāmaḥ krodharūpī tānāhūyātha vānarān |\ntaiḥ sārdhamādāyāstrāṇi purīṃ laṅkāṃ samāyayau || 27||"

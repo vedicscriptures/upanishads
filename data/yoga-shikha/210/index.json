@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 210
+    },
     "number": 210,
     "text": "वायुना वह्नियुक्तेन प्रेर्यमाणा शनैः शनैः ।\nतद्विवर्तपदैर्वाक्यैरित्येवं वर्तते सदा ॥ ९॥",
     "iast": "vāyunā vahniyuktena preryamāṇā śanaiḥ śanaiḥ |\ntadvivartapadairvākyairityevaṃ vartate sadā || 9||"

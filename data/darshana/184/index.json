@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 184
+    },
     "number": 184,
     "text": "विरक्तस्य तु संसाराज्ज्ञानं कैवल्यसाधनम् ।\nतेन पापापहानिः स्याज्ज्ञात्वा देवं सदाशिवम् ॥ ४७॥",
     "iast": "viraktasya tu saṃsārājjñānaṃ kaivalyasādhanam |\ntena pāpāpahāniḥ syājjñātvā devaṃ sadāśivam || 47||"

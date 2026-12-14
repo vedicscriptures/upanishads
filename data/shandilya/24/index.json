@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "अभ्यासकाले प्रथमं शस्तं क्षीराज्यभोजनम् । ततोऽभ्यासे स्थिरीभूते न तावन्नियमग्रहः ॥ १.७.५॥",
     "iast": "abhyāsakāle prathamaṃ śastaṃ kṣīrājyabhojanam | tato'bhyāse sthirībhūte na tāvanniyamagrahaḥ || 1.7.5||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "garuda",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "कपिलाक्षं गरुत्मन्तं सुवर्णसदृशप्रभम् ।\nदीर्घबाहुं बृहत्स्कन्धं नादाभरणभूषितम् ॥ ५ ॥",
     "iast": "kapilākṣaṃ garutmantaṃ suvarṇasadṛśaprabham |\ndīrghabāhuṃ bṛhatskandhaṃ nādābharaṇabhūṣitam || 5 ||"

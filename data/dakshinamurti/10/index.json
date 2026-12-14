@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "मन्त्रेण न्यासः ।\nआदौ वेदादिमुच्चार्य स्वराद्यं सविसर्गकम् ।\nपञ्चार्णं तत उद्धृत्य अन्तरं सविसर्गकम् ।\nअन्ते समुद्धरेत्तारं मनुरेष नवाक्षरः ॥ ९ ॥",
     "iast": "mantreṇa nyāsaḥ |\nādau vedādimuccārya svarādyaṃ savisargakam |\npañcārṇaṃ tata uddhṛtya antaraṃ savisargakam |\nante samuddharettāraṃ manureṣa navākṣaraḥ || 9 ||"

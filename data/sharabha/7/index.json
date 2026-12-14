@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sharabha",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "स एको रुद्रो ध्येयः सर्वेषां सर्वसिद्धये ।\nयो ब्रह्मणः पञ्चवक्रहन्ता\nतस्मै रुद्राय नमो अस्तु ॥ ७ ॥",
     "iast": "sa eko rudro dhyeyaḥ sarveṣāṃ sarvasiddhaye |\nyo brahmaṇaḥ pañcavakrahantā\ntasmai rudrāya namo astu || 7 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "बदरीफलमात्रं तु मध्यमं प्रोच्यते बुधैः ।\nअधमं चणमात्रं स्यात्प्रक्रियैषा मयोच्यते ॥ ७॥",
     "iast": "badarīphalamātraṃ tu madhyamaṃ procyate budhaiḥ |\nadhamaṃ caṇamātraṃ syātprakriyaiṣā mayocyate || 7||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 233
+    },
     "number": 233,
     "text": "परैरदृष्टबाह्यात्मा सर्ववेदान्तगोचरः ।\nब्रह्मामृतरसास्वादो ब्रह्मामृतरसायनः ॥ ५६ ॥",
     "iast": "parairadṛṣṭabāhyātmā sarvavedāntagocaraḥ |\nbrahmāmṛtarasāsvādo brahmāmṛtarasāyanaḥ || 56 ||"

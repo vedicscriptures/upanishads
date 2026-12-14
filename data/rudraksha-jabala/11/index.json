@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "श्वेतास्तु ब्राह्मणा ज्ञेयाः क्षत्रिया रक्तवर्णकाः ।\nपीतास्तु वैश्या विज्ञेयाः कृष्णाः शूद्रा उदाहृताः ॥ ९॥",
     "iast": "śvetāstu brāhmaṇā jñeyāḥ kṣatriyā raktavarṇakāḥ |\npītāstu vaiśyā vijñeyāḥ kṛṣṇāḥ śūdrā udāhṛtāḥ || 9||"

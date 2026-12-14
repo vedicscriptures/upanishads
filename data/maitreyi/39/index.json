@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "कर्मत्यागान्न संन्यासो न प्रैषोच्चारणेन तु ।\nसन्धौ जीवात्मनोरैक्यं संन्यासः परिकीर्तितः ॥ १७ ॥",
     "iast": "karmatyāgānna saṃnyāso na praiṣoccāraṇena tu |\nsandhau jīvātmanoraikyaṃ saṃnyāsaḥ parikīrtitaḥ || 17 ||"

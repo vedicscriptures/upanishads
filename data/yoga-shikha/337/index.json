@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 337
+    },
     "number": 337,
     "text": "केचिद्वदन्ति चाधारं सुषुम्ना च सरस्वती ।\nआधाराज्जायते विश्वं विश्वं तत्रैव लीयते ॥ २२॥",
     "iast": "kecidvadanti cādhāraṃ suṣumnā ca sarasvatī |\nādhārājjāyate viśvaṃ viśvaṃ tatraiva līyate || 22||"

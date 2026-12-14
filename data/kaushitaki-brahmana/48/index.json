@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 48
+    },
     "number": 48,
     "text": "स होवाच बालाकिर्य एवैष च्छायापुरुषस्तमेवाहमुपास इति तं होवाचाजातशत्रुर्मा मैतस्मिन्समवादयिष्ठा मृत्युरिति वा अहमेतमुपास इति स यो हैतमेवमुपास्ते नो एव स्वयं नास्य प्रजा पुरा कालात्प्रमीयते ॥ १३ ॥",
     "iast": "sa hovāca bālākirya evaiṣa cchāyāpuruṣastamevāhamupāsa iti taṃ hovācājātaśatrurmā maitasminsamavādayiṣṭhā mṛtyuriti vā ahametamupāsa iti sa yo haitamevamupāste no eva svayaṃ nāsya prajā purā kālātpramīyate || 13 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 59
+    },
     "number": 59,
     "text": "हस्तमेवाप्येति यो हस्तमेवास्तमेत्यादातव्यमेवाप्येति य आदातव्यमेवास्तमेतीन्द्रमेवाप्येति य इन्द्रमेवास्तमेत्यमृतामेवाप्येति योऽमृतामेवास्तमेति मुख्यमेवाप्येति यो मुख्यमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ ७ ॥",
     "iast": "hastamevāpyeti yo hastamevāstametyādātavyamevāpyeti ya ādātavyamevāstametīndramevāpyeti ya indramevāstametyamṛtāmevāpyeti yo'mṛtāmevāstameti mukhyamevāpyeti yo mukhyamevāstameti vijñānamevāpyeti tadamṛtamabhayamaśokamanantanirbījamevāpyetīti hovāca || 7 ||"

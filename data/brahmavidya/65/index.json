@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 65
+    },
     "number": 65,
     "text": "हंसज्योतिरनूपम्यं मध्ये देवं व्यवस्थितम्  । दक्षिणामुखमाश्रित्य ज्ञानमुद्रां प्रकल्पयेत्  ॥ ६४ ॥",
     "iast": "haṃsajyotiranūpamyaṃ madhye devaṃ vyavasthitam  | dakṣiṇāmukhamāśritya jñānamudrāṃ prakalpayet  || 64 ||"

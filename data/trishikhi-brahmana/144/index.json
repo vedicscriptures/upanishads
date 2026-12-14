@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 144
+    },
     "number": 144,
     "text": "तालुमूलं च मूलं च घ्राणस्याक्श्णोश्च मण्डलम् । भ्रुवोर्मध्ये ललाटं च मूलमूर्ध्वं च जानुनी ॥ १३२॥",
     "iast": "tālumūlaṃ ca mūlaṃ ca ghrāṇasyākśṇośca maṇḍalam | bhruvormadhye lalāṭaṃ ca mūlamūrdhvaṃ ca jānunī || 132||"

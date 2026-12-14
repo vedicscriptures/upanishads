@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 98
+    },
     "number": 98,
     "text": "सरूपोऽसौ मनोनाशो जीवन्मुक्तस्य विद्यते ।\nअरूपस्तु मनोनाशो वैदेही मुक्तिगो भवेत् ॥ ३५॥",
     "iast": "sarūpo'sau manonāśo jīvanmuktasya vidyate |\narūpastu manonāśo vaidehī muktigo bhavet || 35||"

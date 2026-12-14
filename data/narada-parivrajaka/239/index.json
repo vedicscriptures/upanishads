@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 239
+    },
     "number": 239,
     "text": "अपाणिपादो जवनो ग्रहीता\nपश्यत्यचक्षुः स श्रुणोत्यकर्णः ।\nस वेत्ति वेद्यं न च तस्यास्ति वेत्ता\nतमाहुरग्र्यं पुरुषं महान्तम् ॥ १४॥",
     "iast": "apāṇipādo javano grahītā\npaśyatyacakṣuḥ sa śruṇotyakarṇaḥ |\nsa vetti vedyaṃ na ca tasyāsti vettā\ntamāhuragryaṃ puruṣaṃ mahāntam || 14||"

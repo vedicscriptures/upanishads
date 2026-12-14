@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 93
+    },
     "number": 93,
     "text": "अव्युत्पन्नमना यावद्भवानज्ञाततत्पदः ।\nगुरुशास्त्रप्रमाणैस्तु निर्णीतं तावदाचर ॥ २.३०॥",
     "iast": "avyutpannamanā yāvadbhavānajñātatatpadaḥ |\nguruśāstrapramāṇaistu nirṇītaṃ tāvadācara || 2.30||"

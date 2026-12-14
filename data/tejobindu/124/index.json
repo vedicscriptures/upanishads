@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 124
+    },
     "number": 124,
     "text": "स्वयमेव स्वयं भञ्जे स्वयमेव स्वयं रमे ।\nस्वयमेव स्वयं ज्योतिः स्वयमेव स्वयं महः ॥ २३ ॥",
     "iast": "svayameva svayaṃ bhañje svayameva svayaṃ rame |\nsvayameva svayaṃ jyotiḥ svayameva svayaṃ mahaḥ || 23 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "यथैवोत्पलनालेन तोयमाकर्षयेन्नरः ।\nतथैवोत्कर्षयेद्वायुं योगी योगपथे स्थितः ॥ ३८ ॥",
     "iast": "yathaivotpalanālena toyamākarṣayennaraḥ |\ntathaivotkarṣayedvāyuṃ yogī yogapathe sthitaḥ || 38 ||"

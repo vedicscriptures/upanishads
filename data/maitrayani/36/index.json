@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "अपामपोऽग्निरग्नौ वा व्योम्नि व्योम न लक्षयेत् ।\nएवमन्तर्गतं चित्तं पुरुषः प्रतिमुच्यते ॥ १०॥",
     "iast": "apāmapo'gniragnau vā vyomni vyoma na lakṣayet |\nevamantargataṃ cittaṃ puruṣaḥ pratimucyate || 10||"

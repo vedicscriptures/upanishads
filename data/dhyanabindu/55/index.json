@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "सुषुम्ना मध्यदेशे तु प्राणमार्गास्त्रयः स्मृताः ।\nप्राणोऽपानः समानश्चोदानो व्यानस्तथैव च ॥ ५६ ॥",
     "iast": "suṣumnā madhyadeśe tu prāṇamārgāstrayaḥ smṛtāḥ |\nprāṇo'pānaḥ samānaścodāno vyānastathaiva ca || 56 ||"

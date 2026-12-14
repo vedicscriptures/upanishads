@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 264
+    },
     "number": 264,
     "text": "चित्तोन्मेषनिमेषाभ्यां संसारप्रलयोदयौ ।\nवासनाप्राणसंरोधमनुन्मेषं मनः कुरु ॥ 5.40॥",
     "iast": "cittonmeṣanimeṣābhyāṃ saṃsārapralayodayau |\nvāsanāprāṇasaṃrodhamanunmeṣaṃ manaḥ kuru || 5.40||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 318
+    },
     "number": 318,
     "text": "सप्तभूमिः स विज्ञेयः कथितास्ताश्च भूमिकाः ।\nएतासां भूमिकानां तु गमं ब्रह्माभिधं पदम् ॥ ४३॥",
     "iast": "saptabhūmiḥ sa vijñeyaḥ kathitāstāśca bhūmikāḥ |\netāsāṃ bhūmikānāṃ tu gamaṃ brahmābhidhaṃ padam || 43||"

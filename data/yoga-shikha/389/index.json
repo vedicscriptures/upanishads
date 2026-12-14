@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 389
+    },
     "number": 389,
     "text": "षट् चक्राणि परिज्ञात्वा प्रविशेत्सुखमण्डलम् ।\nप्रविशेद्वायुमाकृष्य तथैवोर्ध्वं नियोजयेत् ॥ ७४॥",
     "iast": "ṣaṭ cakrāṇi parijñātvā praviśetsukhamaṇḍalam |\npraviśedvāyumākṛṣya tathaivordhvaṃ niyojayet || 74||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "मनोबुद्धिरहंकारश्चित्तं चेति चतुष्टयम् ।\nचतुर्विंशतितत्त्वानि तानि ब्रह्मविदो विदुः ॥ ४॥",
     "iast": "manobuddhirahaṃkāraścittaṃ ceti catuṣṭayam |\ncaturviṃśatitattvāni tāni brahmavido viduḥ || 4||"

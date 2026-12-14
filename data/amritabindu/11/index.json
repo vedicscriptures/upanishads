@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "एक एवाऽऽत्मा मन्थव्यो जाग्रत्स्वप्नसुषुप्तिषु ।\nस्थानत्रयव्यतीतस्य पुनर्जन्म न विद्यते ॥ 11॥",
     "iast": "eka evā''tmā manthavyo jāgratsvapnasuṣuptiṣu |\nsthānatrayavyatītasya punarjanma na vidyate || 11||"

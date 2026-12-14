@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 188
+    },
     "number": 188,
     "text": "रागाद्यसंभवे प्राज्ञ पुण्यपापविमर्दनम् ।\nतयोर्नाशे शरीरेण न पुनः संप्रयुज्यते ॥ ५१॥",
     "iast": "rāgādyasaṃbhave prājña puṇyapāpavimardanam |\ntayornāśe śarīreṇa na punaḥ saṃprayujyate || 51||"

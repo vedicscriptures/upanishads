@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 54
+    },
     "number": 54,
     "text": "सर्वत्र विगतस्नेहो यः साक्षिवदवस्थितः ।\nनिरिच्छो वर्तते कार्ये स जीवन्मुक्त उच्यते ॥ ५१॥",
     "iast": "sarvatra vigatasneho yaḥ sākṣivadavasthitaḥ |\nniriccho vartate kārye sa jīvanmukta ucyate || 51||"

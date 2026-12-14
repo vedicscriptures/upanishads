@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "ईश्वर उवाच मयोपदिष्टे कैवल्ये साक्षाद्ब्रह्मणि शाश्वते । विहाय पुत्रो निर्वेदात्प्रकाशं यास्यति स्वयम् ॥ ६ ॥",
     "iast": "īśvara uvāca mayopadiṣṭe kaivalye sākṣādbrahmaṇi śāśvate | vihāya putro nirvedātprakāśaṃ yāsyati svayam || 6 ||"

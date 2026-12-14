@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 93
+    },
     "number": 93,
     "text": "चिन्मात्रान्नास्ति कोशादि चिन्मात्रान्नास्ति वै वसु ।\nचिन्मात्रान्नास्ति मौनं च चिन्मात्रान्नस्त्यमौनकम् ॥ ३७ ॥",
     "iast": "cinmātrānnāsti kośādi cinmātrānnāsti vai vasu |\ncinmātrānnāsti maunaṃ ca cinmātrānnastyamaunakam || 37 ||"

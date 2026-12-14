@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "एवं शुभाशुभैर्भावैः सा नाडीति विभावयेत् ।\nतद्भाविताः प्रपद्यन्ते पुनर्जन्मविवर्जिताः ॥ २० ॥",
     "iast": "evaṃ śubhāśubhairbhāvaiḥ sā nāḍīti vibhāvayet |\ntadbhāvitāḥ prapadyante punarjanmavivarjitāḥ || 20 ||"

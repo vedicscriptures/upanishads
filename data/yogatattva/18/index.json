@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "ज्ञातं येन निजं रूपं कैवल्यं परमं पदम् ।\nनिष्कलं निर्मलं साक्षात्सच्चिदानन्दरूपकम् ॥ १७ ॥",
     "iast": "jñātaṃ yena nijaṃ rūpaṃ kaivalyaṃ paramaṃ padam |\nniṣkalaṃ nirmalaṃ sākṣātsaccidānandarūpakam || 17 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "गुल्फौ च वृषणस्याधः सीवन्युभयपार्श्वयोः । निवेश्य पादौ हस्ताभ्यां बध्वा भद्रासनं भवेत् ॥ ४५॥",
     "iast": "gulphau ca vṛṣaṇasyādhaḥ sīvanyubhayapārśvayoḥ | niveśya pādau hastābhyāṃ badhvā bhadrāsanaṃ bhavet || 45||"

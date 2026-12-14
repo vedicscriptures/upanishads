@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "त्यक्त्वा विष्णोर्लिङ्गमन्तर्बहिर्वा यः स्वाश्रमं सेवतेऽनाश्रमं वा ।\nप्रत्यपत्तिं भजते वातिमूढो नैषां गतिः कल्पकोट्यापि दृष्टा ॥ २७ ॥",
     "iast": "tyaktvā viṣṇorliṅgamantarbahirvā yaḥ svāśramaṃ sevate'nāśramaṃ vā |\npratyapattiṃ bhajate vātimūḍho naiṣāṃ gatiḥ kalpakoṭyāpi dṛṣṭā || 27 ||"

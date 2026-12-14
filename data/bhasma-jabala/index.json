@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhasma-jabala",
+        "veda": "Atharvaveda"
+    },
     "id": "bhasma-jabala",
     "title": "Bhasma Jabala Upanishad",
     "name": "भस्मजाबालोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "वालाग्रशतसाहस्रं तस्य भागस्य भागिनः ।\nतस्य भागस्य भागार्धं तत्क्षये तु निरञ्जनम् ॥ ४ ॥",
     "iast": "vālāgraśatasāhasraṃ tasya bhāgasya bhāginaḥ |\ntasya bhāgasya bhāgārdhaṃ tatkṣaye tu nirañjanam || 4 ||"

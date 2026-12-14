@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "tejobindu",
     "title": "Tejobindu Upanishad",
     "name": "तेजोबिन्दूपनिषद्",

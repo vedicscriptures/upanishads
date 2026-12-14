@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda"
+    },
     "id": "pashupatabrahma",
     "title": "Pashupatabrahma Upanishad",
     "name": "पाशुपतब्रह्मोपनिषत्",

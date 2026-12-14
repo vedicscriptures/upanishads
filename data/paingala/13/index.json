@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "तीर्थे श्वपचगृहे वा तनुं विहाय याति कैवल्यम् । प्राणानवकीर्य याति कैवल्यम् ॥  तं पश्चाद्दिग्बलिं कुर्यादथवा खननं चरेत् । पुंसः प्रव्रजनं प्रोक्तं नेतराय कदाचन ॥ ४.५॥",
     "iast": "tīrthe śvapacagṛhe vā tanuṃ vihāya yāti kaivalyam | prāṇānavakīrya yāti kaivalyam ||  taṃ paścāddigbaliṃ kuryādathavā khananaṃ caret | puṃsaḥ pravrajanaṃ proktaṃ netarāya kadācana || 4.5||"

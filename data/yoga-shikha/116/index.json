@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 116
+    },
     "number": 116,
     "text": "चन्द्रसूर्यौ समौ कृत्वा तयोर्योगः प्रवर्तते ।\nगुणत्रयमतीतं स्याद्ग्रन्थित्रयविभेदनात् ॥ ११६॥",
     "iast": "candrasūryau samau kṛtvā tayoryogaḥ pravartate |\nguṇatrayamatītaṃ syādgranthitrayavibhedanāt || 116||"

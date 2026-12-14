@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "त्रिदिनं ज्वलनस्थित्यै छादनं पुलकैः स्मृतम् ।\nब्राह्मणान्भोजयेद्भक्त्या स्वयं भुञ्जीत वाग्यतः ॥ २१॥",
     "iast": "tridinaṃ jvalanasthityai chādanaṃ pulakaiḥ smṛtam |\nbrāhmaṇānbhojayedbhaktyā svayaṃ bhuñjīta vāgyataḥ || 21||"

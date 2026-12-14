@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 131
+    },
     "number": 131,
     "text": "ततो भवेद्राजयोगो नान्तरा भवति ध्रुवम् ।\nयदा तु राजयोगेन निष्पन्ना योगिभिः क्रिया ॥ १२९ ॥",
     "iast": "tato bhavedrājayogo nāntarā bhavati dhruvam |\nyadā tu rājayogena niṣpannā yogibhiḥ kriyā || 129 ||"

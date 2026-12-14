@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 72
+    },
     "number": 72,
     "text": "भ्रुवोर्मध्ये तु संभिद्य याति शीतांशुमण्डलम् ।\nअनाहताख्यं यच्चक्रं दलैः षोडशभिर्युतम् ॥ ६९॥",
     "iast": "bhruvormadhye tu saṃbhidya yāti śītāṃśumaṇḍalam |\nanāhatākhyaṃ yaccakraṃ dalaiḥ ṣoḍaśabhiryutam || 69||"

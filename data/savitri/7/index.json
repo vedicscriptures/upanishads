@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "savitri",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "कः सविता का सावित्री वायुरेव सविताकाशः सावित्री स यत्र\nवायुस्तदाकाशो यत्र वा आकाशस्तद्वायुस्ते द्वे योनिस्तदेकं\nमिथुनम् ॥ ३॥",
     "iast": "kaḥ savitā kā sāvitrī vāyureva savitākāśaḥ sāvitrī sa yatra\nvāyustadākāśo yatra vā ākāśastadvāyuste dve yonistadekaṃ\nmithunam || 3||"

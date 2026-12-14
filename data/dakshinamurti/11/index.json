@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "मुद्रां भद्रार्थदात्रीं स परशुहरिणं बाहुभिर्बाहुमेकं जान्वासक्तं दधानो भुजगबिलसमाबद्धकक्ष्यो वटाधः ।\nआसीनश्चन्द्रखण्डप्रतिघटि जटाक्षीरगौरस्त्रिनेत्रो दद्यादाद्यः शुकाद्यैर्मुनिभिरभिवृतो भावशुद्धिं भवो नः ॥ १० ॥",
     "iast": "mudrāṃ bhadrārthadātrīṃ sa paraśuhariṇaṃ bāhubhirbāhumekaṃ jānvāsaktaṃ dadhāno bhujagabilasamābaddhakakṣyo vaṭādhaḥ |\nāsīnaścandrakhaṇḍapratighaṭi jaṭākṣīragaurastrinetro dadyādādyaḥ śukādyairmunibhirabhivṛto bhāvaśuddhiṃ bhavo naḥ || 10 ||"

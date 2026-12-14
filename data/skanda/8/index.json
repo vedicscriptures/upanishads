@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "skanda",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "स एव हि ज्योतिषां ज्योतिः स एव परमेश्वरः ।\nस एव हि परं ब्रह्म तद्ब्रह्माहं न संशयः ॥ ५॥",
     "iast": "sa eva hi jyotiṣāṃ jyotiḥ sa eva parameśvaraḥ |\nsa eva hi paraṃ brahma tadbrahmāhaṃ na saṃśayaḥ || 5||"

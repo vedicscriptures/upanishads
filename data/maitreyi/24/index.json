@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "अभेददर्शनं ज्ञानं ध्यानं निर्विषयं मनः।\nस्नानं मनोमलत्यागः शौचमिन्द्रियनिग्रहः ॥ २ ॥",
     "iast": "abhedadarśanaṃ jñānaṃ dhyānaṃ nirviṣayaṃ manaḥ|\nsnānaṃ manomalatyāgaḥ śaucamindriyanigrahaḥ || 2 ||"

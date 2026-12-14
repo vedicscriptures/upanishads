@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 76
+    },
     "number": 76,
     "text": "॥ त्रयोदशः खण्डः ॥",
     "iast": "|| trayodaśaḥ khaṇḍaḥ ||"

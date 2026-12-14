@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "सर्वेषां तु मनस्तेन प्रेरितं नियमेन तु ।\nविषये गच्छति प्राणश्चेष्टते वाग्वदत्यपि ॥ ८॥",
     "iast": "sarveṣāṃ tu manastena preritaṃ niyamena tu |\nviṣaye gacchati prāṇaśceṣṭate vāgvadatyapi || 8||"

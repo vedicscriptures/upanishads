@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 179
+    },
     "number": 179,
     "text": "शुकश्च वामदेवश्च द्वे सृती देवनिर्मिते ।\nशुकः विहङ्गमः प्रोक्तो वामदेवः पिपीलिका ॥ ३६॥",
     "iast": "śukaśca vāmadevaśca dve sṛtī devanirmite |\nśukaḥ vihaṅgamaḥ prokto vāmadevaḥ pipīlikā || 36||"

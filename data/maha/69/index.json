@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 69
+    },
     "number": 69,
     "text": "न शून्यं नापि चाकारो न दृश्यं नापि दर्शनम् ।\nन च भूतपदार्थौघसदनन्ततया स्थितम् ॥ ६६॥",
     "iast": "na śūnyaṃ nāpi cākāro na dṛśyaṃ nāpi darśanam |\nna ca bhūtapadārthaughasadanantatayā sthitam || 66||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "rudra-hridaya",
     "title": "Rudra Hridaya Upanishad",
     "name": "रुद्रहृदयोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "दृश्यन्तं दिव्यरूपेण सर्वव्यापी निरञ्जनः  ।  हंस हंस वदेद्वाक्यं प्राणिनां देहमाश्रितः . सप्राणापानयोर्ग्रन्थिरजपेत्यभिधीयते ॥ ७८ ॥",
     "iast": "dṛśyantaṃ divyarūpeṇa sarvavyāpī nirañjanaḥ  |  haṃsa haṃsa vadedvākyaṃ prāṇināṃ dehamāśritaḥ . saprāṇāpānayorgranthirajapetyabhidhīyate || 78 ||"

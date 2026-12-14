@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 339
+    },
     "number": 339,
     "text": "तस्यां शक्तिप्रबोधेन त्रैलोक्यं प्रतिबुध्यते ।\nआधारं यो विजानाति तमसः परमश्नुते ॥ २४॥",
     "iast": "tasyāṃ śaktiprabodhena trailokyaṃ pratibudhyate |\nādhāraṃ yo vijānāti tamasaḥ paramaśnute || 24||"

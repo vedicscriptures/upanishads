@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "यत्र ज्योतिरजस्रं यस्मिंल्लोकेऽभ्यर्हितमं तस्मिन्मां देहि स्वमानमृते लोके अक्षते अच्युते लोके अक्षते अमृतत्वं च गच्छत्यों नमः ॥ ८॥",
     "iast": "yatra jyotirajasraṃ yasmiṃlloke'bhyarhitamaṃ tasminmāṃ dehi svamānamṛte loke akṣate acyute loke akṣate amṛtatvaṃ ca gacchatyoṃ namaḥ || 8||"

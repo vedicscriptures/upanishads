@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 97
+    },
     "number": 97,
     "text": "प्राणापानादिचेष्टादि क्रियते व्यानवायुना । उज्जीर्यते शरीरस्थमुदानेन नभस्वता ॥ ८५॥",
     "iast": "prāṇāpānādiceṣṭādi kriyate vyānavāyunā | ujjīryate śarīrasthamudānena nabhasvatā || 85||"

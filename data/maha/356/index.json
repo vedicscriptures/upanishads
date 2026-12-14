@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 356
+    },
     "number": 356,
     "text": "स्वालोकतः शास्त्रदृशा स्वबुद्ध्या स्वानुभावतः ।\nप्रयच्छति परां सिद्धिं त्यक्त्वात्मानं मनःपिता ॥ ८१॥",
     "iast": "svālokataḥ śāstradṛśā svabuddhyā svānubhāvataḥ |\nprayacchati parāṃ siddhiṃ tyaktvātmānaṃ manaḥpitā || 81||"

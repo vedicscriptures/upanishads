@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "अथ य एषोऽन्तरे हृत्पुष्कर एवाश्रितोऽन्नमत्ति स\nएषोऽग्निर्दिवि श्रितः सौरः कालाख्योऽदृश्यः\nसर्वभूतान्नमत्ति कः पुष्करः किमयं वेद वा व\nतत्पुष्करं योऽयमाकाशोऽस्येमाश्चतस्रो दिशश्चतस्र\nउपदिशः संस्था अयमर्वागग्निः परत एतौ\nप्राणादित्यावेतावुपासीतोमित्यक्षरेण व्याहृतिभिः सावित्र्या\nचेति ॥ २॥",
     "iast": "atha ya eṣo'ntare hṛtpuṣkara evāśrito'nnamatti sa\neṣo'gnirdivi śritaḥ sauraḥ kālākhyo'dṛśyaḥ\nsarvabhūtānnamatti kaḥ puṣkaraḥ kimayaṃ veda vā va\ntatpuṣkaraṃ yo'yamākāśo'syemāścatasro diśaścatasra\nupadiśaḥ saṃsthā ayamarvāgagniḥ parata etau\nprāṇādityāvetāvupāsītomityakṣareṇa vyāhṛtibhiḥ sāvitryā\nceti || 2||"

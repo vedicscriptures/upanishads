@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sharabha",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "यो मत्स्यकूर्मादिवराहसिंहा-\nन्विष्णुं क्रमन्तं वामनमादिविष्णुम् ।\nविविक्लवं पीड्यमानं सुरेशं\nभस्मीचकार मन्मथं यमं च ।\nतस्मै रुद्राय नमो अस्तु ॥ १३ ॥",
     "iast": "yo matsyakūrmādivarāhasiṃhā-\nnviṣṇuṃ kramantaṃ vāmanamādiviṣṇum |\nviviklavaṃ pīḍyamānaṃ sureśaṃ\nbhasmīcakāra manmathaṃ yamaṃ ca |\ntasmai rudrāya namo astu || 13 ||"

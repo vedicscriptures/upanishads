@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 54
+    },
     "number": 54,
     "text": "तदेतद्वेदानां रहस्यं तदेतदुपनिषदां रहस्यम्\nएतदधीयानः सर्वत्रतुफलं लभते\nशान्तिमेति मनःशुद्धिमेति सर्वतीर्थफलं लभते\nय एवं वेद देहबन्धाद्विमुच्यते इत्युपनिषत् ॥\n॥ इति द्वितीयः खण्डः ॥\nहरिः ॐ तत्सत्",
     "iast": "tadetadvedānāṃ rahasyaṃ tadetadupaniṣadāṃ rahasyam\netadadhīyānaḥ sarvatratuphalaṃ labhate\nśāntimeti manaḥśuddhimeti sarvatīrthaphalaṃ labhate\nya evaṃ veda dehabandhādvimucyate ityupaniṣat ||\n|| iti dvitīyaḥ khaṇḍaḥ ||\nhariḥ oṃ tatsat"

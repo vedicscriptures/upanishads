@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura",
+        "veda": "Rigveda"
+    },
     "id": "tripura",
     "title": "Tripura Upanishad",
     "name": "त्रिपुरोपनिषत्",

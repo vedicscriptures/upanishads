@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabali",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "ॐ आप्यायन्त्विति शान्तिः ॥ हरिः ॐ ॥",
     "iast": "oṃ āpyāyantviti śāntiḥ || hariḥ oṃ ||"

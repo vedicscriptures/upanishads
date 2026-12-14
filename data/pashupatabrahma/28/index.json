@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "न तत्पश्यति चिद्रूपं ब्रह्मवस्त्वेव पश्यति ।\nधर्मधर्मित्ववार्ता च भेदे सति हि भिद्यते ॥ २५॥",
     "iast": "na tatpaśyati cidrūpaṃ brahmavastveva paśyati |\ndharmadharmitvavārtā ca bhede sati hi bhidyate || 25||"

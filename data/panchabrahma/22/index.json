@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "न जानन्ति सुराः सर्वे सर्वकारणकारणम् ।\nन सन्दृशे तिष्ठति रूपमस्य परात्परं पुरुषं विश्वधाम ॥ १९॥",
     "iast": "na jānanti surāḥ sarve sarvakāraṇakāraṇam |\nna sandṛśe tiṣṭhati rūpamasya parātparaṃ puruṣaṃ viśvadhāma || 19||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "कर्मेति च क्रियमाणेन्द्रियैः कर्माण्यहं करोमीत्यध्यात्मनिष्ठतया कृतं कर्मैव कर्म । अकर्मेति च कर्तुव्यभोक्तृत्वाद्यहङ्कारतया बन्धरूपं जन्मादिकारणं नित्यनैमित्तिकयागव्रततपोदानादिषु फलाभिसन्धानं यत्तदकर्म॥ ११-१२॥",
     "iast": "karmeti ca kriyamāṇendriyaiḥ karmāṇyahaṃ karomītyadhyātmaniṣṭhatayā kṛtaṃ karmaiva karma | akarmeti ca kartuvyabhoktṛtvādyahaṅkāratayā bandharūpaṃ janmādikāraṇaṃ nityanaimittikayāgavratatapodānādiṣu phalābhisandhānaṃ yattadakarma|| 11-12||"

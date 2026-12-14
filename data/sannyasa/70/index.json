@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 70
+    },
     "number": 70,
     "text": "माधूकरमसंक्लृप्तं प्राक्प्रणीतमयाचितम् ।\nतात्कालिकं चोपपन्नं भैक्षं पञ्चविधं स्मृतम् ॥ ६५॥",
     "iast": "mādhūkaramasaṃklṛptaṃ prākpraṇītamayācitam |\ntātkālikaṃ copapannaṃ bhaikṣaṃ pañcavidhaṃ smṛtam || 65||"

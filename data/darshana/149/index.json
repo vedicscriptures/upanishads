@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 149
+    },
     "number": 149,
     "text": "प्राणसंयमनेनैव ज्ञानान्मुक्तो भविष्यति ।\nबाह्यादापूरणं वायोःरुदरे पूरको हि सः ॥ १२॥",
     "iast": "prāṇasaṃyamanenaiva jñānānmukto bhaviṣyati |\nbāhyādāpūraṇaṃ vāyoḥrudare pūrako hi saḥ || 12||"

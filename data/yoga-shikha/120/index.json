@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 120
+    },
     "number": 120,
     "text": "यथैव निश्चितः कालश्चन्द्रसूर्यनिबन्धनात् ।\nआपूर्य कुम्भितो वायुर्बहिर्नो याति साधके ॥ १.१२०॥",
     "iast": "yathaiva niścitaḥ kālaścandrasūryanibandhanāt |\nāpūrya kumbhito vāyurbahirno yāti sādhake || 1.120||"

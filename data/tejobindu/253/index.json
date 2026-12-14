@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 253
+    },
     "number": 253,
     "text": "दृश्यानुविद्धहीनात्मा शब्दविद्धविवर्जितः ।\nसदा समाधिशून्यात्मा आदिमध्यान्तवर्जितः ॥ ७६ ॥",
     "iast": "dṛśyānuviddhahīnātmā śabdaviddhavivarjitaḥ |\nsadā samādhiśūnyātmā ādimadhyāntavarjitaḥ || 76 ||"

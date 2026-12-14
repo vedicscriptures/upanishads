@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "निर्ग्रन्थिः शान्तसन्देहो जीवन्मुक्तो विभावनः ।\nअनिर्वाणोऽपि निर्वाणश्चित्रदीप इव स्थितः ॥ 39॥",
     "iast": "nirgranthiḥ śāntasandeho jīvanmukto vibhāvanaḥ |\nanirvāṇo'pi nirvāṇaścitradīpa iva sthitaḥ || 39||"

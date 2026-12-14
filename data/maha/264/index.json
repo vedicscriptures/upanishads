@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 264
+    },
     "number": 264,
     "text": "यैषा स्वभावाभिमतं स्वयं संकल्प्य धावति ।\nचिच्चैत्यं स्वयमम्लानं माननान्मन उच्यते ।\nअतः संकल्पसिद्धेयं संकल्पेनैव नश्यति ॥ १२३॥",
     "iast": "yaiṣā svabhāvābhimataṃ svayaṃ saṃkalpya dhāvati |\nciccaityaṃ svayamamlānaṃ mānanānmana ucyate |\nataḥ saṃkalpasiddheyaṃ saṃkalpenaiva naśyati || 123||"

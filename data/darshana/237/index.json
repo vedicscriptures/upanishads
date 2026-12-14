@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 237
+    },
     "number": 237,
     "text": "एवमुक्त्वा स भगवान्दत्तात्रेयो महामुनिः ।\nसांकृतिः स्वस्वरूपेण सुखमास्तेऽतिनिर्भयः ॥ १३॥",
     "iast": "evamuktvā sa bhagavāndattātreyo mahāmuniḥ |\nsāṃkṛtiḥ svasvarūpeṇa sukhamāste'tinirbhayaḥ || 13||"

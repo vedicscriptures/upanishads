@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshamalika",
+        "veda": "Rigveda"
+    },
     "id": "akshamalika",
     "title": "Akshamalika Upanishad",
     "name": "अक्षमालिकोपनिषत्",

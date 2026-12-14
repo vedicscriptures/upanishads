@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura-tapini",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "घटवद्विविधाकारं भिद्यमां पुनः पुनः ।\nतद्भेदे च न जानाति स जानाति च नित्यशः ॥ १४॥",
     "iast": "ghaṭavadvividhākāraṃ bhidyamāṃ punaḥ punaḥ |\ntadbhede ca na jānāti sa jānāti ca nityaśaḥ || 14||"

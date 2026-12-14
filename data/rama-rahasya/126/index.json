@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 126
+    },
     "number": 126,
     "text": "षड्सैश्च परित्यक्तः स्वाश्रमोक्तविधिं चरन् ।\nवनितादिषु वाक्कर्ममनोभिर्निःस्पृहः शुचिः ॥ २॥",
     "iast": "ṣaḍsaiśca parityaktaḥ svāśramoktavidhiṃ caran |\nvanitādiṣu vākkarmamanobhirniḥspṛhaḥ śuciḥ || 2||"

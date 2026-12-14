@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ekakshara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "प्राणः प्रसूतिर्भुवनस्य योनिर्व्याप्तं त्वया एकपदेन विश्वम् ।\nत्वं विश्वभूर्योनिपारः स्वगर्भे कुमार एको विशिखः सुधन्वा ॥ ३॥",
     "iast": "prāṇaḥ prasūtirbhuvanasya yonirvyāptaṃ tvayā ekapadena viśvam |\ntvaṃ viśvabhūryonipāraḥ svagarbhe kumāra eko viśikhaḥ sudhanvā || 3||"

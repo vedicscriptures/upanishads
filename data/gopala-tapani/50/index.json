@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "यत्रासौ संस्थितः कृष्णः स्त्रीभिः शक्त्या समाहितः ।\nरमानिरुद्धप्रद्युम्नै रुक्मिण्या सहितो विभुः ॥ २॥",
     "iast": "yatrāsau saṃsthitaḥ kṛṣṇaḥ strībhiḥ śaktyā samāhitaḥ |\nramāniruddhapradyumnai rukmiṇyā sahito vibhuḥ || 2||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "ब्रह्मोपदेशकालोऽयमिदानीं समुपस्थितः । ब्रह्मोपदेशः कर्तव्यो भवताद्य जगद्गुरो ॥ ५ ॥",
     "iast": "brahmopadeśakālo'yamidānīṃ samupasthitaḥ | brahmopadeśaḥ kartavyo bhavatādya jagadguro || 5 ||"

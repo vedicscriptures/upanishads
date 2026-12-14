@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 80
+    },
     "number": 80,
     "text": "घृतं स्वमूत्रसदृशं मधु स्यात्सुरया समम् ।\nतैलं सूकरमूत्रं स्यात्सूपं लशुनसंमितम् ॥ ७५॥",
     "iast": "ghṛtaṃ svamūtrasadṛśaṃ madhu syātsurayā samam |\ntailaṃ sūkaramūtraṃ syātsūpaṃ laśunasaṃmitam || 75||"

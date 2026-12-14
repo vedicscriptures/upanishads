@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 53
+    },
     "number": 53,
     "text": "॥ इति द्वितीयोऽध्यायः ॥",
     "iast": "|| iti dvitīyo'dhyāyaḥ ||"

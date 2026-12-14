@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "ज्ञानमर्ध्यम् ज्ञेयम् हविर्ज्ञाता होता\nज्ञातृज्ञानज्ञेयानामभेदभवनम् श्रीचक्रपूजनम् ॥ १०॥",
     "iast": "jñānamardhyam jñeyam havirjñātā hotā\njñātṛjñānajñeyānāmabhedabhavanam śrīcakrapūjanam || 10||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "मृषैवोदेति सकलं मृषैव प्रविलीयते ।\nरौप्यबुद्धिः शुक्तिकायां स्त्रीपुंसोर्भ्रमतो यथा ॥ ८०॥",
     "iast": "mṛṣaivodeti sakalaṃ mṛṣaiva pravilīyate |\nraupyabuddhiḥ śuktikāyāṃ strīpuṃsorbhramato yathā || 80||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "अङ्गुष्ठतर्जनीभ्यां तु हस्ताभ्यां धारयेद्धृढम् ।\nस्वशक्त्या चालयेद्वामे दक्षिणेन पुनःपुनः ॥ १२॥",
     "iast": "aṅguṣṭhatarjanībhyāṃ tu hastābhyāṃ dhārayeddhṛḍham |\nsvaśaktyā cālayedvāme dakṣiṇena punaḥpunaḥ || 12||"

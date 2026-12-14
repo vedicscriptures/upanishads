@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "यत्रयत्र मनो याति तत्रतत्र परं पदम् ।\nतत्रतत्र परं ब्रह्म सर्वत्र समवस्थितम् ॥ १९॥",
     "iast": "yatrayatra mano yāti tatratatra paraṃ padam |\ntatratatra paraṃ brahma sarvatra samavasthitam || 19||"

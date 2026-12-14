@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 85
+    },
     "number": 85,
     "text": "नवचक्रं षडाधारं त्रिलक्ष्यं व्योमपञ्चकम् ।\nसम्यगेतन्न जानाति स योगी नामतो भवेत् ॥ ५ ॥",
     "iast": "navacakraṃ ṣaḍādhāraṃ trilakṣyaṃ vyomapañcakam |\nsamyagetanna jānāti sa yogī nāmato bhavet || 5 ||"

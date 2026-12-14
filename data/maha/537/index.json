@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 537
+    },
     "number": 537,
     "text": "वैराग्यात्पूर्णतामेति मनो नाशवशानुगम् ।\nआशया रक्ततामेति शरदीव सरोऽमलम् ॥ ७५॥",
     "iast": "vairāgyātpūrṇatāmeti mano nāśavaśānugam |\nāśayā raktatāmeti śaradīva saro'malam || 75||"

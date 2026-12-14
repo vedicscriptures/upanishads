@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 216
+    },
     "number": 216,
     "text": "सुखमात्यन्तिकं यत्तद्बुद्धिग्राह्यमतीन्द्रियम् ।\nएतत्क्षराक्षरातीतमनक्षरमितीर्यते ॥ १५॥",
     "iast": "sukhamātyantikaṃ yattadbuddhigrāhyamatīndriyam |\netatkṣarākṣarātītamanakṣaramitīryate || 15||"

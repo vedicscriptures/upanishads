@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 120
+    },
     "number": 120,
     "text": "अशरीरं शरीरेषु महान्तं विभुमीश्वरम् ।\nआनन्दमक्षरं साक्षान्मत्वा धीरो न शोचति ॥ ६२॥",
     "iast": "aśarīraṃ śarīreṣu mahāntaṃ vibhumīśvaram |\nānandamakṣaraṃ sākṣānmatvā dhīro na śocati || 62||"

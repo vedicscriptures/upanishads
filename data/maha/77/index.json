@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "विशश्राम शुकस्तूष्णीं स्वस्थे परमवस्तुनि ।\nवीतशोकभयायासो निरीहश्छिन्नसंशयः ॥ ७४॥",
     "iast": "viśaśrāma śukastūṣṇīṃ svasthe paramavastuni |\nvītaśokabhayāyāso nirīhaśchinnasaṃśayaḥ || 74||"

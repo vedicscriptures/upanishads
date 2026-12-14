@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 191
+    },
     "number": 191,
     "text": "यदा न भाव्यते किंचिन्निर्वासनतयात्मनि ।\nबालमूकादिविज्ञानमिव च स्थीयते स्थिरम् ॥ 4.60॥",
     "iast": "yadā na bhāvyate kiṃcinnirvāsanatayātmani |\nbālamūkādivijñānamiva ca sthīyate sthiram || 4.60||"

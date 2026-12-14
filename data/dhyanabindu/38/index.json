@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "अर्धमात्रात्मकं कृत्वा कोशभूतं तु पङ्कजम् ।\nकर्षयेन्नलमात्रेण भ्रुवोर्मध्ये लयं नयेत् ॥ ३९ ॥",
     "iast": "ardhamātrātmakaṃ kṛtvā kośabhūtaṃ tu paṅkajam |\nkarṣayennalamātreṇa bhruvormadhye layaṃ nayet || 39 ||"

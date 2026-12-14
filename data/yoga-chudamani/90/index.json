@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 90
+    },
     "number": 90,
     "text": "चले वाते चलो बिन्दुर्निश्चले निश्चलो भवेत् ।\nयोगी स्थाणुत्वमाप्नोति ततो वायुं निरुन्धयेत् ॥ ८९॥",
     "iast": "cale vāte calo bindurniścale niścalo bhavet |\nyogī sthāṇutvamāpnoti tato vāyuṃ nirundhayet || 89||"

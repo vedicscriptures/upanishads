@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 203
+    },
     "number": 203,
     "text": "सिद्धान्तश्रवणं चैव ह्रीर्मतिश्च जपो व्रतम् ।\nएते हि नियमाः प्रोक्ता दशधैव महामते ॥ १४॥",
     "iast": "siddhāntaśravaṇaṃ caiva hrīrmatiśca japo vratam |\nete hi niyamāḥ proktā daśadhaiva mahāmate || 14||"

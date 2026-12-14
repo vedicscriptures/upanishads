@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandukya",
+        "veda": "Atharvaveda",
+        "unit": "mantra",
+        "passage": 6
+    },
     "number": 6,
     "text": "एष सर्वेश्वरः एष सर्वज्ञ एषोऽन्तर्याम्येष योनिः सर्वस्य\nप्रभवाप्ययौ हि भूतानाम् ॥ ६॥",
     "iast": "eṣa sarveśvaraḥ eṣa sarvajña eṣo'ntaryāmyeṣa yoniḥ sarvasya\nprabhavāpyayau hi bhūtānām || 6||"

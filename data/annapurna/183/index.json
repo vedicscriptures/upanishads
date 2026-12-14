@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 183
+    },
     "number": 183,
     "text": "भ्रष्टबीजोपमा येषां पुनर्जननवर्जिता ।\nवासनारसनाहीना जीवन्मुक्ता हि ते स्मृताः ॥ 52॥",
     "iast": "bhraṣṭabījopamā yeṣāṃ punarjananavarjitā |\nvāsanārasanāhīnā jīvanmuktā hi te smṛtāḥ || 52||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "निष्पत्तौ वैष्णवः शब्दः क्वणतीति क्वणो भवेत् ।\nएकीभूतं तदा चित्तं सनकादिमुनीडितम् ॥ १०॥",
     "iast": "niṣpattau vaiṣṇavaḥ śabdaḥ kvaṇatīti kvaṇo bhavet |\nekībhūtaṃ tadā cittaṃ sanakādimunīḍitam || 10||"

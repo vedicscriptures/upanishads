@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 240
+    },
     "number": 240,
     "text": "अशरीरं शरीरेष्वनवस्थेश्ववस्थितम् ।\nमहान्तं विभुमात्मानं मत्वा धीरो न शोचति ॥ १५॥",
     "iast": "aśarīraṃ śarīreṣvanavastheśvavasthitam |\nmahāntaṃ vibhumātmānaṃ matvā dhīro na śocati || 15||"

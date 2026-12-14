@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "अथ वा परिव्राड्विवर्णवासा मुण्डोऽपरिग्रहः शुचिरद्रोही भैक्षमाणो ब्रह्म भूयाय भवति । एष पन्थाः परिव्राजकानां वीराध्वाने वाऽनाशके वापां प्रवेशे वाग्निप्रवेशे वा महाप्रस्थाने वा । एष पन्था ब्रह्मणा हानुवित्तस्तेनेति स संन्यासी ब्रह्मविदिति । एवमेवैष भगवन्निति वै याज्ञवल्क्य ॥ ५ ॥",
     "iast": "atha vā parivrāḍvivarṇavāsā muṇḍo'parigrahaḥ śuciradrohī bhaikṣamāṇo brahma bhūyāya bhavati | eṣa panthāḥ parivrājakānāṃ vīrādhvāne vā'nāśake vāpāṃ praveśe vāgnipraveśe vā mahāprasthāne vā | eṣa panthā brahmaṇā hānuvittasteneti sa saṃnyāsī brahmaviditi | evamevaiṣa bhagavanniti vai yājñavalkya || 5 ||"

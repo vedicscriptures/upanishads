@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 122
+    },
     "number": 122,
     "text": "उड्यानाख्यो हि बन्धोऽयं योगिभिः समुदाहृतः ।\nपार्ष्णिभागेन संपीड्य योनिमाकुञ्चयेद्दृढम् ॥ १२० ॥",
     "iast": "uḍyānākhyo hi bandho'yaṃ yogibhiḥ samudāhṛtaḥ |\npārṣṇibhāgena saṃpīḍya yonimākuñcayeddṛḍham || 120 ||"

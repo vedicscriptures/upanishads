@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "असत्कल्पो विकल्पोऽयं विश्वमित्येकवस्तुनि ।\nनिर्विकारे निराकारे निर्विशेषे भिदा कुतः ॥ २२ ॥",
     "iast": "asatkalpo vikalpo'yaṃ viśvamityekavastuni |\nnirvikāre nirākāre nirviśeṣe bhidā kutaḥ || 22 ||"

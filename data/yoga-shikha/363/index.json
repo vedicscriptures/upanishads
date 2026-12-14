@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 363
+    },
     "number": 363,
     "text": "मायाशक्तिर्ललाटाग्रभागे व्योमाम्बुजे तथा ।\nनादरूपा पराशक्तिर्ललाटस्य तु मध्यमे ॥ ४८॥",
     "iast": "māyāśaktirlalāṭāgrabhāge vyomāmbuje tathā |\nnādarūpā parāśaktirlalāṭasya tu madhyame || 48||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "isha",
+        "veda": "Shukla Yajurveda",
+        "unit": "mantra",
+        "passage": 9
+    },
     "number": 9,
     "text": "अन्धं तमः प्रविशन्ति येऽविद्यामुपासते ।\nततो भूय इव ते तमो य उ विद्यायाँ रताः ॥ ९ ॥",
     "iast": "andhaṃ tamaḥ praviśanti ye'vidyāmupāsate |\ntato bhūya iva te tamo ya u vidyāyām̐ ratāḥ || 9 ||"

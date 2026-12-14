@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "मूर्ध्न्याधायात्मनः प्राणान्योगाभ्यासं स्थितश्चरन् । योगात्सञ्जायते ज्ञानं ज्ञानाद्योगः प्रवर्तते ॥ १९॥",
     "iast": "mūrdhnyādhāyātmanaḥ prāṇānyogābhyāsaṃ sthitaścaran | yogātsañjāyate jñānaṃ jñānādyogaḥ pravartate || 19||"

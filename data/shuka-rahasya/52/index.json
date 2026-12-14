@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "ततो ब्रह्मोपदिष्टं वै सच्चिदानन्दलक्षणम् । जीवन्मुक्तः सदा ध्यायन्नित्यस्त्वं विहरिष्यसि ॥ ४७ ॥",
     "iast": "tato brahmopadiṣṭaṃ vai saccidānandalakṣaṇam | jīvanmuktaḥ sadā dhyāyannityastvaṃ vihariṣyasi || 47 ||"

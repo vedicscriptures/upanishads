@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "तद्रूपेण सदा सत्यं भेदेनोक्तिर्मृषा खलु ।\nतच्च कारणमेकं हि न भिन्नं नोभयात्मकम् ॥ ३२॥",
     "iast": "tadrūpeṇa sadā satyaṃ bhedenoktirmṛṣā khalu |\ntacca kāraṇamekaṃ hi na bhinnaṃ nobhayātmakam || 32||"

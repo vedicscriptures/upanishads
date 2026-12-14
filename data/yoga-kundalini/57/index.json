@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "प्रथमे दिवसे कार्यं कुम्भकानां चतुष्टयम् ।\nप्रत्येकं दशसंख्यांकं द्वितीये पञ्चभिस्तथा ॥ ५४॥",
     "iast": "prathame divase kāryaṃ kumbhakānāṃ catuṣṭayam |\npratyekaṃ daśasaṃkhyāṃkaṃ dvitīye pañcabhistathā || 54||"

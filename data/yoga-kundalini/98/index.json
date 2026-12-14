@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 98
+    },
     "number": 98,
     "text": "यदा तु मेलनं योगी लभते गुरुवक्त्रतः ।\nतदा तत्सिद्धिमाप्नोति यदुक्ता शास्त्रसन्ततौ ॥ ८॥",
     "iast": "yadā tu melanaṃ yogī labhate guruvaktrataḥ |\ntadā tatsiddhimāpnoti yaduktā śāstrasantatau || 8||"

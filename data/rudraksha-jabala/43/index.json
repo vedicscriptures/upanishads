@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "मद्यं मांसं च लशुनं पलाण्डुं शिग्रुमेव च ।\nश्लेष्मातकं विड्वराहमभक्ष्यं वर्जयेन्नरः ॥ १७॥",
     "iast": "madyaṃ māṃsaṃ ca laśunaṃ palāṇḍuṃ śigrumeva ca |\nśleṣmātakaṃ viḍvarāhamabhakṣyaṃ varjayennaraḥ || 17||"

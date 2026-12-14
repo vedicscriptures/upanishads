@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "garuda",
+        "veda": "Atharvaveda"
+    },
     "id": "garuda",
     "title": "Garuda Upanishad",
     "name": "गरुडोपनिषत्",

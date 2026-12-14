@@ -1,4 +1,15 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "chandogya",
+        "veda": "Samaveda",
+        "unit": "mantra",
+        "passage": 260,
+        "adhyaya": 3,
+        "khanda": 16,
+        "number_in_adhyaya": 74,
+        "number_in_khanda": 3
+    },
     "number": 260,
     "adhyaya": 3,
     "number_in_adhyaya": 74,

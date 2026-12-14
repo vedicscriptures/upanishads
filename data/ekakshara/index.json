@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ekakshara",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "ekakshara",
     "title": "Ekakshara Upanishad",
     "name": "एकाक्षरोपनिषत्",

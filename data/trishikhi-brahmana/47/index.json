@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "वर्ण्यन्ते स्वस्तिकं पादतलयोरुभयोरपि । पूर्वोत्तरे जानुनी द्वे कृत्वासनमुदीरितम् ॥ ३५॥",
     "iast": "varṇyante svastikaṃ pādatalayorubhayorapi | pūrvottare jānunī dve kṛtvāsanamudīritam || 35||"

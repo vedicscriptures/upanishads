@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "वाचिकोपांशुरुच्चैश्च द्विविधः परिकीर्तितः ।\nमानसोमननध्यानभेदाद्द्वैविध्यमाश्रितः ॥ १४॥",
     "iast": "vācikopāṃśuruccaiśca dvividhaḥ parikīrtitaḥ |\nmānasomananadhyānabhedāddvaividhyamāśritaḥ || 14||"

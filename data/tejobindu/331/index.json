@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 331
+    },
     "number": 331,
     "text": "लक्ष्यलक्षणहीनोऽसि निर्विकारो निरामयः ।\nसर्वनादान्तरोऽसि त्वं कलाकाष्ठाविवर्जितः ॥ ७१ ॥",
     "iast": "lakṣyalakṣaṇahīno'si nirvikāro nirāmayaḥ |\nsarvanādāntaro'si tvaṃ kalākāṣṭhāvivarjitaḥ || 71 ||"

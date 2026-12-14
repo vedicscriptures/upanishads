@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "एषा हि परिमृष्टान्तः संन्यासा प्रसवैकभूः ।\nद्वितीयां च तृतीयां च भूमिकां प्राप्नुयात्ततः ॥ 28॥",
     "iast": "eṣā hi parimṛṣṭāntaḥ saṃnyāsā prasavaikabhūḥ |\ndvitīyāṃ ca tṛtīyāṃ ca bhūmikāṃ prāpnuyāttataḥ || 28||"

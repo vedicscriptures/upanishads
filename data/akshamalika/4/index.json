@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshamalika",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "ॐ वाङ् मे मनसि प्रतिष्ठिता मनो मे वाचि\nप्रतिष्ठितमाविरावीर्म एधि ॥ वेदस्य म आणीस्थः\nश्रुतं मे मा प्रहासीरनेनाधीतेनाहोरात्रा\nन्सन्दधाम्यृतं वदिष्यामि सत्यं वदिष्यामि ।\nतन्मामवतु तद्वक्तारमवतु अवतु मामवतु\nवक्तारमवतु वक्तारम् ॥\nॐ शान्तिः शान्तिः शान्तिः ॥ हरिः ॐ तत्सत् ॥\nइत्यक्षमालिकोपनिषत्समाप्ता ॥",
     "iast": "oṃ vāṅ me manasi pratiṣṭhitā mano me vāci\npratiṣṭhitamāvirāvīrma edhi || vedasya ma āṇīsthaḥ\nśrutaṃ me mā prahāsīranenādhītenāhorātrā\nnsandadhāmyṛtaṃ vadiṣyāmi satyaṃ vadiṣyāmi |\ntanmāmavatu tadvaktāramavatu avatu māmavatu\nvaktāramavatu vaktāram ||\noṃ śāntiḥ śāntiḥ śāntiḥ || hariḥ oṃ tatsat ||\nityakṣamālikopaniṣatsamāptā ||"

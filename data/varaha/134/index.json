@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 134
+    },
     "number": 134,
     "text": "स चाध्यात्माभिमानोऽपि विदुषोऽयासुरत्वतः ।\nविदुषोऽप्यासुरश्चेत्स्यान्निष्फलं तत्त्वदर्शनम् ॥ २३॥",
     "iast": "sa cādhyātmābhimāno'pi viduṣo'yāsuratvataḥ |\nviduṣo'pyāsuraścetsyānniṣphalaṃ tattvadarśanam || 23||"

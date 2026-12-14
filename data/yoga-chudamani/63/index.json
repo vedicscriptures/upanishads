@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 63
+    },
     "number": 63,
     "text": "बिन्दुर्ब्रह्मा रजः शक्तिर्बिन्दुरिन्दू रजो रविः ।\nउभयोः सङ्गमादेव प्राप्यते परमं पदम् ॥ ६२॥",
     "iast": "bindurbrahmā rajaḥ śaktirbindurindū rajo raviḥ |\nubhayoḥ saṅgamādeva prāpyate paramaṃ padam || 62||"

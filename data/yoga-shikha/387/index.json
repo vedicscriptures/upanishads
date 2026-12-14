@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 387
+    },
     "number": 387,
     "text": "यो वै नादः स वै बिन्दुस्तद्वै चित्तं प्रकीर्तितम् ।\nनादो बिन्दुश्च चित्तं च त्रिभिरैक्यं प्रसादयेत् ॥ ७२॥",
     "iast": "yo vai nādaḥ sa vai bindustadvai cittaṃ prakīrtitam |\nnādo binduśca cittaṃ ca tribhiraikyaṃ prasādayet || 72||"

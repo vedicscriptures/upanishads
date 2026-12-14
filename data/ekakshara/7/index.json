@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ekakshara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "धाता विधाता पवनः सुपर्णो विष्णुर्वराहो रजनी रहश्च ।\nभूतं भविष्यत्प्रभवः क्रियाश्च कालः क्रमस्त्वं परमाक्षरं च ॥ ६॥",
     "iast": "dhātā vidhātā pavanaḥ suparṇo viṣṇurvarāho rajanī rahaśca |\nbhūtaṃ bhaviṣyatprabhavaḥ kriyāśca kālaḥ kramastvaṃ paramākṣaraṃ ca || 6||"

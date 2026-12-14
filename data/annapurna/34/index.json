@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "यथा विपणगा लोका विहरन्तोऽप्यसत्समाः ।\nअसंबन्धात्तथा ज्ञस्य ग्रामोऽपि विपिनोपमः ॥ 33॥",
     "iast": "yathā vipaṇagā lokā viharanto'pyasatsamāḥ |\nasaṃbandhāttathā jñasya grāmo'pi vipinopamaḥ || 33||"

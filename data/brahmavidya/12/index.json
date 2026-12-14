@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "द्विसप्ततिसहस्राणि नाडीं भित्त्वा च मूर्धनि । वरदः सर्वभूतानां सर्वं व्याप्येव तिष्ठति ॥ ११ ॥",
     "iast": "dvisaptatisahasrāṇi nāḍīṃ bhittvā ca mūrdhani | varadaḥ sarvabhūtānāṃ sarvaṃ vyāpyeva tiṣṭhati || 11 ||"

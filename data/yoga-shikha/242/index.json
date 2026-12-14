@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 242
+    },
     "number": 242,
     "text": "यथैव व्योम्नि नीलत्वं यथा नीरं मरुस्थले ।\nपुरुषत्वं यथा स्थाणौ तद्वद्विश्वं चिदात्मनि ॥ १५॥",
     "iast": "yathaiva vyomni nīlatvaṃ yathā nīraṃ marusthale |\npuruṣatvaṃ yathā sthāṇau tadvadviśvaṃ cidātmani || 15||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 64
+    },
     "number": 64,
     "text": "एवं स एव स्वीकृतवैराग्यात्कर्मफलजन्माऽलं ।\nसंसारबन्धनमलमिति विमुक्त्यभिमुखो निवृत्तिमार्गप्रवृत्तो भवति ॥३॥",
     "iast": "evaṃ sa eva svīkṛtavairāgyātkarmaphalajanmā'laṃ |\nsaṃsārabandhanamalamiti vimuktyabhimukho nivṛttimārgapravṛtto bhavati ||3||"

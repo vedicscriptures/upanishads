@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "॥ द्वितीयः खण्डः ॥",
     "iast": "|| dvitīyaḥ khaṇḍaḥ ||"

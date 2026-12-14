@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 48
+    },
     "number": 48,
     "text": "नापुत्राय प्रदातव्यं नाशिष्याय कदाचन  । गुरुदेवाय भक्ताय नित्यं भक्तिपराय च ॥ ४७ ॥",
     "iast": "nāputrāya pradātavyaṃ nāśiṣyāya kadācana  | gurudevāya bhaktāya nityaṃ bhaktiparāya ca || 47 ||"

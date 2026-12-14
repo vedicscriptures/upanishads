@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "व्याघ्रबुद्ध्या विनिर्मुक्तो बाणः पश्चात्तु गोमतौ ।\nन तिष्ठति भिनत्त्येव लक्ष्यं वेगेन निर्भरम् ॥ ५४ ॥",
     "iast": "vyāghrabuddhyā vinirmukto bāṇaḥ paścāttu gomatau |\nna tiṣṭhati bhinattyeva lakṣyaṃ vegena nirbharam || 54 ||"

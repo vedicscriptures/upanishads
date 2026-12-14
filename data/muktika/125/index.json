@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 125
+    },
     "number": 125,
     "text": "अज्ञानसुघनाकारा घनाहंकारशालिनी ।\nपुनर्जन्मकरी प्रोक्ता मलिना वासना बुधैः ।\nपुनर्जन्माङ्कुरं त्यक्त्वा स्थितिः संभृष्टबीजवत् ॥ ६२॥",
     "iast": "ajñānasughanākārā ghanāhaṃkāraśālinī |\npunarjanmakarī proktā malinā vāsanā budhaiḥ |\npunarjanmāṅkuraṃ tyaktvā sthitiḥ saṃbhṛṣṭabījavat || 62||"

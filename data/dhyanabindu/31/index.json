@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "कुम्भकेन हृदि स्थाने चिन्तयेत्कमलासनम् ।\nब्रह्माणं रक्तगौराभं चतुर्वक्त्रं पितामहम् ॥ ३१ ॥",
     "iast": "kumbhakena hṛdi sthāne cintayetkamalāsanam |\nbrahmāṇaṃ raktagaurābhaṃ caturvaktraṃ pitāmaham || 31 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "त्रिधामसाक्षिणं सत्यज्ञानानन्दादिलक्षणम् ।\nत्वमहंशब्दलक्ष्यार्थमसक्तं सर्वदोषतः ॥ १७॥",
     "iast": "tridhāmasākṣiṇaṃ satyajñānānandādilakṣaṇam |\ntvamahaṃśabdalakṣyārthamasaktaṃ sarvadoṣataḥ || 17||"

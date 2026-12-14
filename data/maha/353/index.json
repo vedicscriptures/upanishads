@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 353
+    },
     "number": 353,
     "text": "पद्मिन्य इव हेमन्ते क्षीयन्ते भोगवासनाः ।\nतावन्निशीव वेताला वसन्ति हृदि वासनाः ।\nएकतत्त्वदृढाभ्यासाद्यावन्न विजितं मनः ॥ ७८॥",
     "iast": "padminya iva hemante kṣīyante bhogavāsanāḥ |\ntāvanniśīva vetālā vasanti hṛdi vāsanāḥ |\nekatattvadṛḍhābhyāsādyāvanna vijitaṃ manaḥ || 78||"

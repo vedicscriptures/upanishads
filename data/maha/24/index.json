@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "आवेदितोऽसौ याष्टीकैर्जनकाय महात्मने ।\nद्वारि व्याससुतो राजञ्छुकोऽत्र स्थितवानिति ॥ २१॥",
     "iast": "āvedito'sau yāṣṭīkairjanakāya mahātmane |\ndvāri vyāsasuto rājañchuko'tra sthitavāniti || 21||"

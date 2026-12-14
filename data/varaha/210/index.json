@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 210
+    },
     "number": 210,
     "text": "चतुरङ्गुलमुत्सेधं चतुरङ्गुलमायतम् ।\nअण्डाकारं परिवृतं मेदोमज्जास्थिशोणितैः ॥ २१॥",
     "iast": "caturaṅgulamutsedhaṃ caturaṅgulamāyatam |\naṇḍākāraṃ parivṛtaṃ medomajjāsthiśoṇitaiḥ || 21||"

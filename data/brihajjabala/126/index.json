@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 126
+    },
     "number": 126,
     "text": "विधत्त इत्याह । श्रीगौतमविवाहकाले तामहल्यां\nदृष्ट्वा सर्वे देवाः कामातुरा अभवन् तदा",
     "iast": "vidhatta ityāha | śrīgautamavivāhakāle tāmahalyāṃ\ndṛṣṭvā sarve devāḥ kāmāturā abhavan tadā"

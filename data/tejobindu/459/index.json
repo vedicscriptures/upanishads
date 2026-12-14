@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 459
+    },
     "number": 459,
     "text": "महाखरो गजगतिं गतश्चेज्जगदस्तु तत् ।\nसम्पूर्णचन्द्रसूर्यश्चेज्जगद्भातु स्वयं जडम् ॥ ९३ ॥",
     "iast": "mahākharo gajagatiṃ gataścejjagadastu tat |\nsampūrṇacandrasūryaścejjagadbhātu svayaṃ jaḍam || 93 ||"

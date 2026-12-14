@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 89
+    },
     "number": 89,
     "text": "शुचिर्वाप्यशुचिर्वापि यो जपेत्प्रणवं सदा ।\nन स लिप्यति पापेन पद्मपत्रमिवाम्भसा ॥ ८८॥",
     "iast": "śucirvāpyaśucirvāpi yo japetpraṇavaṃ sadā |\nna sa lipyati pāpena padmapatramivāmbhasā || 88||"

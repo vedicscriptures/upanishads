@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "यथा रज्जौ निष्क्रियायां सर्पाभासविनिर्गमौ ।\nअवृतेः सदसत्त्वाभ्यां वक्तव्ये बन्धमोक्षणे ॥ २७॥",
     "iast": "yathā rajjau niṣkriyāyāṃ sarpābhāsavinirgamau |\navṛteḥ sadasattvābhyāṃ vaktavye bandhamokṣaṇe || 27||"

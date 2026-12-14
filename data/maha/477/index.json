@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 477
+    },
     "number": 477,
     "text": "त्यागादानपरित्यागी विज्वरो भव सर्वदा ।\nयस्येदं जन्म पाश्चात्यं तमाश्वेव महामते ॥ १५॥",
     "iast": "tyāgādānaparityāgī vijvaro bhava sarvadā |\nyasyedaṃ janma pāścātyaṃ tamāśveva mahāmate || 15||"

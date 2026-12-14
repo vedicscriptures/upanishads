@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "अज्ञानजनबोधार्थं प्रारब्धमिति चोच्यते ।\nततः कालवशादेव प्रारब्धे तु क्षयं गते ॥ २९ ॥",
     "iast": "ajñānajanabodhārthaṃ prārabdhamiti cocyate |\ntataḥ kālavaśādeva prārabdhe tu kṣayaṃ gate || 29 ||"

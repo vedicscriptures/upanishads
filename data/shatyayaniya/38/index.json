@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "यमेव विद्याश्रुतमप्रमत्तं मेधाविनं ब्रह्मचर्योपपन्नम् ।\nअस्मा इमामुपसन्नाय सम्यक् परीक्ष्य दद्याद्वैष्णवीमात्मनिष्ठाम् ॥ ३४ ॥",
     "iast": "yameva vidyāśrutamapramattaṃ medhāvinaṃ brahmacaryopapannam |\nasmā imāmupasannāya samyak parīkṣya dadyādvaiṣṇavīmātmaniṣṭhām || 34 ||"

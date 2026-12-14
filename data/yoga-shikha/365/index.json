@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 365
+    },
     "number": 365,
     "text": "हृदये स्थूलरूपेण मध्यमेन तु मध्यगे ॥ ६.५०॥",
     "iast": "hṛdaye sthūlarūpeṇa madhyamena tu madhyage || 6.50||"

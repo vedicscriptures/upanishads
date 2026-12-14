@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "पद्मसूत्रनिभा सूक्ष्मा शिखा सा दृश्यते परा । सा नाडी सूर्यसंकाशा सूर्यं भित्त्वा तथा परा ॥ १० ॥",
     "iast": "padmasūtranibhā sūkṣmā śikhā sā dṛśyate parā | sā nāḍī sūryasaṃkāśā sūryaṃ bhittvā tathā parā || 10 ||"

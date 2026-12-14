@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narayana",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "narayana",
     "title": "Narayana Upanishad",
     "name": "नारायणाथर्वशिरउपनिषत्",

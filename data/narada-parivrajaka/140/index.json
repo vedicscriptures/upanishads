@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 140
+    },
     "number": 140,
     "text": "पांसुना च प्रतिच्छन्नशून्यागारप्रतिश्रयः ।\nवृक्षमूलनिकेतो वा त्यक्तसर्वप्रियाप्रियः ॥ १३॥",
     "iast": "pāṃsunā ca praticchannaśūnyāgārapratiśrayaḥ |\nvṛkṣamūlaniketo vā tyaktasarvapriyāpriyaḥ || 13||"

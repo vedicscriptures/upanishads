@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "प्रसादाद्ब्रह्मणस्तस्य विष्णोरद्भुतकर्मणः । रहस्यं ब्रह्मविद्याया ध्रुवाग्निं संप्रचक्षते ॥ १ ॥",
     "iast": "prasādādbrahmaṇastasya viṣṇoradbhutakarmaṇaḥ | rahasyaṃ brahmavidyāyā dhruvāgniṃ saṃpracakṣate || 1 ||"

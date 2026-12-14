@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 181
+    },
     "number": 181,
     "text": "यस्य किञ्चिदहं नास्ति चिन्मात्रेणावतिष्ठते ।\nचैतन्यमात्रो यस्यान्तश्चिन्मात्रैकस्वरूपवान् ॥ ४ ॥",
     "iast": "yasya kiñcidahaṃ nāsti cinmātreṇāvatiṣṭhate |\ncaitanyamātro yasyāntaścinmātraikasvarūpavān || 4 ||"

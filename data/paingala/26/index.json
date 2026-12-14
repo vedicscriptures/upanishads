@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "अनन्तकर्मशौचं च जपो यज्ञस्तथैव च । तीर्थयात्राभिगमनं यावत्तत्त्वं न विन्दति ॥ ४.१८॥",
     "iast": "anantakarmaśaucaṃ ca japo yajñastathaiva ca | tīrthayātrābhigamanaṃ yāvattattvaṃ na vindati || 4.18||"

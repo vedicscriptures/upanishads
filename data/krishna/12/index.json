@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "स्तुवते सततं यस्तु सोऽवतीर्णो महीतले  ।\nवने वृन्दावने क्रीडण्गोपगोपीसुरैः सह   ॥ ७॥",
     "iast": "stuvate satataṃ yastu so'vatīrṇo mahītale  |\nvane vṛndāvane krīḍaṇgopagopīsuraiḥ saha   || 7||"

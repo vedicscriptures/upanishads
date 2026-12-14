@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 120
+    },
     "number": 120,
     "text": "हित्वा सैन्धवपथ्याभ्यां चूर्णिताभ्यां प्रकर्षयेत् ।\nपुनः सप्तदिने प्राप्ते रोममात्रं समुच्छिनेत् ॥ ३०॥",
     "iast": "hitvā saindhavapathyābhyāṃ cūrṇitābhyāṃ prakarṣayet |\npunaḥ saptadine prāpte romamātraṃ samucchinet || 30||"

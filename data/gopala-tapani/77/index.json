@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "धर्मार्थकामकेयूरैर्दिव्यैर्दिव्यमयेरितैः ।\nकण्ठं तु निर्गुणं प्रोक्तं माल्यते आद्ययाऽजया ॥ २७॥",
     "iast": "dharmārthakāmakeyūrairdivyairdivyamayeritaiḥ |\nkaṇṭhaṃ tu nirguṇaṃ proktaṃ mālyate ādyayā'jayā || 27||"

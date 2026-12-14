@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "॥ इति सरस्वतीरहस्योपनिषत्समाप्ता ॥",
     "iast": "|| iti sarasvatīrahasyopaniṣatsamāptā ||"

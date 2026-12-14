@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 459
+    },
     "number": 459,
     "text": "छित्त्वा स्वात्मनि तिष्ठ त्वं किमेतावति दुष्करम् ।\nयथैवेदं नभः शून्यं जगच्छून्यं तथैव हि ॥ १८४॥",
     "iast": "chittvā svātmani tiṣṭha tvaṃ kimetāvati duṣkaram |\nyathaivedaṃ nabhaḥ śūnyaṃ jagacchūnyaṃ tathaiva hi || 184||"

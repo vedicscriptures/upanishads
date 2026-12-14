@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 98
+    },
     "number": 98,
     "text": "पोषणादिशरीरस्य समानः कुरुते सदा । उद्गारादिक्रियो नागः कूर्मोऽक्षादिनिमीलनः ॥ ८६॥",
     "iast": "poṣaṇādiśarīrasya samānaḥ kurute sadā | udgārādikriyo nāgaḥ kūrmo'kṣādinimīlanaḥ || 86||"

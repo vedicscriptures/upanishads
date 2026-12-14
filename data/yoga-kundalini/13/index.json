@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "यस्याः संचालनेनैव स्वयं चलति कुण्डली ।\nइडायां वहति प्राणे बद्ध्वा पद्मासनं दृढम् ॥ १०॥",
     "iast": "yasyāḥ saṃcālanenaiva svayaṃ calati kuṇḍalī |\niḍāyāṃ vahati prāṇe baddhvā padmāsanaṃ dṛḍham || 10||"

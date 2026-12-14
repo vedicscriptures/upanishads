@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 385
+    },
     "number": 385,
     "text": "न स्वर्गो न च देवेन्द्रो नाग्निलोको न चाग्निकः ।\nन यमो यमलोको वा न लोका लोकपालकाः ॥ १९ ॥",
     "iast": "na svargo na ca devendro nāgniloko na cāgnikaḥ |\nna yamo yamaloko vā na lokā lokapālakāḥ || 19 ||"

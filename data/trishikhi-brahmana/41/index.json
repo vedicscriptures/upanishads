@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "अनुरक्तिः परे तत्त्वे सततं नियमः स्मृतः । सर्ववस्तुन्युदासीनभावमासनमुत्तमम् ॥ २९॥",
     "iast": "anuraktiḥ pare tattve satataṃ niyamaḥ smṛtaḥ | sarvavastunyudāsīnabhāvamāsanamuttamam || 29||"

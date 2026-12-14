@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 175
+    },
     "number": 175,
     "text": "यः शरीरेन्द्रियादिभ्यो विहीनं सर्वसाक्षिणम् ।\nपारमार्थिक विज्ञानं सुखात्मानं स्वयंप्रभम् ॥ ९॥",
     "iast": "yaḥ śarīrendriyādibhyo vihīnaṃ sarvasākṣiṇam |\npāramārthika vijñānaṃ sukhātmānaṃ svayaṃprabham || 9||"

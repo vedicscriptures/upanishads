@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 48
+    },
     "number": 48,
     "text": "स्वात्मनोऽन्यदिवाभातं चराचरमिदं जगत् ।\nस्वात्ममात्रतया बुद्ध्वा तदस्मीति विभावय ॥ २५॥",
     "iast": "svātmano'nyadivābhātaṃ carācaramidaṃ jagat |\nsvātmamātratayā buddhvā tadasmīti vibhāvaya || 25||"

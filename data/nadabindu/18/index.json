@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "ततः परतरं शुद्धं व्यापकं निर्मलं शिवम् ।\nसदोदितं परं ब्रह्म ज्योतिषामुदयो यतः ॥ १७ ॥",
     "iast": "tataḥ parataraṃ śuddhaṃ vyāpakaṃ nirmalaṃ śivam |\nsadoditaṃ paraṃ brahma jyotiṣāmudayo yataḥ || 17 ||"

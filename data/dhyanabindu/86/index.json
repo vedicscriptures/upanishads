@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "पाण्डरं शुक्रमित्याहुर्लोहिताख्यं महारजः ।\nविद्रुमद्रुमसंकाशं योनिस्थाने स्थितं रजः ॥ ८७ ॥",
     "iast": "pāṇḍaraṃ śukramityāhurlohitākhyaṃ mahārajaḥ |\nvidrumadrumasaṃkāśaṃ yonisthāne sthitaṃ rajaḥ || 87 ||"

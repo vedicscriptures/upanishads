@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 198
+    },
     "number": 198,
     "text": "संभाषणं सह स्त्रीभिरालापः प्रेक्षणं तथा ।\nनृत्तं गानं सहासं च परिवादांश्च वर्जयेत् ॥ ३२॥",
     "iast": "saṃbhāṣaṇaṃ saha strībhirālāpaḥ prekṣaṇaṃ tathā |\nnṛttaṃ gānaṃ sahāsaṃ ca parivādāṃśca varjayet || 32||"

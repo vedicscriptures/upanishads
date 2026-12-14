@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 544
+    },
     "number": 544,
     "text": "संशान्तसर्वसंकल्पः प्रशान्तसकलेषणः ।\nनिर्विकल्पपदं गत्वा स्वस्थो भव मुनीश्वर ॥ ६.८२॥",
     "iast": "saṃśāntasarvasaṃkalpaḥ praśāntasakaleṣaṇaḥ |\nnirvikalpapadaṃ gatvā svastho bhava munīśvara || 6.82||"

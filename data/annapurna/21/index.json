@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "यदिदं दृश्यते किंचित्तत्तन्नास्तीति भावय ।\nयथा गन्धर्वनगरं यथा वारि मरुस्थले ॥ 1.20॥",
     "iast": "yadidaṃ dṛśyate kiṃcittattannāstīti bhāvaya |\nyathā gandharvanagaraṃ yathā vāri marusthale || 1.20||"

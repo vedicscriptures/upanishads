@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "ॐ चत्वारिंषत्संस्कारसंपन्नः सर्वतो\nविरक्तश्चित्तशुद्धिमेत्याशासूयेर्ष्याहंकारं\nदग्ध्वा साधनचतुष्टयसंपन्न एव संन्यस्तुमर्हति ।\nसंन्यासं निश्चयं कृत्वा पुनर्न च करोति यः ।\nस कुर्यात्कृच्छ्रमात्रं तु पुनः संन्यस्तुमर्हति ॥ १॥",
     "iast": "oṃ catvāriṃṣatsaṃskārasaṃpannaḥ sarvato\nviraktaścittaśuddhimetyāśāsūyerṣyāhaṃkāraṃ\ndagdhvā sādhanacatuṣṭayasaṃpanna eva saṃnyastumarhati |\nsaṃnyāsaṃ niścayaṃ kṛtvā punarna ca karoti yaḥ |\nsa kuryātkṛcchramātraṃ tu punaḥ saṃnyastumarhati || 1||"

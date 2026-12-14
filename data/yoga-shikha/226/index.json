@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 226
+    },
     "number": 226,
     "text": "मामनुस्मरतश्चित्तं मय्येवात्र विलीयते ।\nसर्वज्ञत्वं परेशत्वं सर्वसंपूर्णशक्तिता ।\nअनन्तशक्तिमत्त्वं च मदनुस्मरणाद्भवेत् ॥ २५॥",
     "iast": "māmanusmarataścittaṃ mayyevātra vilīyate |\nsarvajñatvaṃ pareśatvaṃ sarvasaṃpūrṇaśaktitā |\nanantaśaktimattvaṃ ca madanusmaraṇādbhavet || 25||"

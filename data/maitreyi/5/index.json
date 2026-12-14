@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "भगवञ्छरीरमिदं मैथुनादेवोद्भूतं संविदपेतं निरय एव मूत्रद्वारेण निष्क्रान्तमस्थिभिश्चितं मांसेनानुलिप्तं चर्मणावबद्धं विण्मूत्रवातपित्तकफमज्जामेदोवसाभिरन्यैश्च मलैर्बहुभिः परिपूर्णमेतादृशे शरीरे वर्तमानस्य भगवंस्त्वं नो गतिरिति ॥ ३॥",
     "iast": "bhagavañcharīramidaṃ maithunādevodbhūtaṃ saṃvidapetaṃ niraya eva mūtradvāreṇa niṣkrāntamasthibhiścitaṃ māṃsenānuliptaṃ carmaṇāvabaddhaṃ viṇmūtravātapittakaphamajjāmedovasābhiranyaiśca malairbahubhiḥ paripūrṇametādṛśe śarīre vartamānasya bhagavaṃstvaṃ no gatiriti || 3||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 75
+    },
     "number": 75,
     "text": "शीर्षके च ललाटे च कर्णे कण्ठेंऽसकद्वये ।\nकूर्परे मणिबन्धे च हृदये नाभिपार्श्वयोः ॥ १८॥",
     "iast": "śīrṣake ca lalāṭe ca karṇe kaṇṭheṃ'sakadvaye |\nkūrpare maṇibandhe ca hṛdaye nābhipārśvayoḥ || 18||"

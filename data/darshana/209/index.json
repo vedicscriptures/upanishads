@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 209
+    },
     "number": 209,
     "text": "हयवरलकाराख्यं मन्त्रमुच्चारयेत्क्रमात् ।\nधारणैषा परा प्रोक्ता सर्वपापविशोधिनी ॥ ३॥",
     "iast": "hayavaralakārākhyaṃ mantramuccārayetkramāt |\ndhāraṇaiṣā parā proktā sarvapāpaviśodhinī || 3||"

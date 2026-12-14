@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 66
+    },
     "number": 66,
     "text": "देहमानं स्वाङ्गुलिभिः षण्णवत्यङ्गुलायतम् । प्राणः शरीरादधिको द्वादशाङ्गुलमानतः ॥ ५४॥",
     "iast": "dehamānaṃ svāṅgulibhiḥ ṣaṇṇavatyaṅgulāyatam | prāṇaḥ śarīrādadhiko dvādaśāṅgulamānataḥ || 54||"

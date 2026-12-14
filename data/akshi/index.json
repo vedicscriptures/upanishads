@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "akshi",
     "title": "Akshi Upanishad",
     "name": "अक्ष्युपनिषत्",

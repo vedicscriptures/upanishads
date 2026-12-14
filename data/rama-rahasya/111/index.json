@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 111
+    },
     "number": 111,
     "text": "दीर्घभाजा स्वबीजेन षडङ्गानि प्रकल्पयेत् ।\nद्विभुजं स्वर्णरुचिरतनुं पद्मनिभेक्षणम् ॥ १००॥",
     "iast": "dīrghabhājā svabījena ṣaḍaṅgāni prakalpayet |\ndvibhujaṃ svarṇaruciratanuṃ padmanibhekṣaṇam || 100||"

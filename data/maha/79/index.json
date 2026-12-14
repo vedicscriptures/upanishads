@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "तत्र वर्षसहस्राणि निर्विकल्पसमाधिना ।",
     "iast": "tatra varṣasahasrāṇi nirvikalpasamādhinā |"

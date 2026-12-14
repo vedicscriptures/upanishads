@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "मुहूर्तद्वयपर्यन्तं निर्भयाच्चालयेत्सुधीः ।\nऊर्ध्वमाकर्षयेत्किंचित्सुषुम्नां कुण्डलीगताम् ॥ १३॥",
     "iast": "muhūrtadvayaparyantaṃ nirbhayāccālayetsudhīḥ |\nūrdhvamākarṣayetkiṃcitsuṣumnāṃ kuṇḍalīgatām || 13||"

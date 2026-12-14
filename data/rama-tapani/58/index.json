@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 58
+    },
     "number": 58,
     "text": "उदग्दक्षिणयोः स्वस्य शत्रुघ्नभरतौ ततः ।\nहनूमन्तं च श्रोतारमग्रतः स्यात्त्रिकोणगम् ॥ ३२॥",
     "iast": "udagdakṣiṇayoḥ svasya śatrughnabharatau tataḥ |\nhanūmantaṃ ca śrotāramagrataḥ syāttrikoṇagam || 32||"

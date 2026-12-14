@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 95
+    },
     "number": 95,
     "text": "सुजीर्णोऽपि सुजीर्णासु विद्वांस्त्रीषु न विश्वसेत् ।\nसुजीर्णास्वपि कन्थासु सज्जते जीर्णमम्बरम् ॥ ९०॥",
     "iast": "sujīrṇo'pi sujīrṇāsu vidvāṃstrīṣu na viśvaset |\nsujīrṇāsvapi kanthāsu sajjate jīrṇamambaram || 90||"

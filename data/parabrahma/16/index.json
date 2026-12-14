@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "parabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "तस्मात्सर्वप्रयत्नेन मोक्षापेक्षी भवेद्यतिः ।\nबहिःसूत्रं परित्यज्य स्वान्तःसूत्रं तु धारयेत् ॥ १५॥",
     "iast": "tasmātsarvaprayatnena mokṣāpekṣī bhavedyatiḥ |\nbahiḥsūtraṃ parityajya svāntaḥsūtraṃ tu dhārayet || 15||"

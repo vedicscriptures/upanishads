@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bahvricha",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "पञ्चरूपपरित्यागा दर्वरूपप्रहाणतः ।\nअधिष्ठानं परं तत्त्वमेकं सच्छिष्यते महत् ॥ इति ॥ ६ ॥",
     "iast": "pañcarūpaparityāgā darvarūpaprahāṇataḥ |\nadhiṣṭhānaṃ paraṃ tattvamekaṃ sacchiṣyate mahat || iti || 6 ||"

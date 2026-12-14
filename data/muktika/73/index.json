@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 73
+    },
     "number": 73,
     "text": "वासनाक्षयविज्ञानमनोनाशा महामते ।\nसमकालं चिराभ्यस्ता भवन्ति फलदा मताः ॥ २.१०॥",
     "iast": "vāsanākṣayavijñānamanonāśā mahāmate |\nsamakālaṃ cirābhyastā bhavanti phaladā matāḥ || 2.10||"

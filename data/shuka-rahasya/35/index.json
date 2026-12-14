@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "अथ रहस्योपनिषद्विभागशो वाक्यार्थश्लोकाः प्रोच्यन्ते ॥ ३० ॥",
     "iast": "atha rahasyopaniṣadvibhāgaśo vākyārthaślokāḥ procyante || 30 ||"

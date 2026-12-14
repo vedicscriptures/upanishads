@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "skanda",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "यथा शिवमयो विष्णुरेवं विष्णुमयः शिवः ।\nयथान्तरं न पश्यामि तथा मे स्वस्तिरायुषि ॥ ९॥",
     "iast": "yathā śivamayo viṣṇurevaṃ viṣṇumayaḥ śivaḥ |\nyathāntaraṃ na paśyāmi tathā me svastirāyuṣi || 9||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "विद्वान्स्वदेशमुत्सृज्य संन्यासानन्तरं स्वतः ।\nकारागारविनिर्मुक्तचोरवद्दूरतो वसेत् ॥ ११ ॥",
     "iast": "vidvānsvadeśamutsṛjya saṃnyāsānantaraṃ svataḥ |\nkārāgāravinirmuktacoravaddūrato vaset || 11 ||"

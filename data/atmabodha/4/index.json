@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "अथ यदिदं ब्रह्मपुरं पुण्डरीकं तस्मात्तडिताभमात्रं दीपवत्प्रकाशम् ॥२॥",
     "iast": "atha yadidaṃ brahmapuraṃ puṇḍarīkaṃ tasmāttaḍitābhamātraṃ dīpavatprakāśam ||2||"

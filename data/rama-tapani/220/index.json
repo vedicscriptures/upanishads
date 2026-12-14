@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 220
+    },
     "number": 220,
     "text": "षडक्षरोऽयं मन्त्रः स्यात् सर्वाघौघनिवारणः ।\nमन्त्रराज इति प्रोक्तः सर्वेषां उत्तमोत्तमः ॥ ८ ॥",
     "iast": "ṣaḍakṣaro'yaṃ mantraḥ syāt sarvāghaughanivāraṇaḥ |\nmantrarāja iti proktaḥ sarveṣāṃ uttamottamaḥ || 8 ||"

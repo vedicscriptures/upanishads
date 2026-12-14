@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 217
+    },
     "number": 217,
     "text": "इत्यष्टमः खण्डः ॥ ८॥",
     "iast": "ityaṣṭamaḥ khaṇḍaḥ || 8||"

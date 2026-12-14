@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 81
+    },
     "number": 81,
     "text": "तैलधारामिवाच्छिन्नं दीर्घघण्टानिनादवत् ।\nप्रणवस्य ध्वनिस्तद्वत्तदग्रं ब्रह्म चोच्यते ॥ ८०॥",
     "iast": "tailadhārāmivācchinnaṃ dīrghaghaṇṭāninādavat |\npraṇavasya dhvanistadvattadagraṃ brahma cocyate || 80||"

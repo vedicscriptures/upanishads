@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 171
+    },
     "number": 171,
     "text": "विश्वरूपस्य देवस्य रूपं यत्किञ्चिदेव हि । स्थवीयः सूक्ष्ममन्यद्वा पश्यन्हृदयपङ्कजे ॥ १५९॥",
     "iast": "viśvarūpasya devasya rūpaṃ yatkiñcideva hi | sthavīyaḥ sūkṣmamanyadvā paśyanhṛdayapaṅkaje || 159||"

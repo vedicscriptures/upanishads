@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 223
+    },
     "number": 223,
     "text": "अनात्मतां परित्यज्य निर्विकारौ जगत्स्थितौ ।\nएकनिष्ठतयान्तस्थः संविन्मात्रपरो भव ॥ ८३॥",
     "iast": "anātmatāṃ parityajya nirvikārau jagatsthitau |\nekaniṣṭhatayāntasthaḥ saṃvinmātraparo bhava || 83||"

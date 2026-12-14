@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "तस्मिन्नेव प्रलीयन्ते ।",
     "iast": "tasminneva pralīyante |"

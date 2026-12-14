@@ -1,4 +1,15 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "chandogya",
+        "veda": "Samaveda",
+        "unit": "mantra",
+        "passage": 193,
+        "adhyaya": 3,
+        "khanda": 2,
+        "number_in_adhyaya": 7,
+        "number_in_khanda": 3
+    },
     "number": 193,
     "adhyaya": 3,
     "number_in_adhyaya": 7,

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "रेचकेन तु विद्यात्मा ललाटस्थं त्रिलोचनम् ।\nशुद्धस्फटिकसंकाशं निष्कलं पापनाशनम् ॥ ३२ ॥",
     "iast": "recakena tu vidyātmā lalāṭasthaṃ trilocanam |\nśuddhasphaṭikasaṃkāśaṃ niṣkalaṃ pāpanāśanam || 32 ||"

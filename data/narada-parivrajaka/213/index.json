@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 213
+    },
     "number": 213,
     "text": "एकोनविंशतिमुखः साष्टाङ्गः सर्वगः प्रभु ।\nस्थूलभुक् चतुरात्माथ विश्वो वैश्वानरः पुमान् ॥ ८॥",
     "iast": "ekonaviṃśatimukhaḥ sāṣṭāṅgaḥ sarvagaḥ prabhu |\nsthūlabhuk caturātmātha viśvo vaiśvānaraḥ pumān || 8||"

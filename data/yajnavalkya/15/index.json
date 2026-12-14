@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "मांसपाञ्चालिकायास्तु यन्त्रलोकेऽङ्गपञ्जरे ।\nस्नाय्वस्थिग्रन्थिशालिन्यः स्त्रियः किमिव शोभनम् ॥ १४ ॥",
     "iast": "māṃsapāñcālikāyāstu yantraloke'ṅgapañjare |\nsnāyvasthigranthiśālinyaḥ striyaḥ kimiva śobhanam || 14 ||"

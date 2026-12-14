@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "यतेः संव्यवहराय पात्रलोपः स उच्यते ।\nगृहीतस्य तु दण्डादेर्द्वितीयस्य परिग्रहः ॥ ८१॥",
     "iast": "yateḥ saṃvyavaharāya pātralopaḥ sa ucyate |\ngṛhītasya tu daṇḍāderdvitīyasya parigrahaḥ || 81||"

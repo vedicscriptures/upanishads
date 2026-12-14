@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "द्व्यक्षरो मन्त्रराजोऽयं सर्वाभीष्टप्रदस्ततः ।\nएकाक्षरोक्तमृष्यादि स्यादाद्येन षडङ्गकम् ॥ ७॥",
     "iast": "dvyakṣaro mantrarājo'yaṃ sarvābhīṣṭapradastataḥ |\nekākṣaroktamṛṣyādi syādādyena ṣaḍaṅgakam || 7||"

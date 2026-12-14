@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 67
+    },
     "number": 67,
     "text": "तत्क्रमेणाशु तेनैव मामकं पदमाप्नुहि ।\nअथ चेदशुभो भावस्त्वां योजयति संकटे ॥ ४॥",
     "iast": "tatkrameṇāśu tenaiva māmakaṃ padamāpnuhi |\natha cedaśubho bhāvastvāṃ yojayati saṃkaṭe || 4||"

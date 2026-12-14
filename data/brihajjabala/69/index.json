@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 69
+    },
     "number": 69,
     "text": "द्वात्रिंशस्थानके चार्धं षोडशस्थानकेऽपि वा ।\nअष्टस्थाने तथा चैव पञ्चस्थानेऽपि योजयेत् ॥ १२॥",
     "iast": "dvātriṃśasthānake cārdhaṃ ṣoḍaśasthānake'pi vā |\naṣṭasthāne tathā caiva pañcasthāne'pi yojayet || 12||"

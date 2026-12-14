@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "शरं धनुषि सन्धाय तिष्ठन्तं रावणोन्मुखम् ।\nवज्रपाणिं रथारूढं रामं ध्यात्वा जपेन्मनुम् ॥ ७२॥",
     "iast": "śaraṃ dhanuṣi sandhāya tiṣṭhantaṃ rāvaṇonmukham |\nvajrapāṇiṃ rathārūḍhaṃ rāmaṃ dhyātvā japenmanum || 72||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "पिपीलिका यथा लग्ना देहे ध्यानाद्विमुच्यते ।\nअसौ किं वृश्चिकैर्द्रष्टो देहान्ते वा कथं सुखी ॥ ३३॥",
     "iast": "pipīlikā yathā lagnā dehe dhyānādvimucyate |\nasau kiṃ vṛścikairdraṣṭo dehānte vā kathaṃ sukhī || 33||"

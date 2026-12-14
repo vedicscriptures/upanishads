@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kalagnirudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "यस्त्वेतद्वाधीते सोऽप्येवमेव भवतीत्यों सत्यमित्युपनिषत् ॥ १० ॥",
     "iast": "yastvetadvādhīte so'pyevameva bhavatītyoṃ satyamityupaniṣat || 10 ||"

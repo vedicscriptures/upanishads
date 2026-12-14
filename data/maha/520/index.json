@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 520
+    },
     "number": 520,
     "text": "अहं जगद्वा सकलं शून्यं व्योम समं सदा ।\nएवमेष चतुर्थोऽपि निश्चयो मोक्षसिद्धिदः ॥ ५८॥",
     "iast": "ahaṃ jagadvā sakalaṃ śūnyaṃ vyoma samaṃ sadā |\nevameṣa caturtho'pi niścayo mokṣasiddhidaḥ || 58||"

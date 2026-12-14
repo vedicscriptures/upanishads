@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "अधिष्ठाने तथा ज्ञाते प्रपञ्चे शून्यतां गते ।\nदेहस्यापि प्रपञ्चत्प्रारब्धावस्थितिः कृतः ॥ २८ ॥",
     "iast": "adhiṣṭhāne tathā jñāte prapañce śūnyatāṃ gate |\ndehasyāpi prapañcatprārabdhāvasthitiḥ kṛtaḥ || 28 ||"

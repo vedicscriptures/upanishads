@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "असत्यत्वेन भानं तु संसारस्य निवर्तकम् ।\nघटोऽयमिति विज्ञातुं नियमः कोन्वपेक्षते ॥ ५॥",
     "iast": "asatyatvena bhānaṃ tu saṃsārasya nivartakam |\nghaṭo'yamiti vijñātuṃ niyamaḥ konvapekṣate || 5||"

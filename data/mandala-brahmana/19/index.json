@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "मूलाधारादारभ्य ब्रह्मरन्ध्रपर्यन्तं सुषुम्ना सूर्याभा । तन्मध्ये तडित्कोटिसमा मृणालतन्तु-सूक्ष्मा कुण्डलिनी ।\nतत्र तमोनिवृत्तिः। तद्दर्शनात्सर्वपापनिवृत्तिः ॥६॥",
     "iast": "mūlādhārādārabhya brahmarandhraparyantaṃ suṣumnā sūryābhā | tanmadhye taḍitkoṭisamā mṛṇālatantu-sūkṣmā kuṇḍalinī |\ntatra tamonivṛttiḥ| taddarśanātsarvapāpanivṛttiḥ ||6||"

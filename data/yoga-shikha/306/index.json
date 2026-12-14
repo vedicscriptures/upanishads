@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 306
+    },
     "number": 306,
     "text": "रुद्ररूपे महायोगी संहरत्येव तेजसा ।\nनारायणे मनो युञ्जन्सर्वसिद्धिमवाप्नुयात् ॥ ५४॥",
     "iast": "rudrarūpe mahāyogī saṃharatyeva tejasā |\nnārāyaṇe mano yuñjansarvasiddhimavāpnuyāt || 54||"

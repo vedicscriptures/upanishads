@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "न त्यजेच्चेद्यतिर्मुक्तो यो माधुकरमान्तरम् ।\nवैराग्यजनकं श्रद्धाकलत्रं ज्ञाननन्दनम् ॥ २३ ॥",
     "iast": "na tyajeccedyatirmukto yo mādhukaramāntaram |\nvairāgyajanakaṃ śraddhākalatraṃ jñānanandanam || 23 ||"

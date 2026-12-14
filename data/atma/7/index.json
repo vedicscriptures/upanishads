@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "विना प्रमाणसुष्ठुत्वं यस्मिन्सति पदार्थधीः ।\nअयमात्मा नित्यसिद्धः प्रमाणे सति भासते ॥ ६॥",
     "iast": "vinā pramāṇasuṣṭhutvaṃ yasminsati padārthadhīḥ |\nayamātmā nityasiddhaḥ pramāṇe sati bhāsate || 6||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 59
+    },
     "number": 59,
     "text": "मुखे चतुर्थवक्त्रेण अघोरेणाष्टधा हृदि ।\nवामेन गुह्यदेशे तु त्रिदशस्थानभेदतः ॥ ३॥",
     "iast": "mukhe caturthavaktreṇa aghoreṇāṣṭadhā hṛdi |\nvāmena guhyadeśe tu tridaśasthānabhedataḥ || 3||"

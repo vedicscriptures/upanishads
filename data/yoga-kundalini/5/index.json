@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "तयोरादौ समीरस्य जयं कुर्यानरः सदा ।\nमिताहारश्चासनं च शक्तिश्चालस्तृतीयकः ॥ २॥",
     "iast": "tayorādau samīrasya jayaṃ kuryānaraḥ sadā |\nmitāhāraścāsanaṃ ca śaktiścālastṛtīyakaḥ || 2||"

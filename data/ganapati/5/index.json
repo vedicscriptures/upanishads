@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ganapati",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "ऋतं वच्मि । सत्यं वच्मि । अव त्वं माम् । अव वक्तारम् । अव\nश्रोतारम् ॥ २॥",
     "iast": "ṛtaṃ vacmi | satyaṃ vacmi | ava tvaṃ mām | ava vaktāram | ava\nśrotāram || 2||"

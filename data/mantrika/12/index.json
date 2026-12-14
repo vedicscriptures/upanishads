@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mantrika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "सब्रह्मचारिवृत्तिश्च स्तम्भोऽथ फलितस्तथा ।\nअनड्वान्रोहितोच्छिष्टः पश्यन्तो बहुविस्तरम् ॥ ११॥",
     "iast": "sabrahmacārivṛttiśca stambho'tha phalitastathā |\nanaḍvānrohitocchiṣṭaḥ paśyanto bahuvistaram || 11||"

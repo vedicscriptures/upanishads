@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "द्वादशाङ्गुलपर्यन्ते नासाग्रे विमलेऽम्बरे । संविद्दृशि प्रशाम्यन्त्यां प्राणस्पन्दो निरुध्यते ॥ १.७.३२॥",
     "iast": "dvādaśāṅgulaparyante nāsāgre vimale'mbare | saṃviddṛśi praśāmyantyāṃ prāṇaspando nirudhyate || 1.7.32||"

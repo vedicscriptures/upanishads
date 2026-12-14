@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "ततः प्रवर्तते वाणी स्वेच्छया ललिताक्षरा ।\nगद्यपद्यात्मकैः शब्दैरप्रमेयैर्विवक्षितैः ॥ ९ ॥",
     "iast": "tataḥ pravartate vāṇī svecchayā lalitākṣarā |\ngadyapadyātmakaiḥ śabdairaprameyairvivakṣitaiḥ || 9 ||"

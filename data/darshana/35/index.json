@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "रागाद्यपेतं हृदयं वागदुष्टानृतादिना ।\nहिंसादिरहितं कर्म यत्तदीश्वरपूजनम् ॥ ८॥",
     "iast": "rāgādyapetaṃ hṛdayaṃ vāgaduṣṭānṛtādinā |\nhiṃsādirahitaṃ karma yattadīśvarapūjanam || 8||"

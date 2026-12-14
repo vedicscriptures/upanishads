@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ekakshara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "त्वं स्त्री पुमांस्त्वं च कुमार एकस्त्वं वै कुमारी ह्यथ भूस्त्वमेव ।\nत्वमेव धाता वरुणश्च राजा त्वं वत्सरोऽग्न्यर्यम एव सर्वम् ॥ ११॥",
     "iast": "tvaṃ strī pumāṃstvaṃ ca kumāra ekastvaṃ vai kumārī hyatha bhūstvameva |\ntvameva dhātā varuṇaśca rājā tvaṃ vatsaro'gnyaryama eva sarvam || 11||"

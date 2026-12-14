@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "वाच्यं लक्ष्यमिति द्विधार्थसरणीवाच्यस्य हि त्वंपदे वाच्यं भौतिकमिन्द्रियादिरपि यल्लक्ष्यं त्वमर्थश्च सः । वाच्यं तत्पदमीशताकृतमतिर्लक्ष्यं तु सच्चित्सुखानन्दब्रह्म तदर्थ एष च तयोरैक्यं त्वसीदं पदम् ॥ ४० ॥",
     "iast": "vācyaṃ lakṣyamiti dvidhārthasaraṇīvācyasya hi tvaṃpade vācyaṃ bhautikamindriyādirapi yallakṣyaṃ tvamarthaśca saḥ | vācyaṃ tatpadamīśatākṛtamatirlakṣyaṃ tu saccitsukhānandabrahma tadartha eṣa ca tayoraikyaṃ tvasīdaṃ padam || 40 ||"

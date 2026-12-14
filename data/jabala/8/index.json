@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "ग्रामादग्निमाहृत्य पूर्वदग्निमाघ्रापयेत् । यद्यग्निं न विन्देदप्सु जुहुयात् । आपो वै सर्वा देवताः । सर्वाभ्यो देवताभ्यो जुहोमि स्वाहेति हुत्वोधृत्य प्राश्नीयात्साज्यं हविरनामयं मोक्षमन्त्रः त्रय्यैवं विन्देत् । तद्ब्रह्मैतदुपासितव्यम् । एवमेवैतद्भगवन्निति वै याज्ञवल्क्यः ॥ ७ ॥",
     "iast": "grāmādagnimāhṛtya pūrvadagnimāghrāpayet | yadyagniṃ na vindedapsu juhuyāt | āpo vai sarvā devatāḥ | sarvābhyo devatābhyo juhomi svāheti hutvodhṛtya prāśnīyātsājyaṃ haviranāmayaṃ mokṣamantraḥ trayyaivaṃ vindet | tadbrahmaitadupāsitavyam | evamevaitadbhagavanniti vai yājñavalkyaḥ || 7 ||"

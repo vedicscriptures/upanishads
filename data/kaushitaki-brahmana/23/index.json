@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "अथातो निःश्रेयसादानं सर्वा ह वै देवता अहं श्रेयसे विवदमानाः ।  अस्माच्छरीरादुच्चक्रमुस्तद्दारुभूतं शिष्येथैतद्वाक्प्रविवेश तद्वाचा वदच्छिष्य एव । अथैतच्चक्षुः प्रविवेश तद्वाचा वदच्चक्षुषा पश्यच्छिष्य एवाथैनच्छ्रोत्रं प्रविवेश तद्वाचा वदच्चक्षुषा पश्यच्छ्रोत्रेण शृण्वच्छिष्य एवाथैनन्मनः प्रविवेश तद्वाचा वदच्चक्षुषा पश्यच्छ्रोत्रेण शृण्वन्मनसा ध्यायच्छिष्य एवाथैतत्प्राणः प्रविवेश तत्तत एव समुत्तस्थौ ते देवाः प्राणे निःश्रेयसं विचिन्त्य प्राणमेव प्रज्ञात्मानमभिसम्भूय सहैतैः सर्वैरस्माल्लोकादुच्चक्रमुः । ते वायु-प्रतिष्ठाकाशात्मानः स्वर्ययुस्तथॊ एवैवं विद्वान्सर्वेषां भूतानां प्राणमेव प्रज्ञात्मानमभिसम्भूय सहैतैः सर्वैरस्माच्छरीरादुत्क्रामति स वायुप्रतिष्ठाकाशात्मा न स्वरेति तद्भवति यत्रैतद्देवास्तत्प्राप्य तदमृतो भवतियदमृता देवाः ॥ १४ ॥",
     "iast": "athāto niḥśreyasādānaṃ sarvā ha vai devatā ahaṃ śreyase vivadamānāḥ |  asmāccharīrāduccakramustaddārubhūtaṃ śiṣyethaitadvākpraviveśa tadvācā vadacchiṣya eva | athaitaccakṣuḥ praviveśa tadvācā vadaccakṣuṣā paśyacchiṣya evāthainacchrotraṃ praviveśa tadvācā vadaccakṣuṣā paśyacchrotreṇa śṛṇvacchiṣya evāthainanmanaḥ praviveśa tadvācā vadaccakṣuṣā paśyacchrotreṇa śṛṇvanmanasā dhyāyacchiṣya evāthaitatprāṇaḥ praviveśa tattata eva samuttasthau te devāḥ prāṇe niḥśreyasaṃ vicintya prāṇameva prajñātmānamabhisambhūya sahaitaiḥ sarvairasmāllokāduccakramuḥ | te vāyu-pratiṣṭhākāśātmānaḥ svaryayustathò evaivaṃ vidvānsarveṣāṃ bhūtānāṃ prāṇameva prajñātmānamabhisambhūya sahaitaiḥ sarvairasmāccharīrādutkrāmati sa vāyupratiṣṭhākāśātmā na svareti tadbhavati yatraitaddevāstatprāpya tadamṛto bhavatiyadamṛtā devāḥ || 14 ||"

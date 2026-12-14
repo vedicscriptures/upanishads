@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "advayataraka",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "ॐ पूर्णमद इति शान्तिः ॥ इत्यद्वयतारकोपनिषत्समाप्ता ॥ ५५ ॥",
     "iast": "oṃ pūrṇamada iti śāntiḥ || ityadvayatārakopaniṣatsamāptā || 55 ||"

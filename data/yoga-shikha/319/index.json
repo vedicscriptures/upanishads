@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 319
+    },
     "number": 319,
     "text": "शतं चैका च हृदयस्य नाड्य स्तासां मूर्धानमभिनिःसृतैका ।\nतयोर्ध्वमायन्नमृतत्वमेति विश्वङ्ङ्न्या उत्क्रमणे भवन्ति ॥ ४॥",
     "iast": "śataṃ caikā ca hṛdayasya nāḍya stāsāṃ mūrdhānamabhiniḥsṛtaikā |\ntayordhvamāyannamṛtatvameti viśvaṅṅnyā utkramaṇe bhavanti || 4||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "मकारस्तामसः कृष्णो रुद्रश्चेति तथोच्यते ।\nप्रणवात्प्रभवो ब्रह्मा प्रणवात्प्रभवो हरिः ॥ ७६॥",
     "iast": "makārastāmasaḥ kṛṣṇo rudraśceti tathocyate |\npraṇavātprabhavo brahmā praṇavātprabhavo hariḥ || 76||"

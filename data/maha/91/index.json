@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 91
+    },
     "number": 91,
     "text": "इयमस्मि स्थितोदारा संसारे परिपेलवा ।\nश्रीर्मुने परिमोहाय सापि नूनं न शर्मदा ॥ ८॥",
     "iast": "iyamasmi sthitodārā saṃsāre paripelavā |\nśrīrmune parimohāya sāpi nūnaṃ na śarmadā || 8||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 200
+    },
     "number": 200,
     "text": "तस्मिन्निरस्तनिःशेषसंकल्पस्थितिमेषि चेत् ।\nसर्वात्मकं पदं शान्तं तदा प्राप्नोष्यसंशयः ॥ ४.६०॥",
     "iast": "tasminnirastaniḥśeṣasaṃkalpasthitimeṣi cet |\nsarvātmakaṃ padaṃ śāntaṃ tadā prāpnoṣyasaṃśayaḥ || 4.60||"

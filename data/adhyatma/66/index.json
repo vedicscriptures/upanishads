@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 66
+    },
     "number": 66,
     "text": "स्वानुभूत्या स्वयं ज्ञात्वा स्वमात्मानमखण्डितम् ।\nससिद्धः सुसुखं तिष्ठन् निर्विकल्पात्मनात्मनि ॥ ६५ ॥",
     "iast": "svānubhūtyā svayaṃ jñātvā svamātmānamakhaṇḍitam |\nsasiddhaḥ susukhaṃ tiṣṭhan nirvikalpātmanātmani || 65 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "ब्रह्मानन्दे निमग्नस्य विषयाशा न तद्भवेत् । विषं दृष्ट्वाऽमृतं दृष्ट्वा विषं त्यजति बुद्धिमान् ॥ १७॥",
     "iast": "brahmānande nimagnasya viṣayāśā na tadbhavet | viṣaṃ dṛṣṭvā'mṛtaṃ dṛṣṭvā viṣaṃ tyajati buddhimān || 17||"

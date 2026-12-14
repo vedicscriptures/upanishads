@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 506
+    },
     "number": 506,
     "text": "सर्वं समतया बुद्ध्या यः कृत्वा वासनाक्षयम् ।\nजहाति निर्ममो देहं नेयोऽसौ वासनाक्षयः ॥ ४४॥",
     "iast": "sarvaṃ samatayā buddhyā yaḥ kṛtvā vāsanākṣayam |\njahāti nirmamo dehaṃ neyo'sau vāsanākṣayaḥ || 44||"

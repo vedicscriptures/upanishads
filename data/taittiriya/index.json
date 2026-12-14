@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "taittiriya",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "taittiriya",
     "title": "Taittiriya Upanishad",
     "name": "तैत्तिरीयोपनिषत्",

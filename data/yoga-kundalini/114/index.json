@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 114
+    },
     "number": 114,
     "text": "वलीपलितनाशश्च भविष्यति न संशयः ।\nएवं लब्ध्वा महाविद्यामभ्यासं कारयेत्ततः ॥ २४॥",
     "iast": "valīpalitanāśaśca bhaviṣyati na saṃśayaḥ |\nevaṃ labdhvā mahāvidyāmabhyāsaṃ kārayettataḥ || 24||"

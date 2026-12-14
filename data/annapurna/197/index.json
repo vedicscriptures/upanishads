@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 197
+    },
     "number": 197,
     "text": "कालसत्ता कलासत्ता वस्तुसत्तेयमित्यपि ।\nविभागकलनां त्यक्त्वा सन्मात्रैकपरो भव ॥ 66॥",
     "iast": "kālasattā kalāsattā vastusatteyamityapi |\nvibhāgakalanāṃ tyaktvā sanmātraikaparo bhava || 66||"

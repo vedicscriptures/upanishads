@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 540
+    },
     "number": 540,
     "text": "एतन्निश्चयमादाय विलोकय धियेद्धया ।\nस्वयमेवात्मनात्मानमानन्दं पदमाप्स्यसि ॥ ७८॥",
     "iast": "etanniścayamādāya vilokaya dhiyeddhayā |\nsvayamevātmanātmānamānandaṃ padamāpsyasi || 78||"

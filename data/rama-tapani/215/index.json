@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 215
+    },
     "number": 215,
     "text": "नमःपदं सुविज्ञेयं पूर्णानन्दैकविग्रहम् ।\nसदा नमन्ति हृदये सर्वे देवा मुमुक्षवः ॥ ४ ॥",
     "iast": "namaḥpadaṃ suvijñeyaṃ pūrṇānandaikavigraham |\nsadā namanti hṛdaye sarve devā mumukṣavaḥ || 4 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "तृतीयां भूमिकां प्राप्य बुद्धोऽनुभवति स्वयम् ॥ 19॥",
     "iast": "tṛtīyāṃ bhūmikāṃ prāpya buddho'nubhavati svayam || 19||"

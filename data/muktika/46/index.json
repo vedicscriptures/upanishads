@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "ततः कालवशादेव प्रारब्धे तु क्षयं गते ।\nवैदेहीं मामकीं मुक्तिं यान्ति नास्त्यत्रसंशयः ॥ ४३॥",
     "iast": "tataḥ kālavaśādeva prārabdhe tu kṣayaṃ gate |\nvaidehīṃ māmakīṃ muktiṃ yānti nāstyatrasaṃśayaḥ || 43||"

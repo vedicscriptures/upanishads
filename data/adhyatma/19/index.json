@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "अत्रात्मत्वं दृढीकुर्वन्नहमादिषु संत्यजन् ।\nउदासीनतया तेषु तिष्ठेद्घटपटादिवत् ॥ १८ ॥",
     "iast": "atrātmatvaṃ dṛḍhīkurvannahamādiṣu saṃtyajan |\nudāsīnatayā teṣu tiṣṭhedghaṭapaṭādivat || 18 ||"

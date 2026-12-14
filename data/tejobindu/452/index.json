@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 452
+    },
     "number": 452,
     "text": "निगिरेच्चेद्भृङ्गसूनुर्मेरुं चलवदस्त्विदम् ।\nव्मशकेन हते सिंहे जगत्सत्यं तदास्तु ते ॥ ८६ ॥",
     "iast": "nigireccedbhṛṅgasūnurmeruṃ calavadastvidam |\nvmaśakena hate siṃhe jagatsatyaṃ tadāstu te || 86 ||"

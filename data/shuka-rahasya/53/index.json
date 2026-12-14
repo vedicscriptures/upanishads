@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 53
+    },
     "number": 53,
     "text": "यो वेदादौ स्वरः प्रोक्तो वेदान्ते च प्रतिष्ठितः । तस्य प्रकृतिलीनस्य यः परः स महेश्वरः ॥ ४८ ॥",
     "iast": "yo vedādau svaraḥ prokto vedānte ca pratiṣṭhitaḥ | tasya prakṛtilīnasya yaḥ paraḥ sa maheśvaraḥ || 48 ||"

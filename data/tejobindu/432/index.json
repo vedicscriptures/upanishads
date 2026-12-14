@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 432
+    },
     "number": 432,
     "text": "सर्वं ब्रह्मैव सततं सर्वं ब्रह्मैव चेतनम् ।\nसर्वान्तर्यामिरूपोऽहं सर्वसाक्षित्वलक्षणः ॥ ६६ ॥",
     "iast": "sarvaṃ brahmaiva satataṃ sarvaṃ brahmaiva cetanam |\nsarvāntaryāmirūpo'haṃ sarvasākṣitvalakṣaṇaḥ || 66 ||"

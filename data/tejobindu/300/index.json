@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 300
+    },
     "number": 300,
     "text": "अहं ब्रह्मास्मि नास्त्येव नित्यशुद्धोऽस्मि न क्वचित् ।\nवाचा यदुच्यते किञ्चिन्मनसा मनुते क्वचित् ॥ ४० ॥",
     "iast": "ahaṃ brahmāsmi nāstyeva nityaśuddho'smi na kvacit |\nvācā yaducyate kiñcinmanasā manute kvacit || 40 ||"

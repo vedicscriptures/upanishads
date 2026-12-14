@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 190
+    },
     "number": 190,
     "text": "न मे तीर्थं न मे सेवा न मे ज्ञानं न मे पदम् ।\nन मे बन्धो न मे जन्म न मे वाक्यं न मे रविः ॥ १३ ॥",
     "iast": "na me tīrthaṃ na me sevā na me jñānaṃ na me padam |\nna me bandho na me janma na me vākyaṃ na me raviḥ || 13 ||"

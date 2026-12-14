@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "दृश्यं नास्तीति बोधेन मनसो दृश्यमार्जनम् ।\nसंपन्नं चेत्तदुत्पन्ना परा निर्वाणनिर्वृतिः ॥ ३८॥",
     "iast": "dṛśyaṃ nāstīti bodhena manaso dṛśyamārjanam |\nsaṃpannaṃ cettadutpannā parā nirvāṇanirvṛtiḥ || 38||"

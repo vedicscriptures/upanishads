@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "अश्रुतो बुध्यते ग्रन्थः प्रायः सारस्वतः कविः ।\nइत्येवं निश्चयं विप्राः सा होवाच सरस्वती ॥ ३.१० ॥",
     "iast": "aśruto budhyate granthaḥ prāyaḥ sārasvataḥ kaviḥ |\nityevaṃ niścayaṃ viprāḥ sā hovāca sarasvatī || 3.10 ||"

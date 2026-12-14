@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 365
+    },
     "number": 365,
     "text": "सर्वस्माद्व्यतिरिक्तोऽहं वालाग्रादप्यहं तनुः ।\nइति या संविदो ब्रह्मन्द्वितीयाहङ्कृतिः शुभा ॥ ५.९०॥",
     "iast": "sarvasmādvyatirikto'haṃ vālāgrādapyahaṃ tanuḥ |\niti yā saṃvido brahmandvitīyāhaṅkṛtiḥ śubhā || 5.90||"

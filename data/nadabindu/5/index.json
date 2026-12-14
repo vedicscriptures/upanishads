@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "जनोलोकस्तु हृद्देशे कण्ठे लोकस्तपस्ततः ।\nभ्रुवोर्ललाटमध्ये तु सत्यलोको व्यवस्थितः ॥ ४ ॥",
     "iast": "janolokastu hṛddeśe kaṇṭhe lokastapastataḥ |\nbhruvorlalāṭamadhye tu satyaloko vyavasthitaḥ || 4 ||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paramahamsa",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "paramahamsa",
     "title": "Paramahamsa Upanishad",
     "name": "परमहंसोपनिषद्",

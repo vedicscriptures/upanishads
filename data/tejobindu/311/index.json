@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 311
+    },
     "number": 311,
     "text": "मह्यं तुभ्यं मयेत्यादि तत्सर्वं वितथं भवेत् ।\nरक्षको विष्णुरित्यादि ब्रह्मा सृष्टेस्तु कारणम् ॥ ५१ ॥",
     "iast": "mahyaṃ tubhyaṃ mayetyādi tatsarvaṃ vitathaṃ bhavet |\nrakṣako viṣṇurityādi brahmā sṛṣṭestu kāraṇam || 51 ||"

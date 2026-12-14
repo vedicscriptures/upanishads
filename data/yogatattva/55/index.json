@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "पद्मासनस्थितो योगी तथा गच्छति भूतले ।\nततोऽधिक तराभ्यासाद्भूमित्यागश्च जायते ॥ ५४ ॥",
     "iast": "padmāsanasthito yogī tathā gacchati bhūtale |\ntato'dhika tarābhyāsādbhūmityāgaśca jāyate || 54 ||"

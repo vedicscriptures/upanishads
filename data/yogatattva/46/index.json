@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "जायन्ते योगिनो देहे तानि वक्ष्याम्यशेषतः ।\nशरीरलघुता दीप्तिर्जाठराग्निविवर्धनम् ॥ ४५ ॥",
     "iast": "jāyante yogino dehe tāni vakṣyāmyaśeṣataḥ |\nśarīralaghutā dīptirjāṭharāgnivivardhanam || 45 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "गुल्फौ तु वृषणस्याधः सीवन्याः पार्श्वयोः क्षिपेत् ।\nपार्श्वपादौ च पाणिभ्यां दृढं बद्ध्वा सुनिश्चलम् ।\nभद्रासनं भवेदेतद्विषरोगविनाशनम् ॥ ७॥",
     "iast": "gulphau tu vṛṣaṇasyādhaḥ sīvanyāḥ pārśvayoḥ kṣipet |\npārśvapādau ca pāṇibhyāṃ dṛḍhaṃ baddhvā suniścalam |\nbhadrāsanaṃ bhavedetadviṣarogavināśanam || 7||"

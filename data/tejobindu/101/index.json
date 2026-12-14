@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 101
+    },
     "number": 101,
     "text": "कुमारः पितरमात्मानुभवमनुब्रूहीति पप्रच्छ । स होवाच परः शिवः ।",
     "iast": "kumāraḥ pitaramātmānubhavamanubrūhīti papraccha | sa hovāca paraḥ śivaḥ |"

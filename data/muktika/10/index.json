@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "निश्वासभूता मे विष्णोर्वेदा जाताः सुविस्तराः ।\nतिलेषु तैलवद्वेदे वेदान्तः सुप्रतिष्ठितः ॥ ९॥",
     "iast": "niśvāsabhūtā me viṣṇorvedā jātāḥ suvistarāḥ |\ntileṣu tailavadvede vedāntaḥ supratiṣṭhitaḥ || 9||"

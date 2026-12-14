@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 202
+    },
     "number": 202,
     "text": "दृश्यासंभवबोधेन रागद्वेषादितानवे ।\nरतिर्बलोदिता यासौ समाधिरभिधीयते ॥ ६२॥",
     "iast": "dṛśyāsaṃbhavabodhena rāgadveṣāditānave |\nratirbaloditā yāsau samādhirabhidhīyate || 62||"

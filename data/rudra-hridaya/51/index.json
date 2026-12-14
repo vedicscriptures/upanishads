@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "एवं रूपपरिज्ञानं यस्यास्ति परयोगिनः ।\nकुत्रचिद्गमनं नास्ति तस्य पूर्णस्वरूपिणः ॥ ५०॥",
     "iast": "evaṃ rūpaparijñānaṃ yasyāsti parayoginaḥ |\nkutracidgamanaṃ nāsti tasya pūrṇasvarūpiṇaḥ || 50||"

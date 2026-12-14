@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "प्रत्यगात्मानमज्ञानमायाशक्तेश्च साक्षिणम् ।\nएकं ब्रह्माहमस्मीति ब्रह्मैव भवति स्वयम् ॥ १२॥",
     "iast": "pratyagātmānamajñānamāyāśakteśca sākṣiṇam |\nekaṃ brahmāhamasmīti brahmaiva bhavati svayam || 12||"

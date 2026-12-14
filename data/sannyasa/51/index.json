@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "सा सत्यता सा शिवता सावस्था पारमात्मिकी ।\nसर्वज्ञता सा संतृप्तिर्नतु यत्र मनः क्षतम् ॥ ४६॥",
     "iast": "sā satyatā sā śivatā sāvasthā pāramātmikī |\nsarvajñatā sā saṃtṛptirnatu yatra manaḥ kṣatam || 46||"

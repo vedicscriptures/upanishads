@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 335
+    },
     "number": 335,
     "text": "गमागमस्थं गमनादिशून्यं चिद्रूपदीपं तिमिरान्धनाशम् ।\nपश्यामि तं सर्वजनान्तरस्थं नमामि हंसं परमात्मरूपम् ॥ ६.२०॥",
     "iast": "gamāgamasthaṃ gamanādiśūnyaṃ cidrūpadīpaṃ timirāndhanāśam |\npaśyāmi taṃ sarvajanāntarasthaṃ namāmi haṃsaṃ paramātmarūpam || 6.20||"

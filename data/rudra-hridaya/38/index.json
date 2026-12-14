@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "छित्त्वाऽविद्यामहाग्रन्थिं शिवं गच्छेत्सनातनम् ।\nतदेतदमृतं सत्यं तद्बोद्धव्यं मुमुक्षिभिः ॥ ३७॥",
     "iast": "chittvā'vidyāmahāgranthiṃ śivaṃ gacchetsanātanam |\ntadetadamṛtaṃ satyaṃ tadboddhavyaṃ mumukṣibhiḥ || 37||"

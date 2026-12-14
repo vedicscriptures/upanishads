@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 410
+    },
     "number": 410,
     "text": "अहमेव गुणातीत अहमेव परात्परः ।\nअहमेव परं ब्रह्म अहमेव गुरोर्गुरुः ॥ ४४ ॥",
     "iast": "ahameva guṇātīta ahameva parātparaḥ |\nahameva paraṃ brahma ahameva gurorguruḥ || 44 ||"

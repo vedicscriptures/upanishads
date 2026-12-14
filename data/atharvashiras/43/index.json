@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atharvashiras",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "॥ इत्यथर्वशिर उपनिषत्समाप्ता ॥",
     "iast": "|| ityatharvaśira upaniṣatsamāptā ||"

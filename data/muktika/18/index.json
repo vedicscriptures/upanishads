@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "केचित्त्वन्नामभजनात्काश्यां तारोपदेशतः ।\nअन्येतु साङ्ख्ययोगेन भक्तियोगेन चापरे ॥ १६॥",
     "iast": "kecittvannāmabhajanātkāśyāṃ tāropadeśataḥ |\nanyetu sāṅkhyayogena bhaktiyogena cāpare || 16||"

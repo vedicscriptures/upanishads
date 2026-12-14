@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 87
+    },
     "number": 87,
     "text": "॥पञ्चमं ब्राह्मणम्॥\n॥ 5.1 प्रथम: खण्ड: ॥\nसविषयं मनो बन्धाय निर्विषयं मुक्तये भवति ॥१॥",
     "iast": "||pañcamaṃ brāhmaṇam||\n|| 5.1 prathama: khaṇḍa: ||\nsaviṣayaṃ mano bandhāya nirviṣayaṃ muktaye bhavati ||1||"

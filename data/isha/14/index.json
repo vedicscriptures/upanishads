@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "isha",
+        "veda": "Shukla Yajurveda",
+        "unit": "mantra",
+        "passage": 14
+    },
     "number": 14,
     "text": "सम्भूतिं च विनाशं च यस्तद्वेदोभयँ सह ।\nविनाशेन मृत्युं तीर्त्वा सम्भूत्याऽमृतमश्नुते ॥ १४ ॥",
     "iast": "sambhūtiṃ ca vināśaṃ ca yastadvedobhayam̐ saha |\nvināśena mṛtyuṃ tīrtvā sambhūtyā'mṛtamaśnute || 14 ||"

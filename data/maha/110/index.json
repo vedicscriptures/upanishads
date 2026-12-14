@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 110
+    },
     "number": 110,
     "text": "नास्ति देहसमः शोच्यो नीचो गुणविवर्जितः ॥ २७॥",
     "iast": "nāsti dehasamaḥ śocyo nīco guṇavivarjitaḥ || 27||"

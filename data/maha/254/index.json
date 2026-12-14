@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 254
+    },
     "number": 254,
     "text": "तावत्संसारभृगुषु स्वात्मना सह देहिनम् ।\nआन्दोलयति नीरन्ध्रं दुःखकण्टकशालिषु ॥ ११३॥",
     "iast": "tāvatsaṃsārabhṛguṣu svātmanā saha dehinam |\nāndolayati nīrandhraṃ duḥkhakaṇṭakaśāliṣu || 113||"

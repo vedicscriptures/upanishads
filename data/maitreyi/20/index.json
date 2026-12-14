@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "वर्णाश्रमं सावयवं स्वरूपमाद्यन्तयुक्तं ह्यतिकृच्छ्र्मात्रम् ।\nपुत्रादिदेहेष्वभिमानशून्यं भूत्वा वसेत्सौख्यतमे ह्यनन्त इति ॥ १८ ॥",
     "iast": "varṇāśramaṃ sāvayavaṃ svarūpamādyantayuktaṃ hyatikṛcchrmātram |\nputrādideheṣvabhimānaśūnyaṃ bhūtvā vasetsaukhyatame hyananta iti || 18 ||"

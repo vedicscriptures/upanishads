@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 124
+    },
     "number": 124,
     "text": "साङ्कृते श्रुणु वक्ष्यामि नाडीशुद्धिं समासतः ।\nविध्युक्तकर्मसंयुक्तः कामसङ्कल्पवर्जितः ॥ २॥",
     "iast": "sāṅkṛte śruṇu vakṣyāmi nāḍīśuddhiṃ samāsataḥ |\nvidhyuktakarmasaṃyuktaḥ kāmasaṅkalpavarjitaḥ || 2||"

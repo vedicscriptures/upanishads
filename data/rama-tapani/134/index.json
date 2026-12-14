@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 134
+    },
     "number": 134,
     "text": "सदोज्ज्वलोऽविद्यातत्कार्यहीनः स्वात्मबन्धहरः सर्वदा द्वैतरहित आनन्दरूपः\nसर्वाधिष्ठानसन्मात्रो निरस्त अविद्यातमोमोहोऽहमेवेति संभाव्याहम् ॥ १५ ॥",
     "iast": "sadojjvalo'vidyātatkāryahīnaḥ svātmabandhaharaḥ sarvadā dvaitarahita ānandarūpaḥ\nsarvādhiṣṭhānasanmātro nirasta avidyātamomoho'hameveti saṃbhāvyāham || 15 ||"

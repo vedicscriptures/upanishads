@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 388
+    },
     "number": 388,
     "text": "सर्वं ब्रह्मेति यस्यान्तर्भावना सा हि मुक्तिदा ।\nभेददृष्टिरविद्येयं सर्वथा तां विसर्जयेत् ॥ ११३॥",
     "iast": "sarvaṃ brahmeti yasyāntarbhāvanā sā hi muktidā |\nbhedadṛṣṭiravidyeyaṃ sarvathā tāṃ visarjayet || 113||"

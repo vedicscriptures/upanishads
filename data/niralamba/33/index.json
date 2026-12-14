@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "शिष्य इति च विद्याध्वस्तप्रपञ्चावगाहितज्ञानावशिष्टं ब्रह्मैव शिष्यः ॥ ३१ ॥",
     "iast": "śiṣya iti ca vidyādhvastaprapañcāvagāhitajñānāvaśiṣṭaṃ brahmaiva śiṣyaḥ || 31 ||"

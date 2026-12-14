@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "मनो हि द्विविधं प्रोक्तं शुद्धं चाशुद्धमेव च ।\nअशुद्धं कामसण्कल्पं शुद्धं कामविवर्जितम् ॥ ६॥",
     "iast": "mano hi dvividhaṃ proktaṃ śuddhaṃ cāśuddhameva ca |\naśuddhaṃ kāmasaṇkalpaṃ śuddhaṃ kāmavivarjitam || 6||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 377
+    },
     "number": 377,
     "text": "मनसा मन आलोक्य वृत्तिशून्यं यदा भवेत् ।\nततः परं परब्रह्म दृश्यते च सुदुर्लभम् ॥ ६२॥",
     "iast": "manasā mana ālokya vṛttiśūnyaṃ yadā bhavet |\ntataḥ paraṃ parabrahma dṛśyate ca sudurlabham || 62||"

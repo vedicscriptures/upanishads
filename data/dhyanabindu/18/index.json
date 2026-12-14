@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "तैलधारामिवाच्छिन्नं दीर्घघण्टानिनादवत् ।\nअवाच्यं प्रणवस्याग्रं यस्तं वेद स वेदवित् ॥ १८ ॥",
     "iast": "tailadhārāmivācchinnaṃ dīrghaghaṇṭāninādavat |\navācyaṃ praṇavasyāgraṃ yastaṃ veda sa vedavit || 18 ||"

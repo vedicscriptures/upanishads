@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 88
+    },
     "number": 88,
     "text": "कामिका कामका रुद्रयुक्ताथोऽथ स्थिरातपा ।\nतापिनी दीर्घयुक्ता भूरनलोऽनन्तगोऽनिलः ॥ ६२॥",
     "iast": "kāmikā kāmakā rudrayuktātho'tha sthirātapā |\ntāpinī dīrghayuktā bhūranalo'nantago'nilaḥ || 62||"

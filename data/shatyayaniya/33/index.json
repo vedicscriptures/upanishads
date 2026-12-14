@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "पारिव्राज्यं गृहीत्वा तु यः स्वधर्मे न तिष्ठति ।\nतमारूढच्युतं विद्यादिति वेदानुशासनम् ॥ २९ ॥",
     "iast": "pārivrājyaṃ gṛhītvā tu yaḥ svadharme na tiṣṭhati |\ntamārūḍhacyutaṃ vidyāditi vedānuśāsanam || 29 ||"

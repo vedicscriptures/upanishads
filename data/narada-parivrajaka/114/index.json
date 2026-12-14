@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 114
+    },
     "number": 114,
     "text": "परहंसाश्रमस्थो हि स्नानादेरविधानतः ।\nअशेषचित्तवृत्तीनां त्यागं केवलमाचरेत् ॥ २५॥",
     "iast": "parahaṃsāśramastho hi snānāderavidhānataḥ |\naśeṣacittavṛttīnāṃ tyāgaṃ kevalamācaret || 25||"

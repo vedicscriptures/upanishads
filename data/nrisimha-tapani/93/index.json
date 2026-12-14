@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 93
+    },
     "number": 93,
     "text": "देवा ह वै प्रजापतिमब्रुवन्नानुष्टुभस्य मन्त्रराजस्य नारसिंहस्य महाचक्रं नाम चक्रं नो ब्रूहि भगव इति सार्वकामिकं मोक्षद्वारं उद्योगिन उपदिशन्ति ॥ १ ॥",
     "iast": "devā ha vai prajāpatimabruvannānuṣṭubhasya mantrarājasya nārasiṃhasya mahācakraṃ nāma cakraṃ no brūhi bhagava iti sārvakāmikaṃ mokṣadvāraṃ udyogina upadiśanti || 1 ||"

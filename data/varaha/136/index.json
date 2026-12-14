@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 136
+    },
     "number": 136,
     "text": "यथा सुनिपुणः सम्यक् परदोषेक्षणे रतः ।\nतथा चेन्निपुणः स्वेषु को न मुच्येत बन्धनात् ॥ २५॥",
     "iast": "yathā sunipuṇaḥ samyak paradoṣekṣaṇe rataḥ |\ntathā cennipuṇaḥ sveṣu ko na mucyeta bandhanāt || 25||"

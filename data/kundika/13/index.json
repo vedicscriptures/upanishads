@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "पवित्रं स्नानशाटीं च उत्तरासङ्गमेव च ।\nअतोऽतिरिक्तं यत्किंचित्सर्वं तद्वर्जयेद्यतिः ॥ १०॥",
     "iast": "pavitraṃ snānaśāṭīṃ ca uttarāsaṅgameva ca |\nato'tiriktaṃ yatkiṃcitsarvaṃ tadvarjayedyatiḥ || 10||"

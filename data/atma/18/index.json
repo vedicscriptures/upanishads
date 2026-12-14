@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "पश्यन्ति देहिवन्मूढाः शरीराभासदर्शनात् ।\nअहिनिर्ल्वयनीवायं मुक्तदेहस्तु तिष्ठति ॥ १७॥",
     "iast": "paśyanti dehivanmūḍhāḥ śarīrābhāsadarśanāt |\nahinirlvayanīvāyaṃ muktadehastu tiṣṭhati || 17||"

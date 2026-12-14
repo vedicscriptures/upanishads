@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 75
+    },
     "number": 75,
     "text": "पञ्चभूतात्मकं शङ्खं करे रजसि संस्थितम् ।\nबालस्वरूपमित्यन्तं मनश्चक्रं निगद्यते ॥ २५॥",
     "iast": "pañcabhūtātmakaṃ śaṅkhaṃ kare rajasi saṃsthitam |\nbālasvarūpamityantaṃ manaścakraṃ nigadyate || 25||"

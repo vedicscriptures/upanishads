@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "पादादिकं गुणास्तस्य शरीरं तत्त्वमुच्यते ।\nधर्मोऽस्य दक्षिणश्चक्षुरधर्मो योऽपरः स्मृतः ॥ २ ॥",
     "iast": "pādādikaṃ guṇāstasya śarīraṃ tattvamucyate |\ndharmo'sya dakṣiṇaścakṣuradharmo yo'paraḥ smṛtaḥ || 2 ||"

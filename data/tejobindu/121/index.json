@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 121
+    },
     "number": 121,
     "text": "मयातिरिक्तं यद्यद्वा तत्तन्नास्तीति निश्चिनु ।\nअहं ब्रह्मास्मि सिद्धोऽस्मि नित्यशुद्धोऽस्म्यहं सदा ॥ २० ॥",
     "iast": "mayātiriktaṃ yadyadvā tattannāstīti niścinu |\nahaṃ brahmāsmi siddho'smi nityaśuddho'smyahaṃ sadā || 20 ||"

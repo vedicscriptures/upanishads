@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 108
+    },
     "number": 108,
     "text": "द्वाराणां नव संनिरुध्य मरुतं बध्वा दृढां धारणांनीत्वा कालमपानवह्निसहितं शक्त्या समं चालितम् ।\nआत्मध्यानयुतस्त्वनेन विधिना विन्यस्य मूर्ध्नि स्थिरं यावत्तिष्ठति तावदेव महतां सङ्गो न संस्तूयते ॥ १०७॥",
     "iast": "dvārāṇāṃ nava saṃnirudhya marutaṃ badhvā dṛḍhāṃ dhāraṇāṃnītvā kālamapānavahnisahitaṃ śaktyā samaṃ cālitam |\nātmadhyānayutastvanena vidhinā vinyasya mūrdhni sthiraṃ yāvattiṣṭhati tāvadeva mahatāṃ saṅgo na saṃstūyate || 107||"

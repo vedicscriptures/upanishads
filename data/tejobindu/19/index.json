@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "प्राणसंयमनं चैव प्रत्याहारश्च धारणा ।\nआत्मध्यानं समाधिश्च प्रोक्तान्यङ्गानि वै क्रमात् ॥ १६ ॥",
     "iast": "prāṇasaṃyamanaṃ caiva pratyāhāraśca dhāraṇā |\nātmadhyānaṃ samādhiśca proktānyaṅgāni vai kramāt || 16 ||"

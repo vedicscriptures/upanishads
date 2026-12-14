@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 112
+    },
     "number": 112,
     "text": "हृदयाम्भोरुहं चापि व्याकोचं भवति स्फुटम् । तत्र पश्येत्परात्मानं वासुदेवमकल्मषम् ॥ २.१००॥",
     "iast": "hṛdayāmbhoruhaṃ cāpi vyākocaṃ bhavati sphuṭam | tatra paśyetparātmānaṃ vāsudevamakalmaṣam || 2.100||"

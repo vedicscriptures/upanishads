@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 180
+    },
     "number": 180,
     "text": "इति त्रिशिखिब्राह्मणोपनिषत्समाप्ता",
     "iast": "iti triśikhibrāhmaṇopaniṣatsamāptā"

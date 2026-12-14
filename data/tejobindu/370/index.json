@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 370
+    },
     "number": 370,
     "text": "न त्वं नाहं न चान्यद्वा सर्वं ब्रह्मैव केवलम् ।\nन वाक्यं न पदं वेदं नाक्षरं न जडं क्वचित् ॥ ४ ॥",
     "iast": "na tvaṃ nāhaṃ na cānyadvā sarvaṃ brahmaiva kevalam |\nna vākyaṃ na padaṃ vedaṃ nākṣaraṃ na jaḍaṃ kvacit || 4 ||"

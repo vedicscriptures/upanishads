@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 399
+    },
     "number": 399,
     "text": "चितो रूपमिदं ब्रह्मन्क्षेत्रज्ञ इति कथ्यते ।\nवासनाः कल्पयन्सोऽपि यात्यहंकारतां पुनः ॥ १२४॥",
     "iast": "cito rūpamidaṃ brahmankṣetrajña iti kathyate |\nvāsanāḥ kalpayanso'pi yātyahaṃkāratāṃ punaḥ || 124||"

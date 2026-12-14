@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 219
+    },
     "number": 219,
     "text": "ऊर्ध्वरेतं विश्वरूपं विरूपाक्षं महेश्वरम् ।\nसोऽहमित्यादरेणैव ध्यायेद्योगीश्वरेश्वरम् ॥ २॥",
     "iast": "ūrdhvaretaṃ viśvarūpaṃ virūpākṣaṃ maheśvaram |\nso'hamityādareṇaiva dhyāyedyogīśvareśvaram || 2||"

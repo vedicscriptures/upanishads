@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 104
+    },
     "number": 104,
     "text": "प्रक्षीणचित्तदर्पस्य निगृहीतेन्द्रियद्विषः ।\nपद्मिन्य इव हेमन्ते क्षीयन्ते भोगवासनाः ॥ ४१॥",
     "iast": "prakṣīṇacittadarpasya nigṛhītendriyadviṣaḥ |\npadminya iva hemante kṣīyante bhogavāsanāḥ || 41||"

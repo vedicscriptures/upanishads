@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "नवद्वारमलस्रावं सदा काले स्वभावजम् ।\nदुर्गन्धं दुर्मलोपेतं स्पृष्ट्वा स्नानं विधीयते ॥ ६ ॥",
     "iast": "navadvāramalasrāvaṃ sadā kāle svabhāvajam |\ndurgandhaṃ durmalopetaṃ spṛṣṭvā snānaṃ vidhīyate || 6 ||"

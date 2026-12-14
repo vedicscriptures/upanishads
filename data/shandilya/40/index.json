@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "कर्पूरमनले यद्वत्सैन्धवं सलिले यथा । तथा च लीयमानं च मनस्तत्त्वे विलीयते ॥ १.७.२१॥",
     "iast": "karpūramanale yadvatsaindhavaṃ salile yathā | tathā ca līyamānaṃ ca manastattve vilīyate || 1.7.21||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 214
+    },
     "number": 214,
     "text": "यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः ।\nयस्मिंस्थितो न दुःखेन गुरुणापि विचाल्यते ॥ १३॥",
     "iast": "yaṃ labdhvā cāparaṃ lābhaṃ manyate nādhikaṃ tataḥ |\nyasmiṃsthito na duḥkhena guruṇāpi vicālyate || 13||"

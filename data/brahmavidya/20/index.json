@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "एतस्मिन्वसते शीघ्रमविश्रान्तं महाखगः । यावन्निश्वसितो जीवस्तावन्निष्कलतां गतः ॥ १९ ॥",
     "iast": "etasminvasate śīghramaviśrāntaṃ mahākhagaḥ | yāvanniśvasito jīvastāvanniṣkalatāṃ gataḥ || 19 ||"

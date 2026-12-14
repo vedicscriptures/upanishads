@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 75
+    },
     "number": 75,
     "text": "वाक्सिद्धिः कामरूपत्वमदृश्यकरणी तथा ।\nमलमूत्रप्रलेपेन लोहादेः स्वर्णता भवेत् ॥ ७४ ॥",
     "iast": "vāksiddhiḥ kāmarūpatvamadṛśyakaraṇī tathā |\nmalamūtrapralepena lohādeḥ svarṇatā bhavet || 74 ||"

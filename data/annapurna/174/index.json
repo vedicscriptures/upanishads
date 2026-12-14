@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 174
+    },
     "number": 174,
     "text": "सा हि सर्वगता संवित्प्राणस्पन्देन बोध्यते ।\nसंवित्संरोधनं श्रेयः प्राणादिस्पन्दनं वरम् ॥ 43॥",
     "iast": "sā hi sarvagatā saṃvitprāṇaspandena bodhyate |\nsaṃvitsaṃrodhanaṃ śreyaḥ prāṇādispandanaṃ varam || 43||"

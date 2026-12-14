@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 97
+    },
     "number": 97,
     "text": "भातीत्युक्ते जगत्सर्वं भानं ब्रह्मैव केवलम् ।\nमरुभूमौ जलं सर्वं मरुभूमात्रमेव तत् ।\nजगत्त्रयमिदं सर्वं चिन्मात्रं स्वविचारतः ॥ ७२॥",
     "iast": "bhātītyukte jagatsarvaṃ bhānaṃ brahmaiva kevalam |\nmarubhūmau jalaṃ sarvaṃ marubhūmātrameva tat |\njagattrayamidaṃ sarvaṃ cinmātraṃ svavicārataḥ || 72||"

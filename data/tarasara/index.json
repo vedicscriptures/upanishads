@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tarasara",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "tarasara",
     "title": "Tarasara Upanishad",
     "name": "तारसारोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 229
+    },
     "number": 229,
     "text": "भावयेदूर्ध्वगत्यर्थं प्राणापानसुयोगतः ।\nएष योगो वरो देहे सिद्धिमार्गप्रकाशकः ॥ ५.४०॥",
     "iast": "bhāvayedūrdhvagatyarthaṃ prāṇāpānasuyogataḥ |\neṣa yogo varo dehe siddhimārgaprakāśakaḥ || 5.40||"

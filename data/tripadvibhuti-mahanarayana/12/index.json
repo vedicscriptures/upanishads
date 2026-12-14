@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripadvibhuti-mahanarayana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "इति त्रिपाद्विभूतिमहानारायणोपनिषत्सु संसारतरणोपायकथनद्वारा परममोक्षमार्गस्वरूपनिरूपणं नाम पञ्चमोऽध्यायः  ॥५॥",
     "iast": "iti tripādvibhūtimahānārāyaṇopaniṣatsu saṃsārataraṇopāyakathanadvārā paramamokṣamārgasvarūpanirūpaṇaṃ nāma pañcamo'dhyāyaḥ  ||5||"

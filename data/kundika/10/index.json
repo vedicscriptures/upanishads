@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "किंवा दुःखमनुस्मृत्य भोगांस्त्यजति चोच्छ्रितान् ।\nगर्भवासभयाद्भीतः शीतोष्णाभ्यां तथैव च ॥ ८॥",
     "iast": "kiṃvā duḥkhamanusmṛtya bhogāṃstyajati cocchritān |\ngarbhavāsabhayādbhītaḥ śītoṣṇābhyāṃ tathaiva ca || 8||"

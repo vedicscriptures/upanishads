@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 93
+    },
     "number": 93,
     "text": "अल्पकालभयाद्ब्रह्मन्प्राणायमपरो भवेत् ।\nयोगिनो मुनश्चैव ततः प्राणान्निरोधयेत् ॥ ९२॥",
     "iast": "alpakālabhayādbrahmanprāṇāyamaparo bhavet |\nyogino munaścaiva tataḥ prāṇānnirodhayet || 92||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "सर्वदा समरूपोऽस्मि शान्तोऽस्मि पुरुषोत्तमः ।\nएवं स्वानुभवो यस्य सोऽहमस्मि न संशयः ॥ २४ ॥",
     "iast": "sarvadā samarūpo'smi śānto'smi puruṣottamaḥ |\nevaṃ svānubhavo yasya so'hamasmi na saṃśayaḥ || 24 ||"

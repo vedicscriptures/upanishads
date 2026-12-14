@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 429
+    },
     "number": 429,
     "text": "तस्मिंस्तु तीव्रसंवेगाद्भावयद्भासुरं वपुः ।\nस्थूलतामेति पाकेन मनो बिल्वफलं यथा ॥ १५४॥",
     "iast": "tasmiṃstu tīvrasaṃvegādbhāvayadbhāsuraṃ vapuḥ |\nsthūlatāmeti pākena mano bilvaphalaṃ yathā || 154||"

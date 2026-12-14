@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "ओंकारध्वनिनादेन वायोः संहरणान्तिकम् ।\nयावद्बलं समादध्यात्सम्यङ्नादलयावधि ॥ २३ ॥",
     "iast": "oṃkāradhvaninādena vāyoḥ saṃharaṇāntikam |\nyāvadbalaṃ samādadhyātsamyaṅnādalayāvadhi || 23 ||"

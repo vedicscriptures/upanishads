@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "मनसा कर्मणा वाचा सज्जनानुपसेवते ।\nयतः कुतश्चिदानीय नित्यं शास्त्राण्यवेक्षते ॥ 8॥",
     "iast": "manasā karmaṇā vācā sajjanānupasevate |\nyataḥ kutaścidānīya nityaṃ śāstrāṇyavekṣate || 8||"

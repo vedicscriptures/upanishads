@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "जडस्तु पार्थिवो ज्ञेयो ह्यपक्वो दुःखदो भवेत् ।\nध्यानस्थोऽसौ तथाप्येवमिन्द्रियैर्विवशो भवेत् ॥ २७॥",
     "iast": "jaḍastu pārthivo jñeyo hyapakvo duḥkhado bhavet |\ndhyānastho'sau tathāpyevamindriyairvivaśo bhavet || 27||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 67
+    },
     "number": 67,
     "text": "न जगत्सर्वद्रष्टास्मि नेत्रादिरहितोस्म्यहम् ।\nप्रवृद्धोऽस्मि प्रबुद्धोऽस्मि प्रसन्नोऽस्मि हरोऽस्म्यहम् ॥ १४ ॥",
     "iast": "na jagatsarvadraṣṭāsmi netrādirahitosmyaham |\npravṛddho'smi prabuddho'smi prasanno'smi haro'smyaham || 14 ||"

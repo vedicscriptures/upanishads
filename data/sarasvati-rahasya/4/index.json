@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "तन्मामवतु तद्वक्तारमवतु\nअवतु मामवतु वक्तारमवतु वक्तारम् ॥",
     "iast": "tanmāmavatu tadvaktāramavatu\navatu māmavatu vaktāramavatu vaktāram ||"

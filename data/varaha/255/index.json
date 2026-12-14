@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 255
+    },
     "number": 255,
     "text": "रुद्रग्रन्थिं ततो भित्त्वा छित्वा मोहमलं तथा ।\nअनेकजन्मसंस्कारगुरुदेवप्रसादतः ॥ ६६॥",
     "iast": "rudragranthiṃ tato bhittvā chitvā mohamalaṃ tathā |\nanekajanmasaṃskāragurudevaprasādataḥ || 66||"

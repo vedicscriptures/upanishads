@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 250
+    },
     "number": 250,
     "text": "स्थूलदेहविहीनात्मा सूक्ष्मदेहविवर्जितः ।\nकारणादिविहीनात्मा तुरीयादिविवर्जितः ॥ ७३ ॥",
     "iast": "sthūladehavihīnātmā sūkṣmadehavivarjitaḥ |\nkāraṇādivihīnātmā turīyādivivarjitaḥ || 73 ||"

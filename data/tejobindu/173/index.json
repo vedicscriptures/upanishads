@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 173
+    },
     "number": 173,
     "text": "अहं ब्रह्मास्मि मन्त्रोऽयमनात्माख्यासुरान्हरेत् ।\nअहं ब्रह्मास्मि मन्त्रोऽयं सर्वांस्तान्मोक्षयिष्यति ॥ ७२ ॥",
     "iast": "ahaṃ brahmāsmi mantro'yamanātmākhyāsurānharet |\nahaṃ brahmāsmi mantro'yaṃ sarvāṃstānmokṣayiṣyati || 72 ||"

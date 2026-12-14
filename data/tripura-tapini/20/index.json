@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura-tapini",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः ।\nन मुमुक्षुर्न वै मुक्त इत्येषा परमार्थता ॥ १०॥",
     "iast": "na nirodho na cotpattirna baddho na ca sādhakaḥ |\nna mumukṣurna vai mukta ityeṣā paramārthatā || 10||"

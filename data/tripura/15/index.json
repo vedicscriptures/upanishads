@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "भगः शक्तिर्भगवान्काम ईश उभा दाताराविह सौभगानाम् ।\nसमप्रधानौ समसत्वौ समोजौ तयोः शक्तिरजरा विश्वयोनिः ॥ १४॥",
     "iast": "bhagaḥ śaktirbhagavānkāma īśa ubhā dātārāviha saubhagānām |\nsamapradhānau samasatvau samojau tayoḥ śaktirajarā viśvayoniḥ || 14||"

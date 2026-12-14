@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paramahamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "॥ इति श्रीपरमहंसोपनिषत्समाप्ता ॥",
     "iast": "|| iti śrīparamahaṃsopaniṣatsamāptā ||"

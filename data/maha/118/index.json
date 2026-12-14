@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 118
+    },
     "number": 118,
     "text": "दासाः पुत्राः स्त्रियश्चैव बान्धवाः सुहृदस्तथा ।\nहसन्त्युन्मत्तकमिव नरं वार्धककम्पितम् ॥ ३५॥",
     "iast": "dāsāḥ putrāḥ striyaścaiva bāndhavāḥ suhṛdastathā |\nhasantyunmattakamiva naraṃ vārdhakakampitam || 35||"

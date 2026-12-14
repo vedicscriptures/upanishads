@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "लोकवद्भार्ययासक्तो वनं गच्छति संयतः ।\nसंत्यक्त्वा संसृतिसुखमनुतिष्ठति किं मुधा ॥ ७॥",
     "iast": "lokavadbhāryayāsakto vanaṃ gacchati saṃyataḥ |\nsaṃtyaktvā saṃsṛtisukhamanutiṣṭhati kiṃ mudhā || 7||"

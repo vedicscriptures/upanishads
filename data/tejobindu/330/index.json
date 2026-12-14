@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 330
+    },
     "number": 330,
     "text": "ईषन्मात्रविशून्योऽसि अणुमात्रविवर्जितः ।\nअस्तित्ववर्जितोऽसि त्वं नास्तित्वादिविवर्जितः ॥ ७० ॥",
     "iast": "īṣanmātraviśūnyo'si aṇumātravivarjitaḥ |\nastitvavarjito'si tvaṃ nāstitvādivivarjitaḥ || 70 ||"

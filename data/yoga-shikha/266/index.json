@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 266
+    },
     "number": 266,
     "text": "त्रिकोणमण्डलं वह्नी रुद्रस्तस्याधिदेवता ।\nवायोर्बिंबं तु षट्कोणं संकर्षोऽत्राधिदेवता ॥ १४॥",
     "iast": "trikoṇamaṇḍalaṃ vahnī rudrastasyādhidevatā |\nvāyorbiṃbaṃ tu ṣaṭkoṇaṃ saṃkarṣo'trādhidevatā || 14||"

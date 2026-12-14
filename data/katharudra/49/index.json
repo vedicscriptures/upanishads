@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "इति कठरुद्रोपनिषत्समाप्ता ॥",
     "iast": "iti kaṭharudropaniṣatsamāptā ||"

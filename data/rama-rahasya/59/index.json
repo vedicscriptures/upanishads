@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 59
+    },
     "number": 59,
     "text": "रामं ङेन्तं धनुष्पाणयेऽन्तः स्याद्वह्निसुन्दरी ।\nदशाक्षरोऽयं मन्त्रः स्यान्मुनिर्ब्रह्मा विराट् स्मृतः ॥ ४८॥",
     "iast": "rāmaṃ ṅentaṃ dhanuṣpāṇaye'ntaḥ syādvahnisundarī |\ndaśākṣaro'yaṃ mantraḥ syānmunirbrahmā virāṭ smṛtaḥ || 48||"

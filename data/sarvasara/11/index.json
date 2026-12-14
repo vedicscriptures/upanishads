@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarvasara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "ब्रह्मादिपिपीलिकापर्यन्तं सर्वप्राणिबुद्धिषु अवशिष्टतयॊपलभ्यमानः सर्वप्राणिबुद्धिस्थो यदा तदा कूटस्थ इत्युच्यते ॥ १० ॥",
     "iast": "brahmādipipīlikāparyantaṃ sarvaprāṇibuddhiṣu avaśiṣṭatayòpalabhyamānaḥ sarvaprāṇibuddhistho yadā tadā kūṭastha ityucyate || 10 ||"

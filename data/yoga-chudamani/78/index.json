@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "प्रणवात्प्रभवो रुद्रः प्रणवो हि परो भवेत् ।\nअकारे लीयते ब्रह्मा ह्युकारे लीयते हरिः ॥ ७७॥",
     "iast": "praṇavātprabhavo rudraḥ praṇavo hi paro bhavet |\nakāre līyate brahmā hyukāre līyate hariḥ || 77||"

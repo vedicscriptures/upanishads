@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "दृष्टिः स्थिरा यस्य विना सदृश्यं वायुः स्थिरो यस्य विना प्रयत्नम् ।\nचित्तं स्थिरं यस्य विनावलम्बं स ब्रह्मतारान्तरनादरूपः इत्युपनिषत् ॥ ५६ ॥",
     "iast": "dṛṣṭiḥ sthirā yasya vinā sadṛśyaṃ vāyuḥ sthiro yasya vinā prayatnam |\ncittaṃ sthiraṃ yasya vināvalambaṃ sa brahmatārāntaranādarūpaḥ ityupaniṣat || 56 ||"

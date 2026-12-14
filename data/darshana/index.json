@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda"
+    },
     "id": "darshana",
     "title": "Darshana Upanishad",
     "name": "दर्शनोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 72
+    },
     "number": 72,
     "text": "आतपत्रं ब्रह्मलोकमथोर्ध्वं चरणं स्मृतम् ।\nश्रीवत्सस्य स्वरूपं तु वर्तते लाञ्छनैः सह ॥ २२॥",
     "iast": "ātapatraṃ brahmalokamathordhvaṃ caraṇaṃ smṛtam |\nśrīvatsasya svarūpaṃ tu vartate lāñchanaiḥ saha || 22||"

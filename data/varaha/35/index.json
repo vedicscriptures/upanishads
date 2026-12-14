@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "अज्ञानान्धतमोरूपं कर्मधर्मादिलक्षणम् ।\nस्वयंप्रकाशमात्मानं नैव मां स्प्रष्टुमार्हति ॥ १२॥",
     "iast": "ajñānāndhatamorūpaṃ karmadharmādilakṣaṇam |\nsvayaṃprakāśamātmānaṃ naiva māṃ spraṣṭumārhati || 12||"

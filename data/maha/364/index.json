@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 364
+    },
     "number": 364,
     "text": "अहं सर्वमिदं विश्वं परमात्माहमच्युतः ।\nनान्यदस्तीति संवित्त्या परमा सा ह्यहङ्कृतिः ॥ ८९॥",
     "iast": "ahaṃ sarvamidaṃ viśvaṃ paramātmāhamacyutaḥ |\nnānyadastīti saṃvittyā paramā sā hyahaṅkṛtiḥ || 89||"

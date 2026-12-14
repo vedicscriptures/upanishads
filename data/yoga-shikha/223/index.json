@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 223
+    },
     "number": 223,
     "text": "ज्योतिषामपि तज्ज्योतिस्तमःपारे प्रतिष्ठितम् ।\nभावाभावविनिर्मुक्तं भावनामात्रगोचरम् ॥ २२॥",
     "iast": "jyotiṣāmapi tajjyotistamaḥpāre pratiṣṭhitam |\nbhāvābhāvavinirmuktaṃ bhāvanāmātragocaram || 22||"

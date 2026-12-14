@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 528
+    },
     "number": 528,
     "text": "पूर्वां दृष्टिमवष्टभ्य ध्येयत्यागविलासिनीम् ।\nजीवन्मुक्ततया स्वस्थो लोके विहर विज्वरः ॥ ६६॥",
     "iast": "pūrvāṃ dṛṣṭimavaṣṭabhya dhyeyatyāgavilāsinīm |\njīvanmuktatayā svastho loke vihara vijvaraḥ || 66||"

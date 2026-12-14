@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "कृशत्वं च शरीरस्य तदा जायेत निश्चितम् ।\nयोगाविघ्नकराहारं वर्जयेद्योगवित्तमः ॥ ४६ ॥",
     "iast": "kṛśatvaṃ ca śarīrasya tadā jāyeta niścitam |\nyogāvighnakarāhāraṃ varjayedyogavittamaḥ || 46 ||"

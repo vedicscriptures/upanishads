@@ -1,4 +1,15 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihadaranyaka",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 354,
+        "adhyaya": 5,
+        "brahmana": 12,
+        "number_in_adhyaya": 17,
+        "number_in_brahmana": 1
+    },
     "number": 354,
     "adhyaya": 5,
     "number_in_adhyaya": 17,

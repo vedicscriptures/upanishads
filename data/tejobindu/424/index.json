@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 424
+    },
     "number": 424,
     "text": "सच्चिदानन्दमात्रोऽहमनुत्पन्नमिदं जगत् ।\nआत्मैवाहं परं सत्यं नान्याः संसारदृष्टयः ॥ ५८ ॥",
     "iast": "saccidānandamātro'hamanutpannamidaṃ jagat |\nātmaivāhaṃ paraṃ satyaṃ nānyāḥ saṃsāradṛṣṭayaḥ || 58 ||"

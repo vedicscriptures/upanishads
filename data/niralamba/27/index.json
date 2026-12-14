@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "आज्ञाभयसंशयात्मगुणसङ्कल्पो बन्धः ॥ २५ ॥",
     "iast": "ājñābhayasaṃśayātmaguṇasaṅkalpo bandhaḥ || 25 ||"

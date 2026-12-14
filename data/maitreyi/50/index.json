@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "मा भव ग्राह्यभावात्मा ग्राहकात्मा च मा भव ।\nभावनामखिलां त्यक्त्वा यच्छिष्टं तन्मयो भव ॥ २८ ॥",
     "iast": "mā bhava grāhyabhāvātmā grāhakātmā ca mā bhava |\nbhāvanāmakhilāṃ tyaktvā yacchiṣṭaṃ tanmayo bhava || 28 ||"

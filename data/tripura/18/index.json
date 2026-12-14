@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "ॐ ह्रीम् ॐ ह्रीमित्युपनिषत् ॥",
     "iast": "oṃ hrīm oṃ hrīmityupaniṣat ||"

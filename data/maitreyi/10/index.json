@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "स्वयोनावुपशान्तस्य मनसः सत्यगामिनः ।\nइन्द्रियार्थविमूढस्यानृताः कर्मवशानुगाः ॥ ८ ॥",
     "iast": "svayonāvupaśāntasya manasaḥ satyagāminaḥ |\nindriyārthavimūḍhasyānṛtāḥ karmavaśānugāḥ || 8 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "तद्भित्त्वा कण्ठमायाति तां नाडीं पूरयन्यतः ।\nमनसस्तु परं गुह्यं सुतीक्ष्णं बुद्धिनिर्मलम् ॥ ११ ॥",
     "iast": "tadbhittvā kaṇṭhamāyāti tāṃ nāḍīṃ pūrayanyataḥ |\nmanasastu paraṃ guhyaṃ sutīkṣṇaṃ buddhinirmalam || 11 ||"

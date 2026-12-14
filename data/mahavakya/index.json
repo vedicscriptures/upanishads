@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mahavakya",
+        "veda": "Atharvaveda"
+    },
     "id": "mahavakya",
     "title": "Mahavakya Upanishad",
     "name": "महावाक्योपनिषत्",

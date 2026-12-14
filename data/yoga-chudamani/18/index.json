@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "गान्धारी हस्तिजिह्वा च पूषा चैव यशस्विनी ।\nअलम्बुसा कुहूश्चैव शङ्खिनी दशमी स्मृता ॥ १७॥",
     "iast": "gāndhārī hastijihvā ca pūṣā caiva yaśasvinī |\nalambusā kuhūścaiva śaṅkhinī daśamī smṛtā || 17||"

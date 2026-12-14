@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "तपोविजितचित्तस्तु निःशब्दं देशमास्थितः ।\nनिःसङ्गतत्त्वयोगज्ञो निरपेक्षः शनैः शनैः ॥ २१ ॥",
     "iast": "tapovijitacittastu niḥśabdaṃ deśamāsthitaḥ |\nniḥsaṅgatattvayogajño nirapekṣaḥ śanaiḥ śanaiḥ || 21 ||"

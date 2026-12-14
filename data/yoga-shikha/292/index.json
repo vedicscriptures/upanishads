@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 292
+    },
     "number": 292,
     "text": "कपालविवरे जिह्वा प्रविष्टा विपरीतगा ।\nभ्रुवोरन्तर्गता दृष्टिर्मुद्रा भवति खेचरी ॥ ५.४०॥",
     "iast": "kapālavivare jihvā praviṣṭā viparītagā |\nbhruvorantargatā dṛṣṭirmudrā bhavati khecarī || 5.40||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "पुष्पमध्ये यथा गन्धः पयोमध्ये यथा घृतम् ।\nतिलमध्ये यथा तैलं पाषाणाष्विव काञ्चनम् ॥ ५ ॥",
     "iast": "puṣpamadhye yathā gandhaḥ payomadhye yathā ghṛtam |\ntilamadhye yathā tailaṃ pāṣāṇāṣviva kāñcanam || 5 ||"

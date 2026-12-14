@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 267
+    },
     "number": 267,
     "text": "असंवित्स्पन्दमात्रेण याति चित्तमचित्तताम् ।\nप्राणानां वा निरोधेन तदेव परमं पदम् ॥ 43॥",
     "iast": "asaṃvitspandamātreṇa yāti cittamacittatām |\nprāṇānāṃ vā nirodhena tadeva paramaṃ padam || 43||"

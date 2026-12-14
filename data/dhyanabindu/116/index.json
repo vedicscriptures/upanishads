@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 116
+    },
     "number": 116,
     "text": "अमूर्तो वर्तते नादो वीणादण्डसमुत्थितः ।\nशङ्खनादिभिश्चैव मध्यमेव ध्वनिर्यथा ॥ १०२ ॥",
     "iast": "amūrto vartate nādo vīṇādaṇḍasamutthitaḥ |\nśaṅkhanādibhiścaiva madhyameva dhvaniryathā || 102 ||"

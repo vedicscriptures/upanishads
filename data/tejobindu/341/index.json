@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 341
+    },
     "number": 341,
     "text": "चतुर्विंशतितत्त्वं च साधनानां चतुष्टयम् ।\nसजातीयं विजातीयं लोका भूरादयः क्रमात् ॥ ८१ ॥",
     "iast": "caturviṃśatitattvaṃ ca sādhanānāṃ catuṣṭayam |\nsajātīyaṃ vijātīyaṃ lokā bhūrādayaḥ kramāt || 81 ||"

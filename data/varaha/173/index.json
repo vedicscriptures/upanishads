@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 173
+    },
     "number": 173,
     "text": "इदं जगदहं सोऽयं दृश्यजातमवास्तवम् ।\nयस्य चित्ते न स्फुरति स जीवन्मुक्त उच्यते ॥ ४.३०॥",
     "iast": "idaṃ jagadahaṃ so'yaṃ dṛśyajātamavāstavam |\nyasya citte na sphurati sa jīvanmukta ucyate || 4.30||"

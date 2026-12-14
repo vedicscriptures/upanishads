@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "एषोऽसौ परमहंसो भानुकोटिप्रतीकाशो येनेदं सर्वं व्याप्तम् ॥ ७ ॥",
     "iast": "eṣo'sau paramahaṃso bhānukoṭipratīkāśo yenedaṃ sarvaṃ vyāptam || 7 ||"

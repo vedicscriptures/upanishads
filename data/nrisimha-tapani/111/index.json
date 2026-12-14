@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 111
+    },
     "number": 111,
     "text": "अनुपनीतशतमेकमेकेनोपनीतेन तत्सममुपनीतशतमेकमेकेन गृहस्थेन तत्समं गृहस्थशतमेकमेकेन वानप्रस्थेन तत्समं वानप्रस्थशतमेकमेकेन यतिना तत्समं यतीनां तु शतं पूर्णमेकमेकेन रुद्रजापकेन तत्समं रुद्रजापकशतमेकमेकेनाथर्वशिरः शिखाध्यापकेन तत्सममथर्वशिरः शिखाध्यापकशतमेकमेकेन तापनीयोपनिषदध्यापकेन तत्समं तापनीयोपनिषदध्यापकशतमेकमेकेन मन्त्रराजध्यापकेन तत्समम् ॥ १९ ॥",
     "iast": "anupanītaśatamekamekenopanītena tatsamamupanītaśatamekamekena gṛhasthena tatsamaṃ gṛhasthaśatamekamekena vānaprasthena tatsamaṃ vānaprasthaśatamekamekena yatinā tatsamaṃ yatīnāṃ tu śataṃ pūrṇamekamekena rudrajāpakena tatsamaṃ rudrajāpakaśatamekamekenātharvaśiraḥ śikhādhyāpakena tatsamamatharvaśiraḥ śikhādhyāpakaśatamekamekena tāpanīyopaniṣadadhyāpakena tatsamaṃ tāpanīyopaniṣadadhyāpakaśatamekamekena mantrarājadhyāpakena tatsamam || 19 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 53
+    },
     "number": 53,
     "text": "भावितं तीव्रवेगेन यद्वस्तु निश्चयात्मकम् ।\nदृश्यं ह्यदृश्यतां नीत्वा ब्रह्माकारेण चिन्तयेत् ॥ ५० ॥",
     "iast": "bhāvitaṃ tīvravegena yadvastu niścayātmakam |\ndṛśyaṃ hyadṛśyatāṃ nītvā brahmākāreṇa cintayet || 50 ||"

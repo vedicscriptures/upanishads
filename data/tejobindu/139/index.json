@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 139
+    },
     "number": 139,
     "text": "वाङ्मनोऽगोचरश्चाहं सर्वत्र सुखवानहम् ।\nसर्वत्र पूर्णरूपोऽहं भूमानन्दमयोऽस्म्यहम् ॥ ३८ ॥",
     "iast": "vāṅmano'gocaraścāhaṃ sarvatra sukhavānaham |\nsarvatra pūrṇarūpo'haṃ bhūmānandamayo'smyaham || 38 ||"

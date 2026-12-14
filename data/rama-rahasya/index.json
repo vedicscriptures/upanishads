@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda"
+    },
     "id": "rama-rahasya",
     "title": "Rama Rahasya Upanishad",
     "name": "रामरहस्योपनिषत्",

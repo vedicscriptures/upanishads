@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "सराणां सप्तकं वापि बिभृयात्कण्ठदेशतः ।\nमुकुटे कुण्डले चैव कर्णिकाहारकेऽपि वा ॥ १८॥",
     "iast": "sarāṇāṃ saptakaṃ vāpi bibhṛyātkaṇṭhadeśataḥ |\nmukuṭe kuṇḍale caiva karṇikāhārake'pi vā || 18||"

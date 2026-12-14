@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "अङ्गचेष्टार्पणं बलिः ॥२३॥",
     "iast": "aṅgaceṣṭārpaṇaṃ baliḥ ||23||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "अञ्जपत्रमधः पुष्पमूर्ध्वनालमधोमुखम् ।\nकदलीपुष्पसंकाशं सर्ववेदमयं शिवम् ॥ ३३ ॥",
     "iast": "añjapatramadhaḥ puṣpamūrdhvanālamadhomukham |\nkadalīpuṣpasaṃkāśaṃ sarvavedamayaṃ śivam || 33 ||"

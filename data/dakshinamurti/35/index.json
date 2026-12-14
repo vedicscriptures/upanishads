@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "इति दक्षिणामुर्त्युपनिषत्समाप्ता ॥",
     "iast": "iti dakṣiṇāmurtyupaniṣatsamāptā ||"

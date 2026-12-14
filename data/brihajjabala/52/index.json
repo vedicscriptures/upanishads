@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "ईशानेति शिरोदेशे मुखं तत्पुरुषेण तु ।\nउरुदेशमघोरेण गुह्यं वामेन मन्त्रयेत् ॥ ३१॥",
     "iast": "īśāneti śirodeśe mukhaṃ tatpuruṣeṇa tu |\nurudeśamaghoreṇa guhyaṃ vāmena mantrayet || 31||"

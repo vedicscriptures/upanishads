@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 193
+    },
     "number": 193,
     "text": "पञ्चब्रह्ममयं रूपं स्थूलं वैराजमुच्यते ।\nहिरण्यगर्भं सूक्ष्मं तु नादं बीजत्रयात्मकम् ॥ १५॥",
     "iast": "pañcabrahmamayaṃ rūpaṃ sthūlaṃ vairājamucyate |\nhiraṇyagarbhaṃ sūkṣmaṃ tu nādaṃ bījatrayātmakam || 15||"

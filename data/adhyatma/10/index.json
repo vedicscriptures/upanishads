@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "चिदात्मनि सदानन्दे देहरूढामहंधियम् ।\nनिवेश्य लिङ्गमुत्सृज्य केवलो भव सर्वदा ॥ ९ ॥",
     "iast": "cidātmani sadānande deharūḍhāmahaṃdhiyam |\nniveśya liṅgamutsṛjya kevalo bhava sarvadā || 9 ||"

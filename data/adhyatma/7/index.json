@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "मातापित्रोर्मलोद्भूतं मलमांसमयं वपुः ।\nत्यक्त्वा चण्डालवद्दूरं ब्रह्मीभूय कृती भव ॥ ६ ॥",
     "iast": "mātāpitrormalodbhūtaṃ malamāṃsamayaṃ vapuḥ |\ntyaktvā caṇḍālavaddūraṃ brahmībhūya kṛtī bhava || 6 ||"

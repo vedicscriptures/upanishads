@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 163
+    },
     "number": 163,
     "text": "अहं ब्रह्मास्मि मन्त्रोऽयं मृत्युपाशं विनाशयेत् ।\nअहं ब्रह्मास्मि मन्त्रोऽयं द्वैतदुःखं विनाशयेत् ॥ ६२ ॥",
     "iast": "ahaṃ brahmāsmi mantro'yaṃ mṛtyupāśaṃ vināśayet |\nahaṃ brahmāsmi mantro'yaṃ dvaitaduḥkhaṃ vināśayet || 62 ||"

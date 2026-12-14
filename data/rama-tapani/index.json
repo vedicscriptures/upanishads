@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda"
+    },
     "id": "rama-tapani",
     "title": "Rama Tapani Upanishad",
     "name": "रामतापिन्युपनिषत्",

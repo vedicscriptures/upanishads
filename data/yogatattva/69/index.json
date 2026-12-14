@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 69
+    },
     "number": 69,
     "text": "एकवारं प्रतिदिनं कुर्यात्केवलकुम्भकम् ।\nइन्द्रियाणीन्द्रियार्थेभ्यो यत्प्रत्याहरणं स्फुटम् ॥ ६८ ॥",
     "iast": "ekavāraṃ pratidinaṃ kuryātkevalakumbhakam |\nindriyāṇīndriyārthebhyo yatpratyāharaṇaṃ sphuṭam || 68 ||"

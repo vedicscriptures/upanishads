@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "अनायासेन येनाहं मुच्येयं भवबन्धनात् ।\nकृपया वद मे राम येन मुक्तो भवाम्यहम् ॥ ६॥",
     "iast": "anāyāsena yenāhaṃ mucyeyaṃ bhavabandhanāt |\nkṛpayā vada me rāma yena mukto bhavāmyaham || 6||"

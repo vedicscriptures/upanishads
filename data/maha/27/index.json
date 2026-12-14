@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "ततः प्रवेशयामास जनकोऽन्तःपुराजिरे ।\nराजा न दृश्यते तावदिति सप्तदिनानि तम् ॥ २४॥",
     "iast": "tataḥ praveśayāmāsa janako'ntaḥpurājire |\nrājā na dṛśyate tāvaditi saptadināni tam || 24||"

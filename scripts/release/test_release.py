@@ -95,7 +95,8 @@ def scripture(rows, language="sa", split=False):
 class PlaygroundPlan(TestCase):
     def test_split_layout_preserves_release_passages(self):
         rows = [{"number": n, "text": str(n)} for n in (1, 2)]
-        with scripture(rows) as old, scripture(rows, split=True) as new:
+        referenced = [{**row, "reference": {"passage": row["number"]}} for row in rows]
+        with scripture(rows) as old, scripture(referenced, split=True) as new:
             self.assertEqual(set(plan(old, new)["changed"]), {"test/1"})
             self.assertEqual(plan(old, new)["removed"], [])
         with scripture(rows, split=True) as old, scripture(rows[:1], split=True) as new:

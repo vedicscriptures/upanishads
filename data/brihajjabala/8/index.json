@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "ऊर्ध्वशक्तिमयं सोम अधोशक्तिमयोऽनलः ।\nताभ्यां संपुटितस्तस्माच्छश्वद्विश्वमिदं जगत् ॥ ५॥",
     "iast": "ūrdhvaśaktimayaṃ soma adhośaktimayo'nalaḥ |\ntābhyāṃ saṃpuṭitastasmācchaśvadviśvamidaṃ jagat || 5||"

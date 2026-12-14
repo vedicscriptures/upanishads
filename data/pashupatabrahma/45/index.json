@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "यदाभासेन रूपेण जगद्भोज्यं भवेत तत् ।\nमानतः स्वात्मना भातं भक्षितं भवति ध्रुवम् ॥ ४२॥",
     "iast": "yadābhāsena rūpeṇa jagadbhojyaṃ bhaveta tat |\nmānataḥ svātmanā bhātaṃ bhakṣitaṃ bhavati dhruvam || 42||"

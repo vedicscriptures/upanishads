@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 204
+    },
     "number": 204,
     "text": "एतेषां दुःखबीजानां प्रोक्तं यद्यन्मयोत्तरम् ।\nतस्य तस्य प्रयोगेण शीघ्रं तत्प्राप्यते पदम् ॥ 73॥",
     "iast": "eteṣāṃ duḥkhabījānāṃ proktaṃ yadyanmayottaram |\ntasya tasya prayogeṇa śīghraṃ tatprāpyate padam || 73||"

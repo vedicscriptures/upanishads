@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kalagnirudra",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "kalagnirudra",
     "title": "Kalagnirudra Upanishad",
     "name": "कालाग्निरुद्रोपनिषत्",

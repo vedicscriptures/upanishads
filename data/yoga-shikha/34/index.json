@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "तस्मान्मूढा न जानन्ति मिथ्यातर्केण वेष्टिताः ।\nअहंकृतिर्यदा यस्य नष्टा भवति तस्य वै ॥ ३४॥",
     "iast": "tasmānmūḍhā na jānanti mithyātarkeṇa veṣṭitāḥ |\nahaṃkṛtiryadā yasya naṣṭā bhavati tasya vai || 34||"

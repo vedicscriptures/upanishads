@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 183
+    },
     "number": 183,
     "text": "नष्टे पापे विशुद्धं स्याच्चित्तदर्पणमद्भुतम् ।\nपुनर्ब्रह्मादिभोगेभ्यो वैराग्यं जयते हृदि ॥ ४६॥",
     "iast": "naṣṭe pāpe viśuddhaṃ syāccittadarpaṇamadbhutam |\npunarbrahmādibhogebhyo vairāgyaṃ jayate hṛdi || 46||"

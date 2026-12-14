@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 97
+    },
     "number": 97,
     "text": "यदा नैरृतदले विश्रमते तन्नैरृतदलं नीलवर्णं तदा पापकर्महिंसामतिर्भवति ॥ ९३-५ ॥",
     "iast": "yadā nairṛtadale viśramate tannairṛtadalaṃ nīlavarṇaṃ tadā pāpakarmahiṃsāmatirbhavati || 93-5 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 74
+    },
     "number": 74,
     "text": "त्रय एवं समं यावन्नाभ्यस्ताश्च पुनः पुनः ।\nतावन्न पदसंप्राप्तिर्भवत्यपि समाशतैः ॥ ११॥",
     "iast": "traya evaṃ samaṃ yāvannābhyastāśca punaḥ punaḥ |\ntāvanna padasaṃprāptirbhavatyapi samāśataiḥ || 11||"

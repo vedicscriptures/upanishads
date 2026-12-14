@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 164
+    },
     "number": 164,
     "text": "केवलं साक्षिरूपेण विना भोगो महेश्वरः ।\nप्रकाशते स्वयं भेदः कल्पितो मायया तयोः ।\nचिच्चिदाकारतो भिन्ना न भिन्ना चित्त्वहानितः ॥ 33॥",
     "iast": "kevalaṃ sākṣirūpeṇa vinā bhogo maheśvaraḥ |\nprakāśate svayaṃ bhedaḥ kalpito māyayā tayoḥ |\nciccidākārato bhinnā na bhinnā cittvahānitaḥ || 33||"

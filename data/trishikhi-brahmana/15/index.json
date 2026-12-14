@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "मुख्यादूर्ध्वे परा ज्ञेया न परानुत्तरान्विदुः । एवमंशो ह्यभूत्तस्मात्तेभ्यश्चांशो ह्यभूत्तथा ॥ ३॥",
     "iast": "mukhyādūrdhve parā jñeyā na parānuttarānviduḥ | evamaṃśo hyabhūttasmāttebhyaścāṃśo hyabhūttathā || 3||"

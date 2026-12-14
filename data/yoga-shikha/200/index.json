@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 200
+    },
     "number": 200,
     "text": "यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ ।\nतस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः ॥ २२॥",
     "iast": "yasya deve parā bhaktiryathā deve tathā gurau |\ntasyaite kathitā hyarthāḥ prakāśante mahātmanaḥ || 22||"

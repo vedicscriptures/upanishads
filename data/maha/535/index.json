@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 535
+    },
     "number": 535,
     "text": "एषा ब्राह्मी स्थितिः स्वच्छा निष्कामा विगतामया ।\nआदाय विहरन्नेवं संकटेषु न मुह्यति ॥ ७३॥",
     "iast": "eṣā brāhmī sthitiḥ svacchā niṣkāmā vigatāmayā |\nādāya viharannevaṃ saṃkaṭeṣu na muhyati || 73||"

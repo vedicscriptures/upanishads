@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "अथ जनको ह वैदेहो याज्ञवल्क्यमुपसमेत्योवाच भगवन्संन्यासमनुब्रूहीति । स होवाच याज्ञवल्क्यो ब्रह्मचर्यं समाप्य गृही भवेत् । गृही भूत्वा वनी भवेत् भूत्वा प्रव्रजेत् । यदि वेतरथा ब्रह्मचर्यादेव प्रव्रजेद्गृहाद्वा वनाद्वा । अथ पुनर्व्रती वाव्रती वा स्नातको वाऽस्नातको वा उत्सन्नाग्निरनग्नोकोऽवा यदहरेव विरजेत्तदहरेव प्रव्रजेत् ॥ १ ॥",
     "iast": "atha janako ha vaideho yājñavalkyamupasametyovāca bhagavansaṃnyāsamanubrūhīti | sa hovāca yājñavalkyo brahmacaryaṃ samāpya gṛhī bhavet | gṛhī bhūtvā vanī bhavet bhūtvā pravrajet | yadi vetarathā brahmacaryādeva pravrajedgṛhādvā vanādvā | atha punarvratī vāvratī vā snātako vā'snātako vā utsannāgniranagnoko'vā yadahareva virajettadahareva pravrajet || 1 ||"

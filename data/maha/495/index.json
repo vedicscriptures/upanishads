@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 495
+    },
     "number": 495,
     "text": "मनसैव मनश्छित्त्वा कुठारेणेव पादपम् ।\nपदं पावनमासाद्य सद्य एव स्थिरो भव ॥ ३३॥",
     "iast": "manasaiva manaśchittvā kuṭhāreṇeva pādapam |\npadaṃ pāvanamāsādya sadya eva sthiro bhava || 33||"

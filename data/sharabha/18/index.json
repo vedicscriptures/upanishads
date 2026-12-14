@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sharabha",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "अणोरणीयान्महतो महीया-\nनात्मास्यजन्तोर्निहितो गुहायाम् ।\nतमक्रतुं पश्यति वीतशोको\nधातुःप्रसादान्महिमानमीशम् ॥ १८ ॥",
     "iast": "aṇoraṇīyānmahato mahīyā-\nnātmāsyajantornihito guhāyām |\ntamakratuṃ paśyati vītaśoko\ndhātuḥprasādānmahimānamīśam || 18 ||"

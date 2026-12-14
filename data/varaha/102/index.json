@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 102
+    },
     "number": 102,
     "text": "उत्पन्नशक्तिबोधस्य त्यक्तनिःशेषकर्मणः ।\nयोगिनः सहजावस्था स्वयमेव प्रकाशते ॥ ७७॥",
     "iast": "utpannaśaktibodhasya tyaktaniḥśeṣakarmaṇaḥ |\nyoginaḥ sahajāvasthā svayameva prakāśate || 77||"

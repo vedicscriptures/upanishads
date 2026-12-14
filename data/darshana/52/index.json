@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "निपीड्य सीवनीं सूक्ष्मं दक्षिणेतरगुल्फतः ।\nवामं याम्येन गुल्फेन मुक्तासनमिदं भवेत् ॥ ८॥",
     "iast": "nipīḍya sīvanīṃ sūkṣmaṃ dakṣiṇetaragulphataḥ |\nvāmaṃ yāmyena gulphena muktāsanamidaṃ bhavet || 8||"

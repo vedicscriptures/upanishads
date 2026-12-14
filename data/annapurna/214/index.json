@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 214
+    },
     "number": 214,
     "text": "वासनाक्षयविज्ञानमनोनाशा महामते ।\nसमकालं चिराभ्यस्ता भवन्ति फलदा मताः ॥ 83॥",
     "iast": "vāsanākṣayavijñānamanonāśā mahāmate |\nsamakālaṃ cirābhyastā bhavanti phaladā matāḥ || 83||"

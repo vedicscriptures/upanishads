@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": "अथापरं वेदितव्यमुत्तरो विकारोऽस्यात्मयज्ञस्य यथान्नमन्नादश्चेति",
     "iast": "athāparaṃ veditavyamuttaro vikāro'syātmayajñasya yathānnamannādaśceti"

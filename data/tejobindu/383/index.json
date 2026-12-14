@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 383
+    },
     "number": 383,
     "text": "न शून्यं नापि चाशून्यं नान्तःकरणसंसृतिः ।\nन रात्रिर्न दिवा नक्तं न ब्रह्मा न हरिः शिवः ॥ १७ ॥",
     "iast": "na śūnyaṃ nāpi cāśūnyaṃ nāntaḥkaraṇasaṃsṛtiḥ |\nna rātrirna divā naktaṃ na brahmā na hariḥ śivaḥ || 17 ||"

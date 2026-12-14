@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "छन्दो देव्यादिगायत्री रामभद्रोऽस्य देवता ।\nबीजशक्ती यथापूर्वं षड्वर्णान्विन्यसेत्क्रमात् ॥ २२॥",
     "iast": "chando devyādigāyatrī rāmabhadro'sya devatā |\nbījaśaktī yathāpūrvaṃ ṣaḍvarṇānvinyasetkramāt || 22||"

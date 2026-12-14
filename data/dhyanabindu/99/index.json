@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 99
+    },
     "number": 99,
     "text": "यदा वायव्यदले विश्रमते वायव्यदलं माणिक्यवर्णं तदा गमनचलनवैराग्यमतिर्भवति ॥ ९३-७ ॥",
     "iast": "yadā vāyavyadale viśramate vāyavyadalaṃ māṇikyavarṇaṃ tadā gamanacalanavairāgyamatirbhavati || 93-7 ||"

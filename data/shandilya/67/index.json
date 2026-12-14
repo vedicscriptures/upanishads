@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 67
+    },
     "number": 67,
     "text": "नाडीभ्यां वायुमारोप्य नाभौ तुन्दस्य पार्श्वयोः । घटिकैकां वहेद्यस्तु व्याधिभिः स विमुच्यते ॥ १.७.४९॥",
     "iast": "nāḍībhyāṃ vāyumāropya nābhau tundasya pārśvayoḥ | ghaṭikaikāṃ vahedyastu vyādhibhiḥ sa vimucyate || 1.7.49||"

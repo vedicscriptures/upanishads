@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 137
+    },
     "number": 137,
     "text": "यथा सुषुप्तिर्बालानां यथा भावस्तथा भवेत् ।\nन सदा मथनं शस्तं मासे मासे समाचरेत् ॥ ४७॥",
     "iast": "yathā suṣuptirbālānāṃ yathā bhāvastathā bhavet |\nna sadā mathanaṃ śastaṃ māse māse samācaret || 47||"

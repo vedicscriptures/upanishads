@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "aruneya",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "अथातः परमहंसपरिव्राजकानामासनशयनादिकं भूमौ ब्रह्मचारिणां मृत्पात्रं वाऽलाम्बुपात्रं दारुपात्रं वा । कामक्रोधहर्षरोषलोभमोहदम्भदर्पेच्छासूयाममत्वाहङ्कारादीनपि परित्यजेत् । वर्षासु ध्रुवशीलोऽष्टौ मासानेकाकी यतिश्चरेत् द्वावेव वा चरेद्द्वावेव वा चरेदिति ॥ ४ ॥",
     "iast": "athātaḥ paramahaṃsaparivrājakānāmāsanaśayanādikaṃ bhūmau brahmacāriṇāṃ mṛtpātraṃ vā'lāmbupātraṃ dārupātraṃ vā | kāmakrodhaharṣaroṣalobhamohadambhadarpecchāsūyāmamatvāhaṅkārādīnapi parityajet | varṣāsu dhruvaśīlo'ṣṭau māsānekākī yatiścaret dvāveva vā careddvāveva vā carediti || 4 ||"

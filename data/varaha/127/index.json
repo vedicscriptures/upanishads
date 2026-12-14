@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 127
+    },
     "number": 127,
     "text": "चण्डालदेहे पश्वादिस्थावरे ब्रह्मविग्रहे ।\nअन्येषु तारतम्येन स्थितेषु न तथा ह्यहम् ॥ १६॥",
     "iast": "caṇḍāladehe paśvādisthāvare brahmavigrahe |\nanyeṣu tāratamyena sthiteṣu na tathā hyaham || 16||"

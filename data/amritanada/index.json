@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "amritanada",
     "title": "Amritanada Upanishad",
     "name": "अमृतनादोपनिषत्",

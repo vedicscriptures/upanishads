@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "दुर्लभं प्राप्य मानुष्यं तत्रापि नरविग्रहम् ।\nब्राह्मण्यं च महाविष्णोर्वेदान्तश्रवणादिना ॥ ५॥",
     "iast": "durlabhaṃ prāpya mānuṣyaṃ tatrāpi naravigraham |\nbrāhmaṇyaṃ ca mahāviṣṇorvedāntaśravaṇādinā || 5||"

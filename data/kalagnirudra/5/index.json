@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kalagnirudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "अथ सनत्कुमारः पप्रच्छ प्रमाणमस्य त्रिपुण्ड्रधारणस्य ॥ ४ ॥",
     "iast": "atha sanatkumāraḥ papraccha pramāṇamasya tripuṇḍradhāraṇasya || 4 ||"

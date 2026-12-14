@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 301
+    },
     "number": 301,
     "text": "अमृतं चिन्तयेन्मूर्ध्नि क्षुत्तृषाविषशान्तये ।\nपृथिव्यां धारयेच्चित्तं पातालगमनं भवेत् ॥ ४९॥",
     "iast": "amṛtaṃ cintayenmūrdhni kṣuttṛṣāviṣaśāntaye |\npṛthivyāṃ dhārayeccittaṃ pātālagamanaṃ bhavet || 49||"

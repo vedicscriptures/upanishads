@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "एवमष्टोत्तरशतं भावनात्रयनाशनम् ।\nज्ञानवैराग्यदं पुंसां वासनात्रयनाशनम् ॥ १.४०॥",
     "iast": "evamaṣṭottaraśataṃ bhāvanātrayanāśanam |\njñānavairāgyadaṃ puṃsāṃ vāsanātrayanāśanam || 1.40||"

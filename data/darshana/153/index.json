@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 153
+    },
     "number": 153,
     "text": "प्राणायमेन चित्तं तु शुद्धं भवति सुव्रत ।\nचित्ते शुद्धे शुचिः साक्शात्प्रत्यग्ज्योतिर्व्यवस्थितः ॥ १६॥",
     "iast": "prāṇāyamena cittaṃ tu śuddhaṃ bhavati suvrata |\ncitte śuddhe śuciḥ sākśātpratyagjyotirvyavasthitaḥ || 16||"

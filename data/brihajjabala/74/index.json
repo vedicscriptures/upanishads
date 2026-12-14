@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 74
+    },
     "number": 74,
     "text": "एतेषां नाममन्त्रेण त्रिपुण्ड्रान्धारयेद्बुधः ।\nविदध्यात्षोडशस्थाने त्रिपुण्ड्रं तु समाहितः ॥ १७॥",
     "iast": "eteṣāṃ nāmamantreṇa tripuṇḍrāndhārayedbudhaḥ |\nvidadhyātṣoḍaśasthāne tripuṇḍraṃ tu samāhitaḥ || 17||"

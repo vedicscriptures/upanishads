@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarvasara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "एतद्वस्तुचतुष्टयं यस्य लक्षणं देशकालवस्तुनिमित्तेष्वव्यभिचारी तत्पदार्थः परमात्मेत्युच्यते ॥ १३ ॥",
     "iast": "etadvastucatuṣṭayaṃ yasya lakṣaṇaṃ deśakālavastunimitteṣvavyabhicārī tatpadārthaḥ paramātmetyucyate || 13 ||"

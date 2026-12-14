@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 159
+    },
     "number": 159,
     "text": "कुर्वन्नभ्यासमेतस्यां भूम्यां सम्यग्विवासनः ।\nसप्तमी गाढसुप्ताख्या क्रमप्राप्ता पुरातनी ॥ १६॥",
     "iast": "kurvannabhyāsametasyāṃ bhūmyāṃ samyagvivāsanaḥ |\nsaptamī gāḍhasuptākhyā kramaprāptā purātanī || 16||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "षट्त्रिंशतं गले दध्यात्बाहोः षोडशषोडश ।\nमणिबन्धे द्वादशैव स्कन्धे पञ्चशतं वहेत् ॥ १६॥",
     "iast": "ṣaṭtriṃśataṃ gale dadhyātbāhoḥ ṣoḍaśaṣoḍaśa |\nmaṇibandhe dvādaśaiva skandhe pañcaśataṃ vahet || 16||"

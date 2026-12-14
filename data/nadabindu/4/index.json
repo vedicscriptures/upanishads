@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "भूर्लोकः पादयोस्तस्य भुवर्लोकस्तु जानुनि ।\nसुवर्लोकः कटीदेशे नाभिदेशे महर्जगत् ॥ ३ ॥",
     "iast": "bhūrlokaḥ pādayostasya bhuvarlokastu jānuni |\nsuvarlokaḥ kaṭīdeśe nābhideśe maharjagat || 3 ||"

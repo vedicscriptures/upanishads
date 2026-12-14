@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "तथा सति कथं मायासंभवः प्रत्यगात्मनि ।\nतस्मात्तर्कप्रमाणाभ्यां स्वानुभूत्या च चिद्घने ॥ १७॥",
     "iast": "tathā sati kathaṃ māyāsaṃbhavaḥ pratyagātmani |\ntasmāttarkapramāṇābhyāṃ svānubhūtyā ca cidghane || 17||"

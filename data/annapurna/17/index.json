@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "बिम्बप्रतिबिम्बदर्शनेन भेदभ्रमो निवृत्तः ।\nस्फटिकलोहितदर्शनेन पारमार्थिककर्तृत्वभ्रमो निवृत्तः ।\nघटमठाकाशदर्शनेन सङ्गीतिभ्रमो निवृत्तः ।\nरज्जुसर्पदर्शनेन कारणाद्भिन्नजगतः सत्यत्वभ्रमो निवृत्तः ।\nकनकरुचकदर्शनेन विकारित्वभ्रमो निवृत्तः ।\nतदाप्रभृति मच्चित्तं ब्रह्माकारमभूत्स्वयम् ।\nनिदाघ त्वमपीत्थं हि तत्त्वज्ञानमवाप्नुहि ॥ 16॥",
     "iast": "bimbapratibimbadarśanena bhedabhramo nivṛttaḥ |\nsphaṭikalohitadarśanena pāramārthikakartṛtvabhramo nivṛttaḥ |\nghaṭamaṭhākāśadarśanena saṅgītibhramo nivṛttaḥ |\nrajjusarpadarśanena kāraṇādbhinnajagataḥ satyatvabhramo nivṛttaḥ |\nkanakarucakadarśanena vikāritvabhramo nivṛttaḥ |\ntadāprabhṛti maccittaṃ brahmākāramabhūtsvayam |\nnidāgha tvamapītthaṃ hi tattvajñānamavāpnuhi || 16||"

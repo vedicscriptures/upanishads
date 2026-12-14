@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "योगकालेन मरुता साग्निना बोधिता सती । स्फुरिता हृदयाकाशे नागरूपा महोज्ज्वला ॥ ६५॥",
     "iast": "yogakālena marutā sāgninā bodhitā satī | sphuritā hṛdayākāśe nāgarūpā mahojjvalā || 65||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 297
+    },
     "number": 297,
     "text": "वदन्ति बहुभेदेन वादिनो योगभूमिकाः ।\nमम त्वभिमता नूनमिमा एव शुभप्रदाः ॥ २२॥",
     "iast": "vadanti bahubhedena vādino yogabhūmikāḥ |\nmama tvabhimatā nūnamimā eva śubhapradāḥ || 22||"

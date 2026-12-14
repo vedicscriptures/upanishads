@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "पूरककुम्भकरेचकैः षोडशचतुः षष्टिद्वात्रिऽन्शत्सङ्ख्यया यथाक्रमं प्राणायामः ॥६॥",
     "iast": "pūrakakumbhakarecakaiḥ ṣoḍaśacatuḥ ṣaṣṭidvātri'nśatsaṅkhyayā yathākramaṃ prāṇāyāmaḥ ||6||"

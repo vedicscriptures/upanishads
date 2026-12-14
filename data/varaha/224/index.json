@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 224
+    },
     "number": 224,
     "text": "कालवञ्चनमेतद्धि सर्वमुख्यं प्रचक्षते ।\nमनसा चिन्तिता कार्यं मनसा येन सिध्यति ॥ ३५॥",
     "iast": "kālavañcanametaddhi sarvamukhyaṃ pracakṣate |\nmanasā cintitā kāryaṃ manasā yena sidhyati || 35||"

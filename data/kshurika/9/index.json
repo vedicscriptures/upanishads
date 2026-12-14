@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "तत्र नाडी सुषुम्ना तु नाडीभिर्बहुभिर्वृता ।\nअणुरक्ताश्च पीताश्च कृष्णास्ताम्रविलोहिताः ॥ ८ ॥",
     "iast": "tatra nāḍī suṣumnā tu nāḍībhirbahubhirvṛtā |\naṇuraktāśca pītāśca kṛṣṇāstāmravilohitāḥ || 8 ||"

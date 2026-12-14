@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hayagriva",
+        "veda": "Atharvaveda"
+    },
     "id": "hayagriva",
     "title": "Hayagriva Upanishad",
     "name": "हयग्रीवोपनिषत्",

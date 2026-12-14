@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 134
+    },
     "number": 134,
     "text": "नात्मज्ञस्यैष विषय आत्मज्ञो ह्यात्ममात्रदृक् ।\nआत्मनात्मनि संतृप्तो नाविद्यामनुधावति ॥ 3॥",
     "iast": "nātmajñasyaiṣa viṣaya ātmajño hyātmamātradṛk |\nātmanātmani saṃtṛpto nāvidyāmanudhāvati || 3||"

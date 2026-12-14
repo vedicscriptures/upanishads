@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 64
+    },
     "number": 64,
     "text": "मन्त्रेणाङ्गानि विन्यस्य शिष्टं पूर्ववदाचरेत् ।\nतारं मायां समुच्चार्य भरताग्रज इत्यपि ॥ ५३॥",
     "iast": "mantreṇāṅgāni vinyasya śiṣṭaṃ pūrvavadācaret |\ntāraṃ māyāṃ samuccārya bharatāgraja ityapi || 53||"

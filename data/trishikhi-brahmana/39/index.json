@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "ज्ञानयोगः स विज्ञेयः सर्वसिद्धिकरः शिवः । यस्योक्तलक्षणे योगे द्विविधेऽप्यव्ययं मनः ॥ २७॥",
     "iast": "jñānayogaḥ sa vijñeyaḥ sarvasiddhikaraḥ śivaḥ | yasyoktalakṣaṇe yoge dvividhe'pyavyayaṃ manaḥ || 27||"

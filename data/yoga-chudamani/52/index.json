@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "जालन्धरे कृते बन्धे कण्ठसङ्कोचलक्षणे ।\nन पीयूषं पतत्यग्नौ न च वायुः प्रधावति ॥ ५१॥",
     "iast": "jālandhare kṛte bandhe kaṇṭhasaṅkocalakṣaṇe |\nna pīyūṣaṃ patatyagnau na ca vāyuḥ pradhāvati || 51||"

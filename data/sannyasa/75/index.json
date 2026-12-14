@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 75
+    },
     "number": 75,
     "text": "सिद्धमन्नं यदानीतं ब्राह्मणेन मठं प्रति ।\nउपपन्नमिति प्राहुर्मुनयो मोक्षकाङ्क्षिणः ॥ ७०॥",
     "iast": "siddhamannaṃ yadānītaṃ brāhmaṇena maṭhaṃ prati |\nupapannamiti prāhurmunayo mokṣakāṅkṣiṇaḥ || 70||"

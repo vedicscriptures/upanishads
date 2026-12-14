@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "प्रतर्दनो ह दैवोदासिरिन्द्रस्य प्रियं धामोपजगाम । युद्धेन च पौरुषेण च तं हेन्द्र उवाच । प्रतर्दन वरं ते ददानीति स होवाच प्रतर्दनः । त्वमेव मे वृणीष्व यं त्वं मनुष्याय हिततमं मन्यस इति तं हेन्द्र उवाच । न वै वरोऽवरस्मै वृणीते त्वमेव वृणीष्वेत्येवमरो वै किल म इति होवाच प्रतर्दनोऽथो खल्विन्द्रः सत्यादेव नेयाय । सत्यं हीन्द्रः स होवाच । मामेव विजानीह्येतदेवाहं मनुष्याय हिततमं मन्ये । यन्मां विजानीयात् । त्रिशीर्षाणं त्वाष्ट्रमहनमवाङ्मुखान्यतीन्सालावृकेभ्यः प्रायच्छं बह्वीः सन्धा अतिक्रम्य दिवि प्रह्लादीयानतृणमहमन्तरिक्षे पौलोमान्पृथिव्यां कालखाञ्जान् । तस्य मे तत्र न लोम च मामीयते । स यो मां विजानीयान्नास्य केन च कर्मणा लोको मीयते । न मातृवधेन न पितृवधेन न स्तेयेन न भ्रूणहत्यया नास्य पापं च न चकृषो मुखान्नीलं वेत्तीति ॥ १ ॥",
     "iast": "pratardano ha daivodāsirindrasya priyaṃ dhāmopajagāma | yuddhena ca pauruṣeṇa ca taṃ hendra uvāca | pratardana varaṃ te dadānīti sa hovāca pratardanaḥ | tvameva me vṛṇīṣva yaṃ tvaṃ manuṣyāya hitatamaṃ manyasa iti taṃ hendra uvāca | na vai varo'varasmai vṛṇīte tvameva vṛṇīṣvetyevamaro vai kila ma iti hovāca pratardano'tho khalvindraḥ satyādeva neyāya | satyaṃ hīndraḥ sa hovāca | māmeva vijānīhyetadevāhaṃ manuṣyāya hitatamaṃ manye | yanmāṃ vijānīyāt | triśīrṣāṇaṃ tvāṣṭramahanamavāṅmukhānyatīnsālāvṛkebhyaḥ prāyacchaṃ bahvīḥ sandhā atikramya divi prahlādīyānatṛṇamahamantarikṣe paulomānpṛthivyāṃ kālakhāñjān | tasya me tatra na loma ca māmīyate | sa yo māṃ vijānīyānnāsya kena ca karmaṇā loko mīyate | na mātṛvadhena na pitṛvadhena na steyena na bhrūṇahatyayā nāsya pāpaṃ ca na cakṛṣo mukhānnīlaṃ vettīti || 1 ||"

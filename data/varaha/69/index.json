@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 69
+    },
     "number": 69,
     "text": "संकल्पमात्रकलनेन जगत्समग्रं",
     "iast": "saṃkalpamātrakalanena jagatsamagraṃ"

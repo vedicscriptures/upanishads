@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "संयुक्तमेकतां याति तथात्मन्यात्मविन्मुनिः ।\nएवं विदेहकैवल्यं सन्मात्रत्वमखण्डितम् ॥ २४॥",
     "iast": "saṃyuktamekatāṃ yāti tathātmanyātmavinmuniḥ |\nevaṃ videhakaivalyaṃ sanmātratvamakhaṇḍitam || 24||"

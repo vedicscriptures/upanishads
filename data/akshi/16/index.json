@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "इत्थंभूतमतिः शास्त्रगुरुसज्जनसेवया ।\nसरहस्यमशेषेण यथावदधिगच्छति ॥ 14॥",
     "iast": "itthaṃbhūtamatiḥ śāstragurusajjanasevayā |\nsarahasyamaśeṣeṇa yathāvadadhigacchati || 14||"

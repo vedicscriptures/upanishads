@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "भूमौ दर्भासने रम्ये सर्वदोषविवर्जिते ।\nकृत्वा मनोमयीं रक्षां जप्त्वा वै रथमण्डले ॥ १८ ॥",
     "iast": "bhūmau darbhāsane ramye sarvadoṣavivarjite |\nkṛtvā manomayīṃ rakṣāṃ japtvā vai rathamaṇḍale || 18 ||"

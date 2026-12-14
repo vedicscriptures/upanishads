@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "वेदान्ताः के रघुश्रेष्ठ वर्तन्ते कुत्र ते वद ।\nहनूमञ्छृणु वक्ष्यामि वेदान्तस्थितिमञ्जसा ॥ ८॥",
     "iast": "vedāntāḥ ke raghuśreṣṭha vartante kutra te vada |\nhanūmañchṛṇu vakṣyāmi vedāntasthitimañjasā || 8||"

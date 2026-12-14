@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "इति ॥\nइति तृतीयोऽध्यायः ॥ ३॥",
     "iast": "iti ||\niti tṛtīyo'dhyāyaḥ || 3||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "निर्विकल्पा च चिन्मात्रा वृत्तिः प्रज्ञेति कथ्यते ।\nसा सर्वदा भवेद्यस्य स जीवन्मुक्त इष्यते ॥ ४४ ॥",
     "iast": "nirvikalpā ca cinmātrā vṛttiḥ prajñeti kathyate |\nsā sarvadā bhavedyasya sa jīvanmukta iṣyate || 44 ||"

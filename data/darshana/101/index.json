@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 101
+    },
     "number": 101,
     "text": "अमावास्या तदा प्रोक्ता देहे देहभृतां वर ।\nमूलाधारं यदा प्राणः प्रविष्टः पण्डितोत्तम ॥ ४३॥",
     "iast": "amāvāsyā tadā proktā dehe dehabhṛtāṃ vara |\nmūlādhāraṃ yadā prāṇaḥ praviṣṭaḥ paṇḍitottama || 43||"

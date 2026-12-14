@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 142
+    },
     "number": 142,
     "text": "निष्क्रम्य वनमास्थाय ज्ञानयज्ञो जितेन्द्रियः ।\nकालकाङ्क्षी चरन्नेव ब्रह्मभूयाय कल्पते ॥ १५॥",
     "iast": "niṣkramya vanamāsthāya jñānayajño jitendriyaḥ |\nkālakāṅkṣī caranneva brahmabhūyāya kalpate || 15||"

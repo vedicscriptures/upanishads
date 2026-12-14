@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 116
+    },
     "number": 116,
     "text": "ततः संमेलकादौ च लब्ध्वा विद्यां सदा जपेत् ।\nनान्यथा रहितो ब्रह्मन्न किंचित्सिद्धिभाग्भवेत् ॥ २६॥",
     "iast": "tataḥ saṃmelakādau ca labdhvā vidyāṃ sadā japet |\nnānyathā rahito brahmanna kiṃcitsiddhibhāgbhavet || 26||"

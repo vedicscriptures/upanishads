@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 113
+    },
     "number": 113,
     "text": "कुर्यादनन्तरं भस्त्रीं कुण्डलीमाशु बोधयेत् ।\nभिद्यन्ते ग्रन्थयो वंशे तप्तलोहशलाकया ॥ ११३॥",
     "iast": "kuryādanantaraṃ bhastrīṃ kuṇḍalīmāśu bodhayet |\nbhidyante granthayo vaṃśe taptalohaśalākayā || 113||"

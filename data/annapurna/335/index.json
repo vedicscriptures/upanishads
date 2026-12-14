@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 335
+    },
     "number": 335,
     "text": "अहंकारकलात्यागे समतायाः समुद्गमे ।\nविशरारौ कृते चित्ते तुर्यावस्थोपतिष्ठते ॥ 111॥",
     "iast": "ahaṃkārakalātyāge samatāyāḥ samudgame |\nviśarārau kṛte citte turyāvasthopatiṣṭhate || 111||"

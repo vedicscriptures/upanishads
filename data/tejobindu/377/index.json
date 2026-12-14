@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 377
+    },
     "number": 377,
     "text": "त्याज्यं ग्राह्यं न दूष्यं वा ह्यमेध्यामेध्यकं तथा ।\nन पीनं न कृशं क्लेदं न कालं देशभाषणम् ॥ ११ ॥",
     "iast": "tyājyaṃ grāhyaṃ na dūṣyaṃ vā hyamedhyāmedhyakaṃ tathā |\nna pīnaṃ na kṛśaṃ kledaṃ na kālaṃ deśabhāṣaṇam || 11 ||"

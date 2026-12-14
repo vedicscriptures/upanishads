@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "कांस्यघण्टानिनादस्तु यथा लीयति शान्तये । ओङ्कारस्तु तथा योज्यः शान्तये सर्वमिच्छता ॥ १२ ॥",
     "iast": "kāṃsyaghaṇṭāninādastu yathā līyati śāntaye | oṅkārastu tathā yojyaḥ śāntaye sarvamicchatā || 12 ||"

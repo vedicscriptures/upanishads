@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "प्राणान्सन्धारयेत्तस्मिन्नासाभ्यन्तरचारिणः ।\nभूत्वा तत्र गतः प्राणः शनैरथ समुत्सृजेत् ॥ ५ ॥",
     "iast": "prāṇānsandhārayettasminnāsābhyantaracāriṇaḥ |\nbhūtvā tatra gataḥ prāṇaḥ śanairatha samutsṛjet || 5 ||"

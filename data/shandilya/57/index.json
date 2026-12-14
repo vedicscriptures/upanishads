@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "सुषिरो ज्ञानजनकः पञ्चस्रोतःसमन्वितः । तिष्ठते खेचरी मुद्रा तस्मिन्स्थाने न संशयः ॥ ३९॥",
     "iast": "suṣiro jñānajanakaḥ pañcasrotaḥsamanvitaḥ | tiṣṭhate khecarī mudrā tasminsthāne na saṃśayaḥ || 39||"

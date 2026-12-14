@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 72
+    },
     "number": 72,
     "text": "देशकालविमुक्तोऽस्मि दिगम्बरसुखोऽस्म्यहम् ।\nनास्ति नास्ति विमुक्तोऽस्मि नकारहितोऽस्म्यहम् ॥ १९ ॥",
     "iast": "deśakālavimukto'smi digambarasukho'smyaham |\nnāsti nāsti vimukto'smi nakārahito'smyaham || 19 ||"

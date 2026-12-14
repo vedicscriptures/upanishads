@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 391
+    },
     "number": 391,
     "text": "न दुराशा न दुष्टात्मा न चाण्डालो न पौल्कसः ।\nन दुःसहं दुरालापं न किरातो न कैतवम् ॥ २५ ॥",
     "iast": "na durāśā na duṣṭātmā na cāṇḍālo na paulkasaḥ |\nna duḥsahaṃ durālāpaṃ na kirāto na kaitavam || 25 ||"

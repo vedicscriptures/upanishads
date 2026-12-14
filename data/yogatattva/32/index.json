@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "धातुस्त्रीलौल्यकादीनि मृगतृष्णामयानि वै ।\nज्ञात्वा सुधीस्त्यजेत्सर्वान् विघ्नान्पुण्यप्रभावतः ॥ ३१ ॥",
     "iast": "dhātustrīlaulyakādīni mṛgatṛṣṇāmayāni vai |\njñātvā sudhīstyajetsarvān vighnānpuṇyaprabhāvataḥ || 31 ||"

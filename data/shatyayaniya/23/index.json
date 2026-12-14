@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "अयाचितं याचितं वोत भैक्षं मृद्दार्वलाबूफलपर्णपात्रम् ।\nक्षीणं क्षौमं तृणं कन्थाजिने च पर्ण-माच्छादनं स्यादहतं वा विमुक्तः ॥ १९ ॥",
     "iast": "ayācitaṃ yācitaṃ vota bhaikṣaṃ mṛddārvalābūphalaparṇapātram |\nkṣīṇaṃ kṣaumaṃ tṛṇaṃ kanthājine ca parṇa-mācchādanaṃ syādahataṃ vā vimuktaḥ || 19 ||"

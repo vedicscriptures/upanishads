@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nirvana",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "इति निर्वाणोपनिषत्समाप्ता ।",
     "iast": "iti nirvāṇopaniṣatsamāptā |"

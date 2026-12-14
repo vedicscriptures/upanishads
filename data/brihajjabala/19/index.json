@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "शिवाग्निना तनुं दग्ध्वा शक्तिसोमामृतेन यः ।\nप्लावयेद्योगमार्गेण सोऽमृतत्वाय कल्पते सोऽमृत्वाय कल्पत\nइति ॥ १६॥",
     "iast": "śivāgninā tanuṃ dagdhvā śaktisomāmṛtena yaḥ |\nplāvayedyogamārgeṇa so'mṛtatvāya kalpate so'mṛtvāya kalpata\niti || 16||"

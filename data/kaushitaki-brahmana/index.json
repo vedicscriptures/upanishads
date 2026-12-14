@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda"
+    },
     "id": "kaushitaki-brahmana",
     "title": "Kaushitaki Brahmana Upanishad",
     "name": "कौषीतकिब्राह्मणोपनिषत्",

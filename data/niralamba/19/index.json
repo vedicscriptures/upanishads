@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "स्वर्ग इति च सत्संसर्गः स्वर्गः ।\nनरक इति च असत्संसारविषयजनसंसर्ग एव नरकः ॥ १७ ॥",
     "iast": "svarga iti ca satsaṃsargaḥ svargaḥ |\nnaraka iti ca asatsaṃsāraviṣayajanasaṃsarga eva narakaḥ || 17 ||"

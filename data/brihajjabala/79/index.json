@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "जानुद्वये च पदयोः पृष्ठभागे च षोडश ।\nशिवश्चेन्द्रश्च रुद्रार्कौ विघ्नेशो विष्णुरेव च ॥ २२॥",
     "iast": "jānudvaye ca padayoḥ pṛṣṭhabhāge ca ṣoḍaśa |\nśivaścendraśca rudrārkau vighneśo viṣṇureva ca || 22||"

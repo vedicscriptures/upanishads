@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 183
+    },
     "number": 183,
     "text": "एवमात्मा यथा यत्र समुल्लासमुपागतः ।\nतिष्ठत्याशु तथा तत्र तद्रूपश्च विराजते ॥ ४३॥",
     "iast": "evamātmā yathā yatra samullāsamupāgataḥ |\ntiṣṭhatyāśu tathā tatra tadrūpaśca virājate || 43||"

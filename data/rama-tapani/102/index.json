@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 102
+    },
     "number": 102,
     "text": "वसिष्ठाद्यैर्मुनिभिर्नीलमुख्यैराराधयेद्राघवं चन्दनाद्यैः ।\nमुख्योपहारैर्विविधैश्च पूज्यैस्तस्मै जपादींश्च सम्यक्प्रकल्प्य ॥ ७॥",
     "iast": "vasiṣṭhādyairmunibhirnīlamukhyairārādhayedrāghavaṃ candanādyaiḥ |\nmukhyopahārairvividhaiśca pūjyaistasmai japādīṃśca samyakprakalpya || 7||"

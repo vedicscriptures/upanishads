@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mantrika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "यस्मिन्भावाः प्रलीयन्ते लीनाश्चाव्यक्ततां ययुः ।\nपश्यन्ति व्यक्ततां भूयो जायन्ते बुद्बुदा इव ॥ १८॥",
     "iast": "yasminbhāvāḥ pralīyante līnāścāvyaktatāṃ yayuḥ |\npaśyanti vyaktatāṃ bhūyo jāyante budbudā iva || 18||"

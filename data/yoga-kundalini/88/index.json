@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 88
+    },
     "number": 88,
     "text": "ज्वलनाघातपवनाघातोरून्निद्रितोऽहिराट् ।\nब्रह्मग्रन्थिं ततो भित्त्वा विष्णुग्रन्थिं भिनत्त्यतः ॥ ८५॥",
     "iast": "jvalanāghātapavanāghātorūnnidrito'hirāṭ |\nbrahmagranthiṃ tato bhittvā viṣṇugranthiṃ bhinattyataḥ || 85||"

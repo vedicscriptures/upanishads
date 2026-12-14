@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "वर्णाश्रमाचारयुता विमूढाः कर्मानुसारेण फलं लभन्ते ।\nवर्णादिधर्मं हि परित्यजन्तः स्वानन्दतृप्ताः पुरुषा भवन्ति ॥ १७ ॥",
     "iast": "varṇāśramācārayutā vimūḍhāḥ karmānusāreṇa phalaṃ labhante |\nvarṇādidharmaṃ hi parityajantaḥ svānandatṛptāḥ puruṣā bhavanti || 17 ||"

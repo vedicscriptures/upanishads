@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hayagriva",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "ॐ शान्तिः शान्तिः शान्तिः ॥ हरिः ॐ तत्सत् ॥\nअथ हयग्रीवोपनिषत्समाप्ता ॥",
     "iast": "oṃ śāntiḥ śāntiḥ śāntiḥ || hariḥ oṃ tatsat ||\natha hayagrīvopaniṣatsamāptā ||"

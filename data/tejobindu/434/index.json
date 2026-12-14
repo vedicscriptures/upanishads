@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 434
+    },
     "number": 434,
     "text": "योगानन्दस्वरूपोऽहं मुख्यानन्दमहोदयः ।\nसर्वज्ञानप्रकाशोऽस्मि मुख्यविज्ञानविग्रहः ॥ ६८ ॥",
     "iast": "yogānandasvarūpo'haṃ mukhyānandamahodayaḥ |\nsarvajñānaprakāśo'smi mukhyavijñānavigrahaḥ || 68 ||"

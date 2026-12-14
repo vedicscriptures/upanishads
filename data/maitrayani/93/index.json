@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 93
+    },
     "number": 93,
     "text": "इन्द्रस्त्रिष्टुप् पञ्चदशो बृहद्ग्रीष्मो व्यानः सोमो रुद्रा दक्षिणत\nउद्यन्ति  तपन्ति  वर्षन्ति  स्तुवन्ति  पुनर्विशन्ति  अन्तर्विवरेण\nईक्षन्ति अनाद्यन्तोऽपरिमितोऽपरिच्छिन्नोऽपरप्रयोज्यः\nस्वतन्त्रोऽलिङ्गोऽमूर्तोऽनन्तशक्तिर्धाता भास्करः ॥ २॥",
     "iast": "indrastriṣṭup pañcadaśo bṛhadgrīṣmo vyānaḥ somo rudrā dakṣiṇata\nudyanti  tapanti  varṣanti  stuvanti  punarviśanti  antarvivareṇa\nīkṣanti anādyanto'parimito'paricchinno'paraprayojyaḥ\nsvatantro'liṅgo'mūrto'nantaśaktirdhātā bhāskaraḥ || 2||"

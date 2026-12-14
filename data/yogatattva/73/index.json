@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 73
+    },
     "number": 73,
     "text": "एवं ज्ञानेन्द्रियाणां तु  तत्तदात्मनि धारयेत् ।\nयाममात्रं प्रतिदिनं योगी यत्नादतन्द्रितः  ॥ ७२ ॥",
     "iast": "evaṃ jñānendriyāṇāṃ tu  tattadātmani dhārayet |\nyāmamātraṃ pratidinaṃ yogī yatnādatandritaḥ  || 72 ||"

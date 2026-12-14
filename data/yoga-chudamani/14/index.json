@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "तन्नाभिमण्डले चक्रं प्रोच्यते मणिपूरकम् ।\nद्वादशारे महाचक्रे पुण्यपापविवर्जिते ॥ १३॥",
     "iast": "tannābhimaṇḍale cakraṃ procyate maṇipūrakam |\ndvādaśāre mahācakre puṇyapāpavivarjite || 13||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "नमोऽस्तु मम कोपाय स्वाश्रयज्वालिने भृशम् ।\nकोपस्य मम वैराग्यदायिने दोषबोधिने ॥ ३० ॥",
     "iast": "namo'stu mama kopāya svāśrayajvāline bhṛśam |\nkopasya mama vairāgyadāyine doṣabodhine || 30 ||"

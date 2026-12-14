@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 95
+    },
     "number": 95,
     "text": "शुद्धिमेति यदा सर्वं नाडीचक्रं मलाकुलम् ।\nतदैव जायते योगी प्राणसंग्रहणक्षमः ॥ ९४॥",
     "iast": "śuddhimeti yadā sarvaṃ nāḍīcakraṃ malākulam |\ntadaiva jāyate yogī prāṇasaṃgrahaṇakṣamaḥ || 94||"

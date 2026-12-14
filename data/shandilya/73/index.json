@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 73
+    },
     "number": 73,
     "text": "अथ ध्यानम् । तद्द्विविधं सगुणं निर्गुणं चेति । सगुणं मूर्तिध्यानम् । निर्गुणमात्मयाथात्म्यम् ॥ १.१०॥",
     "iast": "atha dhyānam | taddvividhaṃ saguṇaṃ nirguṇaṃ ceti | saguṇaṃ mūrtidhyānam | nirguṇamātmayāthātmyam || 1.10||"

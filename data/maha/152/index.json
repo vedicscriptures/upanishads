@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 152
+    },
     "number": 152,
     "text": "तत्त्वावबोध एवासौ वासनातृणपावकः ।\nप्रोक्तः समाधिशब्देन नतु तूष्णीमवस्थितिः ॥ १२॥",
     "iast": "tattvāvabodha evāsau vāsanātṛṇapāvakaḥ |\nproktaḥ samādhiśabdena natu tūṣṇīmavasthitiḥ || 12||"

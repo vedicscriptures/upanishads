@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "मौनमुद्रा ।\nसोऽहमिति यावदास्थितिः सा निष्ठा भवति ॥२०॥",
     "iast": "maunamudrā |\nso'hamiti yāvadāsthitiḥ sā niṣṭhā bhavati ||20||"

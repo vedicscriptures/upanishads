@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "ॐ पुरुषसूक्तार्थनिर्णयं व्याख्यास्यामः\nपुरुषसंहितायां पुरुषसूक्तार्थः संग्रहेण प्रोच्यते ।\nसहस्रशीर्षेत्यत्र सशब्दोऽनन्तवाचकः ।\nअनन्तयोजनं प्राह दशाङ्गुलवचस्तथा ॥ १॥",
     "iast": "oṃ puruṣasūktārthanirṇayaṃ vyākhyāsyāmaḥ\npuruṣasaṃhitāyāṃ puruṣasūktārthaḥ saṃgraheṇa procyate |\nsahasraśīrṣetyatra saśabdo'nantavācakaḥ |\nanantayojanaṃ prāha daśāṅgulavacastathā || 1||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "नाभौ दशदलं पद्मं हृदये द्वादशारकम् ।\nषोडशारं विशुद्धाख्यं भ्रूमध्ये द्विदलं तथा ॥ ५॥",
     "iast": "nābhau daśadalaṃ padmaṃ hṛdaye dvādaśārakam |\nṣoḍaśāraṃ viśuddhākhyaṃ bhrūmadhye dvidalaṃ tathā || 5||"

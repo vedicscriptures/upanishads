@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 260
+    },
     "number": 260,
     "text": "सर्वविघ्नहरश्चायं प्रणवः सर्वदोषहा ।\nआरंभश्च घटश्चैव पुनः परिचयस्तथा ॥ ७१॥",
     "iast": "sarvavighnaharaścāyaṃ praṇavaḥ sarvadoṣahā |\nāraṃbhaśca ghaṭaścaiva punaḥ paricayastathā || 71||"

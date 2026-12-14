@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "तस्य प्रियं शिरः कृत्वा मोदो दक्षिणपक्षकः ।\nप्रमोद उत्तरः पक्ष आनन्दो गोष्पदायते ॥ ३॥",
     "iast": "tasya priyaṃ śiraḥ kṛtvā modo dakṣiṇapakṣakaḥ |\npramoda uttaraḥ pakṣa ānando goṣpadāyate || 3||"

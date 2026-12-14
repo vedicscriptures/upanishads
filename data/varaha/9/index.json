@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "एतैस्तत्त्वैः समं पञ्चीकृतभूतानि पञ्च च ।\nपृथिव्यापस्तथा तेजो वायुराकाशमेव च ॥ ५॥",
     "iast": "etaistattvaiḥ samaṃ pañcīkṛtabhūtāni pañca ca |\npṛthivyāpastathā tejo vāyurākāśameva ca || 5||"

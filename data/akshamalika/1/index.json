@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshamalika",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "अकारादिक्षकारान्तवर्णजातकलेवरम् ।\nविकलेवरकैवल्यं रामचन्द्रपदं भजे ॥",
     "iast": "akārādikṣakārāntavarṇajātakalevaram |\nvikalevarakaivalyaṃ rāmacandrapadaṃ bhaje ||"

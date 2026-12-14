@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "संप्रत्यवसितानां च महापातकिनां तथा ।\nव्रात्यानामभिशस्तानां संन्यासं न कारयेत् ॥ ४॥",
     "iast": "saṃpratyavasitānāṃ ca mahāpātakināṃ tathā |\nvrātyānāmabhiśastānāṃ saṃnyāsaṃ na kārayet || 4||"

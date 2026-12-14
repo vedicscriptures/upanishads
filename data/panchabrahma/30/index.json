@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "एवमुक्त्वा महादेवो गालवस्य महात्मनः ।\nकृपां चकार तत्रैव स्वान्तर्धिमगमत्स्वयम् ॥ २७॥",
     "iast": "evamuktvā mahādevo gālavasya mahātmanaḥ |\nkṛpāṃ cakāra tatraiva svāntardhimagamatsvayam || 27||"

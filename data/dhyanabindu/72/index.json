@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 72
+    },
     "number": 72,
     "text": "कन्दोर्ध्वकुण्डली शक्तिः स योगी सिद्धिभाजनम् ।\nअपानप्राणयोरैक्यं क्षयन्मूत्रपुरीषयोः ॥ ७३ ॥",
     "iast": "kandordhvakuṇḍalī śaktiḥ sa yogī siddhibhājanam |\napānaprāṇayoraikyaṃ kṣayanmūtrapurīṣayoḥ || 73 ||"

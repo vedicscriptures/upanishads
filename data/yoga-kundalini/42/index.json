@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "गुणत्रयसमुद्भूतग्रन्थित्रयविभेदकम् ।\nविशेषेणैव कर्तव्यं भस्त्राख्यं कुम्भकं त्विदम् ॥ ३९॥",
     "iast": "guṇatrayasamudbhūtagranthitrayavibhedakam |\nviśeṣeṇaiva kartavyaṃ bhastrākhyaṃ kumbhakaṃ tvidam || 39||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "garbha",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "garbha",
     "title": "Garbha Upanishad",
     "name": "गर्भोपनिषद्",

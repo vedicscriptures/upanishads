@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "प्रथमायां तु मात्रायां यदि प्राणैर्वियुज्यते ।\nभरते वर्षराजासौ सार्वभौमः प्रजायते ॥ १२ ॥",
     "iast": "prathamāyāṃ tu mātrāyāṃ yadi prāṇairviyujyate |\nbharate varṣarājāsau sārvabhaumaḥ prajāyate || 12 ||"

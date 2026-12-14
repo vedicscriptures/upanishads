@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 230
+    },
     "number": 230,
     "text": "उपादानं प्रपञ्चस्य ब्रह्मणोऽन्यन्न विद्यते ।\nतस्मात्सर्वप्रपञ्चोऽयं ब्रह्मैवास्ति न चेतरत् ॥ ३॥",
     "iast": "upādānaṃ prapañcasya brahmaṇo'nyanna vidyate |\ntasmātsarvaprapañco'yaṃ brahmaivāsti na cetarat || 3||"

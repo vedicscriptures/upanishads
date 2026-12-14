@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "गच्छंस्तिष्ठन्नुपविशञ्छयानो वान्यथापि वा ।\nयथेच्छया वसेद्विद्वानात्मारामः सदा मुनिः ॥ २८॥",
     "iast": "gacchaṃstiṣṭhannupaviśañchayāno vānyathāpi vā |\nyathecchayā vasedvidvānātmārāmaḥ sadā muniḥ || 28||"

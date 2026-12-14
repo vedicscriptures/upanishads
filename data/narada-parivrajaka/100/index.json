@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 100
+    },
     "number": 100,
     "text": "अनौद्धत्त्यमदीनत्वं प्रसादः स्थैर्यमार्जवम् ।\nअस्नेहो गुरुशुश्रूषा श्रद्धा क्षान्तिर्दमः शमः ॥ ११॥",
     "iast": "anauddhattyamadīnatvaṃ prasādaḥ sthairyamārjavam |\nasneho guruśuśrūṣā śraddhā kṣāntirdamaḥ śamaḥ || 11||"

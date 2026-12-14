@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 293
+    },
     "number": 293,
     "text": "खेचर्या मुद्रितं येन विवरं लम्बिकोर्ध्वतः ।\nन पीयूषं पतत्यग्नौ न च वायुः प्रधावति ॥ ४१॥",
     "iast": "khecaryā mudritaṃ yena vivaraṃ lambikordhvataḥ |\nna pīyūṣaṃ patatyagnau na ca vāyuḥ pradhāvati || 41||"

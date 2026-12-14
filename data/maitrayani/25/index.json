@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "अथान्यत्राप्युक्तं महानदीषूर्मय इव निवर्तकमस्य\nयत्पुराकृतं समुद्रवेलेव दुर्निवार्यमस्य मृत्योरागमनं\nसदसत्फलमयैर्हि पाशैः पशुरिव बद्धं\nबन्धनस्थस्येवास्वातन्त्र्यं यमविषयस्थस्यैव\nबहुभयावस्थं मदिरोन्मत्त इवामोदममदिरोन्मत्तं पाप्मना\nगृहीत इव भ्राम्यमाणं महोरगदष्ट इव विपदृष्टं\nमहान्धकार इव रागान्धमिन्द्रजालमिव मायामयं स्वप्नमिव\nमिथ्यादर्शनं कदलीगर्भ इवासारं नट इव क्षणवेषं\nचित्रभित्तिरिव मिथ्यामनोरममित्यथोक्तम् ॥ शब्दस्पर्शादयो\nयेऽर्था अनर्था इव ते स्थिताः । येष्वासक्तस्तु भूतात्मा न\nस्मरेच्च परं पदम् ॥ २॥",
     "iast": "athānyatrāpyuktaṃ mahānadīṣūrmaya iva nivartakamasya\nyatpurākṛtaṃ samudraveleva durnivāryamasya mṛtyorāgamanaṃ\nsadasatphalamayairhi pāśaiḥ paśuriva baddhaṃ\nbandhanasthasyevāsvātantryaṃ yamaviṣayasthasyaiva\nbahubhayāvasthaṃ madironmatta ivāmodamamadironmattaṃ pāpmanā\ngṛhīta iva bhrāmyamāṇaṃ mahoragadaṣṭa iva vipadṛṣṭaṃ\nmahāndhakāra iva rāgāndhamindrajālamiva māyāmayaṃ svapnamiva\nmithyādarśanaṃ kadalīgarbha ivāsāraṃ naṭa iva kṣaṇaveṣaṃ\ncitrabhittiriva mithyāmanoramamityathoktam || śabdasparśādayo\nye'rthā anarthā iva te sthitāḥ | yeṣvāsaktastu bhūtātmā na\nsmarecca paraṃ padam || 2||"

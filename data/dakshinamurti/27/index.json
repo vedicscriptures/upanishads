@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "ते ह पुनः श्रद्दधानास्तं प्रत्यूचुः ।\nकथं वाऽस्योदयः ।\nकिं स्वरूपम् ।\nको वाऽस्योपासक इति ॥२६॥",
     "iast": "te ha punaḥ śraddadhānāstaṃ pratyūcuḥ |\nkathaṃ vā'syodayaḥ |\nkiṃ svarūpam |\nko vā'syopāsaka iti ||26||"

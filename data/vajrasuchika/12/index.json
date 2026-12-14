@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "vajrasuchika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "॥ इति वज्रसूच्युपनिषत्समाप्ता ॥",
     "iast": "|| iti vajrasūcyupaniṣatsamāptā ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "अथ किमेतैर्वा परेऽन्ये\nगन्धर्वासुरयक्षराक्षसभूतगणपिशाचोरगग्रहादीनां\nनिरोधनं पश्यामः ॥ ६॥",
     "iast": "atha kimetairvā pare'nye\ngandharvāsurayakṣarākṣasabhūtagaṇapiśācoragagrahādīnāṃ\nnirodhanaṃ paśyāmaḥ || 6||"

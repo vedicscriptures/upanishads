@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 87
+    },
     "number": 87,
     "text": "पार्थिवे वायुमारोप्य लकारेण समन्वितम् ।\nध्यायंश्चतुर्भुजाकारं चतुर्वक्त्रं हिरण्मयम् ॥ ८६ ॥",
     "iast": "pārthive vāyumāropya lakāreṇa samanvitam |\ndhyāyaṃścaturbhujākāraṃ caturvaktraṃ hiraṇmayam || 86 ||"

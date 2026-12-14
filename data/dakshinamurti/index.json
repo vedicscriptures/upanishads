@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "dakshinamurti",
     "title": "Dakshinamurti Upanishad",
     "name": "दक्षिणामूर्त्युपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 90
+    },
     "number": 90,
     "text": "ॐ समानात्मने ॐ तत्सद्भूर्भुवः सुवस्तस्मै समानात्मने नमोनमः ॥ ९॥",
     "iast": "oṃ samānātmane oṃ tatsadbhūrbhuvaḥ suvastasmai samānātmane namonamaḥ || 9||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bahvricha",
+        "veda": "Rigveda"
+    },
     "id": "bahvricha",
     "title": "Bahvricha Upanishad",
     "name": "बह्वृचोपनिषत्",

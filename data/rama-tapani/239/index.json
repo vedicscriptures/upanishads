@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 239
+    },
     "number": 239,
     "text": "आब्रह्मबीजदोषाश्च नियमातिक्रमोद्‌भवाः ।\nस्त्रीणां च पुरुषाणां च मन्त्रेणानेन नाशिताः ॥ २७ ॥",
     "iast": "ābrahmabījadoṣāśca niyamātikramodbhavāḥ |\nstrīṇāṃ ca puruṣāṇāṃ ca mantreṇānena nāśitāḥ || 27 ||"

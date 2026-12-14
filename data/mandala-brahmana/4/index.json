@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "सहोवाच नारायणः ।\nज्ञानयुक्तयमाद्यष्टाङ्गयोग उच्यते ॥२॥",
     "iast": "sahovāca nārāyaṇaḥ |\njñānayuktayamādyaṣṭāṅgayoga ucyate ||2||"

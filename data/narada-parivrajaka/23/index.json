@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "अहमेवाक्षरं ब्रह्म वासुदेवाख्यमद्वयम् ।\nइति भावो ध्रुवो यस्य तदा भवति भैक्षभुक् ॥ ३.२०॥",
     "iast": "ahamevākṣaraṃ brahma vāsudevākhyamadvayam |\niti bhāvo dhruvo yasya tadā bhavati bhaikṣabhuk || 3.20||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 474
+    },
     "number": 474,
     "text": "समस्तं खल्विदं ब्रह्म सर्वमात्मेदमाततम् ।\nअहमन्य इदं चान्यदिति भ्रान्तिं त्यजानघ ॥ १२॥",
     "iast": "samastaṃ khalvidaṃ brahma sarvamātmedamātatam |\nahamanya idaṃ cānyaditi bhrāntiṃ tyajānagha || 12||"

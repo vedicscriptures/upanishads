@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandukya",
+        "veda": "Atharvaveda",
+        "unit": "mantra",
+        "passage": 5
+    },
     "number": 5,
     "text": "यत्र सुप्तो न कञ्चन कामं कामयते न कञ्चन स्वप्नं\nपश्यति तत् सुषुप्तम् । सुषुप्तस्थान एकीभूतः प्रज्ञानघन\nएवानन्दमयो ह्यानन्दभुक् चेतोमुखः प्राज्ञस्तृतीयः पादः ॥ ५॥",
     "iast": "yatra supto na kañcana kāmaṃ kāmayate na kañcana svapnaṃ\npaśyati tat suṣuptam | suṣuptasthāna ekībhūtaḥ prajñānaghana\nevānandamayo hyānandabhuk cetomukhaḥ prājñastṛtīyaḥ pādaḥ || 5||"

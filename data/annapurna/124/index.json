@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 124
+    },
     "number": 124,
     "text": "विज्ञानमात्रं विज्ञानविदां यदमलात्मकम् ।\nपुरुषः सांख्यदृष्टीनामीश्वरो योगवादिनाम् ॥ 3.20॥",
     "iast": "vijñānamātraṃ vijñānavidāṃ yadamalātmakam |\npuruṣaḥ sāṃkhyadṛṣṭīnāmīśvaro yogavādinām || 3.20||"

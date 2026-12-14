@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "सिद्ध्ं भद्रं तथा सिंहं पद्मं चेति चतुष्टयम् ।\nआधारं प्रथमं चक्रं स्वाधिष्ठानं द्वितीयकम् ॥ ४३ ॥",
     "iast": "siddhṃ bhadraṃ tathā siṃhaṃ padmaṃ ceti catuṣṭayam |\nādhāraṃ prathamaṃ cakraṃ svādhiṣṭhānaṃ dvitīyakam || 43 ||"

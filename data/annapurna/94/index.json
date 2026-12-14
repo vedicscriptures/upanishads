@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 94
+    },
     "number": 94,
     "text": "यथाभूतार्थदर्शित्वमेतावद्भुवनत्रये ।\nयदात्मैव जगत्सर्वमिति निश्चित्य पूर्णता ॥ 35॥",
     "iast": "yathābhūtārthadarśitvametāvadbhuvanatraye |\nyadātmaiva jagatsarvamiti niścitya pūrṇatā || 35||"

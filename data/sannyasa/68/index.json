@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 68
+    },
     "number": 68,
     "text": "नैव सव्यापसव्येन भिक्षाकाले विशेद्गृहान् ।\nनातिक्रामेद्गृहं मोहाद्यत्र दोषो न विद्यते ॥ ६३॥",
     "iast": "naiva savyāpasavyena bhikṣākāle viśedgṛhān |\nnātikrāmedgṛhaṃ mohādyatra doṣo na vidyate || 63||"

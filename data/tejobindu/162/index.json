@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 162
+    },
     "number": 162,
     "text": "अहं ब्रह्मास्मि मन्त्रोऽयं देहदोषं विनाशयेत् ।\nअहं ब्रह्मास्मि मन्त्रोऽयं जन्मपापं विनाशयेत् ॥ ६१ ॥",
     "iast": "ahaṃ brahmāsmi mantro'yaṃ dehadoṣaṃ vināśayet |\nahaṃ brahmāsmi mantro'yaṃ janmapāpaṃ vināśayet || 61 ||"

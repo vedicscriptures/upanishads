@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "षडङ्गं पूर्ववद्विद्यान्मन्त्रार्णैर्मनुनास्त्रकम् ।\nमध्ये वनं कल्पतरोर्मूले पुष्पलतासने ॥ १२॥",
     "iast": "ṣaḍaṅgaṃ pūrvavadvidyānmantrārṇairmanunāstrakam |\nmadhye vanaṃ kalpatarormūle puṣpalatāsane || 12||"

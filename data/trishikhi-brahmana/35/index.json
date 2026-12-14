@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "शिखा ज्ञानमयी वृत्तिर्यमाद्यष्टाङ्गसाधनैः । ज्ञानयोगः कर्मयोग इति योगो द्विधा मतः ॥ २३॥",
     "iast": "śikhā jñānamayī vṛttiryamādyaṣṭāṅgasādhanaiḥ | jñānayogaḥ karmayoga iti yogo dvidhā mataḥ || 23||"

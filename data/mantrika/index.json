@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mantrika",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "mantrika",
     "title": "Mantrika Upanishad",
     "name": "मान्त्रिकोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 64
+    },
     "number": 64,
     "text": "नाभिनन्दति नैष्कर्म्यं न कर्मस्वनुषज्जते ।\nसुसमो यः परित्यागी सोऽसंसक्त इति स्मृतः ॥ 5॥",
     "iast": "nābhinandati naiṣkarmyaṃ na karmasvanuṣajjate |\nsusamo yaḥ parityāgī so'saṃsakta iti smṛtaḥ || 5||"

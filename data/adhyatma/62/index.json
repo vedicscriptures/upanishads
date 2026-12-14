@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 62
+    },
     "number": 62,
     "text": "परिपूर्णमनाद्यन्तमप्रमेयमविक्रियम् ।\nसद्घनं चिद्घनं नित्यमानन्दघनमव्ययम् ॥ ६२ ॥",
     "iast": "paripūrṇamanādyantamaprameyamavikriyam |\nsadghanaṃ cidghanaṃ nityamānandaghanamavyayam || 62 ||"

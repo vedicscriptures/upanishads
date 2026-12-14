@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 290
+    },
     "number": 290,
     "text": "दिक्कालाद्यनवच्छिन्नं स्वच्छं नित्योदितं ततम् ।\nसर्वार्थमयमेकार्थं चिन्मात्रममलं भव ॥ 66॥",
     "iast": "dikkālādyanavacchinnaṃ svacchaṃ nityoditaṃ tatam |\nsarvārthamayamekārthaṃ cinmātramamalaṃ bhava || 66||"

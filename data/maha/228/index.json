@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 228
+    },
     "number": 228,
     "text": "मनोव्याधेश्चिकित्सार्थमुपायं कथयामि ते ।\nयद्यत्स्वाभिमतं वस्तु तत्त्यजन्मोक्षमश्नुते ॥ ८८॥",
     "iast": "manovyādheścikitsārthamupāyaṃ kathayāmi te |\nyadyatsvābhimataṃ vastu tattyajanmokṣamaśnute || 88||"

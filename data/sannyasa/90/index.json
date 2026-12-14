@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 90
+    },
     "number": 90,
     "text": "अनुग्रहं परिप्रश्नं वृथाजल्पोऽन्य उच्यते ।\nएकान्नं मदमात्सर्यं गन्धपुष्पविभूषणम् ॥ ८५॥",
     "iast": "anugrahaṃ paripraśnaṃ vṛthājalpo'nya ucyate |\nekānnaṃ madamātsaryaṃ gandhapuṣpavibhūṣaṇam || 85||"

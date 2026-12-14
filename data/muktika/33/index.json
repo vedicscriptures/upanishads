@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "ईशकेनकठप्रश्नमुण्डमाण्डूक्यतित्तिरिः ।\nऐतरेयं च छान्दोग्यं बृहदारण्यकं तथा ॥ १.३०॥",
     "iast": "īśakenakaṭhapraśnamuṇḍamāṇḍūkyatittiriḥ |\naitareyaṃ ca chāndogyaṃ bṛhadāraṇyakaṃ tathā || 1.30||"

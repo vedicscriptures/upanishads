@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 70
+    },
     "number": 70,
     "text": "अशुभाच्चालितं याति शुभं तस्मादपीतरत् ।\nपौरुषेण प्रयत्नेन लालयेच्चित्तबालकम् ॥७॥",
     "iast": "aśubhāccālitaṃ yāti śubhaṃ tasmādapītarat |\npauruṣeṇa prayatnena lālayeccittabālakam ||7||"

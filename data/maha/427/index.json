@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 427
+    },
     "number": 427,
     "text": "अथेत्थंभूततन्मात्रवेष्टितं तनुतां जहत् ।\nवपुर्वह्निकणाकारं स्फुरितं व्योम्नि पश्यति ॥ १५२॥",
     "iast": "athetthaṃbhūtatanmātraveṣṭitaṃ tanutāṃ jahat |\nvapurvahnikaṇākāraṃ sphuritaṃ vyomni paśyati || 152||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "बहिःसूत्रं त्यजेद्विद्वान्योगमुत्तममास्थितः ।\nब्रह्मभावमिदं सूत्रं धारयेद्यः सचेतनः ।\nधारणात्तस्य सूत्रस्य नोच्छिष्टो नाशुचिर्भवेत् ॥ ३.८०॥",
     "iast": "bahiḥsūtraṃ tyajedvidvānyogamuttamamāsthitaḥ |\nbrahmabhāvamidaṃ sūtraṃ dhārayedyaḥ sacetanaḥ |\ndhāraṇāttasya sūtrasya nocchiṣṭo nāśucirbhavet || 3.80||"

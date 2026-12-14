@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "नात्यर्थं सुखदुःखाभ्यां शरीरमुपतायेत् ।\nस्तूयमानो न तुषेत निन्दितो न शपेत्परान् ॥ ४॥",
     "iast": "nātyarthaṃ sukhaduḥkhābhyāṃ śarīramupatāyet |\nstūyamāno na tuṣeta nindito na śapetparān || 4||"

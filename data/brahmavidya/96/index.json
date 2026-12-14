@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 96
+    },
     "number": 96,
     "text": "चिदानन्दोऽस्म्यहं चेता चिद्घनश्चिन्मयोऽस्म्यहम्  । ज्योतिर्मयोऽस्म्यहं ज्यायाञ्ज्योतिषां ज्योतिरस्म्यहम्  ॥ ९५ ॥",
     "iast": "cidānando'smyahaṃ cetā cidghanaścinmayo'smyaham  | jyotirmayo'smyahaṃ jyāyāñjyotiṣāṃ jyotirasmyaham  || 95 ||"

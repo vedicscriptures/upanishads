@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 210
+    },
     "number": 210,
     "text": "ब्रह्मभूतः प्रशान्तात्मा ब्रह्मानन्दमयः सुखी ।\nस्वच्छरूपो महामौनी वैदेही मुक्त एव सः ॥ ३३ ॥",
     "iast": "brahmabhūtaḥ praśāntātmā brahmānandamayaḥ sukhī |\nsvaccharūpo mahāmaunī vaidehī mukta eva saḥ || 33 ||"

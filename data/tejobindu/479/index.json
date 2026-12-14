@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 479
+    },
     "number": 479,
     "text": "॥ इति तेजोबिन्दूपनिषत्समाप्ता ॥",
     "iast": "|| iti tejobindūpaniṣatsamāptā ||"

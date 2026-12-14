@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 241
+    },
     "number": 241,
     "text": "वासनायास्तथा वह्नेरृणव्याधिद्विषामपि ।\nस्नेहवैरविषाण च शेषः स्वल्पोऽपि बाधते ॥ 17॥",
     "iast": "vāsanāyāstathā vahnerṛṇavyādhidviṣāmapi |\nsnehavairaviṣāṇa ca śeṣaḥ svalpo'pi bādhate || 17||"

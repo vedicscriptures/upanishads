@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "अथातो रहस्योपनिषदं व्याख्यास्यामः ॥ १ ॥",
     "iast": "athāto rahasyopaniṣadaṃ vyākhyāsyāmaḥ || 1 ||"

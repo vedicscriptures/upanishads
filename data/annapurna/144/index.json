@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 144
+    },
     "number": 144,
     "text": "आपत्कार्पण्यमुत्साहो मदो मान्द्यं महोत्सवः ।\nयं नयन्ति न वैरूप्यं तस्य नष्टं मनो विदुः ॥ 13॥",
     "iast": "āpatkārpaṇyamutsāho mado māndyaṃ mahotsavaḥ |\nyaṃ nayanti na vairūpyaṃ tasya naṣṭaṃ mano viduḥ || 13||"

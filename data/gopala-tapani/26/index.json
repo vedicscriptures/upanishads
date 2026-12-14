@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "एतस्यैव यजनेन चन्द्रध्वजो गतमोहमात्मानं वेदयति ।\nओङ्कारालिकं मनुमावर्तयेत् । सङ्गरहितोभ्यानयत् । तद्विष्णोः\nपरमं पदं सदा पश्यन्ति सूरयः । दिवीव चक्शुराततम् ।\nतस्मादेनं नित्यमावर्तवेन्नित्यमावर्तयेदिति । ॥४॥",
     "iast": "etasyaiva yajanena candradhvajo gatamohamātmānaṃ vedayati |\noṅkārālikaṃ manumāvartayet | saṅgarahitobhyānayat | tadviṣṇoḥ\nparamaṃ padaṃ sadā paśyanti sūrayaḥ | divīva cakśurātatam |\ntasmādenaṃ nityamāvartavennityamāvartayediti | ||4||"

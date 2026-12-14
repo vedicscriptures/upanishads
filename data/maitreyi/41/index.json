@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "यदा मनसि वैराग्यं जातं सर्वेषु वस्तुषु ।\nतदैव संन्यसेद्विद्वानन्यथा पतितो भवेत् ॥ १९ ॥",
     "iast": "yadā manasi vairāgyaṃ jātaṃ sarveṣu vastuṣu |\ntadaiva saṃnyasedvidvānanyathā patito bhavet || 19 ||"

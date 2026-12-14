@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "मूढ इति च कर्तृत्वाद्यहङ्कारभावारूढो मूढः ॥ ३३ ॥",
     "iast": "mūḍha iti ca kartṛtvādyahaṅkārabhāvārūḍho mūḍhaḥ || 33 ||"

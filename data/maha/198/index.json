@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 198
+    },
     "number": 198,
     "text": "चित्ताकाशं चिदाकाशमाकाशं च तृतीयकम् ।\nद्वाभ्यां शून्यतरं विद्धि चिदाकाशं महामुने ॥ ५८॥",
     "iast": "cittākāśaṃ cidākāśamākāśaṃ ca tṛtīyakam |\ndvābhyāṃ śūnyataraṃ viddhi cidākāśaṃ mahāmune || 58||"

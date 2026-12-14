@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 186
+    },
     "number": 186,
     "text": "मन्त्रमित्युच्यते ब्रह्मन्मदधिष्ठानतोऽपि वा ।\nमूलत्वात्सर्वमन्त्राणां मूलाधारात्समुद्भवात् ॥ ८॥",
     "iast": "mantramityucyate brahmanmadadhiṣṭhānato'pi vā |\nmūlatvātsarvamantrāṇāṃ mūlādhārātsamudbhavāt || 8||"

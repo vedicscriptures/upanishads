@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "तल्लक्ष्यं नासाग्रम् ।\nयदा तालुमूले गाढतमो दृश्यते ।\nतदभ्यासादखण्डमण्डलाकार-ज्योतिर्दृश्यते ।\nतदेव सच्चिदानन्दं ब्रह्म भवति ॥७॥",
     "iast": "tallakṣyaṃ nāsāgram |\nyadā tālumūle gāḍhatamo dṛśyate |\ntadabhyāsādakhaṇḍamaṇḍalākāra-jyotirdṛśyate |\ntadeva saccidānandaṃ brahma bhavati ||7||"

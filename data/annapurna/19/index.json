@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "तथेत्याह ऋभुः प्रीतस्तत्त्वज्ञां वदामि ते ।\nमहाकर्ता महाभोक्ता महात्यागी भवानघ ।\nस्वस्वरूपानुसन्धानमेवं कृत्वा सुखी भव ॥ 18॥",
     "iast": "tathetyāha ṛbhuḥ prītastattvajñāṃ vadāmi te |\nmahākartā mahābhoktā mahātyāgī bhavānagha |\nsvasvarūpānusandhānamevaṃ kṛtvā sukhī bhava || 18||"

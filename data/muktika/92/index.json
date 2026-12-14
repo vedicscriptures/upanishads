@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 92
+    },
     "number": 92,
     "text": "अवासनत्वात्सततं यदा न मनुते मनः ।\nअमनस्ता तदोदेति परमोपशमप्रदा ॥ २९॥",
     "iast": "avāsanatvātsatataṃ yadā na manute manaḥ |\namanastā tadodeti paramopaśamapradā || 29||"

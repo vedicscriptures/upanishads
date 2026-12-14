@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 361
+    },
     "number": 361,
     "text": "अनेकयज्ञदानानि व्रतानि नियमास्तथा ।\nसुषुम्नाध्यानलेशस्य कलां नार्हन्ति षोडशीम् ॥ ४६॥",
     "iast": "anekayajñadānāni vratāni niyamāstathā |\nsuṣumnādhyānaleśasya kalāṃ nārhanti ṣoḍaśīm || 46||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "mandala-brahmana",
     "title": "Mandala Brahmana Upanishad",
     "name": "मण्डलब्राह्मणोपनिषत्",

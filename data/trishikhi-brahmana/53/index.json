@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 53
+    },
     "number": 53,
     "text": "पद्मासनं सुसंस्थाप्य जानूर्वोरन्तरे करौ । निवेश्य भूमावातिष्ठेद्व्योमस्थः कुक्कुटासनः ॥ ४१॥",
     "iast": "padmāsanaṃ susaṃsthāpya jānūrvorantare karau | niveśya bhūmāvātiṣṭhedvyomasthaḥ kukkuṭāsanaḥ || 41||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 108
+    },
     "number": 108,
     "text": "वासनासंपरित्यागः प्राणस्पन्दनिरोधनम् ।\nएतास्ता युक्तयः पुष्टाः सन्ति चित्तजये किल ॥ ४५॥",
     "iast": "vāsanāsaṃparityāgaḥ prāṇaspandanirodhanam |\netāstā yuktayaḥ puṣṭāḥ santi cittajaye kila || 45||"

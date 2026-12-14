@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 114
+    },
     "number": 114,
     "text": "आनन्दरूपोऽहमखण्डबोधः\nपरात्परोऽहं घनचित्प्रकाशः ।\nमेघा यथा व्योम न च स्पृशन्ति\nसंसारदुःखानि न मां स्पृशन्ति ॥ ३॥",
     "iast": "ānandarūpo'hamakhaṇḍabodhaḥ\nparātparo'haṃ ghanacitprakāśaḥ |\nmeghā yathā vyoma na ca spṛśanti\nsaṃsāraduḥkhāni na māṃ spṛśanti || 3||"

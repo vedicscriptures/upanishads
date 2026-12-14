@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "नमः पापप्रणाशाय गोवर्धनधराय च ।\nपूतनाजीवितान्ताय तृणावर्तासुहारिणे ॥ ८॥",
     "iast": "namaḥ pāpapraṇāśāya govardhanadharāya ca |\npūtanājīvitāntāya tṛṇāvartāsuhāriṇe || 8||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "हरिः ॐ ॥\nहृदयं कुण्डली भस्मरुद्राक्षगणदर्शनम् ।\nतारसारं महावाक्यं पञ्चब्रह्माग्निहोत्रकम् ॥ १॥",
     "iast": "hariḥ oṃ ||\nhṛdayaṃ kuṇḍalī bhasmarudrākṣagaṇadarśanam |\ntārasāraṃ mahāvākyaṃ pañcabrahmāgnihotrakam || 1||"

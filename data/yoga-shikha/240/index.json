@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 240
+    },
     "number": 240,
     "text": "यद्वन्मृदि घटभ्रान्तिः शुक्तौ हि रजतस्थितिः ।\nतद्वद्ब्रह्मणि जीवत्वं वीक्षमाणे विनश्यति ॥ १३॥",
     "iast": "yadvanmṛdi ghaṭabhrāntiḥ śuktau hi rajatasthitiḥ |\ntadvadbrahmaṇi jīvatvaṃ vīkṣamāṇe vinaśyati || 13||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "स्वयमेव मया पूर्वमभिज्ञातं विशेषतः ।\nएतदेव हि पृष्टेन पित्रा मे समुदाहृतम् ॥ ३२॥",
     "iast": "svayameva mayā pūrvamabhijñātaṃ viśeṣataḥ |\netadeva hi pṛṣṭena pitrā me samudāhṛtam || 32||"

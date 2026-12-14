@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 237
+    },
     "number": 237,
     "text": "ब्रह्मानन्दरसारूढो ब्रह्मानन्दैकचिद्धनः ।\nब्रह्मानन्दरसोद्बाहो ब्रह्मानन्दरसम्भरः ॥ ६० ॥",
     "iast": "brahmānandarasārūḍho brahmānandaikaciddhanaḥ |\nbrahmānandarasodbāho brahmānandarasambharaḥ || 60 ||"

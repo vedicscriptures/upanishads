@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 115
+    },
     "number": 115,
     "text": "संबद्धासनमेढ्रमङ्घ्रियुगलं कर्णाक्षिनासापुट द्वाराद्यङ्गुलिभिर्नियम्य पवनं वक्त्रेण वा पूरितम् ।\nबध्वा वक्षसि बह्वयानसहितं मूर्ध्नि स्थिरं धारयेदेवं याति विशेषतत्त्वसमतां योगीश्वरास्तन्मनाः ॥ ११४॥",
     "iast": "saṃbaddhāsanameḍhramaṅghriyugalaṃ karṇākṣināsāpuṭa dvārādyaṅgulibhirniyamya pavanaṃ vaktreṇa vā pūritam |\nbadhvā vakṣasi bahvayānasahitaṃ mūrdhni sthiraṃ dhārayedevaṃ yāti viśeṣatattvasamatāṃ yogīśvarāstanmanāḥ || 114||"

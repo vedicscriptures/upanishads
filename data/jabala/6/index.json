@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "jabala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "अथ ह जनको वैदेहो याज्ञवल्क्यमुपसमेत्योवाच भगवन्संन्यासं ब्रूहीति । स होवाच याज्ञवल्क्यः । ब्रह्मचर्यं समाप्य गृही भवेत् । गृही भूत्वा वनी भवेत् । वनी भूत्वा प्रव्रजेत् । यदि वेतरथा ब्रह्मचर्यादेव प्रव्रजेद्गृहाद्वा वनाद्वा । अथ पुनरव्रती वा व्रती वा स्नातको वाऽस्नातको वा उत्सन्नाग्निरनग्निको वा यदहरेव विरजेत्तदहरेव प्रव्रजेत् ॥ ५ ॥",
     "iast": "atha ha janako vaideho yājñavalkyamupasametyovāca bhagavansaṃnyāsaṃ brūhīti | sa hovāca yājñavalkyaḥ | brahmacaryaṃ samāpya gṛhī bhavet | gṛhī bhūtvā vanī bhavet | vanī bhūtvā pravrajet | yadi vetarathā brahmacaryādeva pravrajedgṛhādvā vanādvā | atha punaravratī vā vratī vā snātako vā'snātako vā utsannāgniranagniko vā yadahareva virajettadahareva pravrajet || 5 ||"

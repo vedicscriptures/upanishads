@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 82
+    },
     "number": 82,
     "text": "देवता वीररामोऽसौ बीजाद्याः पूर्ववन्मताः ।\nमूलमन्त्रविभागेन न्यासान्कृत्वा विचक्षणः ॥ ७१॥",
     "iast": "devatā vīrarāmo'sau bījādyāḥ pūrvavanmatāḥ |\nmūlamantravibhāgena nyāsānkṛtvā vicakṣaṇaḥ || 71||"

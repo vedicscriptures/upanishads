@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paramahamsa-parivrajaka",
+        "veda": "Atharvaveda"
+    },
     "id": "paramahamsa-parivrajaka",
     "title": "Paramahamsa Parivrajaka Upanishad",
     "name": "परमहंसपरिव्राजकोपनिषत्",

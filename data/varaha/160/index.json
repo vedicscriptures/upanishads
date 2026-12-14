@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 160
+    },
     "number": 160,
     "text": "यत्र नासन्न सद्रूपो नाहं नाप्यनहंकृतिः ।\nकेवलं क्षीणमनन आस्तेऽद्वैतेऽतिनिर्भयः ॥ १७॥",
     "iast": "yatra nāsanna sadrūpo nāhaṃ nāpyanahaṃkṛtiḥ |\nkevalaṃ kṣīṇamanana āste'dvaite'tinirbhayaḥ || 17||"

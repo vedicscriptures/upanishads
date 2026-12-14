@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 321
+    },
     "number": 321,
     "text": "सत्योऽसि सिद्धोऽसि सनातनोऽसि मुक्तोऽसि मोक्षोऽसि मुदामृतोऽसि ।\nदेवोऽसि शान्तोऽसि निरामयोऽसि ब्रह्मासि पूर्णोऽसि परात्परोऽसि ॥ ६१ ॥",
     "iast": "satyo'si siddho'si sanātano'si mukto'si mokṣo'si mudāmṛto'si |\ndevo'si śānto'si nirāmayo'si brahmāsi pūrṇo'si parātparo'si || 61 ||"

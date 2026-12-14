@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 100
+    },
     "number": 100,
     "text": "शास्त्रं विनापि संबोद्धुं गुरवोऽपि न शक्नयुः ।\nतस्मात्सुदुर्लभतरं लभ्यं शास्त्रमिदं मुने ॥ १०॥",
     "iast": "śāstraṃ vināpi saṃboddhuṃ guravo'pi na śaknayuḥ |\ntasmātsudurlabhataraṃ labhyaṃ śāstramidaṃ mune || 10||"

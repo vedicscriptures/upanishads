@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ganapati",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "एकदन्तं चतुर्हस्तं पाशमङ्कुशधारिणम् । रदं च वरदं\nहस्तैर्बिभ्राणं मूषकध्वजम् । रक्तं लम्बोदरं शूर्पकर्णकं\nरक्तवाससम् । रक्तगन्धानुलिप्ताङ्गं रक्तपुष्पैः सुपूजितम् ।\nभक्तानुकम्पिनं देवं जगत्कारणमच्युतम् । आविर्भूतं च\nसृष्ट्यादौ प्रकृतेः पुरुषात्परम् । एवं ध्यायति यो नित्यं स\nयोगी योगिनां वरः ॥ ९॥",
     "iast": "ekadantaṃ caturhastaṃ pāśamaṅkuśadhāriṇam | radaṃ ca varadaṃ\nhastairbibhrāṇaṃ mūṣakadhvajam | raktaṃ lambodaraṃ śūrpakarṇakaṃ\nraktavāsasam | raktagandhānuliptāṅgaṃ raktapuṣpaiḥ supūjitam |\nbhaktānukampinaṃ devaṃ jagatkāraṇamacyutam | āvirbhūtaṃ ca\nsṛṣṭyādau prakṛteḥ puruṣātparam | evaṃ dhyāyati yo nityaṃ sa\nyogī yogināṃ varaḥ || 9||"

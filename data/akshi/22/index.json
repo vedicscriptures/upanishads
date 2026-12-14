@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "द्विप्रकारसंसर्गं तस्य भेदमिमं श्रुणु ।\nद्विविधोऽयमसंसर्गः सामान्यः श्रेष्ठ एव च ॥ 20॥",
     "iast": "dviprakārasaṃsargaṃ tasya bhedamimaṃ śruṇu |\ndvividho'yamasaṃsargaḥ sāmānyaḥ śreṣṭha eva ca || 20||"

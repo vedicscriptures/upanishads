@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 132
+    },
     "number": 132,
     "text": "वासुदेवः शुद्धमुक्ताफलवर्णोऽभवत्क्षणात् ।\nतदाप्रभृति शुक्लाभो वासुदेवः प्रसन्नवान् ॥ ९॥",
     "iast": "vāsudevaḥ śuddhamuktāphalavarṇo'bhavatkṣaṇāt |\ntadāprabhṛti śuklābho vāsudevaḥ prasannavān || 9||"

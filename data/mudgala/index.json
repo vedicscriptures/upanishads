@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda"
+    },
     "id": "mudgala",
     "title": "Mudgala Upanishad",
     "name": "मुद्गलोपनिषत्",

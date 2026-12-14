@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "षष्टिं कुलान्यतीतानि षष्टिमागामिकानि च ।\nकुलान्युद्धरते प्राज्ञः संन्यस्तमिति यो वदेत् ॥ ७॥",
     "iast": "ṣaṣṭiṃ kulānyatītāni ṣaṣṭimāgāmikāni ca |\nkulānyuddharate prājñaḥ saṃnyastamiti yo vadet || 7||"

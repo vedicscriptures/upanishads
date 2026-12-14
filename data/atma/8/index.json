@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "न देशं नापि कालं वा न शुद्धिं वाप्यपेक्षते ।\nदेवदत्तोऽहमित्येतद्विज्ञानं निरपेक्षकम् ॥ ७॥",
     "iast": "na deśaṃ nāpi kālaṃ vā na śuddhiṃ vāpyapekṣate |\ndevadatto'hamityetadvijñānaṃ nirapekṣakam || 7||"

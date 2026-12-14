@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "पुरुषो नारायणो भूतं भव्यं भविष्यच्चासीत् ।\nस एष सर्वेषा मोक्षदस्चासीत् ।\nस च सर्वस्मान्महिम्नो ज्यायान् ।\nतस्मान्न कोऽपि ज्यायान् ॥३॥",
     "iast": "puruṣo nārāyaṇo bhūtaṃ bhavyaṃ bhaviṣyaccāsīt |\nsa eṣa sarveṣā mokṣadascāsīt |\nsa ca sarvasmānmahimno jyāyān |\ntasmānna ko'pi jyāyān ||3||"

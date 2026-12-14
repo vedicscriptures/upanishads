@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 203
+    },
     "number": 203,
     "text": "अन्तःसङ्गपरित्यागी लोके विहर नारद ।\nनाराजके जनपदे चरत्येकचरो मुनिः ॥ ३७॥",
     "iast": "antaḥsaṅgaparityāgī loke vihara nārada |\nnārājake janapade caratyekacaro muniḥ || 37||"

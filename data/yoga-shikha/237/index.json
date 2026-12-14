@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 237
+    },
     "number": 237,
     "text": "अनुभूतोऽप्ययं लोको व्यवहारक्षमोऽपि सन् ।\nअसद्रूपो यथा स्वप्न उत्तरक्षणबाधितः ॥ ४.१०॥",
     "iast": "anubhūto'pyayaṃ loko vyavahārakṣamo'pi san |\nasadrūpo yathā svapna uttarakṣaṇabādhitaḥ || 4.10||"

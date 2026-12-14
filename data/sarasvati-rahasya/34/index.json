@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "प्रकृतित्वं ततः सृष्टं सत्त्वादिगुणसाम्यतः ।\nसत्यमाभाति चिच्छाया दर्पणे प्रतिबिम्बवत् ॥ १२ ॥",
     "iast": "prakṛtitvaṃ tataḥ sṛṣṭaṃ sattvādiguṇasāmyataḥ |\nsatyamābhāti cicchāyā darpaṇe pratibimbavat || 12 ||"

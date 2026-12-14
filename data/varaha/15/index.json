@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "एतेऽरिषड्वा विश्वश्च तैजसः प्राज्ञ एव च ।\nजीवत्रयं सत्त्वरजस्तमांसि च गुणत्रयम् ॥ ११॥",
     "iast": "ete'riṣaḍvā viśvaśca taijasaḥ prājña eva ca |\njīvatrayaṃ sattvarajastamāṃsi ca guṇatrayam || 11||"

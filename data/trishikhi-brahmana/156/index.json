@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 156
+    },
     "number": 156,
     "text": "प्रद्युम्नमग्नौ वाय्वंशे संकर्षणमतः परम् । व्योमांशे परमात्मानं वासुदेवं सदा स्मरेत् ॥ १४४॥",
     "iast": "pradyumnamagnau vāyvaṃśe saṃkarṣaṇamataḥ param | vyomāṃśe paramātmānaṃ vāsudevaṃ sadā smaret || 144||"

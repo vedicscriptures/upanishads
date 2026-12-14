@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda"
+    },
     "id": "bhavana",
     "title": "Bhavana Upanishad",
     "name": "भावोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 244
+    },
     "number": 244,
     "text": "सर्वासर्वस्वरूपात्मा सर्वासर्वविवर्जितः ।\nमोदप्रमोदरूपात्मा मोदादिविनिवर्जितः ॥ ६७ ॥",
     "iast": "sarvāsarvasvarūpātmā sarvāsarvavivarjitaḥ |\nmodapramodarūpātmā modādivinivarjitaḥ || 67 ||"

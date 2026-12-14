@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 168
+    },
     "number": 168,
     "text": "यस्य नाहंकृतो भावो बुद्धिर्यस्य न लिप्यते ।\nकुर्वतोऽकुर्वतो वापि स जीवन्मुक्त उच्यते ॥ २५॥",
     "iast": "yasya nāhaṃkṛto bhāvo buddhiryasya na lipyate |\nkurvato'kurvato vāpi sa jīvanmukta ucyate || 25||"

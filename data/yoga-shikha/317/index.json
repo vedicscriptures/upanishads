@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 317
+    },
     "number": 317,
     "text": "उपासनाप्रकारं ते रहस्यं श्रुतिसारकम् ।\nहिरण्यगर्भ वक्ष्यामि श्रुत्वा सम्यगुपासय ॥ २॥",
     "iast": "upāsanāprakāraṃ te rahasyaṃ śrutisārakam |\nhiraṇyagarbha vakṣyāmi śrutvā samyagupāsaya || 2||"

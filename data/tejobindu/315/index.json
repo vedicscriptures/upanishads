@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 315
+    },
     "number": 315,
     "text": "दृश्यते जगति यद्यद्यद्यज्जगति वीक्ष्यते ।\nवर्तते जगति यद्यत्सर्वं मिथ्येति निश्चिनु ॥ ५५ ॥",
     "iast": "dṛśyate jagati yadyadyadyajjagati vīkṣyate |\nvartate jagati yadyatsarvaṃ mithyeti niścinu || 55 ||"

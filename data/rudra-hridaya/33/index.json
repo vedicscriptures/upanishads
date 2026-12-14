@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "नित्यं विभुं सर्वगतं सुसूक्ष्मं च तदव्ययम् ।\nतद्भूतयोनिं पश्यन्ति धीरा आत्मानमात्मनि ॥ ३२॥",
     "iast": "nityaṃ vibhuṃ sarvagataṃ susūkṣmaṃ ca tadavyayam |\ntadbhūtayoniṃ paśyanti dhīrā ātmānamātmani || 32||"

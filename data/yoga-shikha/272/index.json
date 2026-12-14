@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 272
+    },
     "number": 272,
     "text": "विलंबिनीति या नाडी व्यक्ता नाभौ प्रतिष्ठिता ।\nतत्र नाड्यः समुत्पन्नस्तिर्यगूर्ध्वमधोमुखाः ॥ ५.२०॥",
     "iast": "vilaṃbinīti yā nāḍī vyaktā nābhau pratiṣṭhitā |\ntatra nāḍyaḥ samutpannastiryagūrdhvamadhomukhāḥ || 5.20||"

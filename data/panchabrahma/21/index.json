@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "आदावन्ते च मध्ये च भाससे नान्यहेतुना ।\nमायया मोहिताः शम्भोर्महादेवं जगद्गुरुम् ॥ १८॥",
     "iast": "ādāvante ca madhye ca bhāsase nānyahetunā |\nmāyayā mohitāḥ śambhormahādevaṃ jagadgurum || 18||"

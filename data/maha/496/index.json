@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 496
+    },
     "number": 496,
     "text": "तिष्ठन्गच्छन्त्स्वपञ्जाग्रन्निवसन्नुत्पतन्पतन् ।\nअसदेवेदमित्यन्तं निश्चित्यास्तां परित्यज ॥ ३४॥",
     "iast": "tiṣṭhangacchantsvapañjāgrannivasannutpatanpatan |\nasadevedamityantaṃ niścityāstāṃ parityaja || 34||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "दुःखमिति अनात्मरूपो विषयसङ्कल्प एव दुःखम् ॥ १६ ॥",
     "iast": "duḥkhamiti anātmarūpo viṣayasaṅkalpa eva duḥkham || 16 ||"

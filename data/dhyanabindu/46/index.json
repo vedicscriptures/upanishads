@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "चतुरस्रमुपर्यग्नेरधो मेढ्रात्प्रतिष्ठितम् ।\nस्वशब्देन भवेत्प्राणः स्वाधिष्ठानं तदाश्रयम् ॥ ४७ ॥",
     "iast": "caturasramuparyagneradho meḍhrātpratiṣṭhitam |\nsvaśabdena bhavetprāṇaḥ svādhiṣṭhānaṃ tadāśrayam || 47 ||"

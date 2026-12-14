@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shvetashvatara",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "shvetashvatara",
     "title": "Shvetashvatara Upanishad",
     "name": "श्वेताश्वतरोपनिषत्",

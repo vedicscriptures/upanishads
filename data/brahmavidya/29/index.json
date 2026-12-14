@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "तत्कुर्यादविचारेण शिष्यः सन्तोषसंयुतः । हंसविद्यामिमां लब्ध्वा गुरुशुश्रूषया नरः ॥ २८॥ .",
     "iast": "tatkuryādavicāreṇa śiṣyaḥ santoṣasaṃyutaḥ | haṃsavidyāmimāṃ labdhvā guruśuśrūṣayā naraḥ || 28|| ."

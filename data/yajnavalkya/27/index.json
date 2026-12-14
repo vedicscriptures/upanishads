@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "यूनश्च परदारादि दारिद्र्यं च कुटुम्बिनः ।\nपुत्रदुःखस्य नास्त्यन्तो धनी चेन्म्रियते तदा ॥ २६ ॥",
     "iast": "yūnaśca paradārādi dāridryaṃ ca kuṭumbinaḥ |\nputraduḥkhasya nāstyanto dhanī cenmriyate tadā || 26 ||"

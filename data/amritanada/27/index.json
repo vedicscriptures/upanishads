@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "येनासौ पश्यते मार्गं प्राणस्तेन हि गच्छति ।\nअतस्तमभ्यसेन्नित्यं सन्मार्गगमनाय वै ॥ २६ ॥",
     "iast": "yenāsau paśyate mārgaṃ prāṇastena hi gacchati |\natastamabhyasennityaṃ sanmārgagamanāya vai || 26 ||"

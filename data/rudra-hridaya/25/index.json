@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "सर्वदेवात्मकं रुद्रं नमस्कुर्यात्पृथक्पृथक् ।\nएभिर्मन्त्रपदैरेव नमस्यामीशपार्वती ॥ २४॥",
     "iast": "sarvadevātmakaṃ rudraṃ namaskuryātpṛthakpṛthak |\nebhirmantrapadaireva namasyāmīśapārvatī || 24||"

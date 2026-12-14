@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 115
+    },
     "number": 115,
     "text": "रुद्राग्नेर्यत्परं वीर्यं तद्भस्म परिकीर्तितम् ।\nतस्मात्सर्वेषु कालेषु वीर्यवान्भस्मसंयुतः ॥ १७॥",
     "iast": "rudrāgneryatparaṃ vīryaṃ tadbhasma parikīrtitam |\ntasmātsarveṣu kāleṣu vīryavānbhasmasaṃyutaḥ || 17||"

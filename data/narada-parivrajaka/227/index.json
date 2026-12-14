@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 227
+    },
     "number": 227,
     "text": "ते ध्यानयोगानुगता अपश्यन्\nदेवात्मशक्तिं स्वगुणैर्निगूढाम् ।\nयः कारणानि निखिलानि तानि\nकालात्मयुक्तान्यधितिष्ठत्येकः ॥ २॥",
     "iast": "te dhyānayogānugatā apaśyan\ndevātmaśaktiṃ svaguṇairnigūḍhām |\nyaḥ kāraṇāni nikhilāni tāni\nkālātmayuktānyadhitiṣṭhatyekaḥ || 2||"

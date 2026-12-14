@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "द्रव्यार्थमन्नवस्त्रार्थं यः प्रतिष्ठार्थमेव वा ।\nसंन्यसेदुभयभ्रष्टः स मुक्तिं नाप्तुमर्हति ॥ २० ॥",
     "iast": "dravyārthamannavastrārthaṃ yaḥ pratiṣṭhārthameva vā |\nsaṃnyasedubhayabhraṣṭaḥ sa muktiṃ nāptumarhati || 20 ||"

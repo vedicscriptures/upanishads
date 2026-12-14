@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "रामोऽहमनिरुद्धोऽहमात्मानं चार्चयेद्बुधः ।\nमयोक्तेन स धर्मेण निष्कामेन विभागशः ॥ ६॥",
     "iast": "rāmo'hamaniruddho'hamātmānaṃ cārcayedbudhaḥ |\nmayoktena sa dharmeṇa niṣkāmena vibhāgaśaḥ || 6||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda"
+    },
     "id": "rudraksha-jabala",
     "title": "Rudraksha Jabala Upanishad",
     "name": "रुद्राक्षजाबालोपनिषत्",

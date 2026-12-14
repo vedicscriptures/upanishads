@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 182
+    },
     "number": 182,
     "text": "विरज्य सर्वभूतेभ्य आविरिञ्चिपदादपि ।\nघृणां विपाठ्य सर्वस्मिन्पुत्रमित्रादिकेष्वपि ॥ १६॥",
     "iast": "virajya sarvabhūtebhya āviriñcipadādapi |\nghṛṇāṃ vipāṭhya sarvasminputramitrādikeṣvapi || 16||"

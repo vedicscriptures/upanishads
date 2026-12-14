@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "बद्धः सुनादगन्धेन सद्यः संत्यक्तचापलः ।\nनादग्रहणतश्चित्तमन्तरङ्गभुजङ्गमः ॥ ४३ ॥",
     "iast": "baddhaḥ sunādagandhena sadyaḥ saṃtyaktacāpalaḥ |\nnādagrahaṇataścittamantaraṅgabhujaṅgamaḥ || 43 ||"

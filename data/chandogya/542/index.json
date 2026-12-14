@@ -1,4 +1,15 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "chandogya",
+        "veda": "Samaveda",
+        "unit": "mantra",
+        "passage": 542,
+        "adhyaya": 7,
+        "khanda": 10,
+        "number_in_adhyaya": 24,
+        "number_in_khanda": 1
+    },
     "number": 542,
     "adhyaya": 7,
     "number_in_adhyaya": 24,

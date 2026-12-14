@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 97
+    },
     "number": 97,
     "text": "चिन्मात्रान्नास्ति लक्ष्यं च सर्वं चिन्मात्रमेव हि ।\nअखण्डैकरसं ब्रह्म चिन्मात्रान्न हि विद्यते ॥ ४१ ॥",
     "iast": "cinmātrānnāsti lakṣyaṃ ca sarvaṃ cinmātrameva hi |\nakhaṇḍaikarasaṃ brahma cinmātrānna hi vidyate || 41 ||"

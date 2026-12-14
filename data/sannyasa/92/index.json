@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 92
+    },
     "number": 92,
     "text": "क्रियाकर्मविवादश्च गुरुवाक्यविलङ्घनम् ।\nसंधिश्च विग्रहो यानं मञ्चकं शुक्लवस्त्रकम् ॥ ८७॥",
     "iast": "kriyākarmavivādaśca guruvākyavilaṅghanam |\nsaṃdhiśca vigraho yānaṃ mañcakaṃ śuklavastrakam || 87||"

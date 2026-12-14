@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "जन्तोर्दक्षिणकर्णे तु मत्तारं समुपादिशेत् ।\nनिर्धूताशेषपापौघो मत्सारूप्यं भजत्ययम् ॥ २१॥",
     "iast": "jantordakṣiṇakarṇe tu mattāraṃ samupādiśet |\nnirdhūtāśeṣapāpaugho matsārūpyaṃ bhajatyayam || 21||"

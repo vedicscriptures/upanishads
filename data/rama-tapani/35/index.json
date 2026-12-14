@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "हेमाभया द्विभुजया सर्वालङ्कृतया चिता ।\nश्लिष्टः कमलधारिण्या पुष्टः कोसलजात्मजः ॥ ९॥",
     "iast": "hemābhayā dvibhujayā sarvālaṅkṛtayā citā |\nśliṣṭaḥ kamaladhāriṇyā puṣṭaḥ kosalajātmajaḥ || 9||"

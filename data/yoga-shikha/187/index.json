@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 187
+    },
     "number": 187,
     "text": "मूलस्वरूपलिङ्गत्वान्मूलमन्त्र इति स्मृतः ।\nसूक्ष्मत्वात्कारणात्वाच्च लयनाद्गमनादपि ॥ ९॥",
     "iast": "mūlasvarūpaliṅgatvānmūlamantra iti smṛtaḥ |\nsūkṣmatvātkāraṇātvācca layanādgamanādapi || 9||"

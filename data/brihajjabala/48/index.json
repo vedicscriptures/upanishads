@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 48
+    },
     "number": 48,
     "text": "संयोज्य गन्धसलिलैः कपिलामूत्रकेण वा ।\nचन्द्रकुङ्कुमकाश्मीरमुशिरं चन्दनं तथा ॥ २७॥",
     "iast": "saṃyojya gandhasalilaiḥ kapilāmūtrakeṇa vā |\ncandrakuṅkumakāśmīramuśiraṃ candanaṃ tathā || 27||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 88
+    },
     "number": 88,
     "text": "नागादिवायवः पञ्चत्वगस्थ्यादिषु संस्थिताः ।\nनिःश्वासोच्छ्वासकासाश्च प्राणकर्म हि साङ्कृते ॥ ३०॥",
     "iast": "nāgādivāyavaḥ pañcatvagasthyādiṣu saṃsthitāḥ |\nniḥśvāsocchvāsakāsāśca prāṇakarma hi sāṅkṛte || 30||"

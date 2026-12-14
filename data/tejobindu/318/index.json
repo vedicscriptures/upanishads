@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 318
+    },
     "number": 318,
     "text": "यद्यत्करोषि सत्येन सर्वं मिथ्येति निश्चिनु ।\nत्वमेव परमात्मासि त्वमेव परमो गुरुः ॥ ५८ ॥",
     "iast": "yadyatkaroṣi satyena sarvaṃ mithyeti niścinu |\ntvameva paramātmāsi tvameva paramo guruḥ || 58 ||"

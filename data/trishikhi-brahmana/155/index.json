@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 155
+    },
     "number": 155,
     "text": "अनिरुद्धं हरिं योगी यतेत भवमुक्तये । अबंशे पूरयेद्योगी नारायणमुदग्रधीः ॥ १४३॥",
     "iast": "aniruddhaṃ hariṃ yogī yateta bhavamuktaye | abaṃśe pūrayedyogī nārāyaṇamudagradhīḥ || 143||"

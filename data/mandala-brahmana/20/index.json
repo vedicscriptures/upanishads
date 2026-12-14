@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "तर्जन्यग्रोन्मीलितकर्णरन्ध्रद्वये फूत्कारशब्दो जायते ।\nतत्र स्थिते मनसि चक्षुर्मध्यनीलज्योतिः पश्यति । एवं हृदयेऽपि ॥७॥",
     "iast": "tarjanyagronmīlitakarṇarandhradvaye phūtkāraśabdo jāyate |\ntatra sthite manasi cakṣurmadhyanīlajyotiḥ paśyati | evaṃ hṛdaye'pi ||7||"

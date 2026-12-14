@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "इत्येतद्ब्रह्म जानीयाद्यः स मुक्तो न संशयः ।\nपञ्चाक्षरमयं शम्भुं परब्रह्मस्वरूपिणम् ॥ २४॥",
     "iast": "ityetadbrahma jānīyādyaḥ sa mukto na saṃśayaḥ |\npañcākṣaramayaṃ śambhuṃ parabrahmasvarūpiṇam || 24||"

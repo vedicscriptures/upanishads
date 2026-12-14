@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 65
+    },
     "number": 65,
     "text": "प्राणाभ्यासस्ततः कार्यो नित्यं सत्त्वस्थया धिया ।\nसुषुम्ना लीयते चित्तं तथा वायुः प्रधावति ॥ ६२॥",
     "iast": "prāṇābhyāsastataḥ kāryo nityaṃ sattvasthayā dhiyā |\nsuṣumnā līyate cittaṃ tathā vāyuḥ pradhāvati || 62||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 197
+    },
     "number": 197,
     "text": "नाभिदेशात्समाकृष्य कुण्डल्यां तु निरोधयेत् ।\nकुण्डलीदेशतो विद्वान्मूलाधारे निरोधयेत् ॥ ७॥",
     "iast": "nābhideśātsamākṛṣya kuṇḍalyāṃ tu nirodhayet |\nkuṇḍalīdeśato vidvānmūlādhāre nirodhayet || 7||"

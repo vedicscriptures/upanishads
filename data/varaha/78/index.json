@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "ततः शुद्धश्चिदेवाहं व्योमवन्निरुपाधिकः ।\nजीवेश्वरादिरूपेण चेतनाचेतनात्मकम् ॥ ५३॥",
     "iast": "tataḥ śuddhaścidevāhaṃ vyomavannirupādhikaḥ |\njīveśvarādirūpeṇa cetanācetanātmakam || 53||"

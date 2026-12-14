@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 188
+    },
     "number": 188,
     "text": "लक्षणात्परमेशस्य लिङ्गमित्यभिधीयते ।\nसंनिधानात्समस्तेषु जन्तुष्वपि च सन्ततम् ॥ २.१०॥",
     "iast": "lakṣaṇātparameśasya liṅgamityabhidhīyate |\nsaṃnidhānātsamasteṣu jantuṣvapi ca santatam || 2.10||"

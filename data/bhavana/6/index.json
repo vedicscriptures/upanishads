@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "पुरुषा।र्थाः सागराः ॥ ५॥",
     "iast": "puruṣā|rthāḥ sāgarāḥ || 5||"

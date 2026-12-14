@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "न स्पृशामि जडाद्भिन्नो जडदोषान् प्रकाशतः । स्वल्पापि दीपकणिका बहुलं नाशयेत्तमः ॥ २८॥",
     "iast": "na spṛśāmi jaḍādbhinno jaḍadoṣān prakāśataḥ | svalpāpi dīpakaṇikā bahulaṃ nāśayettamaḥ || 28||"

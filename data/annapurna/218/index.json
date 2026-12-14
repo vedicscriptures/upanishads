@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 218
+    },
     "number": 218,
     "text": "प्राणायामदृढाध्यासैर्युक्त्या च गुरुदत्तया ।\nआसनाशनयोगेन प्राणस्पन्दो निरुध्यते ॥ 87॥",
     "iast": "prāṇāyāmadṛḍhādhyāsairyuktyā ca gurudattayā |\nāsanāśanayogena prāṇaspando nirudhyate || 87||"

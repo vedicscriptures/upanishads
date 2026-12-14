@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 85
+    },
     "number": 85,
     "text": "सार्धत्रिकोटितीर्थेषु स्नात्वा गृहमुपागतः ।\nस्वोदन्तं कथयामास ऋभुं नत्वा महायशाः ॥ २॥",
     "iast": "sārdhatrikoṭitīrtheṣu snātvā gṛhamupāgataḥ |\nsvodantaṃ kathayāmāsa ṛbhuṃ natvā mahāyaśāḥ || 2||"

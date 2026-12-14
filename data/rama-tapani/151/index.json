@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 151
+    },
     "number": 151,
     "text": "अथ तं प्रत्युवाच -\nश्रीरामस्य मनुं काश्यां जजाप वृषभध्वजः ।\nमन्वन्तरसहस्रैस्तु जपहोमार्चनादिभिः ॥ ९ ॥",
     "iast": "atha taṃ pratyuvāca -\nśrīrāmasya manuṃ kāśyāṃ jajāpa vṛṣabhadhvajaḥ |\nmanvantarasahasraistu japahomārcanādibhiḥ || 9 ||"

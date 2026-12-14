@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 193
+    },
     "number": 193,
     "text": "न मे गुरुर्न मे शिष्यो न मे हीनो न चाधिकः ।\nन मे ब्रह्म न मे विष्णुर्न मे रुद्रो न चन्द्रमाः ॥ १६ ॥",
     "iast": "na me gururna me śiṣyo na me hīno na cādhikaḥ |\nna me brahma na me viṣṇurna me rudro na candramāḥ || 16 ||"

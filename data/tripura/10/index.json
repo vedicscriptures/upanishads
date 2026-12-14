@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "षष्ठं सप्तममथ वह्निसारथिमस्या मूलत्रिक्रमा देशयन्तः ।\nकथ्यं कविं कल्पकं काममीशं तुष्टुवांसो अमृतत्वं\nभजन्ते ॥ ९॥",
     "iast": "ṣaṣṭhaṃ saptamamatha vahnisārathimasyā mūlatrikramā deśayantaḥ |\nkathyaṃ kaviṃ kalpakaṃ kāmamīśaṃ tuṣṭuvāṃso amṛtatvaṃ\nbhajante || 9||"

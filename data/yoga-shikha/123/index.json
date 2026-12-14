@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 123
+    },
     "number": 123,
     "text": "यत्रैव जातं सकलेवरं मन स्तत्रैव लीनं कुरुते स योगात् ।\nस एव मुक्तो निरहंकृतिः सुखी मूढा न जानन्ति हि पिण्डपातिनः ॥ १२३॥",
     "iast": "yatraiva jātaṃ sakalevaraṃ mana statraiva līnaṃ kurute sa yogāt |\nsa eva mukto nirahaṃkṛtiḥ sukhī mūḍhā na jānanti hi piṇḍapātinaḥ || 123||"

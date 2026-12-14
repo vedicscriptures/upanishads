@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 390
+    },
     "number": 390,
     "text": "वायुं बिन्दुं तथा चक्रं चित्तं चैव समभ्यसेत् ।\nसमाधिमेकेन समममृतं यान्ति योगिनः ॥ ७५॥",
     "iast": "vāyuṃ binduṃ tathā cakraṃ cittaṃ caiva samabhyaset |\nsamādhimekena samamamṛtaṃ yānti yoginaḥ || 75||"

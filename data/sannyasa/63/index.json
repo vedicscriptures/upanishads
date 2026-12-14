@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 63
+    },
     "number": 63,
     "text": "इत्येवं चिन्तयन्भिक्षुः स्वरूपस्थितिमञ्जसा ।\nनिर्विकल्पस्वरूपज्ञो निर्विकल्पो बभूव ह ॥ ५८॥",
     "iast": "ityevaṃ cintayanbhikṣuḥ svarūpasthitimañjasā |\nnirvikalpasvarūpajño nirvikalpo babhūva ha || 58||"

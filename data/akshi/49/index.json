@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "आदिमध्यावसानेषु दुःखं सर्वमिदं यतः ।\nतस्मात्सर्वं परित्यज्य तत्त्वनिष्ठो भवानघ ॥ 47॥",
     "iast": "ādimadhyāvasāneṣu duḥkhaṃ sarvamidaṃ yataḥ |\ntasmātsarvaṃ parityajya tattvaniṣṭho bhavānagha || 47||"

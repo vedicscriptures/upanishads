@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "षष्ठ्यामिन्द्रस्य सायुज्यं सप्तम्यां वैष्णवं पदम् ।\nअष्टम्यां व्रजते रुद्रं पशूनां च पतिं तथा ॥ १५ ॥",
     "iast": "ṣaṣṭhyāmindrasya sāyujyaṃ saptamyāṃ vaiṣṇavaṃ padam |\naṣṭamyāṃ vrajate rudraṃ paśūnāṃ ca patiṃ tathā || 15 ||"

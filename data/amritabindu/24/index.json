@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "॥ इत्यथर्ववेदेऽमृत्बिन्दूपनिषत्समाप्ता ॥",
     "iast": "|| ityatharvavede'mṛtbindūpaniṣatsamāptā ||"

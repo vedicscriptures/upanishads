@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "विश्वेश्वर नमस्तुभ्यं विश्वात्मा विश्वकर्मकृत् ।\nविश्वभुग्विश्वमायस्त्वं विश्वक्रीडारतिः प्रभुः ॥ १४॥",
     "iast": "viśveśvara namastubhyaṃ viśvātmā viśvakarmakṛt |\nviśvabhugviśvamāyastvaṃ viśvakrīḍāratiḥ prabhuḥ || 14||"

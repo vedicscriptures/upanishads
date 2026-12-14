@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 140
+    },
     "number": 140,
     "text": "ऊर्ध्वनालमधोबिन्दुस्तस्य मध्ये स्थितं मनः ।\nअकारे रेचितं पद्ममुकारेणैव भिद्यते ॥ १३८ ॥",
     "iast": "ūrdhvanālamadhobindustasya madhye sthitaṃ manaḥ |\nakāre recitaṃ padmamukāreṇaiva bhidyate || 138 ||"

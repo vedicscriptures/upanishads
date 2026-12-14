@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 194
+    },
     "number": 194,
     "text": "तेजःक्षये क्षुधा कान्तिर्नश्यते मारुतक्षये ।\nवेपथुः संभवेन्नित्यं नाम्भसेनैव जीवति ॥ ५॥",
     "iast": "tejaḥkṣaye kṣudhā kāntirnaśyate mārutakṣaye |\nvepathuḥ saṃbhavennityaṃ nāmbhasenaiva jīvati || 5||"

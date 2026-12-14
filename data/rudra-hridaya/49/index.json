@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "अधिष्ठानं समस्तस्य जगतः सत्यचिद्घनम् ।\nअहमस्मीति निश्चित्य वीतशोको भवेन्मुनिः ॥ ४८॥",
     "iast": "adhiṣṭhānaṃ samastasya jagataḥ satyacidghanam |\nahamasmīti niścitya vītaśoko bhavenmuniḥ || 48||"

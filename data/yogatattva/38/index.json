@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "निरुध्य पूरयेद्वायुमिडया तु शनैः शनैः ।\nयथाशक्त्यविरोधेन ततः कुर्याच्च कुम्भकम् ॥ ३७ ॥",
     "iast": "nirudhya pūrayedvāyumiḍayā tu śanaiḥ śanaiḥ |\nyathāśaktyavirodhena tataḥ kuryācca kumbhakam || 37 ||"

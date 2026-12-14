@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda"
+    },
     "id": "maitrayani",
     "title": "Maitrayani Upanishad",
     "name": "मैत्रायण्युपनिषत्",

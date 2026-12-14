@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 230
+    },
     "number": 230,
     "text": "साहं ब्रह्म न संसारी न मत्तोऽन्यः कदाचन ।\nयथा फेनतरङ्गादि समुद्रादुत्थितं पुनः ॥ ६॥",
     "iast": "sāhaṃ brahma na saṃsārī na matto'nyaḥ kadācana |\nyathā phenataraṅgādi samudrādutthitaṃ punaḥ || 6||"

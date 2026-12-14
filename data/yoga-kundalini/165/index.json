@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 165
+    },
     "number": 165,
     "text": "अनाख्यमनभिव्यक्तं सत्किंचिदवशिष्यते ।\nध्यात्वा मध्यस्थमात्मानं कलशान्तरदीपवत् ॥ २५॥",
     "iast": "anākhyamanabhivyaktaṃ satkiṃcidavaśiṣyate |\ndhyātvā madhyasthamātmānaṃ kalaśāntaradīpavat || 25||"

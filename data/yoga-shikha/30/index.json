@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "तथा प्राणविपत्तौ तु क्षोभमायाति मारुतः ।\nततो दुःखशतैर्व्यापतं चित्तं क्षुब्धं भवेन्नृणाम् ॥ १.३०॥",
     "iast": "tathā prāṇavipattau tu kṣobhamāyāti mārutaḥ |\ntato duḥkhaśatairvyāpataṃ cittaṃ kṣubdhaṃ bhavennṛṇām || 1.30||"

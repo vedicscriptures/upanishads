@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "त्वमैश्वर्यं दापयाथ संप्रत्याश्वरिमारणम् ।\nकुर्विति स्तुत्य देवाद्यास्तेन सार्धं सुखं स्थिताः ॥ १६॥",
     "iast": "tvamaiśvaryaṃ dāpayātha saṃpratyāśvarimāraṇam |\nkurviti stutya devādyāstena sārdhaṃ sukhaṃ sthitāḥ || 16||"

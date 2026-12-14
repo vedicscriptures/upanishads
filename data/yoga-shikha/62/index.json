@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 62
+    },
     "number": 62,
     "text": "उपायं तमविज्ञाय योगमार्गे प्रवर्तते ।\nखण्डज्ञानेन सहसा जायते क्लेशवत्तरः ॥ ६२॥",
     "iast": "upāyaṃ tamavijñāya yogamārge pravartate |\nkhaṇḍajñānena sahasā jāyate kleśavattaraḥ || 62||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 98
+    },
     "number": 98,
     "text": "नित्योऽहं निरवद्योऽहं निष्क्रियोऽस्मि निरञ्जनः  । निर्मलो निर्विकल्पोऽहं निराख्यातोऽस्मि निश्चलः ॥ ९७ ॥",
     "iast": "nityo'haṃ niravadyo'haṃ niṣkriyo'smi nirañjanaḥ  | nirmalo nirvikalpo'haṃ nirākhyāto'smi niścalaḥ || 97 ||"

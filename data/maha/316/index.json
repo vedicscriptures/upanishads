@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 316
+    },
     "number": 316,
     "text": "मृगतृष्णाम्बुबुद्ध्य्यादिशान्तिमात्रात्मकस्त्वसौ ।\nये तु मोहार्णवात्तीर्णास्तैः प्राप्तं परमं पदम् ॥ ४१॥",
     "iast": "mṛgatṛṣṇāmbubuddhyyādiśāntimātrātmakastvasau |\nye tu mohārṇavāttīrṇāstaiḥ prāptaṃ paramaṃ padam || 41||"

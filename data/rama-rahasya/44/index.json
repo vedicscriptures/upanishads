@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "रामाभिरामां सौन्दर्यसीमां सोमावतंसिकाम् ।\nपाशाङ्कुशधनुर्बाणधरां ध्यायेत्त्रिलोचनाम् ॥ ३३॥",
     "iast": "rāmābhirāmāṃ saundaryasīmāṃ somāvataṃsikām |\npāśāṅkuśadhanurbāṇadharāṃ dhyāyettrilocanām || 33||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 195
+    },
     "number": 195,
     "text": "इत्थंभूतं क्षयान्नित्यं जीवितं भूतधारणम् ।\nउड्ड्याणं कुरुते यस्मादविश्रान्तं महाखगः ॥ ६॥",
     "iast": "itthaṃbhūtaṃ kṣayānnityaṃ jīvitaṃ bhūtadhāraṇam |\nuḍḍyāṇaṃ kurute yasmādaviśrāntaṃ mahākhagaḥ || 6||"

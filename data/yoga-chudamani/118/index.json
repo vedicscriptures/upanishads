@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 118
+    },
     "number": 118,
     "text": "हिक्का कासस्तथा श्वासः शिरःकर्णाक्षिवेदनाः ।\nभवन्ति विविधा रोगाः पवनव्यत्ययक्रमात् ॥ ११७॥",
     "iast": "hikkā kāsastathā śvāsaḥ śiraḥkarṇākṣivedanāḥ |\nbhavanti vividhā rogāḥ pavanavyatyayakramāt || 117||"

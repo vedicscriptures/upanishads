@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "अत्रैते श्लोका भवन्ति । पृथग्भूते षोडश कलाः स्वार्थभागान्परान्क्रमात् । अन्तःकरणव्यानाक्शिरसपायुनभः क्रमात् ॥ १॥",
     "iast": "atraite ślokā bhavanti | pṛthagbhūte ṣoḍaśa kalāḥ svārthabhāgānparānkramāt | antaḥkaraṇavyānākśirasapāyunabhaḥ kramāt || 1||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 132
+    },
     "number": 132,
     "text": "स्वप्नेऽपि यो युक्तः स्याज्जाग्रतीव विशेषतः ।\nईदृक्चेष्टः स्मृतः श्रेष्ठो वरिष्ठो ब्रह्मवादिनाम् ॥ ५॥",
     "iast": "svapne'pi yo yuktaḥ syājjāgratīva viśeṣataḥ |\nīdṛkceṣṭaḥ smṛtaḥ śreṣṭho variṣṭho brahmavādinām || 5||"

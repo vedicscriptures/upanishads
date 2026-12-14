@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 219
+    },
     "number": 219,
     "text": "यदा ह्येवैष एतस्मिन्नल्पमप्यन्तरं नरः ।\nविजानाति तदा तस्य भयं स्यान्नत्र संशयः ॥ ७९॥",
     "iast": "yadā hyevaiṣa etasminnalpamapyantaraṃ naraḥ |\nvijānāti tadā tasya bhayaṃ syānnatra saṃśayaḥ || 79||"

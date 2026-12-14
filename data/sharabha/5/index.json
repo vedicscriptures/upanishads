@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sharabha",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "हरिं हरन्तं पादाभ्यामनुयान्ति सुरेश्वराः ।\nमावधीः पुरुषं विष्णुं विक्रमस्व महानसि ॥ ५ ॥",
     "iast": "hariṃ harantaṃ pādābhyāmanuyānti sureśvarāḥ |\nmāvadhīḥ puruṣaṃ viṣṇuṃ vikramasva mahānasi || 5 ||"

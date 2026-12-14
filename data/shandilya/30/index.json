@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "पूरकान्ते तु कर्तव्यो बन्धो जालन्धराभिधः । कुम्भकान्ते रेचकादौ कर्तव्यस्तूड्डियाणकः ॥ १.७.११॥",
     "iast": "pūrakānte tu kartavyo bandho jālandharābhidhaḥ | kumbhakānte recakādau kartavyastūḍḍiyāṇakaḥ || 1.7.11||"

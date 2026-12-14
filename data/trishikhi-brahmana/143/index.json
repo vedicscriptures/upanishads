@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 143
+    },
     "number": 143,
     "text": "मध्यमूर्वोश्च मूलं पायुर्हृदयमेव च । मेहनं देहमध्यं च नाभिं च गलकूर्परम् ॥ १३१॥",
     "iast": "madhyamūrvośca mūlaṃ pāyurhṛdayameva ca | mehanaṃ dehamadhyaṃ ca nābhiṃ ca galakūrparam || 131||"

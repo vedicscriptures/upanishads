@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "कालत्रयेऽपि यत्रेमा मात्रा नूनं प्रतिष्ठिताः ।\nएष ओङ्कार आख्यातो धारणाभिर्निबोधत ॥ ८ ॥",
     "iast": "kālatraye'pi yatremā mātrā nūnaṃ pratiṣṭhitāḥ |\neṣa oṅkāra ākhyāto dhāraṇābhirnibodhata || 8 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 180
+    },
     "number": 180,
     "text": "तस्मादन्यगता वर्णा आश्रमा अपि नारद ।\nआत्मन्यारोपिताः सर्वे भ्रान्त्या तेनात्मवेदिना ॥ १४॥",
     "iast": "tasmādanyagatā varṇā āśramā api nārada |\nātmanyāropitāḥ sarve bhrāntyā tenātmavedinā || 14||"

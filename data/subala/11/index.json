@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "तस्यैतस्य महतो भूतस्य निःश्वसितमेवैतद्यदृग्वेदो यजुर्वेदः सामवेदोऽथर्ववेदः शिक्षा कल्पो व्याकरणं निरुक्तं छन्दो ज्योतिषामयनं न्यायो मीमांसा धर्मशास्त्राणि व्याख्यानान्युपव्याख्यानानि च सर्वाणि च भूतानि ॥ २ ॥",
     "iast": "tasyaitasya mahato bhūtasya niḥśvasitamevaitadyadṛgvedo yajurvedaḥ sāmavedo'tharvavedaḥ śikṣā kalpo vyākaraṇaṃ niruktaṃ chando jyotiṣāmayanaṃ nyāyo mīmāṃsā dharmaśāstrāṇi vyākhyānānyupavyākhyānāni ca sarvāṇi ca bhūtāni || 2 ||"

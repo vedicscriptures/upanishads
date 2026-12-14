@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "इति महोपनिषत् । इति द्वितीयोऽध्यायः ॥ २॥",
     "iast": "iti mahopaniṣat | iti dvitīyo'dhyāyaḥ || 2||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 72
+    },
     "number": 72,
     "text": "रां बीजं शक्तिरस्त्रं च कीलकं हुमितीरितम् ।\nद्विपञ्चत्रिचतुर्वर्णैः सर्वैरङ्गं न्यसेत्क्रमात् ॥ ६१॥",
     "iast": "rāṃ bījaṃ śaktirastraṃ ca kīlakaṃ humitīritam |\ndvipañcatricaturvarṇaiḥ sarvairaṅgaṃ nyasetkramāt || 61||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 126
+    },
     "number": 126,
     "text": "मनसो धारणादेव पवनो धारितो भवेत् । मनसः स्थापने हेतुरुच्यते द्विजपुङ्गव ॥ ११४॥",
     "iast": "manaso dhāraṇādeva pavano dhārito bhavet | manasaḥ sthāpane heturucyate dvijapuṅgava || 114||"

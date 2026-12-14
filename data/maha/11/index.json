@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "सर्वगः सर्वसम्बन्धो गत्यभावान्न गच्छति ।\nनास्त्यसावश्रयाभावात्सद्रूपत्वादथास्ति च ॥ ८॥",
     "iast": "sarvagaḥ sarvasambandho gatyabhāvānna gacchati |\nnāstyasāvaśrayābhāvātsadrūpatvādathāsti ca || 8||"

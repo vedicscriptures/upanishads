@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 88
+    },
     "number": 88,
     "text": "संख्यातुं नैव शक्यन्ते स्थूलमूलाः पृथग्विधाः । यथाश्वत्थदले सूक्ष्माः स्थूलाश्च विततास्तथा ॥ ७६॥",
     "iast": "saṃkhyātuṃ naiva śakyante sthūlamūlāḥ pṛthagvidhāḥ | yathāśvatthadale sūkṣmāḥ sthūlāśca vitatāstathā || 76||"

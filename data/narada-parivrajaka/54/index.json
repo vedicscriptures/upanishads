@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 54
+    },
     "number": 54,
     "text": "प्रियेषु स्वेषु सुकृतमप्रियेषु च दुष्कृतम् ।\nविसृज्य ध्यानयोगेन ब्रह्माप्येति सनातनम् ॥ ५१॥",
     "iast": "priyeṣu sveṣu sukṛtamapriyeṣu ca duṣkṛtam |\nvisṛjya dhyānayogena brahmāpyeti sanātanam || 51||"

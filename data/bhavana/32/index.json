@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "भावनायाः क्रिया उपचरः ॥ ३१॥",
     "iast": "bhāvanāyāḥ kriyā upacaraḥ || 31||"

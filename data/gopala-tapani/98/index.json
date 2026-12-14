@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 98
+    },
     "number": 98,
     "text": "ॐ जाग्रत्स्वप्नसुषुप्तितुरीयतुरीयातीतोऽन्तर्यामी गोपाल ॐ तत्सद्भूर्भुवः सुवस्तस्मै वै नमोनमः ॥ १७॥",
     "iast": "oṃ jāgratsvapnasuṣuptiturīyaturīyātīto'ntaryāmī gopāla oṃ tatsadbhūrbhuvaḥ suvastasmai vai namonamaḥ || 17||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 165
+    },
     "number": 165,
     "text": "अहं ब्रह्मास्मि मन्त्रोऽयं बुद्धिव्याधिं विनाशयेत् ।\nअहं ब्रह्मास्मि मन्त्रोऽयं चित्तबन्धं विनाशयेत् ॥ ६४ ॥",
     "iast": "ahaṃ brahmāsmi mantro'yaṃ buddhivyādhiṃ vināśayet |\nahaṃ brahmāsmi mantro'yaṃ cittabandhaṃ vināśayet || 64 ||"

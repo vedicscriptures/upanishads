@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kena",
+        "veda": "Samaveda",
+        "unit": "mantra",
+        "passage": 4,
+        "khanda": 1,
+        "number_in_khanda": 4
+    },
     "number": 4,
     "khanda": 1,
     "number_in_khanda": 4,

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kali-santarana",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "kali-santarana",
     "title": "Kali Santarana Upanishad",
     "name": "कलिसन्तरणोपनिषत्",

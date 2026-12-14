@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 108
+    },
     "number": 108,
     "text": "समस्तसाक्षी सर्वात्मा सर्वभूतगुहाशयः । सर्वेन्द्रियगुणाभासः सर्वेन्द्रियविवर्जितः ॥ १०७ ॥",
     "iast": "samastasākṣī sarvātmā sarvabhūtaguhāśayaḥ | sarvendriyaguṇābhāsaḥ sarvendriyavivarjitaḥ || 107 ||"

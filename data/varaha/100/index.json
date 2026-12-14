@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 100
+    },
     "number": 100,
     "text": "सलिले सैन्धवं यद्वत्साम्यं भवति योगतः ।\nतथात्ममनसोरैक्यं समाधिरिति कथ्यते ॥ ७५॥",
     "iast": "salile saindhavaṃ yadvatsāmyaṃ bhavati yogataḥ |\ntathātmamanasoraikyaṃ samādhiriti kathyate || 75||"

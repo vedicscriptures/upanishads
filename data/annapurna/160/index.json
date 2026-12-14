@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 160
+    },
     "number": 160,
     "text": "सर्वाधिष्ठानमद्वन्द्वं परं ब्रह्म सनातनम् ।\nसच्चिदानन्दरूपं तदवाङ्मनसगोचरम् ॥ 29॥",
     "iast": "sarvādhiṣṭhānamadvandvaṃ paraṃ brahma sanātanam |\nsaccidānandarūpaṃ tadavāṅmanasagocaram || 29||"

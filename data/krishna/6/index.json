@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "हरिः ॐ । श्रीमहाविष्णुं सच्चिदानन्दलक्षणं रामचन्द्रं\nदृष्ट्वा सर्वाण्गसुन्दरं मुनयो वनवासिनो विस्मिता बभूवुः  ।\nतं होचुर्नोऽवद्यमवतारान्वै गण्यन्ते आलिण्गामो भवन्तमिति ।\nभवान्तरे कृष्णावतारे यूयं गोपिका भूत्व मामालिण्गथ\nअन्ये येऽवतारास्ते हि गोपा न स्त्रीश्च नो कुरु । अन्योन्यविग्रहं\nधार्यं तवाण्गस्पर्शनादिह । शाश्वतस्पर्शयितास्माकं\nगृण्हीमोऽवतारान्वयम्   ॥ १॥",
     "iast": "hariḥ oṃ | śrīmahāviṣṇuṃ saccidānandalakṣaṇaṃ rāmacandraṃ\ndṛṣṭvā sarvāṇgasundaraṃ munayo vanavāsino vismitā babhūvuḥ  |\ntaṃ hocurno'vadyamavatārānvai gaṇyante āliṇgāmo bhavantamiti |\nbhavāntare kṛṣṇāvatāre yūyaṃ gopikā bhūtva māmāliṇgatha\nanye ye'vatārāste hi gopā na strīśca no kuru | anyonyavigrahaṃ\ndhāryaṃ tavāṇgasparśanādiha | śāśvatasparśayitāsmākaṃ\ngṛṇhīmo'vatārānvayam   || 1||"

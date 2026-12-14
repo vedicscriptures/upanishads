@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "तां मे ब्रूहि महाविद्यां मोक्षसाम्राज्यदायिनीम् ।\nनिदाघ त्वं कृतार्थोऽसि शृणु विद्यां सनातनीम् ॥ 3॥",
     "iast": "tāṃ me brūhi mahāvidyāṃ mokṣasāmrājyadāyinīm |\nnidāgha tvaṃ kṛtārtho'si śṛṇu vidyāṃ sanātanīm || 3||"

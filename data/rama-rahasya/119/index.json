@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 119
+    },
     "number": 119,
     "text": "रामचन्द्र ऋषिः प्रोक्तो योजयेत्पूर्ववत्क्रमात् ॥ १०५॥",
     "iast": "rāmacandra ṛṣiḥ prokto yojayetpūrvavatkramāt || 105||"

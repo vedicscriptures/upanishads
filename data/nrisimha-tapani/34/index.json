@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "अथ कस्मादुच्यते नमामीति । यस्माद्यं सर्वे देवा नमन्ति मुमुक्षवो ब्रह्मवादिनश्च । प्र नूनं ब्रह्मणस्पतिर्मन्त्रं वदत्युक्थ्यं यस्मिन्निन्द्रो वरुणो मित्रो अर्यमा देवा ओकांसि चक्रिरे तस्मादुच्यते नमामीति ॥ १७ ॥",
     "iast": "atha kasmāducyate namāmīti | yasmādyaṃ sarve devā namanti mumukṣavo brahmavādinaśca | pra nūnaṃ brahmaṇaspatirmantraṃ vadatyukthyaṃ yasminnindro varuṇo mitro aryamā devā okāṃsi cakrire tasmāducyate namāmīti || 17 ||"

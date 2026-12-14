@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "अखण्डैकरसो होम अखण्डैकरसो जपः ।\nअखण्डैकरसं स्वर्गमखण्डैकरसः स्वयम् ॥ २३ ॥",
     "iast": "akhaṇḍaikaraso homa akhaṇḍaikaraso japaḥ |\nakhaṇḍaikarasaṃ svargamakhaṇḍaikarasaḥ svayam || 23 ||"

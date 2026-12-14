@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "स्वयं भातं निराधारं ये जानन्ति सुनिश्चितम् ।\nते हि विज्ञानसंपन्ना इति मे निश्चिता मतिः ॥ २.१०॥",
     "iast": "svayaṃ bhātaṃ nirādhāraṃ ye jānanti suniścitam |\nte hi vijñānasaṃpannā iti me niścitā matiḥ || 2.10||"

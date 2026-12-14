@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 387
+    },
     "number": 387,
     "text": "न स्थिरं क्षणिकं नाशं न गतिर्न च धावनम् ।\nन ध्यातव्यं न मे ध्यानं न मन्त्रो न जपः क्वचित् ॥ २१ ॥",
     "iast": "na sthiraṃ kṣaṇikaṃ nāśaṃ na gatirna ca dhāvanam |\nna dhyātavyaṃ na me dhyānaṃ na mantro na japaḥ kvacit || 21 ||"

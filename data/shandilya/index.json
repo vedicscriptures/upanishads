@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda"
+    },
     "id": "shandilya",
     "title": "Shandilya Upanishad",
     "name": "शाण्डिल्योपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 102
+    },
     "number": 102,
     "text": "क्रूरेण जडतां याता तृष्णाभार्यानुगामिना ।\nवशः कौलेयकेनेव ब्रह्मन्मुक्तोऽस्मि चेतसा ॥ १९॥",
     "iast": "krūreṇa jaḍatāṃ yātā tṛṣṇābhāryānugāminā |\nvaśaḥ kauleyakeneva brahmanmukto'smi cetasā || 19||"

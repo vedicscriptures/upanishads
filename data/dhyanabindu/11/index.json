@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "उकारे तु लयं प्राप्ते द्वितीये प्रणवांशके ।\nद्यौः सूर्यः सामवेदश्च स्वरित्येव महेश्वरः ॥ ११ ॥",
     "iast": "ukāre tu layaṃ prāpte dvitīye praṇavāṃśake |\ndyauḥ sūryaḥ sāmavedaśca svarityeva maheśvaraḥ || 11 ||"

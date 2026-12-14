@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 81
+    },
     "number": 81,
     "text": "बध्यते न च कालेन यस्य मुद्रास्ति खेचरी ।\nचित्तं चरति खे यस्माज्जिह्वा भवति खे गता ॥ ८२ ॥",
     "iast": "badhyate na ca kālena yasya mudrāsti khecarī |\ncittaṃ carati khe yasmājjihvā bhavati khe gatā || 82 ||"

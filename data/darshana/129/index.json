@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 129
+    },
     "number": 129,
     "text": "इडया प्राणमाकृष्य पूरयित्वोदरे स्थितम् ।\nततोऽग्निं देहमध्यस्थं ध्यायञ्ज्वालावलीयुतम् ॥ ७॥",
     "iast": "iḍayā prāṇamākṛṣya pūrayitvodare sthitam |\ntato'gniṃ dehamadhyasthaṃ dhyāyañjvālāvalīyutam || 7||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "प्राणे गते यथा देहः सुखं दुःखं न विन्दति ।\nतथा चेत्प्राणयुक्तोऽपि स कैवल्याश्रमे वसेत् ॥ २७॥",
     "iast": "prāṇe gate yathā dehaḥ sukhaṃ duḥkhaṃ na vindati |\ntathā cetprāṇayukto'pi sa kaivalyāśrame vaset || 27||"

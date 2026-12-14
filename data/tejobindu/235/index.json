@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 235
+    },
     "number": 235,
     "text": "ब्रह्मामृतरसे तृप्तो ब्रह्मानन्दानुभावकः ।\nब्रह्मानन्दशिवानन्दो ब्रह्मानन्दरसप्रभः ॥ ५८ ॥",
     "iast": "brahmāmṛtarase tṛpto brahmānandānubhāvakaḥ |\nbrahmānandaśivānando brahmānandarasaprabhaḥ || 58 ||"

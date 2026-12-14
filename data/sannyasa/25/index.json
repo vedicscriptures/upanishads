@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "शुद्धचेतन एवाहं कलाकलनवर्जितः ।\nचैत्यवर्जितचिन्मात्रमहमेषोऽवभासकः ॥ २०॥",
     "iast": "śuddhacetana evāhaṃ kalākalanavarjitaḥ |\ncaityavarjitacinmātramahameṣo'vabhāsakaḥ || 20||"

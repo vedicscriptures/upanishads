@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "अथ हंस ऋषिः । अव्यक्तगायत्री छन्दः । परमहंसो देवता । हमिति बीजम् । स इति शक्तिः । सोऽहमिति कीलकम् ॥ १० ॥",
     "iast": "atha haṃsa ṛṣiḥ | avyaktagāyatrī chandaḥ | paramahaṃso devatā | hamiti bījam | sa iti śaktiḥ | so'hamiti kīlakam || 10 ||"

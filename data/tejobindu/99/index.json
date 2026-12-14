@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 99
+    },
     "number": 99,
     "text": "सकृज्ज्ञानेन मुक्तिः स्यात्सम्यग्ज्ञाने स्वयं गुरुः ॥ ४३ ॥",
     "iast": "sakṛjjñānena muktiḥ syātsamyagjñāne svayaṃ guruḥ || 43 ||"

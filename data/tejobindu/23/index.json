@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "यस्माद्वाचो निवर्तन्ते अप्राप्य मनसा सह ।\nयन्मौनं योगिभिर्गम्यं तद्भजेत्सर्वदा बुधः ॥ २० ॥",
     "iast": "yasmādvāco nivartante aprāpya manasā saha |\nyanmaunaṃ yogibhirgamyaṃ tadbhajetsarvadā budhaḥ || 20 ||"

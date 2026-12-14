@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda"
+    },
     "id": "nrisimha-tapani",
     "title": "Nrisimha Tapani Upanishad",
     "name": "नृसिंहतापन्युपनिषत्",

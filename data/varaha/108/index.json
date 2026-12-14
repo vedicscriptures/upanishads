@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 108
+    },
     "number": 108,
     "text": "पुङ्खानुपुङ्खविषयेक्षणतत्परोऽपि",
     "iast": "puṅkhānupuṅkhaviṣayekṣaṇatatparo'pi"

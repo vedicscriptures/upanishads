@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 43
+    },
     "number": 43,
     "text": "केवलं साक्षिरूपेण विना भोगं महेश्वरः ।\nप्रकाशते स्वयं भेदः कल्पितो मायया तयोः ॥ ४२॥",
     "iast": "kevalaṃ sākṣirūpeṇa vinā bhogaṃ maheśvaraḥ |\nprakāśate svayaṃ bhedaḥ kalpito māyayā tayoḥ || 42||"

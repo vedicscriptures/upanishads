@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "taittiriya",
+        "veda": "Krishna Yajurveda",
+        "unit": "anuvaka",
+        "passage": 24,
+        "valli": 3,
+        "anuvaka": 3
+    },
     "number": 24,
     "valli": 3,
     "anuvaka": 3,

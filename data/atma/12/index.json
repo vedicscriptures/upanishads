@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "तथैव विद्वान्रमते निर्ममो निरहं सुखी ।\nकामान्निष्कामरूपी संचरत्येकचरो मुनिः ॥ ११॥",
     "iast": "tathaiva vidvānramate nirmamo nirahaṃ sukhī |\nkāmānniṣkāmarūpī saṃcaratyekacaro muniḥ || 11||"

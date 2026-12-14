@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "तिष्ठन्नपि हि नासीनो गच्छन्नपि न गच्छति ।\nशान्तोऽपि व्यवहारस्थः कुर्वन्नपि न लिप्यते ॥ ३३॥",
     "iast": "tiṣṭhannapi hi nāsīno gacchannapi na gacchati |\nśānto'pi vyavahārasthaḥ kurvannapi na lipyate || 33||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 66
+    },
     "number": 66,
     "text": "दिव्यध्वजातपत्रैस्तु चिह्नितं चरणद्वयम् ।\nश्रीवत्सलाञ्छनं हृत्स्थं कौस्तुभं प्रभया युतम् ॥ १६॥",
     "iast": "divyadhvajātapatraistu cihnitaṃ caraṇadvayam |\nśrīvatsalāñchanaṃ hṛtsthaṃ kaustubhaṃ prabhayā yutam || 16||"

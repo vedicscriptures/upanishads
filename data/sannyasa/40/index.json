@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "न मे भोगस्थितौ वाञ्छा न मे भोगविसर्जने ।\nयदायाति तदायातु यत्प्रयाति प्रयातु तत् ॥ ३५॥",
     "iast": "na me bhogasthitau vāñchā na me bhogavisarjane |\nyadāyāti tadāyātu yatprayāti prayātu tat || 35||"

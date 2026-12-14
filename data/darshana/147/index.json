@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 147
+    },
     "number": 147,
     "text": "एवं समभ्यसेन्नित्यं प्राणायामं मुनीश्वर ।\nएवमभ्यासतो नित्यं षण्मासाद्यत्नवान्भवेत् ॥ १०॥",
     "iast": "evaṃ samabhyasennityaṃ prāṇāyāmaṃ munīśvara |\nevamabhyāsato nityaṃ ṣaṇmāsādyatnavānbhavet || 10||"

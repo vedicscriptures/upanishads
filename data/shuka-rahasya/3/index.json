@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "देवर्षयो ब्रह्माणं सम्पूज्य प्रणिपत्य पप्रच्छुर्भगवन्नस्माकं रहस्योपनिषदं ब्रूहीति ॥ २ ॥",
     "iast": "devarṣayo brahmāṇaṃ sampūjya praṇipatya papracchurbhagavannasmākaṃ rahasyopaniṣadaṃ brūhīti || 2 ||"

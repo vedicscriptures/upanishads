@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "devi",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "तामग्निवर्णां तपसा ज्वलन्तीं वैरोचनीं कर्मफलेषु जुष्टाम् ।\nदुर्गां देवीं शरणमहं प्रपद्ये सुतरां नाशयते तमः ॥ ९ ॥",
     "iast": "tāmagnivarṇāṃ tapasā jvalantīṃ vairocanīṃ karmaphaleṣu juṣṭām |\ndurgāṃ devīṃ śaraṇamahaṃ prapadye sutarāṃ nāśayate tamaḥ || 9 ||"

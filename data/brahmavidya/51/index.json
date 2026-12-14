@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "विषयी विषयासक्तो याति देहान्तरे शुभम् ।  ज्ञानादेवास्य शास्त्रस्य सर्वावस्थोऽपि मानवः ॥ ५० ॥",
     "iast": "viṣayī viṣayāsakto yāti dehāntare śubham |  jñānādevāsya śāstrasya sarvāvastho'pi mānavaḥ || 50 ||"

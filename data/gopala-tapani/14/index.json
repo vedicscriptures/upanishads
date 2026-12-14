@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "कृष्णं तं विप्रा बहुधा यजन्ति\nगोविन्दं सन्तं बहुधा आराधयन्ति ।\nगोपीजनवल्लभो भुवनानि दध्रे\nस्वाहाश्रितो जगदेतत्सुरेताः ॥ १॥",
     "iast": "kṛṣṇaṃ taṃ viprā bahudhā yajanti\ngovindaṃ santaṃ bahudhā ārādhayanti |\ngopījanavallabho bhuvanāni dadhre\nsvāhāśrito jagadetatsuretāḥ || 1||"

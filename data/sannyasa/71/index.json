@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 71
+    },
     "number": 71,
     "text": "मनःसंकल्परहितांस्त्रीन्गृहान्पञ्च सप्त वा ।\nमधुमक्षिकवत्कृत्वा माधूकरमिति स्मृतम् ॥ ६६॥",
     "iast": "manaḥsaṃkalparahitāṃstrīngṛhānpañca sapta vā |\nmadhumakṣikavatkṛtvā mādhūkaramiti smṛtam || 66||"

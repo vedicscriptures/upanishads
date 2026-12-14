@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 115
+    },
     "number": 115,
     "text": "सुषुम्नायां तथाभ्यासात्सततं वायुना भवेत् ।\nरुद्रग्रन्थिं ततो भित्त्वा ततो याति शिवात्मकम् ॥ ११५॥",
     "iast": "suṣumnāyāṃ tathābhyāsātsatataṃ vāyunā bhavet |\nrudragranthiṃ tato bhittvā tato yāti śivātmakam || 115||"

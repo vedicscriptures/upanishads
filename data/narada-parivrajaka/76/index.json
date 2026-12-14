@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 76
+    },
     "number": 76,
     "text": "न तीर्थसेवी नित्यं स्यान्नोपवासपरो यतिः ।\nन चाध्ययनशीलः स्यान्न व्याख्यानपरो भवेत् ॥ ७३॥",
     "iast": "na tīrthasevī nityaṃ syānnopavāsaparo yatiḥ |\nna cādhyayanaśīlaḥ syānna vyākhyānaparo bhavet || 73||"

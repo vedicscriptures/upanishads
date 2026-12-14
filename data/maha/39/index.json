@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "श्रुणु तावदिदानीं त्वं कथ्यमानमिदं मया ।\nश्रीशुकं ज्ञानविस्तारं बुद्धिसारान्तरान्तरम् ॥ ३६॥",
     "iast": "śruṇu tāvadidānīṃ tvaṃ kathyamānamidaṃ mayā |\nśrīśukaṃ jñānavistāraṃ buddhisārāntarāntaram || 36||"

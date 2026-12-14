@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "कायेन मनसा वाचा शत्रुभिः परिपीडिते ।\nबुद्धिक्षोभनिवृत्तिर्या क्षमा सा मुनिपुङ्गव ॥ १७॥",
     "iast": "kāyena manasā vācā śatrubhiḥ paripīḍite |\nbuddhikṣobhanivṛttiryā kṣamā sā munipuṅgava || 17||"

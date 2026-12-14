@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "तस्मात्फलविशुद्धाङ्गी संन्यासं संहितात्मनाम् ।\nअग्निवर्णं विनिष्क्रम्य वानप्रस्थं प्रपद्यते ॥ ६॥",
     "iast": "tasmātphalaviśuddhāṅgī saṃnyāsaṃ saṃhitātmanām |\nagnivarṇaṃ viniṣkramya vānaprasthaṃ prapadyate || 6||"

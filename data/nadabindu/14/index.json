@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "द्वितीयायां समुत्क्रान्तो भवेद्यक्षो महात्मवान् ।\nविद्याधरस्तृतीयायां गान्धर्वस्तु चतुर्थिका ॥ १३ ॥",
     "iast": "dvitīyāyāṃ samutkrānto bhavedyakṣo mahātmavān |\nvidyādharastṛtīyāyāṃ gāndharvastu caturthikā || 13 ||"

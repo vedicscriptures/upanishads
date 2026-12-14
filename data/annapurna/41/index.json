@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "कोऽहं कथमिदं किं वा कथं मरणजन्मनी ।\nविचारयान्तरे वेत्थं महत्तत्फलमेष्यसि ॥ 1.40॥",
     "iast": "ko'haṃ kathamidaṃ kiṃ vā kathaṃ maraṇajanmanī |\nvicārayāntare vetthaṃ mahattatphalameṣyasi || 1.40||"

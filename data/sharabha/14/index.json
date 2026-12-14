@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sharabha",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "एवं प्रकारेण बहुधा प्रतुष्ट्वा\nक्षमापयामासुर्नीलकण्ठं महेश्वरम् ।\nतापत्रयसमुद्भूतजन्ममृत्युजरादिभिः ।\nनाविधानि दुःखानि जहार परमेश्वरः ॥१४ ॥",
     "iast": "evaṃ prakāreṇa bahudhā pratuṣṭvā\nkṣamāpayāmāsurnīlakaṇṭhaṃ maheśvaram |\ntāpatrayasamudbhūtajanmamṛtyujarādibhiḥ |\nnāvidhāni duḥkhāni jahāra parameśvaraḥ ||14 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "सात्त्विकत्वात्समष्टित्वात्साक्षित्वाज्जगतामपि ।\nजगत्कर्तुमकर्तुं वा चान्यथा कर्तुमीशते ॥ १६ ॥",
     "iast": "sāttvikatvātsamaṣṭitvātsākṣitvājjagatāmapi |\njagatkartumakartuṃ vā cānyathā kartumīśate || 16 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "द्वौ सुपर्णौ शरीरेऽस्मिञ्जीवेशाक्ष्यौ सह स्थितौ ।\nतयोर्जीवः फलं भुङ्क्ते कर्मणो न महेश्वरः ॥ ४१॥",
     "iast": "dvau suparṇau śarīre'smiñjīveśākṣyau saha sthitau |\ntayorjīvaḥ phalaṃ bhuṅkte karmaṇo na maheśvaraḥ || 41||"

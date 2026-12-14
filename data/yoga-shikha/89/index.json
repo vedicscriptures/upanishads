@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 89
+    },
     "number": 89,
     "text": "बन्धत्रयेण संयुक्तः केवलप्राप्तिकारकः ।\nअथास्य लक्षणं सम्यक्कथयामि समासतः ॥ ८९॥",
     "iast": "bandhatrayeṇa saṃyuktaḥ kevalaprāptikārakaḥ |\nathāsya lakṣaṇaṃ samyakkathayāmi samāsataḥ || 89||"

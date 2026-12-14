@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "विस्मृत्य सकलं बाह्यं नादे दुग्धाम्बुवन्मनः ।\nएकीभूयाथ सहसा चिदाकाशे विलीयते ॥ ३९ ॥",
     "iast": "vismṛtya sakalaṃ bāhyaṃ nāde dugdhāmbuvanmanaḥ |\nekībhūyātha sahasā cidākāśe vilīyate || 39 ||"

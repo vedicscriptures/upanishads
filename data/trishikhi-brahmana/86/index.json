@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "पादाङ्गुष्ठावधिः कन्दादधोयाता च कौशिकी । दशप्रकारभूतास्ताः कथिताः कन्दसंभवाः ॥ ७४॥",
     "iast": "pādāṅguṣṭhāvadhiḥ kandādadhoyātā ca kauśikī | daśaprakārabhūtāstāḥ kathitāḥ kandasaṃbhavāḥ || 74||"

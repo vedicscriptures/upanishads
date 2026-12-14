@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "parabrahma",
+        "veda": "Atharvaveda"
+    },
     "id": "parabrahma",
     "title": "Parabrahma Upanishad",
     "name": "परब्रह्मोपनिषत्",

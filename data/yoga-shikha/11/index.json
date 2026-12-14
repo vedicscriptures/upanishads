@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "तृष्णा लज्जा भयं दुःखं विषादो हर्ष एव च ।\nएभिर्दोषैर्विनिर्मुक्तः स जीवः शिव उच्यते ॥ ११॥",
     "iast": "tṛṣṇā lajjā bhayaṃ duḥkhaṃ viṣādo harṣa eva ca |\nebhirdoṣairvinirmuktaḥ sa jīvaḥ śiva ucyate || 11||"

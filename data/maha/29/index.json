@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "ते भोगास्तानि भोज्यानि व्यासपुत्रस्य तन्मनः ।\nनाजह्वुर्मन्दपवनो बद्धपीठमिवाचलम् ॥ २६॥",
     "iast": "te bhogāstāni bhojyāni vyāsaputrasya tanmanaḥ |\nnājahvurmandapavano baddhapīṭhamivācalam || 26||"

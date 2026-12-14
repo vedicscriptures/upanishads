@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 154
+    },
     "number": 154,
     "text": "स्वात्मयोगैकनिष्ठेषु स्वातन्त्र्याद्दीश्वरप्रियाः ।\nप्रभूताः सिद्धयो यास्ताः कल्पनारहिताः स्मृताः ॥ १५४।\nसिद्धानित्या महावीर्या इच्छारूपाः स्वयोगजाः ।\nचिरकालात्प्रजायन्ते वासनारहितेषु च ॥ १५५॥",
     "iast": "svātmayogaikaniṣṭheṣu svātantryāddīśvarapriyāḥ |\nprabhūtāḥ siddhayo yāstāḥ kalpanārahitāḥ smṛtāḥ || 154|\nsiddhānityā mahāvīryā icchārūpāḥ svayogajāḥ |\ncirakālātprajāyante vāsanārahiteṣu ca || 155||"

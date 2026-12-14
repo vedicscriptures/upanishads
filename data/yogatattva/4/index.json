@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "तमाराध्य जगन्नाथं प्रणिपत्य पितामहः ।\nपप्रच्छ योगतत्त्वं मे ब्रूहि चाष्टाङ्गसंयुतम् ॥ ३ ॥",
     "iast": "tamārādhya jagannāthaṃ praṇipatya pitāmahaḥ |\npapraccha yogatattvaṃ me brūhi cāṣṭāṅgasaṃyutam || 3 ||"

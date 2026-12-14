@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 281
+    },
     "number": 281,
     "text": "सोमात्मकः परः प्रोक्तः सदा साक्षी सदाच्युतः ।\nपातालानामधोभागे कालाग्निर्यः प्रतिष्ठितः ॥ २९॥",
     "iast": "somātmakaḥ paraḥ proktaḥ sadā sākṣī sadācyutaḥ |\npātālānāmadhobhāge kālāgniryaḥ pratiṣṭhitaḥ || 29||"

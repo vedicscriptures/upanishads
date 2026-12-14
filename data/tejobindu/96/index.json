@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 96
+    },
     "number": 96,
     "text": "यच्च यावच्च वेदान्ताः सर्वं चिन्मात्रमेव हि ।\nचिन्मात्रान्नास्ति गमनं चिन्मात्रान्नास्ति मोक्षकम् ॥ ४० ॥",
     "iast": "yacca yāvacca vedāntāḥ sarvaṃ cinmātrameva hi |\ncinmātrānnāsti gamanaṃ cinmātrānnāsti mokṣakam || 40 ||"

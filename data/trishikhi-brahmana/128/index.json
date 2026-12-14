@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 128
+    },
     "number": 128,
     "text": "बन्धन्कराभ्यां श्रोत्रादिकरणानि यथातथम् । युञ्जानस्य यथोक्तेन वर्त्मना स्ववशं मनः ॥ ११६॥",
     "iast": "bandhankarābhyāṃ śrotrādikaraṇāni yathātatham | yuñjānasya yathoktena vartmanā svavaśaṃ manaḥ || 116||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 515
+    },
     "number": 515,
     "text": "बन्धास्थामथ मोक्षास्थां सुखदुःखदशामपि ।\nत्यक्त्वा सदसदास्थां त्वं तिष्ठाक्षुब्धमहाब्धिवत् ॥ ५३॥",
     "iast": "bandhāsthāmatha mokṣāsthāṃ sukhaduḥkhadaśāmapi |\ntyaktvā sadasadāsthāṃ tvaṃ tiṣṭhākṣubdhamahābdhivat || 53||"

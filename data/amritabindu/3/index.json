@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "यतो निर्विष्यस्यास्य मनसो मुक्तिरिष्यते ।\nअतो निर्विषयं नित्यं मनः कार्यं मुमुक्षुणा ॥ 3॥",
     "iast": "yato nirviṣyasyāsya manaso muktiriṣyate |\nato nirviṣayaṃ nityaṃ manaḥ kāryaṃ mumukṣuṇā || 3||"

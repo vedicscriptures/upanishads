@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 113
+    },
     "number": 113,
     "text": "विषुवायनकालेषु ग्रहणे चान्तरे सदा ।\nवाराणस्यादिके स्थाने स्नात्वा शुद्धो भवेन्नरः ॥ ५५॥",
     "iast": "viṣuvāyanakāleṣu grahaṇe cāntare sadā |\nvārāṇasyādike sthāne snātvā śuddho bhavennaraḥ || 55||"

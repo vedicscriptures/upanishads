@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "ततः सीतावल्लभाय सर्वाभीष्टपदं वदेत् ।\nततो दाय हृदन्तोऽयं मन्त्रो द्वाविंशदक्षरः ॥ ६८॥",
     "iast": "tataḥ sītāvallabhāya sarvābhīṣṭapadaṃ vadet |\ntato dāya hṛdanto'yaṃ mantro dvāviṃśadakṣaraḥ || 68||"

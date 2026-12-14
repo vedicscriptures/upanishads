@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 319
+    },
     "number": 319,
     "text": "भावनां सर्वभावेभ्यः समुत्सृज्य समुत्थितः ।\nअवशिष्टं परं ब्रह्म केवलोऽस्मीति भावय ॥ 95॥",
     "iast": "bhāvanāṃ sarvabhāvebhyaḥ samutsṛjya samutthitaḥ |\navaśiṣṭaṃ paraṃ brahma kevalo'smīti bhāvaya || 95||"

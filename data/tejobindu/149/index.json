@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 149
+    },
     "number": 149,
     "text": "असत्यं हि मनोरूपमसत्यं बुद्धिरूपकम् ।\nअहङ्कारमसिद्धीति नित्योऽहं शाश्वतो ह्यजः ॥ ४८ ॥",
     "iast": "asatyaṃ hi manorūpamasatyaṃ buddhirūpakam |\nahaṅkāramasiddhīti nityo'haṃ śāśvato hyajaḥ || 48 ||"

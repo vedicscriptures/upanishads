@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paramahamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "न दण्डं न शिखां न यज्ञॊपवीतं न चाच्छादनं चरति परमहंसः । न शितं न चोष्णं न सुखं न दुःखं न मानावमाने च षडूर्मिवर्जं निन्दागर्वमत्सरदम्भदर्पेच्छाद्वेषसुखदुःखकामकोधलोभमोहहर्षासूयाहङ्कारादींश्च हित्वा स्ववपुः कुणपमिव दृश्यते यतस्तद्वपुरपध्वस्तं संशयविपरीतमिथ्याज्ञानानां यो हेतुस्तेन नित्यनिवृत्तस्तन्नित्यबोधस्तत्स्वयमेवावस्थितिस्तं शान्तमचलमद्वयानन्दविद्घन एवास्मि । तदेव मम परम्धाम तदेव शिखा च तदेवोपवीत च । परमात्मात्मनोरेकत्वज्ञानेन तयोर्भेद एव विभग्नः सा सन्ध्या ॥ २ ॥",
     "iast": "na daṇḍaṃ na śikhāṃ na yajñòpavītaṃ na cācchādanaṃ carati paramahaṃsaḥ | na śitaṃ na coṣṇaṃ na sukhaṃ na duḥkhaṃ na mānāvamāne ca ṣaḍūrmivarjaṃ nindāgarvamatsaradambhadarpecchādveṣasukhaduḥkhakāmakodhalobhamohaharṣāsūyāhaṅkārādīṃśca hitvā svavapuḥ kuṇapamiva dṛśyate yatastadvapurapadhvastaṃ saṃśayaviparītamithyājñānānāṃ yo hetustena nityanivṛttastannityabodhastatsvayamevāvasthitistaṃ śāntamacalamadvayānandavidghana evāsmi | tadeva mama paramdhāma tadeva śikhā ca tadevopavīta ca | paramātmātmanorekatvajñānena tayorbheda eva vibhagnaḥ sā sandhyā || 2 ||"

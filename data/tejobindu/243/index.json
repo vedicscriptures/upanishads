@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 243
+    },
     "number": 243,
     "text": "बन्धमोक्षस्वरूपात्मा बन्धमोक्षविवर्जितः ।\nद्वैताद्वैतस्वरूपात्मा द्वैताद्वैतविवर्जितः ॥ ६६ ॥",
     "iast": "bandhamokṣasvarūpātmā bandhamokṣavivarjitaḥ |\ndvaitādvaitasvarūpātmā dvaitādvaitavivarjitaḥ || 66 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "एवं जितेन्द्रियो भूत्वा सर्वत्र ममतामतिम् ।\nविहाय साक्षिचैतन्ये मयि कुर्यादहंमतिम् ॥ ४॥",
     "iast": "evaṃ jitendriyo bhūtvā sarvatra mamatāmatim |\nvihāya sākṣicaitanye mayi kuryādahaṃmatim || 4||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhikshuka",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "bhikshuka",
     "title": "Bhikshuka Upanishad",
     "name": "भिक्षुकोपनिषत्",

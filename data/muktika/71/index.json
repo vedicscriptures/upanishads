@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 71
+    },
     "number": 71,
     "text": "द्रागभ्यासवशाद्याति यदा ते वासनोदयम् ।\nतदाभ्यासस्य साफल्यं विद्धि त्वममरिमर्दन ॥ ८॥",
     "iast": "drāgabhyāsavaśādyāti yadā te vāsanodayam |\ntadābhyāsasya sāphalyaṃ viddhi tvamamarimardana || 8||"

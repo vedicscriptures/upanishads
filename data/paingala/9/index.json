@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "अथ हैनं पैङ्गलः प्रपच्छ याज्ञवल्क्यं ज्ञानिनः किं कर्म का च स्थितिरिति । स होवाच याज्ञवल्क्यः । अमानित्वादिसम्पन्नो मुमुक्षुरेकविंशतिकुलं तारयति । ब्रह्मविन्मात्रेण कुलमेकोत्तरशतं तारयति । आत्मानं रथिनं विद्धि शरीरं रथमेव च । बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च ॥ ४.१॥",
     "iast": "atha hainaṃ paiṅgalaḥ prapaccha yājñavalkyaṃ jñāninaḥ kiṃ karma kā ca sthitiriti | sa hovāca yājñavalkyaḥ | amānitvādisampanno mumukṣurekaviṃśatikulaṃ tārayati | brahmavinmātreṇa kulamekottaraśataṃ tārayati | ātmānaṃ rathinaṃ viddhi śarīraṃ rathameva ca | buddhiṃ tu sārathiṃ viddhi manaḥ pragrahameva ca || 4.1||"

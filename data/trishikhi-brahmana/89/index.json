@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 89
+    },
     "number": 89,
     "text": "प्राणापानौ समानश्च उदानो व्यान एव च । नागः कूर्मश्च कृकरो देवदत्तो धनञ्जयः ॥ ७७॥",
     "iast": "prāṇāpānau samānaśca udāno vyāna eva ca | nāgaḥ kūrmaśca kṛkaro devadatto dhanañjayaḥ || 77||"

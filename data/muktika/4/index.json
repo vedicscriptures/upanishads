@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "धीविक्रियासहस्राणां साक्षिणं निर्विकारिणम् ।\nस्वरूपध्याननिरतं समाधिविरमे हरिम् ॥ ३॥",
     "iast": "dhīvikriyāsahasrāṇāṃ sākṣiṇaṃ nirvikāriṇam |\nsvarūpadhyānanirataṃ samādhivirame harim || 3||"

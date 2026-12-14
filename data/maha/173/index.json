@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 173
+    },
     "number": 173,
     "text": "तुषारकरबिंबाच्छं मनो यस्य निराकुलम् ।\nमरणोत्सवयुद्धेषु स शान्त इति कथ्यते ॥ ३३॥",
     "iast": "tuṣārakarabiṃbācchaṃ mano yasya nirākulam |\nmaraṇotsavayuddheṣu sa śānta iti kathyate || 33||"

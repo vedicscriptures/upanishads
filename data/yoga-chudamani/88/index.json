@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 88
+    },
     "number": 88,
     "text": "वचसा तज्जपेन्नित्यं वपुषा तत्समभ्यसेत् ।\nमनसा तज्जपेन्नित्यं तत्परं ज्योतिरोमिति ॥ ८७॥",
     "iast": "vacasā tajjapennityaṃ vapuṣā tatsamabhyaset |\nmanasā tajjapennityaṃ tatparaṃ jyotiromiti || 87||"

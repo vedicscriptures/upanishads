@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 255
+    },
     "number": 255,
     "text": "अपानोऽस्तंगतो यत्र प्राणो नाभ्युदितः क्षणम् ।\nकलाकलङ्करहितं तच्चित्तत्त्वं समाश्रय ॥ 31॥",
     "iast": "apāno'staṃgato yatra prāṇo nābhyuditaḥ kṣaṇam |\nkalākalaṅkarahitaṃ taccittattvaṃ samāśraya || 31||"

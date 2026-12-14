@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 269
+    },
     "number": 269,
     "text": "स निर्देष्टुमशक्यो यो वेदवाक्यैरगम्यतः ।\nयस्य किञ्चिद्बहिर्नास्ति किञ्चिदन्तः कियन्न च ॥ ९ ॥",
     "iast": "sa nirdeṣṭumaśakyo yo vedavākyairagamyataḥ |\nyasya kiñcidbahirnāsti kiñcidantaḥ kiyanna ca || 9 ||"

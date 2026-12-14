@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kali-santarana",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "नारदः पुनः पप्रच्छ तन्नाम किमिति । स होवाच हिरण्यगर्भः ।",
     "iast": "nāradaḥ punaḥ papraccha tannāma kimiti | sa hovāca hiraṇyagarbhaḥ |"

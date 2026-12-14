@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "स्वप्रकाशमधिष्ठानं स्वयंभूय सदात्मना ।\nब्रह्माण्डमपि पिण्डाण्डं त्यज्यतां मलभाण्डवत् ॥ ८ ॥",
     "iast": "svaprakāśamadhiṣṭhānaṃ svayaṃbhūya sadātmanā |\nbrahmāṇḍamapi piṇḍāṇḍaṃ tyajyatāṃ malabhāṇḍavat || 8 ||"

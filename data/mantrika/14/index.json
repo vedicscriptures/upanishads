@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mantrika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "प्रजापतिर्विराट् चैव पुरुषः सलिलमेव च ।\nस्तूयते मन्त्रसंस्तुत्यैरथर्वविदितैर्विभुः ॥ १३॥",
     "iast": "prajāpatirvirāṭ caiva puruṣaḥ salilameva ca |\nstūyate mantrasaṃstutyairatharvaviditairvibhuḥ || 13||"

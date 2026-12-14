@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 167
+    },
     "number": 167,
     "text": "विज्ञानात्मा तथा देहे जाग्रत्स्वप्नसुषुप्तितः ।\nमायया मोहितः पश्चाद्बहुजन्मान्तरे पुनः ॥ २७॥",
     "iast": "vijñānātmā tathā dehe jāgratsvapnasuṣuptitaḥ |\nmāyayā mohitaḥ paścādbahujanmāntare punaḥ || 27||"

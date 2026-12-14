@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "अध्यात्मब्रह्मकल्पस्याकृतिः कीदृशी कथा ।\nब्रह्मज्ञानप्रभासन्ध्याकालो गच्छति धीमताम् ।\nहंसाख्यो देवमात्माख्यमात्मतत्त्वप्रजा कथम् ॥ २॥",
     "iast": "adhyātmabrahmakalpasyākṛtiḥ kīdṛśī kathā |\nbrahmajñānaprabhāsandhyākālo gacchati dhīmatām |\nhaṃsākhyo devamātmākhyamātmatattvaprajā katham || 2||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "यन्मायया मोहितचेतसो मामात्मानमापूर्णमलब्धवन्तः ।\nपरं विदग्धोदरपूरणाय भ्रमन्ति काका इव सूरयोऽपि ॥ २५ ॥",
     "iast": "yanmāyayā mohitacetaso māmātmānamāpūrṇamalabdhavantaḥ |\nparaṃ vidagdhodarapūraṇāya bhramanti kākā iva sūrayo'pi || 25 ||"

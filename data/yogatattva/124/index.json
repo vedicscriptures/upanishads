@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 124
+    },
     "number": 124,
     "text": "गत्वा योगस्य संसिद्धिं यच्छतो नात्र संशयः ।\nकरणी विपरीताख्या सर्वव्याधिविनाशिनी ॥ १२२ ॥",
     "iast": "gatvā yogasya saṃsiddhiṃ yacchato nātra saṃśayaḥ |\nkaraṇī viparītākhyā sarvavyādhivināśinī || 122 ||"

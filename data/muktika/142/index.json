@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 142
+    },
     "number": 142,
     "text": "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥\nॐ शान्तिः शान्तिः शान्तिः ॥ हरिः ॐ तत्सत् ॥\nइति मुक्तिकोपनिषत्समाप्ता ॥",
     "iast": "oṃ pūrṇamadaḥ pūrṇamidaṃ pūrṇātpūrṇamudacyate |\npūrṇasya pūrṇamādāya pūrṇamevāvaśiṣyate ||\noṃ śāntiḥ śāntiḥ śāntiḥ || hariḥ oṃ tatsat ||\niti muktikopaniṣatsamāptā ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 543
+    },
     "number": 543,
     "text": "चैत्यनिर्मुक्तचिद्रूपं पूर्णज्योतिःस्वरूपकम् ।\nसंशान्तसर्वसंवेद्यं संविन्मात्रमहं महत् ॥ ८१॥",
     "iast": "caityanirmuktacidrūpaṃ pūrṇajyotiḥsvarūpakam |\nsaṃśāntasarvasaṃvedyaṃ saṃvinmātramahaṃ mahat || 81||"

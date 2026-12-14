@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 84
+    },
     "number": 84,
     "text": "पञ्चस्थानान्यमून्याहुर्भस्मतत्त्वविदो जनाः ।\nयथासम्भवतः कुर्याद्देशकलाद्यपेक्षया ॥ २७॥",
     "iast": "pañcasthānānyamūnyāhurbhasmatattvavido janāḥ |\nyathāsambhavataḥ kuryāddeśakalādyapekṣayā || 27||"

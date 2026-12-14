@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "भुज्यते शिवसंप्रीत्यै मिताहारः स उच्यते ।\nआसनं द्विविधं प्रोक्तं पद्मं वज्रासनं तथा ॥ ४॥",
     "iast": "bhujyate śivasaṃprītyai mitāhāraḥ sa ucyate |\nāsanaṃ dvividhaṃ proktaṃ padmaṃ vajrāsanaṃ tathā || 4||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 85
+    },
     "number": 85,
     "text": "भूमिरापोऽनलो वायुराकाशश्चेति पञ्चकः ।\nयेषु पञ्चसु देवानां धारणा पञ्चधोद्यते ॥ ८४ ॥",
     "iast": "bhūmirāpo'nalo vāyurākāśaśceti pañcakaḥ |\nyeṣu pañcasu devānāṃ dhāraṇā pañcadhodyate || 84 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 204
+    },
     "number": 204,
     "text": "निःस्तुतिर्निर्नमस्कारो निःस्वधाकार एव च ।\nचलाचलनिकेतश्च  यतिर्यादृच्छिको भवेदित्युपनिषत् ॥\nइति षष्ठोपदेशः ॥ ६॥",
     "iast": "niḥstutirnirnamaskāro niḥsvadhākāra eva ca |\ncalācalaniketaśca  yatiryādṛcchiko bhavedityupaniṣat ||\niti ṣaṣṭhopadeśaḥ || 6||"

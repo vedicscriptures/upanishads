@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 291
+    },
     "number": 291,
     "text": "अल्पकालं मया दृष्टमेतन्नोदेति यत्र हि ।\nपरामर्षः प्रबुद्धस्य स स्वप्न इति कथ्यते ॥ १६॥",
     "iast": "alpakālaṃ mayā dṛṣṭametannodeti yatra hi |\nparāmarṣaḥ prabuddhasya sa svapna iti kathyate || 16||"

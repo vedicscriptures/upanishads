@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "ध्यानम् । जीवो ब्रह्मेति वाक्यार्थं यावदस्ति मनःस्थितिः । ऐक्यं तत्त्वं लये कुर्वन्ध्यायेदसिपदं सदा ॥ २८ ॥",
     "iast": "dhyānam | jīvo brahmeti vākyārthaṃ yāvadasti manaḥsthitiḥ | aikyaṃ tattvaṃ laye kurvandhyāyedasipadaṃ sadā || 28 ||"

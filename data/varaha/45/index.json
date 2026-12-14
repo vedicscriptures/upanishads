@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "अज्ञस्य दुःखौघमयं ज्ञस्यानन्दमयं जगत् ।\nअन्धं भुवनमन्धस्य प्रकाशं तु सुचक्षुषाम् ॥ २२॥",
     "iast": "ajñasya duḥkhaughamayaṃ jñasyānandamayaṃ jagat |\nandhaṃ bhuvanamandhasya prakāśaṃ tu sucakṣuṣām || 22||"

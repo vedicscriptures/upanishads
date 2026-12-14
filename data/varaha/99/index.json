@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 99
+    },
     "number": 99,
     "text": "बोधचन्द्रमसि पूर्णविग्रहे\nमोहराहुमुषितात्मतेजसि ।\nस्नानदानयजनादिकाः\nक्रिया मोचनावधि वृथैव तिष्ठते ॥ ७४॥",
     "iast": "bodhacandramasi pūrṇavigrahe\nmoharāhumuṣitātmatejasi |\nsnānadānayajanādikāḥ\nkriyā mocanāvadhi vṛthaiva tiṣṭhate || 74||"

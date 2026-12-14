@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "दक्षिणं सव्यगुल्फेन दक्षिणेन तथेतरम् । हस्तौ च जान्वोः संस्थाप्य स्वाङ्गुलीश्च प्रसार्य च ॥ १.३.५॥",
     "iast": "dakṣiṇaṃ savyagulphena dakṣiṇena tathetaram | hastau ca jānvoḥ saṃsthāpya svāṅgulīśca prasārya ca || 1.3.5||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 285
+    },
     "number": 285,
     "text": "अयं बन्धुः परश्चायं ममायमयमन्यकः ।\nइति ब्रह्मन्न जानामि संस्पर्शं न ददाम्यहम् ॥ 61॥",
     "iast": "ayaṃ bandhuḥ paraścāyaṃ mamāyamayamanyakaḥ |\niti brahmanna jānāmi saṃsparśaṃ na dadāmyaham || 61||"

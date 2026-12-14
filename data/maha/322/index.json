@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 322
+    },
     "number": 322,
     "text": "असंवेदनमाशान्तमात्मवेदनमाततम् ।\nसत्ता सर्वपदार्थानां नान्या संवेदनादृते ॥ ४७॥",
     "iast": "asaṃvedanamāśāntamātmavedanamātatam |\nsattā sarvapadārthānāṃ nānyā saṃvedanādṛte || 47||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "यत्परं ब्रह्म सर्वात्मा विश्वस्यायतनं महत् ।\nसूक्ष्मात्सूक्ष्मतरं नित्यं तत्त्वमेव त्वमेव तत् ॥ १६ ॥",
     "iast": "yatparaṃ brahma sarvātmā viśvasyāyatanaṃ mahat |\nsūkṣmātsūkṣmataraṃ nityaṃ tattvameva tvameva tat || 16 ||"

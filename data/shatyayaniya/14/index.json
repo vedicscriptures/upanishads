@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "त्रिदण्डं वैष्णवं लिङ्गं विप्राणां मुक्तिसाधनम् ।\nनिर्वाणं सर्वधर्माणामिति वेदानुशासनम् ॥ १० ॥",
     "iast": "tridaṇḍaṃ vaiṣṇavaṃ liṅgaṃ viprāṇāṃ muktisādhanam |\nnirvāṇaṃ sarvadharmāṇāmiti vedānuśāsanam || 10 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "तन्मामवतु तद्वक्तारमवतु अवतु मामवतु\nवक्तारमवतु वक्तारम् ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
     "iast": "tanmāmavatu tadvaktāramavatu avatu māmavatu\nvaktāramavatu vaktāram || oṃ śāntiḥ śāntiḥ śāntiḥ ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "अथवा मूर्ध्न्यलीके च कर्णयोः श्वसने तथा ।\nबाहुद्वये च हृदये नाभ्यामूर्वोर्युगे तथा ॥ २१॥",
     "iast": "athavā mūrdhnyalīke ca karṇayoḥ śvasane tathā |\nbāhudvaye ca hṛdaye nābhyāmūrvoryuge tathā || 21||"

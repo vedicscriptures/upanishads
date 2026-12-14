@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 336
+    },
     "number": 336,
     "text": "महाधियः शान्तधियो ये याता विमनस्कताम् ।\nजन्तोः कृतविचारस्य विगलद्वृत्तिचेतसः ॥ ६१॥",
     "iast": "mahādhiyaḥ śāntadhiyo ye yātā vimanaskatām |\njantoḥ kṛtavicārasya vigaladvṛtticetasaḥ || 61||"

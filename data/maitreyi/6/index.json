@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "अथ भगवाञ्छाकायन्यः सुप्रीतोऽब्रवीद्राजानं महाराज बृहद्रथेक्ष्वाकुर्वंशध्वजशीर्षात्मज्ञः कृतकृत्यस्त्वं मरुन्नाम्नो विश्रुतोऽसीत्ययं खल्वात्मा ते कतमो भगवान्वर्ण्य इति तं होवाच ॥४॥",
     "iast": "atha bhagavāñchākāyanyaḥ suprīto'bravīdrājānaṃ mahārāja bṛhadrathekṣvākurvaṃśadhvajaśīrṣātmajñaḥ kṛtakṛtyastvaṃ marunnāmno viśruto'sītyayaṃ khalvātmā te katamo bhagavānvarṇya iti taṃ hovāca ||4||"

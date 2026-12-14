@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 395
+    },
     "number": 395,
     "text": "इत्युपनिषत् । इति योगशिखोपनिषदि षष्ठोऽध्यायः ॥ ६॥",
     "iast": "ityupaniṣat | iti yogaśikhopaniṣadi ṣaṣṭho'dhyāyaḥ || 6||"

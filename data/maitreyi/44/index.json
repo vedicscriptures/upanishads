@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "अनुभुतिं विना मूढो वृथा ब्रह्मणि मोदते ।\nप्रतिबिम्बितशाखाग्रफलास्वादनमोदवत् ॥ २२ ॥",
     "iast": "anubhutiṃ vinā mūḍho vṛthā brahmaṇi modate |\npratibimbitaśākhāgraphalāsvādanamodavat || 22 ||"

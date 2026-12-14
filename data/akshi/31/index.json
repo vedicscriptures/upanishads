@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "श्रेष्ठा सर्वगता ह्येषा तृतीया भूमिकात्र हि ।\nभवति प्रोज्झिताशेषसंकल्पकलनः पुमान् ॥ 29॥",
     "iast": "śreṣṭhā sarvagatā hyeṣā tṛtīyā bhūmikātra hi |\nbhavati projjhitāśeṣasaṃkalpakalanaḥ pumān || 29||"

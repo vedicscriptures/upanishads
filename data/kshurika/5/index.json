@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "पूरयेत्सर्वमात्मानं सर्वद्वारं निरुध्य च ।\nउरोमुखकटिग्रीवं किञ्चिद्भूदयमुन्नतम् ॥ ४ ॥",
     "iast": "pūrayetsarvamātmānaṃ sarvadvāraṃ nirudhya ca |\nuromukhakaṭigrīvaṃ kiñcidbhūdayamunnatam || 4 ||"

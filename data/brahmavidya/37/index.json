@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "उल्काहस्तो यथालोके द्रव्यमालोक्य तां त्यजेत् । ज्ञानेन ज्ञेयमालोक्य पश्चाज्ज्ञानं परित्यजेत्  ॥ ३६ ॥",
     "iast": "ulkāhasto yathāloke dravyamālokya tāṃ tyajet | jñānena jñeyamālokya paścājjñānaṃ parityajet  || 36 ||"

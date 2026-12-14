@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atharvashikha",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "ॐ ॐ ॐ इति त्रिरुक्त्वा चतुर्थः शान्त आत्माप्लुतप्रणवप्रयोगेण समस्तमोमिति प्रयुक्त आत्मज्योतिः सकृदावर्तते सकृदुच्चारितमात्रः स एष ऊर्ध्वमन्नमयतीत्योङ्कारः ।\nप्राणान्सर्वान्प्रलीयत इति प्रलयः ।\nप्राणान्सर्वान्परमात्मनि प्रणानयतीत्येतस्मात्प्रणवः ।\nचतुर्थावस्थित इति सर्वदेववेदयोनिः सर्ववाच्यवस्तु प्रणवात्मकम् ॥ १॥",
     "iast": "oṃ oṃ oṃ iti triruktvā caturthaḥ śānta ātmāplutapraṇavaprayogeṇa samastamomiti prayukta ātmajyotiḥ sakṛdāvartate sakṛduccāritamātraḥ sa eṣa ūrdhvamannamayatītyoṅkāraḥ |\nprāṇānsarvānpralīyata iti pralayaḥ |\nprāṇānsarvānparamātmani praṇānayatītyetasmātpraṇavaḥ |\ncaturthāvasthita iti sarvadevavedayoniḥ sarvavācyavastu praṇavātmakam || 1||"

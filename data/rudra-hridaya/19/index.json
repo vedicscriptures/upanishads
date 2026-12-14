@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "रुद्रो ब्रह्मा उमा वाणी तस्मै तस्यै नमो नमः ।\nरुद्रो विष्णुरुमा लक्ष्मीस्तस्मै तस्यै नमो नमः ॥ १८॥",
     "iast": "rudro brahmā umā vāṇī tasmai tasyai namo namaḥ |\nrudro viṣṇurumā lakṣmīstasmai tasyai namo namaḥ || 18||"

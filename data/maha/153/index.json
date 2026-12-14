@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 153
+    },
     "number": 153,
     "text": "निरिच्छे संस्थिते रत्ने यथा लोकः प्रवर्तते ।\nसत्तामात्रे परे तत्त्वे तथैवायं जगद्गणः ॥ १३॥",
     "iast": "niricche saṃsthite ratne yathā lokaḥ pravartate |\nsattāmātre pare tattve tathaivāyaṃ jagadgaṇaḥ || 13||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 220
+    },
     "number": 220,
     "text": "शून्यात्मा सूक्ष्मरूपात्मा विश्वात्मा विश्वहीनकः ।\nदेवात्मा देवहीनात्मा मेयात्मा मेयवर्जितः ॥ ४३ ॥",
     "iast": "śūnyātmā sūkṣmarūpātmā viśvātmā viśvahīnakaḥ |\ndevātmā devahīnātmā meyātmā meyavarjitaḥ || 43 ||"

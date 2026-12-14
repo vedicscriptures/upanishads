@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 236
+    },
     "number": 236,
     "text": "ब्रह्मानन्दपरं ज्योतिर्ब्रह्मानन्दनिरन्तरः ।\nब्रह्मानन्दरसान्नादो ब्रह्मानन्दकुटुम्बकः ॥ ५९ ॥",
     "iast": "brahmānandaparaṃ jyotirbrahmānandanirantaraḥ |\nbrahmānandarasānnādo brahmānandakuṭumbakaḥ || 59 ||"

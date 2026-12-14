@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "षड्भावविकृतिश्चास्ति जायते वर्धतेऽपि च ।\nपरिणामं क्षयं नाशं षड्भावविकृतिं विदुः ॥ ८॥",
     "iast": "ṣaḍbhāvavikṛtiścāsti jāyate vardhate'pi ca |\npariṇāmaṃ kṣayaṃ nāśaṃ ṣaḍbhāvavikṛtiṃ viduḥ || 8||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "krishna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "अष्टावष्टसहस्रे द्वे शताधिक्यः स्त्रियस्तथा  ।\nऋचोपनिषदस्ता वै ब्रह्मरूपा ऋचः स्त्रियाः   ॥ १३॥",
     "iast": "aṣṭāvaṣṭasahasre dve śatādhikyaḥ striyastathā  |\nṛcopaniṣadastā vai brahmarūpā ṛcaḥ striyāḥ   || 13||"

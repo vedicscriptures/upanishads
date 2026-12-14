@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 317
+    },
     "number": 317,
     "text": "ते स्थिता भूमिकास्वासु स्वात्मलाभपरायणाः ।\nमनःप्रशमनोपायो योग इत्यभिधीयते ॥ ४२॥",
     "iast": "te sthitā bhūmikāsvāsu svātmalābhaparāyaṇāḥ |\nmanaḥpraśamanopāyo yoga ityabhidhīyate || 42||"

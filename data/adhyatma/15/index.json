@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "प्रमादो ब्रह्मनिष्ठायां न कर्तव्यः कदाचन ।\nप्रमादो मृत्युरित्याहुर्विद्यायां ब्रह्मवादिनः ॥ १५ ॥",
     "iast": "pramādo brahmaniṣṭhāyāṃ na kartavyaḥ kadācana |\npramādo mṛtyurityāhurvidyāyāṃ brahmavādinaḥ || 15 ||"

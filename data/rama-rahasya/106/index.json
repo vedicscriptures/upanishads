@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 106
+    },
     "number": 106,
     "text": "जनकोऽस्य ऋषिश्छन्दो गायत्री देवता मनोः ।\nसीता भगवती प्रोक्ता श्रीं बीजं नतिशक्तिकम् ॥ ९५॥",
     "iast": "janako'sya ṛṣiśchando gāyatrī devatā manoḥ |\nsītā bhagavatī proktā śrīṃ bījaṃ natiśaktikam || 95||"

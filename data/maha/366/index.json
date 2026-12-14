@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 366
+    },
     "number": 366,
     "text": "मोक्षायैषा न बन्धाय जीवन्मुक्तस्य विद्यते ॥ ९१॥",
     "iast": "mokṣāyaiṣā na bandhāya jīvanmuktasya vidyate || 91||"

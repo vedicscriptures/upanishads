@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 251
+    },
     "number": 251,
     "text": "वेधकक्रमयोगेन चतुष्पीठं तु वायुना ।\nआस्फालयेन्महामेरुं वायुवक्त्रे प्रकोटिभिः ॥ ६२॥",
     "iast": "vedhakakramayogena catuṣpīṭhaṃ tu vāyunā |\nāsphālayenmahāmeruṃ vāyuvaktre prakoṭibhiḥ || 62||"

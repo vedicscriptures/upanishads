@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 273
+    },
     "number": 273,
     "text": "अहो नु चित्रं यत्सत्यं ब्रह्म तद्विस्मृतं नृणाम् ।\nतिष्ठतस्तव कार्येषु मास्तु रागानुरञ्जना ॥ १३२॥",
     "iast": "aho nu citraṃ yatsatyaṃ brahma tadvismṛtaṃ nṛṇām |\ntiṣṭhatastava kāryeṣu māstu rāgānurañjanā || 132||"

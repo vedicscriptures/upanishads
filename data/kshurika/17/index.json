@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kshurika",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "सुषुम्ना तु परे लीना विरजा ब्रह्मरूपिणी ।\nइडा तिष्ठति वामेन पिङ्गला दक्षिणेन च ॥ १६ ॥",
     "iast": "suṣumnā tu pare līnā virajā brahmarūpiṇī |\niḍā tiṣṭhati vāmena piṅgalā dakṣiṇena ca || 16 ||"

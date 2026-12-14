@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 371
+    },
     "number": 371,
     "text": "भूर्भुवःस्वरिमे लोकाश्चन्द्रसूर्याऽग्निदेवताः ।\nयासु मात्रासु तिष्ठन्ति तत्परं ज्योतिरोमिति ॥ ५६॥",
     "iast": "bhūrbhuvaḥsvarime lokāścandrasūryā'gnidevatāḥ |\nyāsu mātrāsu tiṣṭhanti tatparaṃ jyotiromiti || 56||"

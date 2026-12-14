@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "अवस्थात्रितयातीतं तुरीयं ब्रह्मसंज्ञितम् ।\nब्रह्मविष्ण्वादिभिः सेव्यं सर्वेषां जनकं परम् ॥ १३॥",
     "iast": "avasthātritayātītaṃ turīyaṃ brahmasaṃjñitam |\nbrahmaviṣṇvādibhiḥ sevyaṃ sarveṣāṃ janakaṃ param || 13||"

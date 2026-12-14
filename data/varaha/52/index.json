@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "यः शरीरेन्द्रियादिभ्यो विहीनं सर्वसाक्षिणम् ।\nपरमार्थैकविज्ञानं सुखात्मानं स्वयंप्रभम् ॥ २९॥",
     "iast": "yaḥ śarīrendriyādibhyo vihīnaṃ sarvasākṣiṇam |\nparamārthaikavijñānaṃ sukhātmānaṃ svayaṃprabham || 29||"

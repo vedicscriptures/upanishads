@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "अपनाद्द्वयङ्गुलादूर्ध्वमधो मेढ्रस्य तावता । देहमध्यं मनुष्याणां हृन्मध्यं तु चतुष्पदाम् ॥ ६६॥",
     "iast": "apanāddvayaṅgulādūrdhvamadho meḍhrasya tāvatā | dehamadhyaṃ manuṣyāṇāṃ hṛnmadhyaṃ tu catuṣpadām || 66||"

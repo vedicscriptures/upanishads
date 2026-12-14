@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "तस्मात्तमः सञ्जायते तमसो भूतादिर्भूतादेराकाशमाकाशाद्वायुर्वायोरग्निरग्नेरापोऽद्भ्यः पृथिवी ॥ २ ॥",
     "iast": "tasmāttamaḥ sañjāyate tamaso bhūtādirbhūtāderākāśamākāśādvāyurvāyoragniragnerāpo'dbhyaḥ pṛthivī || 2 ||"

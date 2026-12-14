@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "सूर्यालोकपरिस्पन्दशान्तौ व्यवहृतिर्यथा । शास्त्रसज्जनसम्पर्कवैराग्याभ्यासयोगतः ॥ १.७.२६॥",
     "iast": "sūryālokaparispandaśāntau vyavahṛtiryathā | śāstrasajjanasamparkavairāgyābhyāsayogataḥ || 1.7.26||"

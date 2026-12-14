@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 132
+    },
     "number": 132,
     "text": "चित्तमूलं हि संसारस्तत्प्रयत्नेन शोधयेत् ।\nहन्त चित्तमहत्तायां कैषा विश्वासता तव ॥ २१॥",
     "iast": "cittamūlaṃ hi saṃsārastatprayatnena śodhayet |\nhanta cittamahattāyāṃ kaiṣā viśvāsatā tava || 21||"

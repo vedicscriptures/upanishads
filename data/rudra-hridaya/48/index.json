@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 48
+    },
     "number": 48,
     "text": "अद्वैतं परमानन्दं शिवं याति तु कैवलम् ॥ ४७॥",
     "iast": "advaitaṃ paramānandaṃ śivaṃ yāti tu kaivalam || 47||"

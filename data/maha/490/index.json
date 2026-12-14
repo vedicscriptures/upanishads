@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 490
+    },
     "number": 490,
     "text": "मा खेदं भज हेयेषु नोपादेयपरो भव ।\nहेयादेयादृशौ त्यक्त्वा शेषस्थः सुस्थिरो भव ॥ २८॥",
     "iast": "mā khedaṃ bhaja heyeṣu nopādeyaparo bhava |\nheyādeyādṛśau tyaktvā śeṣasthaḥ susthiro bhava || 28||"

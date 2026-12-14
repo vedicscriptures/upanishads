@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 401
+    },
     "number": 401,
     "text": "मनो घनविकल्पं तु गच्छतीन्द्रियतां शनैः ।\nपाणिपादमयं देहमिन्द्रियाणि विदुर्बुधाः ॥ १२६॥",
     "iast": "mano ghanavikalpaṃ tu gacchatīndriyatāṃ śanaiḥ |\npāṇipādamayaṃ dehamindriyāṇi vidurbudhāḥ || 126||"

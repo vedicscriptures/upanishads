@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 292
+    },
     "number": 292,
     "text": "चिरं संदर्शनाभावादप्रफुल्लं बृहद्वचः ।\nचिरकालानुवृत्तिस्तु स्वप्नो जाग्रदिवोदितः ॥ १७॥",
     "iast": "ciraṃ saṃdarśanābhāvādapraphullaṃ bṛhadvacaḥ |\ncirakālānuvṛttistu svapno jāgradivoditaḥ || 17||"

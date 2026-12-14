@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 134
+    },
     "number": 134,
     "text": "अभिपूजितलाभांश्च जुगुप्सेतैव सर्वशः ।\nअभिपूजितलाभैस्तु यतिर्मुक्तोऽपि बध्यते ॥ ७॥",
     "iast": "abhipūjitalābhāṃśca jugupsetaiva sarvaśaḥ |\nabhipūjitalābhaistu yatirmukto'pi badhyate || 7||"

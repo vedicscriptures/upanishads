@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 246
+    },
     "number": 246,
     "text": "रेचकं पूरकं चैव कुम्भमध्ये निरोधयेत् ।\nदृश्यमाने परे लक्ष्ये ब्रह्मणि स्वयमाश्रितः ॥ ५७॥",
     "iast": "recakaṃ pūrakaṃ caiva kumbhamadhye nirodhayet |\ndṛśyamāne pare lakṣye brahmaṇi svayamāśritaḥ || 57||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "॥ इति सुबालोपनिषत्समाप्ता ॥",
     "iast": "|| iti subālopaniṣatsamāptā ||"

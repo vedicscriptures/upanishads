@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "ज्ञानं देहि पदं पश्चाद्वह्निजायां ततो न्यसेत् ।\nमनुरष्टादशार्णोऽयं सर्वमन्त्रेषु गोपितः ॥ १२ ॥",
     "iast": "jñānaṃ dehi padaṃ paścādvahnijāyāṃ tato nyaset |\nmanuraṣṭādaśārṇo'yaṃ sarvamantreṣu gopitaḥ || 12 ||"

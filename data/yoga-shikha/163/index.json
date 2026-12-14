@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 163
+    },
     "number": 163,
     "text": "अनन्यतां यदा याति तदा मुक्तः स उच्यते ।\nविमतानि शरीराणि इन्द्रियाणि तथैव च ॥ १६४॥",
     "iast": "ananyatāṃ yadā yāti tadā muktaḥ sa ucyate |\nvimatāni śarīrāṇi indriyāṇi tathaiva ca || 164||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "ganapati",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "त्वं वाङ्मयस्त्वं चिन्मयः । त्वमानन्दमयस्त्वं ब्रह्ममयः । त्वं\nसच्चिदानन्दाद्वितीयोऽसि । त्वं प्रत्यक्शं ब्रह्मासि । त्वं ज्ञानमयो\nविज्ञानमयोऽसि ॥ ४॥",
     "iast": "tvaṃ vāṅmayastvaṃ cinmayaḥ | tvamānandamayastvaṃ brahmamayaḥ | tvaṃ\nsaccidānandādvitīyo'si | tvaṃ pratyakśaṃ brahmāsi | tvaṃ jñānamayo\nvijñānamayo'si || 4||"

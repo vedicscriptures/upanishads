@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 89
+    },
     "number": 89,
     "text": "रविणैकत्वमायाति भवेद्दिव्यं वपुस्तदा ।\nशुक्लं चन्द्रेण संयुक्तं रजः सूर्यसमन्वितम् ॥ ९० ॥",
     "iast": "raviṇaikatvamāyāti bhaveddivyaṃ vapustadā |\nśuklaṃ candreṇa saṃyuktaṃ rajaḥ sūryasamanvitam || 90 ||"

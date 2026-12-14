@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 153
+    },
     "number": 153,
     "text": "एवं समभ्यसेद्वायुं स ब्रह्माण्डमयो भवेत् ।\nवायुं बिन्दुं तथा चक्रं चित्तं चैव समभ्यसेत् ॥ १३॥",
     "iast": "evaṃ samabhyasedvāyuṃ sa brahmāṇḍamayo bhavet |\nvāyuṃ binduṃ tathā cakraṃ cittaṃ caiva samabhyaset || 13||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 256
+    },
     "number": 256,
     "text": "नापानोऽस्तंगतो यत्र प्राणश्चास्तमुपागतः ।\nनासाग्रगमनावर्तं तच्चित्तत्त्वमुपाश्रय ॥ 32॥",
     "iast": "nāpāno'staṃgato yatra prāṇaścāstamupāgataḥ |\nnāsāgragamanāvartaṃ taccittattvamupāśraya || 32||"

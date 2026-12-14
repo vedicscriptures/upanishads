@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "वेदैरनेकैरहमेव वेद्यो वेदान्तकृद्वेदविदेव चाहम् ॥ २२ ॥",
     "iast": "vedairanekairahameva vedyo vedāntakṛdvedavideva cāham || 22 ||"

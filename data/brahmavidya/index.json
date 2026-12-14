@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "brahmavidya",
     "title": "Brahmavidya Upanishad",
     "name": "ब्रह्मविद्योपनिषत्",

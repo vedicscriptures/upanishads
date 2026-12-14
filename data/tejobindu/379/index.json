@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 379
+    },
     "number": 379,
     "text": "न पक्षी न मृगो नाङ्गी न लोभो मोह एव च ।\nन मदो न च मात्सर्यं कामक्रोधादयस्तथा ॥ १३ ॥",
     "iast": "na pakṣī na mṛgo nāṅgī na lobho moha eva ca |\nna mado na ca mātsaryaṃ kāmakrodhādayastathā || 13 ||"

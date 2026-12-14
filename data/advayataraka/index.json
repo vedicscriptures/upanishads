@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "advayataraka",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "advayataraka",
     "title": "Advayataraka Upanishad",
     "name": "अद्वयतारकोपनिषत्",

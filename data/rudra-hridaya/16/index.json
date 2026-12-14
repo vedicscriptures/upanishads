@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "कार्यं विष्णुः क्रिया ब्रह्मा कारणं तु महेश्वरः ।\nप्रयोजनार्थं रुद्रेण मूर्तिरेका त्रिधा कृता ॥ १५॥",
     "iast": "kāryaṃ viṣṇuḥ kriyā brahmā kāraṇaṃ tu maheśvaraḥ |\nprayojanārthaṃ rudreṇa mūrtirekā tridhā kṛtā || 15||"

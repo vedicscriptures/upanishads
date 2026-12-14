@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 326
+    },
     "number": 326,
     "text": "संकल्पत्वं हि बन्धस्य कारणं तत्परित्यज ।\nमोक्षो भवेदसंकल्पात्तदभ्यासं धिया कुरु ॥ 102॥",
     "iast": "saṃkalpatvaṃ hi bandhasya kāraṇaṃ tatparityaja |\nmokṣo bhavedasaṃkalpāttadabhyāsaṃ dhiyā kuru || 102||"

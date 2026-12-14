@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "॥द्वितीयोऽद्याय:॥",
     "iast": "||dvitīyo'dyāya:||"

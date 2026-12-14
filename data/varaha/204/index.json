@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 204
+    },
     "number": 204,
     "text": "एकादशासनानि स्युश्चक्रादि मुनिसत्तम ।\nचक्रं पद्मासनं कूर्मं मयूरं कुक्कुटं तथा ॥ १५॥",
     "iast": "ekādaśāsanāni syuścakrādi munisattama |\ncakraṃ padmāsanaṃ kūrmaṃ mayūraṃ kukkuṭaṃ tathā || 15||"

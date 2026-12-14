@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 262
+    },
     "number": 262,
     "text": "सर्वसङ्कल्परहितः सर्वनादमयः शिवः ।\nसर्ववर्जितचिन्मात्रः सर्वानन्दमयः परः ॥ २ ॥",
     "iast": "sarvasaṅkalparahitaḥ sarvanādamayaḥ śivaḥ |\nsarvavarjitacinmātraḥ sarvānandamayaḥ paraḥ || 2 ||"

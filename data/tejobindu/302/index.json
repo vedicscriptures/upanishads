@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 302
+    },
     "number": 302,
     "text": "अहोरात्रादिकं नास्ति स्नानध्यानादिकं नहि ।\nभ्रान्तिरभ्रान्तिर्नास्त्येव नास्त्यनात्मेति निश्चिनु ॥ ४२ ॥",
     "iast": "ahorātrādikaṃ nāsti snānadhyānādikaṃ nahi |\nbhrāntirabhrāntirnāstyeva nāstyanātmeti niścinu || 42 ||"

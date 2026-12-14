@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 395
+    },
     "number": 395,
     "text": "न सूतकं न जातं वा नान्तर्मुखसुविभ्रमः ।\nन महावाक्यमैक्यं वा नाणिमादिविभूतयः ॥ २९ ॥",
     "iast": "na sūtakaṃ na jātaṃ vā nāntarmukhasuvibhramaḥ |\nna mahāvākyamaikyaṃ vā nāṇimādivibhūtayaḥ || 29 ||"

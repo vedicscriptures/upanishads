@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "क्रियाशक्तिस्वरूपं हरेर्मुखान्नादः । तन्नादाद्बिन्दुः । बिन्दोरोंकारः । ओंकारात्परतो रामवै-खानसपर्वतः । तत्पर्वते कर्मज्ञानमयीभिर्बहुशाखा भवन्ति ॥२०॥",
     "iast": "kriyāśaktisvarūpaṃ harermukhānnādaḥ | tannādādbinduḥ | bindoroṃkāraḥ | oṃkārātparato rāmavai-khānasaparvataḥ | tatparvate karmajñānamayībhirbahuśākhā bhavanti ||20||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": ".......यश्च महेश्वरः....... ॥ ३ ॥",
     "iast": ".......yaśca maheśvaraḥ....... || 3 ||"

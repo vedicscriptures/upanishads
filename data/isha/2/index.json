@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "isha",
+        "veda": "Shukla Yajurveda",
+        "unit": "mantra",
+        "passage": 2
+    },
     "number": 2,
     "text": "कुर्वन्नेवेह कर्माणि जिजीविषेच्छतँ समाः ।\nएवं त्वयि नान्यथेतोऽस्ति न कर्म लिप्यते नरे ॥ २ ॥",
     "iast": "kurvanneveha karmāṇi jijīviṣecchatam̐ samāḥ |\nevaṃ tvayi nānyatheto'sti na karma lipyate nare || 2 ||"

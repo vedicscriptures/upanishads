@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "द्वादशान्तपदं स्थानमिति ॥२५॥",
     "iast": "dvādaśāntapadaṃ sthānamiti ||25||"

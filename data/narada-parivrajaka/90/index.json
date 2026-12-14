@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 90
+    },
     "number": 90,
     "text": "4\nत्यक्त्वा लोकांश्च वेदांश्च विषयानिन्द्रियाणि च ।\nआत्मन्येव स्थितो यस्तु स याति परमां गतिम् ॥ १॥",
     "iast": "4\ntyaktvā lokāṃśca vedāṃśca viṣayānindriyāṇi ca |\nātmanyeva sthito yastu sa yāti paramāṃ gatim || 1||"

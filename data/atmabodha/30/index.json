@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "देहावभासकः साक्षी देहनाशे न नश्यति । न मे बन्धो न मे मुक्तिर्न मे शास्त्रं न मे गुरुः ॥ १९॥",
     "iast": "dehāvabhāsakaḥ sākṣī dehanāśe na naśyati | na me bandho na me muktirna me śāstraṃ na me guruḥ || 19||"

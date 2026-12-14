@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 57
+    },
     "number": 57,
     "text": "मानावमानहीनोऽस्मि निर्गुणोऽस्मि शिवोऽस्म्यहम् ।\nद्वैताद्वैतविहीनोऽस्मि द्वन्द्वहीनोऽस्मि सोऽस्म्यहम् ॥ ४ ॥",
     "iast": "mānāvamānahīno'smi nirguṇo'smi śivo'smyaham |\ndvaitādvaitavihīno'smi dvandvahīno'smi so'smyaham || 4 ||"

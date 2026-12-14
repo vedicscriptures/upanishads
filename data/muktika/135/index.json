@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 135
+    },
     "number": 135,
     "text": "अशब्दमस्पर्शमरूपमव्ययं\nतथाऽरसं नित्यमगन्धवच्च यत् ।\nअनामगोत्रं मम रूपमीदृशं\nभजस्व नित्यं पवनात्मजार्तिहन् ॥ ७२॥",
     "iast": "aśabdamasparśamarūpamavyayaṃ\ntathā'rasaṃ nityamagandhavacca yat |\nanāmagotraṃ mama rūpamīdṛśaṃ\nbhajasva nityaṃ pavanātmajārtihan || 72||"

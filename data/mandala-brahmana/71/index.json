@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 71
+    },
     "number": 71,
     "text": "इति द्वितीयं ब्राह्मणम् ॥",
     "iast": "iti dvitīyaṃ brāhmaṇam ||"

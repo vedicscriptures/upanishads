@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "ततो विलीनपाशोऽसौ विमलः कमलाप्रभुः ।\nतेनैव ब्रह्मभावेन परमानन्दमश्नुते ॥ २० ॥",
     "iast": "tato vilīnapāśo'sau vimalaḥ kamalāprabhuḥ |\ntenaiva brahmabhāvena paramānandamaśnute || 20 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "सत्त्वनुष्णगुविश्वश्चेदग्नीषोमात्मकं जगत् ।\nउत्पन्नः सीतया भाति चन्द्रश्चन्द्रिकया यथा ॥ ६॥",
     "iast": "sattvanuṣṇaguviśvaścedagnīṣomātmakaṃ jagat |\nutpannaḥ sītayā bhāti candraścandrikayā yathā || 6||"

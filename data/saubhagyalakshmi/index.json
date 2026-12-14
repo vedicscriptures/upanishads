@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda"
+    },
     "id": "saubhagyalakshmi",
     "title": "Saubhagyalakshmi Upanishad",
     "name": "सौभाग्यलक्ष्म्युपनिषत्",

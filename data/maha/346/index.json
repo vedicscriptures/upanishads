@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 346
+    },
     "number": 346,
     "text": "परिज्ञायोपभुक्तो हि भोगो भवति तुष्टये ।\nविज्ञाय सेवितश्चोरो मैत्रीमेति न चोरताम् ॥ ७१॥",
     "iast": "parijñāyopabhukto hi bhogo bhavati tuṣṭaye |\nvijñāya sevitaścoro maitrīmeti na coratām || 71||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 420
+    },
     "number": 420,
     "text": "लिङ्गभेदमिदं सर्वमसदेव सदा सुखम् ।\nकालभेदं देशभेदं वस्तुभेदं जयाजयम् ॥ ५४ ॥",
     "iast": "liṅgabhedamidaṃ sarvamasadeva sadā sukham |\nkālabhedaṃ deśabhedaṃ vastubhedaṃ jayājayam || 54 ||"

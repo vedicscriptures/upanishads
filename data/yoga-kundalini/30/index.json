@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "यथा लगति कण्ठात्तु हृदयावधि सस्वनम् ।\nपूर्ववत्कुम्भयेत्प्राणं रेचयेदिडया ततः ॥ २७॥",
     "iast": "yathā lagati kaṇṭhāttu hṛdayāvadhi sasvanam |\npūrvavatkumbhayetprāṇaṃ recayediḍayā tataḥ || 27||"

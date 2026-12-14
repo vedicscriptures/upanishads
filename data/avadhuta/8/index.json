@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "यथा रविः सर्वरसान्प्रभुङ्क्ते\nहुताशनश्चापि हि सर्वभक्षः ।\nतथैव योगी विषयान्प्रभुङ्क्ते\nन लिप्यते पुण्यपापैश्च शुद्धः ॥ ६॥",
     "iast": "yathā raviḥ sarvarasānprabhuṅkte\nhutāśanaścāpi hi sarvabhakṣaḥ |\ntathaiva yogī viṣayānprabhuṅkte\nna lipyate puṇyapāpaiśca śuddhaḥ || 6||"

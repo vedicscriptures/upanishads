@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "इति श्रीसौभाग्यलक्ष्म्युपनिषत्समाप्ता ॥",
     "iast": "iti śrīsaubhāgyalakṣmyupaniṣatsamāptā ||"

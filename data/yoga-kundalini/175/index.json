@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 175
+    },
     "number": 175,
     "text": "अशब्दमस्पर्शमरूपमव्ययं\nतथारसं नित्यमगन्धवच्च यत् ।\nअनाद्यनन्तं महतः परं ध्रुवं\nतदेव शिष्यत्यमलं निरामयम् ॥ ३५॥",
     "iast": "aśabdamasparśamarūpamavyayaṃ\ntathārasaṃ nityamagandhavacca yat |\nanādyanantaṃ mahataḥ paraṃ dhruvaṃ\ntadeva śiṣyatyamalaṃ nirāmayam || 35||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "अज्ञानं चेति वेदान्तैस्तस्मिन्नष्टे क्व विश्वता ।\nयथा रज्जुं परित्यज्य सर्पं गृह्णाति वै भ्रमात् ॥ २६ ॥",
     "iast": "ajñānaṃ ceti vedāntaistasminnaṣṭe kva viśvatā |\nyathā rajjuṃ parityajya sarpaṃ gṛhṇāti vai bhramāt || 26 ||"

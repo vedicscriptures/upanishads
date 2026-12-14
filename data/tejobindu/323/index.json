@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 323
+    },
     "number": 323,
     "text": "सर्वप्रपञ्चभ्रमवर्जितोऽसि सर्वेषु भूतेषु च भासितोऽसि ।\nसर्वत्र सङ्कल्पविवर्जितोऽसि सर्वागमान्तार्थविभावितोऽसि ॥ ६३ ॥",
     "iast": "sarvaprapañcabhramavarjito'si sarveṣu bhūteṣu ca bhāsito'si |\nsarvatra saṅkalpavivarjito'si sarvāgamāntārthavibhāvito'si || 63 ||"

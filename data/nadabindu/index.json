@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda"
+    },
     "id": "nadabindu",
     "title": "Nadabindu Upanishad",
     "name": "नादबिन्दूपनिषत्",

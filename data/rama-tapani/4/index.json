@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "स राम इति लोकेषु विद्वद्भिः प्रकटीकृतः ।\nराक्षसा येन मरणं यान्ति स्वोद्रेकतोऽथवा ॥ २॥",
     "iast": "sa rāma iti lokeṣu vidvadbhiḥ prakaṭīkṛtaḥ |\nrākṣasā yena maraṇaṃ yānti svodrekato'thavā || 2||"

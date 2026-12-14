@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 328
+    },
     "number": 328,
     "text": "संकल्पसंक्षयद्गलिते तु चित्ते\nसंसारमोहमिहिका गलिता भवन्ति ।\nस्वच्छं विभाति शरदीव खमागतायां\nचिन्मात्रमेकमजमाद्यमनन्तमन्तः ॥ ५३॥",
     "iast": "saṃkalpasaṃkṣayadgalite tu citte\nsaṃsāramohamihikā galitā bhavanti |\nsvacchaṃ vibhāti śaradīva khamāgatāyāṃ\ncinmātramekamajamādyamanantamantaḥ || 53||"

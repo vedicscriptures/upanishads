@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 14
+    },
     "number": 14,
     "text": "पदार्थप्रविभागज्ञः कार्याकार्यविनिर्णयम् ।\nजानात्यधिगतश्चान्यो गृहं गृहपतिर्यथा ॥ 12॥",
     "iast": "padārthapravibhāgajñaḥ kāryākāryavinirṇayam |\njānātyadhigataścānyo gṛhaṃ gṛhapatiryathā || 12||"

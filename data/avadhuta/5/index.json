@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "गोपालसदृशां शीर्षे नापि मध्ये न चाप्यधः ।\nब्रह्मपुच्छं प्रतिष्ठेति पुच्छाकारेण कारयेत् ॥ ४॥",
     "iast": "gopālasadṛśāṃ śīrṣe nāpi madhye na cāpyadhaḥ |\nbrahmapucchaṃ pratiṣṭheti pucchākāreṇa kārayet || 4||"

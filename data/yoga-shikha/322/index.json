@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 322
+    },
     "number": 322,
     "text": "प्राणान्सन्धारयेत्तस्मिन्नासाभ्यान्तरचारिणः ।\nभूत्वा तत्रायतप्राणः शनैरेव समभ्यसेत् ॥ ७॥",
     "iast": "prāṇānsandhārayettasminnāsābhyāntaracāriṇaḥ |\nbhūtvā tatrāyataprāṇaḥ śanaireva samabhyaset || 7||"

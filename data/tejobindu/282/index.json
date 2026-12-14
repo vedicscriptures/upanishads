@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 282
+    },
     "number": 282,
     "text": "सत्यत्वमस्ति चेत्किञ्चिदसत्यं न च संभवेत् ।\nअसत्यत्वं यदि भवेत्सत्यत्वं न घटिष्यति ॥ २२ ॥",
     "iast": "satyatvamasti cetkiñcidasatyaṃ na ca saṃbhavet |\nasatyatvaṃ yadi bhavetsatyatvaṃ na ghaṭiṣyati || 22 ||"

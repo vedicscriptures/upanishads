@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "शब्दमायावृतो नैव तमसा याति पुष्करे ।\nभिन्नो तमसि चैकत्वमेक एवानुपश्यति ॥ 15॥",
     "iast": "śabdamāyāvṛto naiva tamasā yāti puṣkare |\nbhinno tamasi caikatvameka evānupaśyati || 15||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 65
+    },
     "number": 65,
     "text": "अखण्डैकरसं किञ्चिदखण्डैकरसं परम् ।\nअखण्डैकरसादन्यन्नास्ति नास्ति षडानन ॥ ९ ॥",
     "iast": "akhaṇḍaikarasaṃ kiñcidakhaṇḍaikarasaṃ param |\nakhaṇḍaikarasādanyannāsti nāsti ṣaḍānana || 9 ||"

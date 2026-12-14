@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "ततः साधननिर्मुक्तः सिद्धो भवति योगिराट् ।\nतत्स्वं रूपं भवेत्तस्य विषयो मनसो गिराम् ॥ ३९ ॥",
     "iast": "tataḥ sādhananirmuktaḥ siddho bhavati yogirāṭ |\ntatsvaṃ rūpaṃ bhavettasya viṣayo manaso girām || 39 ||"

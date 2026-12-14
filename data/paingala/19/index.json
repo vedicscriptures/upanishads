@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "देहे ज्ञानेन दीपिते बुद्धिरखण्डाकाररूपा यदा भवति तदा विद्वान्ब्रह्मज्ञानाग्निना कर्मबन्धं निर्दहेत् । ततः पवित्रं परमेश्वराख्यमद्वैतरूपं विमलाम्बराभम् । यथोदके तोयमनुप्रविष्टं तथात्मरूपो निरुपाधिसंस्थितः ॥ ४.११॥",
     "iast": "dehe jñānena dīpite buddhirakhaṇḍākārarūpā yadā bhavati tadā vidvānbrahmajñānāgninā karmabandhaṃ nirdahet | tataḥ pavitraṃ parameśvarākhyamadvaitarūpaṃ vimalāmbarābham | yathodake toyamanupraviṣṭaṃ tathātmarūpo nirupādhisaṃsthitaḥ || 4.11||"

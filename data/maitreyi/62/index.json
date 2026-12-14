@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 62
+    },
     "number": 62,
     "text": "आश्रयाश्रयहीनोऽस्मि आधाररहितोऽस्म्यहम् ।\nबन्धमोक्षादिहीनोऽस्मि शुद्धब्रह्मास्मि सोऽस्म्यहम् ॥ ९ ॥",
     "iast": "āśrayāśrayahīno'smi ādhārarahito'smyaham |\nbandhamokṣādihīno'smi śuddhabrahmāsmi so'smyaham || 9 ||"

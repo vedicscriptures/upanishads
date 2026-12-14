@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 211
+    },
     "number": 211,
     "text": "य इमां वैखरी शक्तिं योगी स्वात्मनि पश्यति ।\nस वाक्सिद्धिमवाप्नोति सरस्वत्याः प्रसादतः ॥ ३.१०॥",
     "iast": "ya imāṃ vaikharī śaktiṃ yogī svātmani paśyati |\nsa vāksiddhimavāpnoti sarasvatyāḥ prasādataḥ || 3.10||"

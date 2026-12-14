@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "पावनी परमोदारा शुद्धसत्त्वानुपातिनी ।\nआत्मध्यानमयी नित्या सुषुप्तिस्थेव तिष्ठति ॥ ४४॥",
     "iast": "pāvanī paramodārā śuddhasattvānupātinī |\nātmadhyānamayī nityā suṣuptistheva tiṣṭhati || 44||"

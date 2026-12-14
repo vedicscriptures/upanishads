@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 469
+    },
     "number": 469,
     "text": "वासनां वासितारं च प्राणस्पन्दनपूर्वकम् ।\nसमूलमखिलं त्यक्त्वा व्योमसाम्यः प्रशान्तधीः ॥ ७॥",
     "iast": "vāsanāṃ vāsitāraṃ ca prāṇaspandanapūrvakam |\nsamūlamakhilaṃ tyaktvā vyomasāmyaḥ praśāntadhīḥ || 7||"

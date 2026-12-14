@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "अथ हैनमत्रिः पप्रच्छ याज्ञवल्क्यं यज्ञोपवीती कथं ब्राह्मण इति । स होवाच याज्ञवल्क्य इदं प्रणवमेवास्य तद्यज्ञोपवीतं य आत्मा । प्राश्याचम्यायं विधिः ॥ ४ ॥",
     "iast": "atha hainamatriḥ papraccha yājñavalkyaṃ yajñopavītī kathaṃ brāhmaṇa iti | sa hovāca yājñavalkya idaṃ praṇavamevāsya tadyajñopavītaṃ ya ātmā | prāśyācamyāyaṃ vidhiḥ || 4 ||"

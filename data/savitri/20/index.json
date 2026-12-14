@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "savitri",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "विद्याफलम्\nएवं विद्वान् कृतकृत्यो भवति सावित्र्या एव सलोकतां\nजयतीत्युपनिषत् ॥ १५॥",
     "iast": "vidyāphalam\nevaṃ vidvān kṛtakṛtyo bhavati sāvitryā eva salokatāṃ\njayatītyupaniṣat || 15||"

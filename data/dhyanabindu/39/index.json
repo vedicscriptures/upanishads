@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "भ्रुवोर्मध्ये ललाटे तु नासिकायास्तु मूलतः ।\nजानीयादमृतं स्थानं तद्ब्रह्मायतनं महत् ॥ ४० ॥",
     "iast": "bhruvormadhye lalāṭe tu nāsikāyāstu mūlataḥ |\njānīyādamṛtaṃ sthānaṃ tadbrahmāyatanaṃ mahat || 40 ||"

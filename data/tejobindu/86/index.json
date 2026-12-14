@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "संभाषणं च चिन्मात्रं यद्यच्चिन्मात्रमेव हि ।\nअसच्च सच्च चिन्मात्रमाद्यन्तं चिन्मयं सदा ॥ ३० ॥",
     "iast": "saṃbhāṣaṇaṃ ca cinmātraṃ yadyaccinmātrameva hi |\nasacca sacca cinmātramādyantaṃ cinmayaṃ sadā || 30 ||"

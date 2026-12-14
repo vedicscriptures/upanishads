@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "रागः पाशः ॥ २४॥",
     "iast": "rāgaḥ pāśaḥ || 24||"

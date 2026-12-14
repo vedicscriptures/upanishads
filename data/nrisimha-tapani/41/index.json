@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 41
+    },
     "number": 41,
     "text": "सर्वेषां वा एतद्भूतानामाकाशः परायणं सर्वाणि ह वा इमानि भूतान्याकाशादेव जायन्त आकाशादेव जातानि जीवन्त्याकाशं प्रयत्यभिसंविशन्ति तस्मादाकाशं बीजं विद्यात् ॥ ५ ॥",
     "iast": "sarveṣāṃ vā etadbhūtānāmākāśaḥ parāyaṇaṃ sarvāṇi ha vā imāni bhūtānyākāśādeva jāyanta ākāśādeva jātāni jīvantyākāśaṃ prayatyabhisaṃviśanti tasmādākāśaṃ bījaṃ vidyāt || 5 ||"

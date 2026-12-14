@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 298
+    },
     "number": 298,
     "text": "आत्मानं सच्चिदानन्दमनन्तं ब्रह्म सुव्रत ।\nअहमस्मीत्यभिध्यायेद्ध्येयातीतं विमुक्तये ॥ 74॥",
     "iast": "ātmānaṃ saccidānandamanantaṃ brahma suvrata |\nahamasmītyabhidhyāyeddhyeyātītaṃ vimuktaye || 74||"

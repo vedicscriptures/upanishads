@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 386
+    },
     "number": 386,
     "text": "शमं विषं विषेणैति रिपुणा हन्यते रिपुः ।\nईदृशी भूतमायेयं या स्वनाशेन हर्षदा ॥ १११॥",
     "iast": "śamaṃ viṣaṃ viṣeṇaiti ripuṇā hanyate ripuḥ |\nīdṛśī bhūtamāyeyaṃ yā svanāśena harṣadā || 111||"

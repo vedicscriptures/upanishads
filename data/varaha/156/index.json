@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 156
+    },
     "number": 156,
     "text": "विच्छिन्नशरदभ्रांशविलयं प्रविलीयते ।\nसत्वावशेष एवास्ते हि निदाघ दृढीकुरु ॥ १३॥",
     "iast": "vicchinnaśaradabhrāṃśavilayaṃ pravilīyate |\nsatvāvaśeṣa evāste hi nidāgha dṛḍhīkuru || 13||"

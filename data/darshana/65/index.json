@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 65
+    },
     "number": 65,
     "text": "सुषुम्ना पिङ्गला तद्वदिडा चैव सरस्वती ।\nपूषा च वरुणा चैव हस्तिजिह्वा यशस्विनी ॥ ७॥",
     "iast": "suṣumnā piṅgalā tadvadiḍā caiva sarasvatī |\npūṣā ca varuṇā caiva hastijihvā yaśasvinī || 7||"

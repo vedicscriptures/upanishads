@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 67
+    },
     "number": 67,
     "text": "वक्षोन्यस्तहनुः प्रपीड्य सुचिरं योनिं च वामाङ्घनिणा हस्ताभ्यामनुधारयन्प्रसरितं पादं तथा दक्षिणम् ।\nआपूर्य श्वसनेन कुक्षियुगलं बध्वा शनै रेचयेत्सेयं व्याधिविनाशिनी सुमहती मुद्रा नृणां कथ्यते ॥ ६६॥",
     "iast": "vakṣonyastahanuḥ prapīḍya suciraṃ yoniṃ ca vāmāṅghaniṇā hastābhyāmanudhārayanprasaritaṃ pādaṃ tathā dakṣiṇam |\nāpūrya śvasanena kukṣiyugalaṃ badhvā śanai recayetseyaṃ vyādhivināśinī sumahatī mudrā nṛṇāṃ kathyate || 66||"

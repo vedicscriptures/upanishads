@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "सरस्वती तथा चोर्ध्वगता जिह्वा तथा मुने ।\nहस्तिजिह्वा तथा सव्यपादाङ्गुष्ठान्तमिष्यते ॥ २१॥",
     "iast": "sarasvatī tathā cordhvagatā jihvā tathā mune |\nhastijihvā tathā savyapādāṅguṣṭhāntamiṣyate || 21||"

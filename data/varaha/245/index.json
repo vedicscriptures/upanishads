@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 245
+    },
     "number": 245,
     "text": "सम्यग्बन्धत्रयस्थोऽपि लक्ष्यलक्षणकारणम् ।\nवेद्यं समुद्धरेन्नित्यं सत्यसंधानमानसः ॥ ५६॥",
     "iast": "samyagbandhatrayastho'pi lakṣyalakṣaṇakāraṇam |\nvedyaṃ samuddharennityaṃ satyasaṃdhānamānasaḥ || 56||"

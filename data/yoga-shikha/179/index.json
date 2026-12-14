@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 179
+    },
     "number": 179,
     "text": "पुनर्योगस्य माहात्म्यं श्रोतुमिच्छामि शङ्कर ।\nयस्य विज्ञानमात्रेण खेचरीसमतां व्रजेत् ॥ २.१॥",
     "iast": "punaryogasya māhātmyaṃ śrotumicchāmi śaṅkara |\nyasya vijñānamātreṇa khecarīsamatāṃ vrajet || 2.1||"

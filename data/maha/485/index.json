@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 485
+    },
     "number": 485,
     "text": "अज्ञानोपहतो बाल्ये यौवने वनिताहतः ।\nशेषे कलत्रचिन्तार्तः किं करोति नराधमः ॥ २३॥",
     "iast": "ajñānopahato bālye yauvane vanitāhataḥ |\nśeṣe kalatracintārtaḥ kiṃ karoti narādhamaḥ || 23||"

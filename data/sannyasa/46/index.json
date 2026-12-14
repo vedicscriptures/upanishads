@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "येन सम्यक्परिज्ञाय हेयोपादेयमुज्झता ।\nचित्तस्यान्तेऽर्पितं चित्तं जीवितं तस्य शोभते ॥ ४१॥",
     "iast": "yena samyakparijñāya heyopādeyamujjhatā |\ncittasyānte'rpitaṃ cittaṃ jīvitaṃ tasya śobhate || 41||"

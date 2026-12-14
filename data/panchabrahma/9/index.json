@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "विद्यालोकसमायुक्तं भानुकोटिसमप्रभम् ।\nप्रसन्नं सामवेदाख्यं नानाष्टकसमन्वितम् ॥ ६॥",
     "iast": "vidyālokasamāyuktaṃ bhānukoṭisamaprabham |\nprasannaṃ sāmavedākhyaṃ nānāṣṭakasamanvitam || 6||"

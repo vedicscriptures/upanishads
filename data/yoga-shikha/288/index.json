@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 288
+    },
     "number": 288,
     "text": "सुखसंसेवितं स्वप्नं सुजीर्णमितभोजनम।ज् ।\nशरीरशुद्धिं कृत्वादौ सुखमासनमास्थितः ॥ ३६॥",
     "iast": "sukhasaṃsevitaṃ svapnaṃ sujīrṇamitabhojanama|j |\nśarīraśuddhiṃ kṛtvādau sukhamāsanamāsthitaḥ || 36||"

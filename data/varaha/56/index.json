@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 56
+    },
     "number": 56,
     "text": "सर्वभूतान्तरस्थाय नित्यमुक्तचिदात्मने ।\nप्रत्यक्चैतन्यरूपाय मह्यमेव नमोनमः ॥ ३३॥",
     "iast": "sarvabhūtāntarasthāya nityamuktacidātmane |\npratyakcaitanyarūpāya mahyameva namonamaḥ || 33||"

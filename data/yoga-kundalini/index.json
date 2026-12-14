@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "yoga-kundalini",
     "title": "Yoga Kundalini Upanishad",
     "name": "योगकुण्डल्युपनिषत्",

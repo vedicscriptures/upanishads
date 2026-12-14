@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 170
+    },
     "number": 170,
     "text": "अहं ब्रह्मास्मि मन्त्रोऽयमात्माज्ञानं विनाशयेत् ।\nअहं ब्रह्मास्मि मन्त्रोऽयमात्मलोकजयप्रदः ॥ ६९ ॥",
     "iast": "ahaṃ brahmāsmi mantro'yamātmājñānaṃ vināśayet |\nahaṃ brahmāsmi mantro'yamātmalokajayapradaḥ || 69 ||"

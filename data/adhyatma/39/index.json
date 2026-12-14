@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "धर्ममेघमिमं प्राहुः समाधिं योगवित्तमाः ।\nवर्षत्येष यथा धर्मामृतधाराः सहस्रशः ॥ ३८ ॥",
     "iast": "dharmameghamimaṃ prāhuḥ samādhiṃ yogavittamāḥ |\nvarṣatyeṣa yathā dharmāmṛtadhārāḥ sahasraśaḥ || 38 ||"

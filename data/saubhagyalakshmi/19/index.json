@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "अन्तेऽनन्तं समारोप्य खण्डेऽखण्डं समर्पयन् ।\nभूमानं प्रकृतिं ध्यात्वा कृतकृत्योऽमृतो भवेत् ॥ ११॥",
     "iast": "ante'nantaṃ samāropya khaṇḍe'khaṇḍaṃ samarpayan |\nbhūmānaṃ prakṛtiṃ dhyātvā kṛtakṛtyo'mṛto bhavet || 11||"

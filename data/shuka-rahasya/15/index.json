@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "श्रीसदाशिव उवाच साधु साधु महाप्राज्ञ शुक ज्ञाननिधे मुने । प्रष्टव्यं तु त्वया पृष्टं रहस्यं वेदगर्भितम् ॥ १४ ॥",
     "iast": "śrīsadāśiva uvāca sādhu sādhu mahāprājña śuka jñānanidhe mune | praṣṭavyaṃ tu tvayā pṛṣṭaṃ rahasyaṃ vedagarbhitam || 14 ||"

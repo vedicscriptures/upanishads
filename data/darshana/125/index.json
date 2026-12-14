@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 125
+    },
     "number": 125,
     "text": "यमाद्यष्टाङ्गसंयुक्तः शान्तः सत्यपरायणः ।\nस्वात्मन्यवस्थितः सम्यग्ज्ञानिभिश्च सुशिक्षितः ॥ ३॥",
     "iast": "yamādyaṣṭāṅgasaṃyuktaḥ śāntaḥ satyaparāyaṇaḥ |\nsvātmanyavasthitaḥ samyagjñānibhiśca suśikṣitaḥ || 3||"

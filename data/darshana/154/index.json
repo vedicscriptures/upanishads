@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 154
+    },
     "number": 154,
     "text": "प्राणश्चित्तेन संयुक्तः परमात्मनि तिष्ठति ।\nप्राणायामपरस्यास्य पुरुषस्य महात्मनः ॥ १७॥",
     "iast": "prāṇaścittena saṃyuktaḥ paramātmani tiṣṭhati |\nprāṇāyāmaparasyāsya puruṣasya mahātmanaḥ || 17||"

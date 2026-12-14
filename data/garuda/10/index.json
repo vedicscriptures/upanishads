@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "garuda",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "पौण्ड्रकालिकनागाभ्यां चामराभ्यां स्वीजितम् ।\nएलापुत्रकनागाद्यैः सेव्यमानं मुदान्वितम् ॥ ४ ॥",
     "iast": "pauṇḍrakālikanāgābhyāṃ cāmarābhyāṃ svījitam |\nelāputrakanāgādyaiḥ sevyamānaṃ mudānvitam || 4 ||"

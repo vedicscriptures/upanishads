@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 219
+    },
     "number": 219,
     "text": "आधारं सर्वभूतानामनाधारमनामयम् ।\nअप्रमाणमनिर्देश्यमप्रमेयमतीन्द्रियम् ॥ १८॥",
     "iast": "ādhāraṃ sarvabhūtānāmanādhāramanāmayam |\napramāṇamanirdeśyamaprameyamatīndriyam || 18||"

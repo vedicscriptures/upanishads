@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "वेदलौकिकमार्गेषु कुत्सितं कर्म यद्भवेत् ।\nतस्मिन्भवति या लज्जा ह्रीः सैवेति प्रकीर्तिता ।\nवैदिकेषु च सर्वेषु श्रद्धा या सा मतिर्भवेत् ॥ १०॥",
     "iast": "vedalaukikamārgeṣu kutsitaṃ karma yadbhavet |\ntasminbhavati yā lajjā hrīḥ saiveti prakīrtitā |\nvaidikeṣu ca sarveṣu śraddhā yā sā matirbhavet || 10||"

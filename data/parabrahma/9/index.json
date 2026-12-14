@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "parabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "अग्नेरिव शिखा नान्या यस्य ज्ञानमयी शिखा ।\nस शिखीत्युच्यते विद्वान्नेतरे केशधारिणः ॥ ८॥",
     "iast": "agneriva śikhā nānyā yasya jñānamayī śikhā |\nsa śikhītyucyate vidvānnetare keśadhāriṇaḥ || 8||"

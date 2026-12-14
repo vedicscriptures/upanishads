@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 238
+    },
     "number": 238,
     "text": "ब्रह्मानन्दजनैर्युक्तो ब्रह्मानन्दात्मनि स्थितः ।\nआत्मरूपमिदं सर्वमात्मनोऽन्यन्न कञ्चन ॥ ६१ ॥",
     "iast": "brahmānandajanairyukto brahmānandātmani sthitaḥ |\nātmarūpamidaṃ sarvamātmano'nyanna kañcana || 61 ||"

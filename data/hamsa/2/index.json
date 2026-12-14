@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 2
+    },
     "number": 2,
     "text": "गौतम उवाच । भगवन्सर्वधर्मज्ञ सर्वशास्त्रविशारद । ब्रह्मविद्याप्रबोधो हि केनोपायेन जायते ॥ १ ॥",
     "iast": "gautama uvāca | bhagavansarvadharmajña sarvaśāstraviśārada | brahmavidyāprabodho hi kenopāyena jāyate || 1 ||"

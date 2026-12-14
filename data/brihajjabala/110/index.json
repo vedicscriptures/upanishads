@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 110
+    },
     "number": 110,
     "text": "येषां नास्ति मुने श्रद्धा श्रौते भस्मनि सर्वदा ।\nगर्भाधानादिसंस्कारस्तेषां नास्तीति निश्चयः ॥ १२॥",
     "iast": "yeṣāṃ nāsti mune śraddhā śraute bhasmani sarvadā |\ngarbhādhānādisaṃskārasteṣāṃ nāstīti niścayaḥ || 12||"

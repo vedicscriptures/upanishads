@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "आकाशवत्कल्पविदूरगोह\nमादित्यवद्भास्यविलक्षणोऽहम् ।\nअहार्यवन्नित्यविनिश्चलोऽह\nमम्बोधिवत्पारविवर्जितोऽहम् ॥ १६॥",
     "iast": "ākāśavatkalpavidūragoha\nmādityavadbhāsyavilakṣaṇo'ham |\nahāryavannityaviniścalo'ha\nmambodhivatpāravivarjito'ham || 16||"

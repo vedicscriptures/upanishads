@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 428
+    },
     "number": 428,
     "text": "चिदाकारं चिदाकाशं चिदेव परमं सुखम् ।\nआत्मैवाहमसन्नाहं कूटस्थोऽहं गुरुः परः ॥ ६२ ॥",
     "iast": "cidākāraṃ cidākāśaṃ cideva paramaṃ sukham |\nātmaivāhamasannāhaṃ kūṭastho'haṃ guruḥ paraḥ || 62 ||"

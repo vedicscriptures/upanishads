@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 126
+    },
     "number": 126,
     "text": "अनेनाभ्यासयोगेन नित्यमासनबन्धतः ।\nचित्तं विलीनतामेति बिन्दुर्नो यात्यधस्तथा ॥ १२६॥",
     "iast": "anenābhyāsayogena nityamāsanabandhataḥ |\ncittaṃ vilīnatāmeti bindurno yātyadhastathā || 126||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 46
+    },
     "number": 46,
     "text": "धनवृद्धा वयोवृद्धा विद्यावृद्धास्तथैव च ।\nते सर्वे ज्ञानवृद्धस्य किङ्कराः शिष्यकिङ्कराः ॥ २४ ॥",
     "iast": "dhanavṛddhā vayovṛddhā vidyāvṛddhāstathaiva ca |\nte sarve jñānavṛddhasya kiṅkarāḥ śiṣyakiṅkarāḥ || 24 ||"

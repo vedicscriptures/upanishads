@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "दशाक्षरोऽयं मन्त्रः स्यात्सर्वाभीष्टफलप्रदः ।\nदशाक्षरस्य मन्त्रस्य वसिष्ठोऽस्य ऋषिर्विराट् ॥ ४१॥",
     "iast": "daśākṣaro'yaṃ mantraḥ syātsarvābhīṣṭaphalapradaḥ |\ndaśākṣarasya mantrasya vasiṣṭho'sya ṛṣirvirāṭ || 41||"

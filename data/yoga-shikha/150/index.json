@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 150
+    },
     "number": 150,
     "text": "अहंकारक्षये तद्वद्देहे कठिना कुतः ।\nसर्वकर्ता च योगीन्द्रः स्वतन्त्रोऽनन्तरूपवान् ॥ १.१५०॥",
     "iast": "ahaṃkārakṣaye tadvaddehe kaṭhinā kutaḥ |\nsarvakartā ca yogīndraḥ svatantro'nantarūpavān || 1.150||"

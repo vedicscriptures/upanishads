@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 503
+    },
     "number": 503,
     "text": "अहमेषां पदार्थानामेते च मम जीवितम् ।\nनाहमेभिर्विना किंचिन्न मयैते विना किल ॥ ४१॥",
     "iast": "ahameṣāṃ padārthānāmete ca mama jīvitam |\nnāhamebhirvinā kiṃcinna mayaite vinā kila || 41||"

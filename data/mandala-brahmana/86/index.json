@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 86
+    },
     "number": 86,
     "text": "इति चतुर्थं ब्राह्मणम् ॥",
     "iast": "iti caturthaṃ brāhmaṇam ||"

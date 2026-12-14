@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 79
+    },
     "number": 79,
     "text": "इतरेषां तुन्दमध्ये प्राणापानसमायुतम् । चतुष्प्रकारद्व्ययुते देहमध्ये सुषुम्नया ॥ ६७॥",
     "iast": "itareṣāṃ tundamadhye prāṇāpānasamāyutam | catuṣprakāradvyayute dehamadhye suṣumnayā || 67||"

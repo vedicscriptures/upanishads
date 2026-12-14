@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 9
+    },
     "number": 9,
     "text": "अवकाशविधूतदर्शनपिण्डीकरणधारणाः सूक्श्मतमा जैवतन्मात्रविषयाः ॥७॥",
     "iast": "avakāśavidhūtadarśanapiṇḍīkaraṇadhāraṇāḥ sūkśmatamā jaivatanmātraviṣayāḥ ||7||"

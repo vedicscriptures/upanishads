@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "skanda",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "न निजं निजवद्भाति अन्तःकरणजृम्भणात् ।\nअन्तःकरणनाशेन संविन्मात्रस्थितो हरिः ॥ २॥",
     "iast": "na nijaṃ nijavadbhāti antaḥkaraṇajṛmbhaṇāt |\nantaḥkaraṇanāśena saṃvinmātrasthito hariḥ || 2||"

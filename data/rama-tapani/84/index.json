@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 84
+    },
     "number": 84,
     "text": "रुद्रेण संयुता वह्निमेधामरविभूषिता ।\nदीर्घा क्रूरयुता ह्लादिन्यथो दीर्घसमायुता ॥ ५८॥",
     "iast": "rudreṇa saṃyutā vahnimedhāmaravibhūṣitā |\ndīrghā krūrayutā hlādinyatho dīrghasamāyutā || 58||"

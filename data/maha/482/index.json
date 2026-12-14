@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 482
+    },
     "number": 482,
     "text": "सन्त्यज्य हृद्गुहेशानं देवमन्यं प्रयान्ति ये ।\nते रत्नमभिवाञ्छन्ति त्यक्तहस्तस्थकौस्तुभाः ॥ ६.२०॥",
     "iast": "santyajya hṛdguheśānaṃ devamanyaṃ prayānti ye |\nte ratnamabhivāñchanti tyaktahastasthakaustubhāḥ || 6.20||"

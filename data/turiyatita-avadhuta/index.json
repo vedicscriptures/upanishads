@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "turiyatita-avadhuta",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "turiyatita-avadhuta",
     "title": "Turiyatita Avadhuta Upanishad",
     "name": "तुरीयातीतोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "योगयज्ञः सदैकाग्रभक्त्या सेवा हरेर्गुरोः ।\nअहिंसा तु तपोयज्ञो वाङ्मनःकायकर्मभिः ॥ १४ ॥",
     "iast": "yogayajñaḥ sadaikāgrabhaktyā sevā harerguroḥ |\nahiṃsā tu tapoyajño vāṅmanaḥkāyakarmabhiḥ || 14 ||"

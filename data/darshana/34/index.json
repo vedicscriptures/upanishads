@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "न्यायार्जितधनं श्रान्ते श्रद्धया वैदिके जने ।\nअन्यद्वा यत्प्रदीयन्ते तद्दानं प्रोच्यते मया ॥ ७॥",
     "iast": "nyāyārjitadhanaṃ śrānte śraddhayā vaidike jane |\nanyadvā yatpradīyante taddānaṃ procyate mayā || 7||"

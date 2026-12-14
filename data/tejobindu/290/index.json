@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 290
+    },
     "number": 290,
     "text": "परंब्रह्माहमस्मीति स्मरणस्य मनो न हि ।\nब्रह्ममात्रं जगदिदं ब्रह्ममात्रं त्वमप्यहम् ॥ ३० ॥",
     "iast": "paraṃbrahmāhamasmīti smaraṇasya mano na hi |\nbrahmamātraṃ jagadidaṃ brahmamātraṃ tvamapyaham || 30 ||"

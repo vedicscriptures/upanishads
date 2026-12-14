@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 146
+    },
     "number": 146,
     "text": "मनसोत्पद्यते बिन्दुर्यथा क्षीरं घृतात्मकम् ।\nन च बन्धनमध्यस्थं तद्वै कारणमानसम् ॥ ६॥",
     "iast": "manasotpadyate binduryathā kṣīraṃ ghṛtātmakam |\nna ca bandhanamadhyasthaṃ tadvai kāraṇamānasam || 6||"

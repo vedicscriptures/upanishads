@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "यत्तत्पुरुषं प्रोक्तं वायुमण्डलसंवृतम् ।\nपञ्चाग्निना समायुक्तं मन्त्रशक्तिनियामकम् ॥ १०॥",
     "iast": "yattatpuruṣaṃ proktaṃ vāyumaṇḍalasaṃvṛtam |\npañcāgninā samāyuktaṃ mantraśaktiniyāmakam || 10||"

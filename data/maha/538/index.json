@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 538
+    },
     "number": 538,
     "text": "तमेव भुक्तिविरसं व्यापारौघं पुनः पुनः ।\nदिवसेदिवसे कुर्वन्प्राज्ञ कस्मान्न लज्जते ॥ ७६॥",
     "iast": "tameva bhuktivirasaṃ vyāpāraughaṃ punaḥ punaḥ |\ndivasedivase kurvanprājña kasmānna lajjate || 76||"

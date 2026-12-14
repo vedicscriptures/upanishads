@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "ज्ञानेनैव हि संसारविनाशो नैव कर्मणा ।\nश्रोत्रियं ब्रह्मनिष्ठं स्वगुरुं गच्छेद्यथाविधि ॥ ३५॥",
     "iast": "jñānenaiva hi saṃsāravināśo naiva karmaṇā |\nśrotriyaṃ brahmaniṣṭhaṃ svaguruṃ gacchedyathāvidhi || 35||"

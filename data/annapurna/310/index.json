@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 310
+    },
     "number": 310,
     "text": "तुर्यातीता तु यावस्था परा निर्वाणरूपिणी ।\nसप्तमी सा परा प्रौढा विषयो नैव जीवताम् ॥ 86॥",
     "iast": "turyātītā tu yāvasthā parā nirvāṇarūpiṇī |\nsaptamī sā parā prauḍhā viṣayo naiva jīvatām || 86||"

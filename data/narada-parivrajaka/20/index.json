@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "यदा तु विदितं तत्त्वं परं ब्रह्म सनातनम् ।\nतदैकदण्डं संगृह्य सोपवीतां शिखां त्यजेत् ॥ १७॥",
     "iast": "yadā tu viditaṃ tattvaṃ paraṃ brahma sanātanam |\ntadaikadaṇḍaṃ saṃgṛhya sopavītāṃ śikhāṃ tyajet || 17||"

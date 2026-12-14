@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 117
+    },
     "number": 117,
     "text": "अहं ब्रह्मैव सर्वं स्यादहं चैतन्यमेव हि ।\nअहमेवाहमेवास्मि भूमाकाशस्वरूपवान् ॥ १६ ॥",
     "iast": "ahaṃ brahmaiva sarvaṃ syādahaṃ caitanyameva hi |\nahamevāhamevāsmi bhūmākāśasvarūpavān || 16 ||"

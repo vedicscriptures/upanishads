@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 174
+    },
     "number": 174,
     "text": "जीवन्मुक्तपदं त्यक्त्वा स्वदेहे कालसात्कृते ।\nविशत्यदेहमुक्तत्वं पवनोऽस्पन्दतामिव ॥ ३४॥",
     "iast": "jīvanmuktapadaṃ tyaktvā svadehe kālasātkṛte |\nviśatyadehamuktatvaṃ pavano'spandatāmiva || 34||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "अज्ञासिषं पूर्वमेवमहमित्यथ तत्पितुः ।\nस शुकः स्वकया बुद्ध्या न वाक्यं बहु मन्यते ॥ १७॥",
     "iast": "ajñāsiṣaṃ pūrvamevamahamityatha tatpituḥ |\nsa śukaḥ svakayā buddhyā na vākyaṃ bahu manyate || 17||"

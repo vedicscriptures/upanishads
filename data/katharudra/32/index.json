@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "यदा ह्येवैष एतस्मिन्नल्पमप्यन्तरं नरः ।\nविजानाति तदा तस्य भयं स्यान्नात्र संशयः ॥ २८॥",
     "iast": "yadā hyevaiṣa etasminnalpamapyantaraṃ naraḥ |\nvijānāti tadā tasya bhayaṃ syānnātra saṃśayaḥ || 28||"

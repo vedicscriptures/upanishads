@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "बन्धनं मनसो नित्यं कर्मयोगः स उच्यते । यत्त चित्तस्य सततमर्थे श्रेयसि बन्धनम् ॥ २६॥",
     "iast": "bandhanaṃ manaso nityaṃ karmayogaḥ sa ucyate | yatta cittasya satatamarthe śreyasi bandhanam || 26||"

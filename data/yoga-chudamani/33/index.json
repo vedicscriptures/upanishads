@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "षट्शतानि दिवारात्रौ सहस्राण्येकविंशतिः।\nएतत्सङ्ख्यान्वितं मन्त्रं जीवो जपति सर्वदा   ॥ ३२॥",
     "iast": "ṣaṭśatāni divārātrau sahasrāṇyekaviṃśatiḥ|\netatsaṅkhyānvitaṃ mantraṃ jīvo japati sarvadā   || 32||"

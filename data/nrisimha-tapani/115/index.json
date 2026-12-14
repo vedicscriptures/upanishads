@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 115
+    },
     "number": 115,
     "text": "॥ इति नृसिंहपूर्वतापिन्युपनिषत्समाप्ता ॥",
     "iast": "|| iti nṛsiṃhapūrvatāpinyupaniṣatsamāptā ||"

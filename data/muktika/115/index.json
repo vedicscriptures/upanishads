@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 115
+    },
     "number": 115,
     "text": "बहिरस्तंगते प्राणे यावन्नापान उद्गतः ।\nतावत्पूर्णां समावस्थां बहिष्ठं कुम्भकं विदुः ॥ ५२॥",
     "iast": "bahirastaṃgate prāṇe yāvannāpāna udgataḥ |\ntāvatpūrṇāṃ samāvasthāṃ bahiṣṭhaṃ kumbhakaṃ viduḥ || 52||"

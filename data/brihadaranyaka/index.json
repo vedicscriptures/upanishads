@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihadaranyaka",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "brihadaranyaka",
     "title": "Brihadaranyaka Upanishad",
     "name": "बृहदारण्यकोपनिषत्",

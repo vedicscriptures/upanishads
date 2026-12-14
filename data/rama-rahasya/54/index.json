@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 54
+    },
     "number": 54,
     "text": "शिरोललाटभ्रूमध्ये तालुकर्णेषु हृद्यपि ।\nनाभूरुजानुपादेषु दशार्णान्विन्यसेन्मनोः ॥ ४३॥",
     "iast": "śirolalāṭabhrūmadhye tālukarṇeṣu hṛdyapi |\nnābhūrujānupādeṣu daśārṇānvinyasenmanoḥ || 43||"

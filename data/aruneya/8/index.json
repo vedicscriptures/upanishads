@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "aruneya",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "॥ इति आरुणेयॊऽपनिषत्समाप्ता ॥",
     "iast": "|| iti āruṇeyò'paniṣatsamāptā ||"

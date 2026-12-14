@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "उपाधिरहितं स्थानं वाङ्मनोऽतीतगोचरम् ।\nस्वभावं भावसंग्राह्यमसङ्घातं पदाच्च्युतम् ॥ ७ ॥",
     "iast": "upādhirahitaṃ sthānaṃ vāṅmano'tītagocaram |\nsvabhāvaṃ bhāvasaṃgrāhyamasaṅghātaṃ padāccyutam || 7 ||"

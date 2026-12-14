@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 352
+    },
     "number": 352,
     "text": "आशाशरशलाकाढ्या दुर्जया हीन्द्रियारयः ।\nप्रक्षीणचित्तदर्पस्य निगृहीतेन्द्रियद्विषः ॥ ७७॥",
     "iast": "āśāśaraśalākāḍhyā durjayā hīndriyārayaḥ |\nprakṣīṇacittadarpasya nigṛhītendriyadviṣaḥ || 77||"

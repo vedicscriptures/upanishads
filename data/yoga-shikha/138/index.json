@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 138
+    },
     "number": 138,
     "text": "अणिमादिपदं प्राप्य राजते राजयोगतः ।\nप्राणापानसमायोगो ज्ञेयं योगचतुष्टयम् ॥ १३८॥",
     "iast": "aṇimādipadaṃ prāpya rājate rājayogataḥ |\nprāṇāpānasamāyogo jñeyaṃ yogacatuṣṭayam || 138||"

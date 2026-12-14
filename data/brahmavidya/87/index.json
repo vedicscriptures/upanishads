@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 87
+    },
     "number": 87,
     "text": "अवायुरप्यनाकाशोऽतेजस्कोऽव्यभिचार्यहम्  । अमतोऽहमजातोऽहमतिसूक्ष्मोऽविकार्यहम् ॥ ८६ ॥",
     "iast": "avāyurapyanākāśo'tejasko'vyabhicāryaham  | amato'hamajāto'hamatisūkṣmo'vikāryaham || 86 ||"

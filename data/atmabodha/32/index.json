@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 32
+    },
     "number": 32,
     "text": "आनन्दबुद्धिपूर्णस्य मम दुःखं कथं भवेत् । आत्मानमञ्जसा वेद्मि क्वाप्यज्ञानं पलायितम् ॥ २१॥",
     "iast": "ānandabuddhipūrṇasya mama duḥkhaṃ kathaṃ bhavet | ātmānamañjasā vedmi kvāpyajñānaṃ palāyitam || 21||"

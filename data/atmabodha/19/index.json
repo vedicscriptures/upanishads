@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "वेद्योऽहमगमास्तैराराध्य: सकलभुवनहृद्योऽहम् । परमानन्दघनोऽहम् परमानन्दैकभूमरूपोऽहम् ॥ ८॥",
     "iast": "vedyo'hamagamāstairārādhya: sakalabhuvanahṛdyo'ham | paramānandaghano'ham paramānandaikabhūmarūpo'ham || 8||"

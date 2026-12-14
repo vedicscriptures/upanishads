@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 117
+    },
     "number": 117,
     "text": "कम्पनं वपुषो यस्य प्राणायामेषु मध्यमः । उत्थानं वपुषो यस्य स उत्तम उदाहृतः ॥ १०५॥",
     "iast": "kampanaṃ vapuṣo yasya prāṇāyāmeṣu madhyamaḥ | utthānaṃ vapuṣo yasya sa uttama udāhṛtaḥ || 105||"

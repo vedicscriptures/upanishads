@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 145
+    },
     "number": 145,
     "text": "मनसा मन आलोक्य तत्त्यजेत्परमं पदम् ।\nमन एव हि बिन्दुश्च उत्पत्तिस्थितिकारणम् ॥ ५॥",
     "iast": "manasā mana ālokya tattyajetparamaṃ padam |\nmana eva hi binduśca utpattisthitikāraṇam || 5||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 211
+    },
     "number": 211,
     "text": "तत्रैव नाडीचक्रं तु द्वादशारं प्रतिष्ठितम् ।\nशरीरं ध्रियते येन वर्तते तत्र कुण्डली ॥ २२॥",
     "iast": "tatraiva nāḍīcakraṃ tu dvādaśāraṃ pratiṣṭhitam |\nśarīraṃ dhriyate yena vartate tatra kuṇḍalī || 22||"

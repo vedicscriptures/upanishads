@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "varaha",
     "title": "Varaha Upanishad",
     "name": "वराहोपनिषत्",

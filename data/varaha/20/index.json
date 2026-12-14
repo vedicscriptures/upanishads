@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 20
+    },
     "number": 20,
     "text": "वराहरूपिणं मां ये भजन्ति मयि भक्तितः ।\nविमुक्ताज्ञानतत्कार्या जीवन्मुक्ता भवन्ति ते ॥ १६॥",
     "iast": "varāharūpiṇaṃ māṃ ye bhajanti mayi bhaktitaḥ |\nvimuktājñānatatkāryā jīvanmuktā bhavanti te || 16||"

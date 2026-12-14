@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "नित्यः शुद्धो बुद्धमुक्तस्वभावः सत्यः सूक्ष्मः संविभुश्चाद्वितीयः ।\nआनन्दाब्धिर्यः परः सोऽहमस्मि प्रत्यग्धातुर्नात्र संशीतिरस्ति ॥ १५ ॥",
     "iast": "nityaḥ śuddho buddhamuktasvabhāvaḥ satyaḥ sūkṣmaḥ saṃvibhuścādvitīyaḥ |\nānandābdhiryaḥ paraḥ so'hamasmi pratyagdhāturnātra saṃśītirasti || 15 ||"

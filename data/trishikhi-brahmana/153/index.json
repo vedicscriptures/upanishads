@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 153
+    },
     "number": 153,
     "text": "घटिकाविंशतिस्तस्माद्घ्राणाद्ब्रह्मबिलावधि । व्योमस्थानं नभस्तत्र भिन्नाञ्जनसमप्रभम् ॥ १४१॥",
     "iast": "ghaṭikāviṃśatistasmādghrāṇādbrahmabilāvadhi | vyomasthānaṃ nabhastatra bhinnāñjanasamaprabham || 141||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "आत्मानं सततं ज्ञात्वा कालं नय महामते ।\nप्रारब्धमखिलं भुञ्जन्नेद्वेगं कर्तुमर्हसि ॥ २१ ॥",
     "iast": "ātmānaṃ satataṃ jñātvā kālaṃ naya mahāmate |\nprārabdhamakhilaṃ bhuñjannedvegaṃ kartumarhasi || 21 ||"

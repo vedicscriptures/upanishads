@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 244
+    },
     "number": 244,
     "text": "पौरुषेण प्रयत्नेन यस्मिन्नैव पदे मनः ।\nयोज्यते तत्पदं प्राप्य निर्विकल्पो भवानघ ॥ १०३॥",
     "iast": "pauruṣeṇa prayatnena yasminnaiva pade manaḥ |\nyojyate tatpadaṃ prāpya nirvikalpo bhavānagha || 103||"

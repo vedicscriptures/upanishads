@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 24
+    },
     "number": 24,
     "text": "तथैवान्नमये कोशे कोशास्तिष्ठन्ति चान्तरे । यथा कोशस्तथा जीवो यथा जीवस्तथा शिवः ॥ १२॥",
     "iast": "tathaivānnamaye kośe kośāstiṣṭhanti cāntare | yathā kośastathā jīvo yathā jīvastathā śivaḥ || 12||"

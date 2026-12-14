@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kundika",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "कुण्डिकां चमकं शिक्यं त्रिविष्टपमुपानहौ ।\nशीतोपघातिनीं कन्यां कौपीनाच्छादनं तथा ॥ ९॥",
     "iast": "kuṇḍikāṃ camakaṃ śikyaṃ triviṣṭapamupānahau |\nśītopaghātinīṃ kanyāṃ kaupīnācchādanaṃ tathā || 9||"

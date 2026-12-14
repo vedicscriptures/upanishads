@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 213
+    },
     "number": 213,
     "text": "अनन्तरारयुग्मे तु वारुणा च यशस्विनी ।\nदक्षिणारे सुषुम्णायाः पिङ्गला वर्तते क्रमात् ॥ २४॥",
     "iast": "anantarārayugme tu vāruṇā ca yaśasvinī |\ndakṣiṇāre suṣumṇāyāḥ piṅgalā vartate kramāt || 24||"

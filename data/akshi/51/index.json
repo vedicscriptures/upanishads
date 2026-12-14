@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 51
+    },
     "number": 51,
     "text": "प्रज्ञानघनमानन्दं ब्रह्मास्मीति विभावयेत् ॥ 49॥",
     "iast": "prajñānaghanamānandaṃ brahmāsmīti vibhāvayet || 49||"

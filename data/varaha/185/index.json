@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 185
+    },
     "number": 185,
     "text": "द्वाविमावपि पन्थानौ ब्रह्मप्राप्तिकरौ शिवौ ।\nसद्योमुक्तिप्रदश्चैकः क्रममुक्तिप्रदः परः ।\nअत्र को मोहः कः शोक एकत्वमनुपश्यतः ॥ ४२॥",
     "iast": "dvāvimāvapi panthānau brahmaprāptikarau śivau |\nsadyomuktipradaścaikaḥ kramamuktipradaḥ paraḥ |\natra ko mohaḥ kaḥ śoka ekatvamanupaśyataḥ || 42||"

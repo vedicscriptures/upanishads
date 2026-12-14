@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "तमेतमग्निरित्यध्वर्यव उपासते ।\nयजुरित्येष हीदं सर्वं युनक्ति ।\nसामेति छ्न्दोगाः ।\nएतस्मिन्हीदं सर्वं प्रतिष्ठितम् ।\nविषमिति सर्पाः ।\nसर्प इति सर्पविदः ।\nऊर्गिति देवाः ।\nरयिरिति मनुष्याः ।\nमायेत्यसुराः ।\nस्वधेति पितरः ।\nदेवजन इति देवजनविदः ।\nरूपमिति गन्धर्वाः ।\nगन्धर्व इत्यप्सरसः ॥२॥",
     "iast": "tametamagnirityadhvaryava upāsate |\nyajurityeṣa hīdaṃ sarvaṃ yunakti |\nsāmeti chndogāḥ |\netasminhīdaṃ sarvaṃ pratiṣṭhitam |\nviṣamiti sarpāḥ |\nsarpa iti sarpavidaḥ |\nūrgiti devāḥ |\nrayiriti manuṣyāḥ |\nmāyetyasurāḥ |\nsvadheti pitaraḥ |\ndevajana iti devajanavidaḥ |\nrūpamiti gandharvāḥ |\ngandharva ityapsarasaḥ ||2||"

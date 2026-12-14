@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atma",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "अमुष्य ब्रह्मभूतत्त्वाद्ब्रह्मणः कुत उद्भवः ।\nमायाक्लृप्तौ बन्धमोक्षौ न स्तः स्वात्मनि वस्तुतः ॥ २६॥",
     "iast": "amuṣya brahmabhūtattvādbrahmaṇaḥ kuta udbhavaḥ |\nmāyāklṛptau bandhamokṣau na staḥ svātmani vastutaḥ || 26||"

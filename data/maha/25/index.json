@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "जिज्ञासार्थं शुकस्यासावास्तामेवेत्यवज्ञया ।\nउक्त्वा बभूव जनकस्तूष्णीं सप्त दिनान्यथ ॥ २२॥",
     "iast": "jijñāsārthaṃ śukasyāsāvāstāmevetyavajñayā |\nuktvā babhūva janakastūṣṇīṃ sapta dinānyatha || 22||"

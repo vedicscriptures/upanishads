@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 163
+    },
     "number": 163,
     "text": "जिह्वया वायुमाकृष्य जिह्वामूले निरोधयेत् ।\nपिबेदमृतमव्यग्रं सकलं सुखमाप्नुयात् ॥ २६॥",
     "iast": "jihvayā vāyumākṛṣya jihvāmūle nirodhayet |\npibedamṛtamavyagraṃ sakalaṃ sukhamāpnuyāt || 26||"

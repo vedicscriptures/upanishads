@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 176
+    },
     "number": 176,
     "text": "ग्राह्याभावे मनः प्राणो निश्चयज्ञानसंयुतः । शुद्धसत्त्वे परे लीनो जीवः सैन्धवपिण्डवत् ॥ १६४॥",
     "iast": "grāhyābhāve manaḥ prāṇo niścayajñānasaṃyutaḥ | śuddhasattve pare līno jīvaḥ saindhavapiṇḍavat || 164||"

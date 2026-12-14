@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kena",
+        "veda": "Samaveda"
+    },
     "id": "kena",
     "title": "Kena Upanishad",
     "name": "केनोपनिषद्",

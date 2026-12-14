@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "शीतोष्णाहारनिद्राविजयः सर्वदा शान्तिर्निश्चलत्वं विषयेन्द्रियनिग्रहश्चैते यमाः ॥३॥",
     "iast": "śītoṣṇāhāranidrāvijayaḥ sarvadā śāntirniścalatvaṃ viṣayendriyanigrahaścaite yamāḥ ||3||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "isha",
+        "veda": "Shukla Yajurveda",
+        "unit": "mantra",
+        "passage": 15
+    },
     "number": 15,
     "text": "हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् ।\nतत्त्वं पूषन्नपावृणु सत्यधर्माय दृष्टये ॥ १५ ॥",
     "iast": "hiraṇmayena pātreṇa satyasyāpihitaṃ mukham |\ntattvaṃ pūṣannapāvṛṇu satyadharmāya dṛṣṭaye || 15 ||"

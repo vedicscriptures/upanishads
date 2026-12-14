@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "येन धर्ममधर्मं च मनोमननमीहितम् ।\nसर्वमन्तः परित्यक्तं स जीवन्मुक्त उच्यते ॥ ५२॥",
     "iast": "yena dharmamadharmaṃ ca manomananamīhitam |\nsarvamantaḥ parityaktaṃ sa jīvanmukta ucyate || 52||"

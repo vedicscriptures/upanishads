@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 76
+    },
     "number": 76,
     "text": "अखण्डैकरसं राज्यमखण्डैकरसाः प्रजाः ।\nअखण्डैकरसं तारमखण्डैकरसो जपः ॥ २० ॥",
     "iast": "akhaṇḍaikarasaṃ rājyamakhaṇḍaikarasāḥ prajāḥ |\nakhaṇḍaikarasaṃ tāramakhaṇḍaikaraso japaḥ || 20 ||"

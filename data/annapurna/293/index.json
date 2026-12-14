@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 293
+    },
     "number": 293,
     "text": "पदार्थवृन्दे देहादिधिया संत्यज्य दूरतः ।\nआशीतलान्तःकरणो नित्यमात्मपरो भव ॥ 69॥",
     "iast": "padārthavṛnde dehādidhiyā saṃtyajya dūrataḥ |\nāśītalāntaḥkaraṇo nityamātmaparo bhava || 69||"

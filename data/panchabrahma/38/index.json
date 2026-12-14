@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "पुण्डरीकं तु तन्मध्ये आकाशो दहरोऽस्ति तत् ।\nस शिवः सच्चिदानन्दः सोऽन्वेष्टव्यो मुमुक्षिभिः ॥ ३५॥",
     "iast": "puṇḍarīkaṃ tu tanmadhye ākāśo daharo'sti tat |\nsa śivaḥ saccidānandaḥ so'nveṣṭavyo mumukṣibhiḥ || 35||"

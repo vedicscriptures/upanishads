@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 172
+    },
     "number": 172,
     "text": "चैत्यवर्जितचिन्मात्रे पदे परमपावने ।\nअक्षुब्धचित्तो विश्रान्तः स जीवन्मुक्त उच्यते ॥ २९॥",
     "iast": "caityavarjitacinmātre pade paramapāvane |\nakṣubdhacitto viśrāntaḥ sa jīvanmukta ucyate || 29||"

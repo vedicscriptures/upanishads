@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "जनको नाम भूपालो विद्यते मिथिलापुरे ।\nयथावद्वेत्त्यसौ वेद्यं तस्मात्सर्वमवाप्स्यसि ॥ १९॥",
     "iast": "janako nāma bhūpālo vidyate mithilāpure |\nyathāvadvettyasau vedyaṃ tasmātsarvamavāpsyasi || 19||"

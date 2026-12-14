@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 276
+    },
     "number": 276,
     "text": "राकाह्वया तु या नाडी पीत्वा च सलिलं क्षणात् ।\nक्षुतमुत्पादयेद् घ्राणे श्लेष्माणं संचिनोति च ॥ २४॥",
     "iast": "rākāhvayā tu yā nāḍī pītvā ca salilaṃ kṣaṇāt |\nkṣutamutpādayed ghrāṇe śleṣmāṇaṃ saṃcinoti ca || 24||"

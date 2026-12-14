@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarvasara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "त्वं पदार्थादौपाधिकात्तत्पदार्थादौपाधिकभेदाद्विलक्षणमाकाशवत्सूक्ष्मं केवलं सत्तामात्रस्वभावं परं ब्रह्मेत्युच्यते । १४ ॥",
     "iast": "tvaṃ padārthādaupādhikāttatpadārthādaupādhikabhedādvilakṣaṇamākāśavatsūkṣmaṃ kevalaṃ sattāmātrasvabhāvaṃ paraṃ brahmetyucyate | 14 ||"

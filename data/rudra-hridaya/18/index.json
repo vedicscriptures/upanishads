@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "कीर्तनात्सर्वदेवस्य सर्वपापैः प्रमुच्यते ।\nरुद्रो नर उमा नारी तस्मै तस्यै नमो नमः ॥ १७॥",
     "iast": "kīrtanātsarvadevasya sarvapāpaiḥ pramucyate |\nrudro nara umā nārī tasmai tasyai namo namaḥ || 17||"

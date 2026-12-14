@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "सर्वशरीरेषु चैतन्यैकतानता ध्यानम् ॥९॥",
     "iast": "sarvaśarīreṣu caitanyaikatānatā dhyānam ||9||"

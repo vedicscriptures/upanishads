@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "तदेव कृतकृत्यत्वं प्रतियोगिपुरःसरम् ।\nअनुसन्दधदेवायमेवं तृप्यति नित्यशः ॥ १०॥",
     "iast": "tadeva kṛtakṛtyatvaṃ pratiyogipuraḥsaram |\nanusandadhadevāyamevaṃ tṛpyati nityaśaḥ || 10||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "ब्रह्मविज्ञानसंपन्नः प्रतीतमखिलं जगत् ।\nपश्यन्नपि सदा नैव पश्यति स्वात्मनः पृथक् ॥ २७॥",
     "iast": "brahmavijñānasaṃpannaḥ pratītamakhilaṃ jagat |\npaśyannapi sadā naiva paśyati svātmanaḥ pṛthak || 27||"

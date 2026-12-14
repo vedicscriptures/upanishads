@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 184
+    },
     "number": 184,
     "text": "यदिदं दृश्यते सर्वं जगत्स्थावरजङ्गमम् ।\nतत्सुषुप्ताविव स्वप्नः कल्पान्ते प्रविनश्यति ॥ ४४॥",
     "iast": "yadidaṃ dṛśyate sarvaṃ jagatsthāvarajaṅgamam |\ntatsuṣuptāviva svapnaḥ kalpānte pravinaśyati || 44||"

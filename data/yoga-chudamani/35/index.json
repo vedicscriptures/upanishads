@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "अनया सदृशी विद्या अनया सदृशो जपः।\nअनया सदृशं ज्ञानं न भूतं न भविष्यति ॥ ३४॥",
     "iast": "anayā sadṛśī vidyā anayā sadṛśo japaḥ|\nanayā sadṛśaṃ jñānaṃ na bhūtaṃ na bhaviṣyati || 34||"

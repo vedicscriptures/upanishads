@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 61
+    },
     "number": 61,
     "text": "राजवार्तादितेषां स्याद्भिक्षावार्ता परस्परम् ।\nस्नेहपैशून्यमात्सर्यं संनिकर्षान्न संशयः ॥ ५८॥",
     "iast": "rājavārtāditeṣāṃ syādbhikṣāvārtā parasparam |\nsnehapaiśūnyamātsaryaṃ saṃnikarṣānna saṃśayaḥ || 58||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "गुल्मप्लीहादिकान्दोषान्क्षयं पित्तं ज्वरं तृषाम् ।\nविषाणि शीतली नाम कुम्भकोऽयं निहन्ति च ॥ ३१॥",
     "iast": "gulmaplīhādikāndoṣānkṣayaṃ pittaṃ jvaraṃ tṛṣām |\nviṣāṇi śītalī nāma kumbhako'yaṃ nihanti ca || 31||"

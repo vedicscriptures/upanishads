@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 130
+    },
     "number": 130,
     "text": "एकसंख्याविहीनोऽस्मि नित्यमुक्तस्वरूपवान् ।\nआकाशादपि सूक्ष्मोऽहमाद्यन्ताभाववानहम् ॥ २९ ॥",
     "iast": "ekasaṃkhyāvihīno'smi nityamuktasvarūpavān |\nākāśādapi sūkṣmo'hamādyantābhāvavānaham || 29 ||"

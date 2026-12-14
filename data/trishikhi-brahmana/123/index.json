@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 123
+    },
     "number": 123,
     "text": "नासाग्रे धारणाद्दीर्घमायुः स्याद्देहलाघवम् । ब्राह्मे मुहूर्ते संप्राप्ते वायुमाकृष्य जिह्वया ॥ १११॥",
     "iast": "nāsāgre dhāraṇāddīrghamāyuḥ syāddehalāghavam | brāhme muhūrte saṃprāpte vāyumākṛṣya jihvayā || 111||"

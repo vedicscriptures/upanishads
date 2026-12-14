@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 235
+    },
     "number": 235,
     "text": "दिवारात्रमविच्छिन्नं यामेयामे यदा यदा ।\nअनेनाभ्यासयोगेन वायुरभ्यसितो भवेत् ॥ ४६॥",
     "iast": "divārātramavicchinnaṃ yāmeyāme yadā yadā |\nanenābhyāsayogena vāyurabhyasito bhavet || 46||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "न कर्मणा न प्रजया न चान्येनापि केचित् ।\nब्रह्मवेदनमात्रेण ब्रह्माप्नोत्येव मानवः ॥ ९॥",
     "iast": "na karmaṇā na prajayā na cānyenāpi kecit |\nbrahmavedanamātreṇa brahmāpnotyeva mānavaḥ || 9||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "त्रिसन्ध्यं शक्तितः स्नानं तर्पणं मार्जनं तथा ।\nउपस्थानं पञ्चयज्ञान्कुर्यादामरणान्तिकम् ॥ १२ ॥",
     "iast": "trisandhyaṃ śaktitaḥ snānaṃ tarpaṇaṃ mārjanaṃ tathā |\nupasthānaṃ pañcayajñānkuryādāmaraṇāntikam || 12 ||"

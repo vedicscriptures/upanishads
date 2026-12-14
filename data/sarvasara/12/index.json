@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarvasara",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "कूटसथॊपहितभेदानां स्वरूपलाभहेतुर्भूत्वा मणिगणे सूत्रमिव सर्वक्षेत्रेष्वनुस्यूतत्वेन यदा काश्यते आत्मा तदान्तर्यामीत्युच्यते ॥ ११ ॥",
     "iast": "kūṭasathòpahitabhedānāṃ svarūpalābhaheturbhūtvā maṇigaṇe sūtramiva sarvakṣetreṣvanusyūtatvena yadā kāśyate ātmā tadāntaryāmītyucyate || 11 ||"

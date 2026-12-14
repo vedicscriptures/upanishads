@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bahvricha",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "योऽहमस्मीति वा सोहमस्मीति वा योऽसौ सोऽहमस्मीति वा\nया भाव्यते सैषा षोडशी श्रीविद्या पञ्चदशाक्षरी\nश्रीमहात्रिपुरसुन्दरी बालांबिकेति बगलेति वा मातंगीति\nस्वयंवरकल्याणीति भुवनेश्वरीति चामुण्डेति चण्डेति\nवाराहीति तिरस्करिणीति राजमातंगीति वा शुकश्यामलेति वा\nलघुश्यामलेति वा अश्वारूढेति वा प्रत्यंगिरा धूमावती\nसावित्री गायत्री सरस्वती ब्रह्मानन्दकलेति ॥ ८ ॥",
     "iast": "yo'hamasmīti vā sohamasmīti vā yo'sau so'hamasmīti vā\nyā bhāvyate saiṣā ṣoḍaśī śrīvidyā pañcadaśākṣarī\nśrīmahātripurasundarī bālāṃbiketi bagaleti vā mātaṃgīti\nsvayaṃvarakalyāṇīti bhuvaneśvarīti cāmuṇḍeti caṇḍeti\nvārāhīti tiraskariṇīti rājamātaṃgīti vā śukaśyāmaleti vā\nlaghuśyāmaleti vā aśvārūḍheti vā pratyaṃgirā dhūmāvatī\nsāvitrī gāyatrī sarasvatī brahmānandakaleti || 8 ||"

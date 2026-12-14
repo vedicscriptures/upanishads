@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 516
+    },
     "number": 516,
     "text": "जायते निश्चयः साधो पुरुषस्य चतुर्विधः ॥ ५४॥",
     "iast": "jāyate niścayaḥ sādho puruṣasya caturvidhaḥ || 54||"

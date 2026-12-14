@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "अज्ञानं कीदृशं चेति प्रविचार्यं मुमुक्षुणा ।\nज्ञातं येन निजं रूपं कैवल्यं परमं पदम् ॥ १५॥",
     "iast": "ajñānaṃ kīdṛśaṃ ceti pravicāryaṃ mumukṣuṇā |\njñātaṃ yena nijaṃ rūpaṃ kaivalyaṃ paramaṃ padam || 15||"

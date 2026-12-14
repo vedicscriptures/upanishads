@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 120
+    },
     "number": 120,
     "text": "युक्तंयुक्तं त्यजेद्वायुं युक्तंयुक्तं प्रपूरयेत् ।\nयुक्तंयुक्तं प्रबध्नीयादेवं सिद्धिमवाप्नुयात् ॥ ११९॥",
     "iast": "yuktaṃyuktaṃ tyajedvāyuṃ yuktaṃyuktaṃ prapūrayet |\nyuktaṃyuktaṃ prabadhnīyādevaṃ siddhimavāpnuyāt || 119||"

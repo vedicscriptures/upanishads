@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 83
+    },
     "number": 83,
     "text": "तेषु प्राणादयः पञ्च मुख्याः पञ्चसु सुव्रत ।\nप्राणसञ्ज्ञस्तथापानः पूज्यः प्राणस्तयोर्मुने ॥ २५॥",
     "iast": "teṣu prāṇādayaḥ pañca mukhyāḥ pañcasu suvrata |\nprāṇasañjñastathāpānaḥ pūjyaḥ prāṇastayormune || 25||"

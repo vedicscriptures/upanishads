@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 60
+    },
     "number": 60,
     "text": "एकमेवाद्वयं ब्रह्म मायया च चतुष्टयम् ।\nरोहिणीतनयो विश्व अकाराक्शरसंभवः ॥ १०॥",
     "iast": "ekamevādvayaṃ brahma māyayā ca catuṣṭayam |\nrohiṇītanayo viśva akārākśarasaṃbhavaḥ || 10||"

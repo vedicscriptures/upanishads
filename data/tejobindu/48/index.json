@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 48
+    },
     "number": 48,
     "text": "येषां वृत्तिः समा वृद्धा परिपक्वा च सा पुनः ।\nते वै सद्ब्रह्मतां प्राप्ता नेतरे शब्दवादिनः ॥ ४५ ॥",
     "iast": "yeṣāṃ vṛttiḥ samā vṛddhā paripakvā ca sā punaḥ |\nte vai sadbrahmatāṃ prāptā netare śabdavādinaḥ || 45 ||"

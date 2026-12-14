@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 291
+    },
     "number": 291,
     "text": "चिन्मात्रं केवलं चाहं नास्त्यनात्म्येति निश्चिनु ।\nइदं प्रपञ्चं नास्त्येव नोत्पन्नं नो स्थितं क्वचित् ॥ ३१ ॥",
     "iast": "cinmātraṃ kevalaṃ cāhaṃ nāstyanātmyeti niścinu |\nidaṃ prapañcaṃ nāstyeva notpannaṃ no sthitaṃ kvacit || 31 ||"

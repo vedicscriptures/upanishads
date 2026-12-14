@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "भवनाविषयाणामभेदभवना तर्पणम् ॥ ३३॥",
     "iast": "bhavanāviṣayāṇāmabhedabhavanā tarpaṇam || 33||"

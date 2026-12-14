@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 90
+    },
     "number": 90,
     "text": "चिन्तानिचयचक्राणि नानन्दाय धनानि मे ।\nसंप्रसूतकलत्राणि गृहाण्युग्रापदामिव ॥ ७॥",
     "iast": "cintānicayacakrāṇi nānandāya dhanāni me |\nsaṃprasūtakalatrāṇi gṛhāṇyugrāpadāmiva || 7||"

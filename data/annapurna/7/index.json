@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "भगवत्यन्नपूर्णेति ममाभिलषितं ततः ।\nअन्नं देहि ततः स्वाहा मन्त्रसारेति विश्रुता ॥ 6॥",
     "iast": "bhagavatyannapūrṇeti mamābhilaṣitaṃ tataḥ |\nannaṃ dehi tataḥ svāhā mantrasāreti viśrutā || 6||"

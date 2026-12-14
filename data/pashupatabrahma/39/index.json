@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pashupatabrahma",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "अभक्ष्यस्य निवृत्त्या तु विशुद्धं हृदयं भवेत् ।\nआहारशुद्धौ चित्तस्य विशुद्धिर्भवति स्वतः ॥ ३६॥",
     "iast": "abhakṣyasya nivṛttyā tu viśuddhaṃ hṛdayaṃ bhavet |\nāhāraśuddhau cittasya viśuddhirbhavati svataḥ || 36||"

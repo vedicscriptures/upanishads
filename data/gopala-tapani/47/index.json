@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 47
+    },
     "number": 47,
     "text": "स्वस्ति न इन्द्रो वृद्धश्रवाः ॥ स्वस्ति नः पूषा विश्ववेदाः ॥\nस्वस्ति नस्तार्क्श्यो अरिष्टनेमिः ॥ स्वस्ति नो बृहस्पतिर्दधातु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
     "iast": "svasti na indro vṛddhaśravāḥ || svasti naḥ pūṣā viśvavedāḥ ||\nsvasti nastārkśyo ariṣṭanemiḥ || svasti no bṛhaspatirdadhātu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||"

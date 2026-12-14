@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 106
+    },
     "number": 106,
     "text": "तृतीयरेखावलयं कृत्वा मध्ये निमज्जनं कुरुते तृतीयरेखा पद्मरागवर्णं तदा तुरीयावस्था भवति तुरीये केवलपरमात्मसम्बन्धिनी मतिर्भवति नित्यबोधस्वरूपा भवति तदा शनैः शनैरुपरमेद्बुद्ध्या धृतिगृहीतयात्मसंस्थं मनः कृत्वा न किञ्चिदपि चिन्तये चिन्तयेत् ॥ ९३-१४ ॥",
     "iast": "tṛtīyarekhāvalayaṃ kṛtvā madhye nimajjanaṃ kurute tṛtīyarekhā padmarāgavarṇaṃ tadā turīyāvasthā bhavati turīye kevalaparamātmasambandhinī matirbhavati nityabodhasvarūpā bhavati tadā śanaiḥ śanairuparamedbuddhyā dhṛtigṛhītayātmasaṃsthaṃ manaḥ kṛtvā na kiñcidapi cintaye cintayet || 93-14 ||"

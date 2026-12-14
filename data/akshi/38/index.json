@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "अन्तर्मुखतयातिष्ठन्बहिर्वृत्तिपरोऽपि सन् ।\nपरिश्रान्ततया नित्यं निद्रालुरिव लक्ष्यते ॥ 36॥",
     "iast": "antarmukhatayātiṣṭhanbahirvṛttiparo'pi san |\npariśrāntatayā nityaṃ nidrāluriva lakṣyate || 36||"

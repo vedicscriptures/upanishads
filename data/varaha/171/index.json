@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 171
+    },
     "number": 171,
     "text": "प्रजहाति यदा कामान्सर्वांश्चित्तगतान्मुने ।\nमयि सर्वात्मके तुष्टः स जीवन्मुक्त उच्यते ॥ २८॥",
     "iast": "prajahāti yadā kāmānsarvāṃścittagatānmune |\nmayi sarvātmake tuṣṭaḥ sa jīvanmukta ucyate || 28||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 31
+    },
     "number": 31,
     "text": "मायामात्रविकासत्वान्मायातीतोऽहमद्वयः । प्राणाश्चलन्तु तद्धर्मैः कामैर्वा हन्यतां मनः ॥ २०॥",
     "iast": "māyāmātravikāsatvānmāyātīto'hamadvayaḥ | prāṇāścalantu taddharmaiḥ kāmairvā hanyatāṃ manaḥ || 20||"

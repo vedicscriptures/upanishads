@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "यथा मूढो यथा मूर्खो यथा बधिर एव वा ।\nतथा वर्तेत लोकस्य स्वसामर्थ्यस्य गुप्तये ॥ ७७ ॥",
     "iast": "yathā mūḍho yathā mūrkho yathā badhira eva vā |\ntathā varteta lokasya svasāmarthyasya guptaye || 77 ||"

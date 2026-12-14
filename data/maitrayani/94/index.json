@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 94
+    },
     "number": 94,
     "text": "मरुतो जगती सप्तदशो वैरूपम्  वर्षा अपानः शुक्र\nआदित्याः पश्चादुद्यन्ति  तपन्ति  वर्षन्ति  स्तुवन्ति  पुनर्विशन्ति\nअन्तर्विवरेणेक्षन्ति  तच्छान्तमशब्दमभयमशोकमानन्दम्  तृप्तम्",
     "iast": "maruto jagatī saptadaśo vairūpam  varṣā apānaḥ śukra\nādityāḥ paścādudyanti  tapanti  varṣanti  stuvanti  punarviśanti\nantarvivareṇekṣanti  tacchāntamaśabdamabhayamaśokamānandam  tṛptam"

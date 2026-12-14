@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "यथेष्टधारणाद्वायोरनलस्य प्रदीपनम् । नादाभिव्यक्तिरारोग्यं जायते नाडिशोधनात् ॥ १.७.८॥",
     "iast": "yatheṣṭadhāraṇādvāyoranalasya pradīpanam | nādābhivyaktirārogyaṃ jāyate nāḍiśodhanāt || 1.7.8||"

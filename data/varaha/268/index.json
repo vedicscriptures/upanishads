@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 268
+    },
     "number": 268,
     "text": "ॐ शान्तिः शान्तिः शान्तिः ॥ हरिः ॐ तत्सत् ॥",
     "iast": "oṃ śāntiḥ śāntiḥ śāntiḥ || hariḥ oṃ tatsat ||"

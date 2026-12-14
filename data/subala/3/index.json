@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "ॐ तदाहुः किं तदासीत्तस्मै स होवाच न सन्नासन्न सदसदिति ॥ १ ॥",
     "iast": "oṃ tadāhuḥ kiṃ tadāsīttasmai sa hovāca na sannāsanna sadasaditi || 1 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "pranagnihotra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "ॐ सह नाववतु ॥ सह नौ भुनक्तु ॥ सह वीर्यं करवावहै ॥\nतेजस्विनावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥\nहरिः ॐ तत्सत् ॥\nइति प्राणाग्निहोत्रोपनिषत्समाप्ता ॥",
     "iast": "oṃ saha nāvavatu || saha nau bhunaktu || saha vīryaṃ karavāvahai ||\ntejasvināvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||\nhariḥ oṃ tatsat ||\niti prāṇāgnihotropaniṣatsamāptā ||"

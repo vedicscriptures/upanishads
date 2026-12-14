@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 236
+    },
     "number": 236,
     "text": "तदभावनमात्रेण दात्रेणेव विलीयते ॥ ९५॥",
     "iast": "tadabhāvanamātreṇa dātreṇeva vilīyate || 95||"

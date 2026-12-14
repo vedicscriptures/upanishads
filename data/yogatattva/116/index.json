@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 116
+    },
     "number": 116,
     "text": "वामाङ्गेन समभ्यस्य दक्षाङ्गेन ततोऽभ्यसेत् ।\nप्रसारितस्तु यः पादस्तमूरूपरि नामयेत् ॥ ११४ ॥",
     "iast": "vāmāṅgena samabhyasya dakṣāṅgena tato'bhyaset |\nprasāritastu yaḥ pādastamūrūpari nāmayet || 114 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 207
+    },
     "number": 207,
     "text": "अथातः संप्रवक्श्यामि धारणाः पञ्च सुव्रत ।\nदेहमध्यगते व्योम्नि बाह्याकाशं तु धारयेत् ॥ १॥",
     "iast": "athātaḥ saṃpravakśyāmi dhāraṇāḥ pañca suvrata |\ndehamadhyagate vyomni bāhyākāśaṃ tu dhārayet || 1||"

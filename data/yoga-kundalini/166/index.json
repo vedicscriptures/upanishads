@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 166
+    },
     "number": 166,
     "text": "अङ्गुष्ठमात्रमात्मानमधूमज्योतिरूपकम् ।\nप्रकाशयन्तमन्तस्थं ध्यायेत्कूटस्थमव्ययम् ॥ २६॥",
     "iast": "aṅguṣṭhamātramātmānamadhūmajyotirūpakam |\nprakāśayantamantasthaṃ dhyāyetkūṭasthamavyayam || 26||"

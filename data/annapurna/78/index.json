@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "तामवष्टभ्य तिष्ठ त्वं सौषुप्तीं भजते स्थितिम् ।\nसैव तुर्यत्वमाप्नोति तस्यां दृष्टिं स्थिरां कुरु ॥ 19॥",
     "iast": "tāmavaṣṭabhya tiṣṭha tvaṃ sauṣuptīṃ bhajate sthitim |\nsaiva turyatvamāpnoti tasyāṃ dṛṣṭiṃ sthirāṃ kuru || 19||"

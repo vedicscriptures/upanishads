@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 16
+    },
     "number": 16,
     "text": "निस्त्रैगुण्यपदोऽहं कुक्षिस्थानेकलोककलनोऽहम् । कूटस्थचेतनोऽहं निष्क्रियधामाहमप्रतर्क्योऽहम् ॥ ५॥",
     "iast": "nistraiguṇyapado'haṃ kukṣisthānekalokakalano'ham | kūṭasthacetano'haṃ niṣkriyadhāmāhamapratarkyo'ham || 5||"

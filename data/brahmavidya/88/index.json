@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 88
+    },
     "number": 88,
     "text": "अरजस्कोऽतमस्कोऽहमसत्त्वोस्म्यगुणोऽस्म्यहम्  । अमायोऽनुभवात्माहमनन्योऽविषयोऽस्म्यहम् ॥ ८७ ॥",
     "iast": "arajasko'tamasko'hamasattvosmyaguṇo'smyaham  | amāyo'nubhavātmāhamananyo'viṣayo'smyaham || 87 ||"

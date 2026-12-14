@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "लब्धयोगोऽथ बुद्ध्येत प्रसन्नं परमेश्वरम् ।\nजन्मान्तरसहस्रेषु यदा क्षीणं तु किल्बिषम् ॥ ७८॥",
     "iast": "labdhayogo'tha buddhyeta prasannaṃ parameśvaram |\njanmāntarasahasreṣu yadā kṣīṇaṃ tu kilbiṣam || 78||"

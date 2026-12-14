@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "तानि भूतानि सूक्ष्माणि पञ्चीकृत्येश्वरस्तदा ।\nतेभ्य एव विसृष्टं तद्ब्रह्माण्डादि शिवेन ह ॥ १५॥",
     "iast": "tāni bhūtāni sūkṣmāṇi pañcīkṛtyeśvarastadā |\ntebhya eva visṛṣṭaṃ tadbrahmāṇḍādi śivena ha || 15||"

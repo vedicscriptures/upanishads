@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 101
+    },
     "number": 101,
     "text": "परामृतोऽस्म्यहं पूर्णः प्रभुरस्मि पुरातनः । पूर्णानन्दैकबोधोऽहं प्रत्यगेकरसोऽस्म्यहम्  ॥ १०० ॥",
     "iast": "parāmṛto'smyahaṃ pūrṇaḥ prabhurasmi purātanaḥ | pūrṇānandaikabodho'haṃ pratyagekaraso'smyaham  || 100 ||"

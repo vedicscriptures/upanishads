@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 87
+    },
     "number": 87,
     "text": "भावसंवित्प्रकटितामनुरूपा च मारुते ।\nचित्तस्योत्पत्युपरमा वासनां मुनयो विदुः ॥ २४॥",
     "iast": "bhāvasaṃvitprakaṭitāmanurūpā ca mārute |\ncittasyotpatyuparamā vāsanāṃ munayo viduḥ || 24||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 169
+    },
     "number": 169,
     "text": "यानि दुःखानि या तृष्णा दुःसहा ये दुराधयः ।\nशान्तचेतःसु तत्सर्वं तमोऽर्केष्विव नश्यति ॥ २९॥",
     "iast": "yāni duḥkhāni yā tṛṣṇā duḥsahā ye durādhayaḥ |\nśāntacetaḥsu tatsarvaṃ tamo'rkeṣviva naśyati || 29||"

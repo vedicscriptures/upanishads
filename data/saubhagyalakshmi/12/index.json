@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "saubhagyalakshmi",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "श्रवणमुखनयननासानिरोधनेनैव कर्तव्यम् ।\nशुद्धसुषुम्नासरणौ स्फुटममलं श्रूयते नादः ॥ ४॥",
     "iast": "śravaṇamukhanayananāsānirodhanenaiva kartavyam |\nśuddhasuṣumnāsaraṇau sphuṭamamalaṃ śrūyate nādaḥ || 4||"

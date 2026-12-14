@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 472
+    },
     "number": 472,
     "text": "लक्षणात्रयविज्ञानं सर्वं ब्रह्मैव केवलम् ।\nसर्वव्यापारमुत्सृज्य ह्यहं ब्रह्मेति भावय ॥ १०६ ॥",
     "iast": "lakṣaṇātrayavijñānaṃ sarvaṃ brahmaiva kevalam |\nsarvavyāpāramutsṛjya hyahaṃ brahmeti bhāvaya || 106 ||"

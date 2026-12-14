@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 357
+    },
     "number": 357,
     "text": "श्रीशैलदर्शनान्मुक्तिर्वाराणस्यां मृतस्य च ।\nकेदारोदकपानेन मध्यनाडीप्रदर्शनात् ॥ ४२॥",
     "iast": "śrīśailadarśanānmuktirvārāṇasyāṃ mṛtasya ca |\nkedārodakapānena madhyanāḍīpradarśanāt || 42||"

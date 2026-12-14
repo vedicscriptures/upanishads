@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 475
+    },
     "number": 475,
     "text": "गुरुभक्तिविशुद्धान्तःकरणाय महात्मने ।\nसम्यक्परीक्ष्य दातव्यं मासं षाण्मासवत्सरम् ॥ १०९ ॥",
     "iast": "gurubhaktiviśuddhāntaḥkaraṇāya mahātmane |\nsamyakparīkṣya dātavyaṃ māsaṃ ṣāṇmāsavatsaram || 109 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 182
+    },
     "number": 182,
     "text": "सर्वमन्तः परित्यज्य शीतलाशयवर्ति यत् ।\nवृत्तिस्थमपि तच्चित्तमसद्रूपमुदाहृतम् ॥ 51॥",
     "iast": "sarvamantaḥ parityajya śītalāśayavarti yat |\nvṛttisthamapi taccittamasadrūpamudāhṛtam || 51||"

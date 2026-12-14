@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 19
+    },
     "number": 19,
     "text": "आनुष्टुभो मन्त्रराजः सर्वमन्त्रोत्तमोतमः ॥ १८ ॥",
     "iast": "ānuṣṭubho mantrarājaḥ sarvamantrottamotamaḥ || 18 ||"

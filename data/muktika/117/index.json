@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 117
+    },
     "number": 117,
     "text": "प्रशान्तवृत्तिकं चित्तं परमानन्ददायकम् ।\nअसंप्रज्ञातनामायं समाधिर्योगिनां प्रियः ॥ ५४॥",
     "iast": "praśāntavṛttikaṃ cittaṃ paramānandadāyakam |\nasaṃprajñātanāmāyaṃ samādhiryogināṃ priyaḥ || 54||"

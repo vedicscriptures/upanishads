@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "aitareya",
+        "veda": "Rigveda"
+    },
     "id": "aitareya",
     "title": "Aitareya Upanishad",
     "name": "ऐतरेयोपनिषद्",

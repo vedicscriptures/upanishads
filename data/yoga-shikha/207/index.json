@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 207
+    },
     "number": 207,
     "text": "अकारादिक्षकारान्तान्यक्षराणि समीरयेत् ।\nअक्षरेभ्यः पदानि स्युः पदेभ्यो वाक्यसंभवः ॥ ६॥",
     "iast": "akārādikṣakārāntānyakṣarāṇi samīrayet |\nakṣarebhyaḥ padāni syuḥ padebhyo vākyasaṃbhavaḥ || 6||"

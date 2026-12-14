@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 40
+    },
     "number": 40,
     "text": "यस्येदं मण्डलं भित्वा मारुतो याति मूर्धनि ।\nयत्र तत्र म्रियेद्वापि न स भूयोऽबिजायते ।\nन स भूयोऽभिजायत इत्युपनिषत् ॥ ३९ ॥",
     "iast": "yasyedaṃ maṇḍalaṃ bhitvā māruto yāti mūrdhani |\nyatra tatra mriyedvāpi na sa bhūyo'bijāyate |\nna sa bhūyo'bhijāyata ityupaniṣat || 39 ||"

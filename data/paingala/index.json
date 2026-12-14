@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "paingala",
+        "veda": "Shukla Yajurveda"
+    },
     "id": "paingala",
     "title": "Paingala Upanishad",
     "name": "पैङ्गलोपनिषत्",

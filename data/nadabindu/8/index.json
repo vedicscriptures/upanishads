@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "भानुमण्डलसङ्काशा भवेन्मात्रा तथोत्तरा ।\nपरमा चार्धमात्रा या वारुणीं तां विदुर्बुधाः ॥ ७ ॥",
     "iast": "bhānumaṇḍalasaṅkāśā bhavenmātrā tathottarā |\nparamā cārdhamātrā yā vāruṇīṃ tāṃ vidurbudhāḥ || 7 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 104
+    },
     "number": 104,
     "text": "एवं च धारणाः पञ्च कुर्याद्योगी विचक्षणः ।\nततो दृढशरीरः स्यान्मृत्युस्तस्य न विद्यते ॥१०३ ॥",
     "iast": "evaṃ ca dhāraṇāḥ pañca kuryādyogī vicakṣaṇaḥ |\ntato dṛḍhaśarīraḥ syānmṛtyustasya na vidyate ||103 ||"

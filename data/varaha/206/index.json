@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 206
+    },
     "number": 206,
     "text": "सव्योरु दक्षिणे गुल्फे दक्षिणं दक्षिणेतरे ।\nनिदध्यादृजुकायस्तु चक्रासनमिदं मतम् ॥ १७॥",
     "iast": "savyoru dakṣiṇe gulphe dakṣiṇaṃ dakṣiṇetare |\nnidadhyādṛjukāyastu cakrāsanamidaṃ matam || 17||"

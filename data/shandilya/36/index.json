@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "तारं ज्योतिषि संयोज्य किञ्चिदुन्नमयन्भ्रुवौ । पूर्वाभ्यासस्य मार्गोऽयमुन्मनीकारकः क्षणात् ॥ १.७.१७॥",
     "iast": "tāraṃ jyotiṣi saṃyojya kiñcidunnamayanbhruvau | pūrvābhyāsasya mārgo'yamunmanīkārakaḥ kṣaṇāt || 1.7.17||"

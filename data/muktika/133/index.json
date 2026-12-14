@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 133
+    },
     "number": 133,
     "text": "ता अप्यतः परित्यज्य ताभिर्व्यवहरन्नपि ।\nअन्तःशान्तः समस्नेहो भव चिन्मात्रवासनः ॥ २.७०॥",
     "iast": "tā apyataḥ parityajya tābhirvyavaharannapi |\nantaḥśāntaḥ samasneho bhava cinmātravāsanaḥ || 2.70||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 397
+    },
     "number": 397,
     "text": "रूपं परिमितेनासौ भावयत्यविभाविता ।\nयदैवं भावितं रूपं तया परमकान्तया ॥ १२२॥",
     "iast": "rūpaṃ parimitenāsau bhāvayatyavibhāvitā |\nyadaivaṃ bhāvitaṃ rūpaṃ tayā paramakāntayā || 122||"

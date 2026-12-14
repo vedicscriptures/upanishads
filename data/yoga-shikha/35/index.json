@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "देहस्त्वपि भवेन्नष्टो व्याधयश्चास्य किं पुनः ।\nजलाग्निशस्त्रखातादिबाधा कस्य भविष्यति ॥ ३५॥",
     "iast": "dehastvapi bhavennaṣṭo vyādhayaścāsya kiṃ punaḥ |\njalāgniśastrakhātādibādhā kasya bhaviṣyati || 35||"

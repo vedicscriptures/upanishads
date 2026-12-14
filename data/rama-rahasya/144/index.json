@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 144
+    },
     "number": 144,
     "text": "मकारोऽभ्युदयार्थत्वात्स मायेति च कीर्त्यते ।\nसोऽयं बीजं स्वकं यस्मात्समायं ब्रह्म चोच्यते ॥ ६॥",
     "iast": "makāro'bhyudayārthatvātsa māyeti ca kīrtyate |\nso'yaṃ bījaṃ svakaṃ yasmātsamāyaṃ brahma cocyate || 6||"

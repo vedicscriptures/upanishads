@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 54
+    },
     "number": 54,
     "text": "अशुभाशुभसंकल्पः संशान्तोऽस्मि निरामयः ।\nनष्टेष्टानिष्टकलनः संमात्रपरोस्म्यहम् ॥ ४९॥",
     "iast": "aśubhāśubhasaṃkalpaḥ saṃśānto'smi nirāmayaḥ |\nnaṣṭeṣṭāniṣṭakalanaḥ saṃmātraparosmyaham || 49||"

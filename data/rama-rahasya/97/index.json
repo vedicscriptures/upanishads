@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 97
+    },
     "number": 97,
     "text": "वदेद्दाशरथायेति विद्महेति पदं ततः ।\nसीतापदं समुद्धृत्य वल्लभाय ततो वदेत् ॥ ८६॥",
     "iast": "vadeddāśarathāyeti vidmaheti padaṃ tataḥ |\nsītāpadaṃ samuddhṛtya vallabhāya tato vadet || 86||"

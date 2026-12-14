@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 380
+    },
     "number": 380,
     "text": "अज्ञस्यार्धप्रबुद्धस्य सर्वं ब्रह्मेति यो वदेत् ।\nमहानरकजालेषु स तेन विनियोजितः ॥ १०५॥",
     "iast": "ajñasyārdhaprabuddhasya sarvaṃ brahmeti yo vadet |\nmahānarakajāleṣu sa tena viniyojitaḥ || 105||"

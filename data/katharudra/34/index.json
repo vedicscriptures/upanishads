@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "तत्तत्पदविरक्तस्य श्रोत्रियस्य प्रसादिनः ।\nस्वरूपभूत आनन्दः स्वयं भाति परे यथा ॥ ३०॥",
     "iast": "tattatpadaviraktasya śrotriyasya prasādinaḥ |\nsvarūpabhūta ānandaḥ svayaṃ bhāti pare yathā || 30||"

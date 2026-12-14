@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 76
+    },
     "number": 76,
     "text": "सर्वशब्दं समुच्चार्य सौभाग्यं देहि मे वदेत् ।\nवह्निजायां तथोच्चार्य मन्त्रो विंशार्णको मतः ॥ ६५॥",
     "iast": "sarvaśabdaṃ samuccārya saubhāgyaṃ dehi me vadet |\nvahnijāyāṃ tathoccārya mantro viṃśārṇako mataḥ || 65||"

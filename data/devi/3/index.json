@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "devi",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "सर्वे वै देवा देवीमुपतस्थुः । कासि त्वं महादेवि ॥ १ ॥",
     "iast": "sarve vai devā devīmupatasthuḥ | kāsi tvaṃ mahādevi || 1 ||"

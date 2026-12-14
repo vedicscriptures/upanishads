@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitrayani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 97
+    },
     "number": 97,
     "text": "मित्रावरुणौ पङ्क्तिस्त्रिणवत्रयस्त्रिंशो शाक्वररैवते हेमन्त\nशिशिरा उदानोऽङ्गिरसश्चन्द्रमा ऊर्ध्वा उद्यन्ति  तपन्ति\nवर्षन्ति  स्तुवन्ति  पुनर्विशन्ति अन्तर्विवरेणेक्षन्ति  प्रणवाख्यं\nप्रणेतारम्\nभारूपम्  विगतनिद्रम्  विजरम्  विमृत्युम्  विशोकम् ॥ ५॥",
     "iast": "mitrāvaruṇau paṅktistriṇavatrayastriṃśo śākvararaivate hemanta\nśiśirā udāno'ṅgirasaścandramā ūrdhvā udyanti  tapanti\nvarṣanti  stuvanti  punarviśanti antarvivareṇekṣanti  praṇavākhyaṃ\npraṇetāram\nbhārūpam  vigatanidram  vijaram  vimṛtyum  viśokam || 5||"

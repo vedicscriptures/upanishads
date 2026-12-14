@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 203
+    },
     "number": 203,
     "text": "न मे तापो न मे लाभो मुख्यं गौणं न मे क्वचित् ।\nन मे भ्रान्तिर्न मे स्थैर्यं न मे गुह्यं न मे कुलम् ॥ २६ ॥",
     "iast": "na me tāpo na me lābho mukhyaṃ gauṇaṃ na me kvacit |\nna me bhrāntirna me sthairyaṃ na me guhyaṃ na me kulam || 26 ||"

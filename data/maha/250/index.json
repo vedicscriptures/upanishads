@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 250
+    },
     "number": 250,
     "text": "भोगैकवासनां त्यक्त्वा त्यज त्वं भेदवासनाम् ।\nभावाभावौ ततस्त्यक्त्या निर्विकल्पः सुखी भव ॥ १०९॥",
     "iast": "bhogaikavāsanāṃ tyaktvā tyaja tvaṃ bhedavāsanām |\nbhāvābhāvau tatastyaktyā nirvikalpaḥ sukhī bhava || 109||"

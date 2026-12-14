@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "मयैवैताः स्फुरन्तीह विचित्रेन्द्रियवृत्तयः ।\nतेजसान्तःप्रकाशेन यथाग्निकणपङ्क्तयः ॥ २३॥",
     "iast": "mayaivaitāḥ sphurantīha vicitrendriyavṛttayaḥ |\ntejasāntaḥprakāśena yathāgnikaṇapaṅktayaḥ || 23||"

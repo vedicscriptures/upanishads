@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 148
+    },
     "number": 148,
     "text": "लोकसंग्रहयुक्तानि नैव कुर्यान्न कारयेत् ।\nनासच्छात्रेषु सज्जेत नोपजीवेत जीविकाम् ।\nअतिवादांस्त्यजेत्तर्कान्पक्षं कञ्चन नाश्रयेत् ॥ २१॥",
     "iast": "lokasaṃgrahayuktāni naiva kuryānna kārayet |\nnāsacchātreṣu sajjeta nopajīveta jīvikām |\nativādāṃstyajettarkānpakṣaṃ kañcana nāśrayet || 21||"

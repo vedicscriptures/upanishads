@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 52
+    },
     "number": 52,
     "text": "संशान्तसर्वसङ्कल्पा या शिलावदवस्थितिः ।\nजाग्रन्निद्राविनिर्मुक्ता सा स्वरूपस्थितिः परा ॥ ३० ॥",
     "iast": "saṃśāntasarvasaṅkalpā yā śilāvadavasthitiḥ |\njāgrannidrāvinirmuktā sā svarūpasthitiḥ parā || 30 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "एते च नियमाः प्रोक्तास्तान्वक्ष्यामि क्रमाच्छृणु ॥ २॥",
     "iast": "ete ca niyamāḥ proktāstānvakṣyāmi kramācchṛṇu || 2||"

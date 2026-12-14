@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 97
+    },
     "number": 97,
     "text": "दूरादस्तमितद्वित्वं भवात्मैव त्वमात्मना ।\nसम्यगालोकिते रूपे काष्ठपाषाणवाससाम् ॥ 38॥",
     "iast": "dūrādastamitadvitvaṃ bhavātmaiva tvamātmanā |\nsamyagālokite rūpe kāṣṭhapāṣāṇavāsasām || 38||"

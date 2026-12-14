@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tripura-tapini",
+        "veda": "Atharvaveda"
+    },
     "id": "tripura-tapini",
     "title": "Tripura Tapini Upanishad",
     "name": "त्रिपुरातापिन्युपनिषत्",

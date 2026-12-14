@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "इति प्रथमोऽध्यायः ॥१ ॥",
     "iast": "iti prathamo'dhyāyaḥ ||1 ||"

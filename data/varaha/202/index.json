@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 202
+    },
     "number": 202,
     "text": "क्षमा धृतिर्मिताहारः शौचं चेति यमा दश ।\nतपः सन्तोषमास्तिक्यं दानमीश्वरपूजनम् ॥ १३॥",
     "iast": "kṣamā dhṛtirmitāhāraḥ śaucaṃ ceti yamā daśa |\ntapaḥ santoṣamāstikyaṃ dānamīśvarapūjanam || 13||"

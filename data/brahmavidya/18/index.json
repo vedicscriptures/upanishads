@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "तेनेदं निष्कलं विद्यात्क्षीरात्सर्पिर्यथा तथा । कारणेनात्मना युक्तः प्राणायामैश्च पञ्चभिः ॥ १७ ॥",
     "iast": "tenedaṃ niṣkalaṃ vidyātkṣīrātsarpiryathā tathā | kāraṇenātmanā yuktaḥ prāṇāyāmaiśca pañcabhiḥ || 17 ||"

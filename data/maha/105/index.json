@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 105
+    },
     "number": 105,
     "text": "यां यामहं मुनिश्रेष्ठ संश्रयामि गुणश्रियम् ।\nतां तां कृन्तति मे तृष्णा तन्त्रीमिव कुमूषिका ॥ २२॥",
     "iast": "yāṃ yāmahaṃ muniśreṣṭha saṃśrayāmi guṇaśriyam |\ntāṃ tāṃ kṛntati me tṛṣṇā tantrīmiva kumūṣikā || 22||"

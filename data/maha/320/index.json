@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 320
+    },
     "number": 320,
     "text": "सर्वं शान्तं निरालम्बं व्योमस्थं शाश्वतं शिवम् ।\nअनामयमनाभासमनामकमकारणम् ॥ ४५॥",
     "iast": "sarvaṃ śāntaṃ nirālambaṃ vyomasthaṃ śāśvataṃ śivam |\nanāmayamanābhāsamanāmakamakāraṇam || 45||"

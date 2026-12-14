@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mudgala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "तस्मादेत त्पुरुषसूक्तार्थमतिरहस्यं राजगुह्यं देवगुह्यं गुह्यादपि गुह्यतरं नादीक्षितायोपदिशेत् ।\nनानूचानाय ।\nनायज्ञशीलाय ।\nनावैष्णवाय ।\nनायोगिने ।\nन बहुभाषिणे ।\nनाप्रियवादिने ।\nनासंवत्सरवेदिने ।\nनातुष्टाय ।\nनानधीतवेदायोपदिशेत् ॥११॥",
     "iast": "tasmādeta tpuruṣasūktārthamatirahasyaṃ rājaguhyaṃ devaguhyaṃ guhyādapi guhyataraṃ nādīkṣitāyopadiśet |\nnānūcānāya |\nnāyajñaśīlāya |\nnāvaiṣṇavāya |\nnāyogine |\nna bahubhāṣiṇe |\nnāpriyavādine |\nnāsaṃvatsaravedine |\nnātuṣṭāya |\nnānadhītavedāyopadiśet ||11||"

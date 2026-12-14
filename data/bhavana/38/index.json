@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "य एवं वेद सोऽथर्वशिरोऽधीते ॥ ३७॥",
     "iast": "ya evaṃ veda so'tharvaśiro'dhīte || 37||"

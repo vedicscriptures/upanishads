@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 112
+    },
     "number": 112,
     "text": "चित्तमन्तर्गतं दुष्टं तीर्थस्नानैर्न शुद्ध्यति ।\nशतशोऽपि जलैर्धौतं सुराभाण्डमिवशुचि ॥ ५४॥",
     "iast": "cittamantargataṃ duṣṭaṃ tīrthasnānairna śuddhyati |\nśataśo'pi jalairdhautaṃ surābhāṇḍamivaśuci || 54||"

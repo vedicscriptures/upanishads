@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 202
+    },
     "number": 202,
     "text": "तस्मिंश्चिद्दर्पणे स्फारे समस्ता वस्तुदृष्टयः ।\nइमास्ताः प्रतिबिम्बन्ति सरसीव तटद्रुमाः ॥ 71॥",
     "iast": "tasmiṃściddarpaṇe sphāre samastā vastudṛṣṭayaḥ |\nimāstāḥ pratibimbanti sarasīva taṭadrumāḥ || 71||"

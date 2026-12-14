@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 420
+    },
     "number": 420,
     "text": "लीलयैव यदादत्ते दिक्कालकलितं वपुः ।\nतदेव जीवपर्यायवासनावेशतः परम् ॥ १४५॥",
     "iast": "līlayaiva yadādatte dikkālakalitaṃ vapuḥ |\ntadeva jīvaparyāyavāsanāveśataḥ param || 145||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 464
+    },
     "number": 464,
     "text": "सर्वत्राहमकर्तेति दृढभावनयानया ।\nपरमामृतनाम्नी सा समतैवावशिष्यते ॥ २॥",
     "iast": "sarvatrāhamakarteti dṛḍhabhāvanayānayā |\nparamāmṛtanāmnī sā samataivāvaśiṣyate || 2||"

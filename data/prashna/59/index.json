@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "prashna",
+        "veda": "Atharvaveda",
+        "unit": "mantra",
+        "passage": 59,
+        "prashna": 5,
+        "number_in_prashna": 7
+    },
     "number": 59,
     "prashna": 5,
     "number_in_prashna": 7,

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 208
+    },
     "number": 208,
     "text": "कल्पं क्षणीकरोत्यन्तः क्षणं नयति कल्पताम् ।\nमनोविलाससंसार इति मे निश्चिता मतिः ॥ ६८॥",
     "iast": "kalpaṃ kṣaṇīkarotyantaḥ kṣaṇaṃ nayati kalpatām |\nmanovilāsasaṃsāra iti me niścitā matiḥ || 68||"

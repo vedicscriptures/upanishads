@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "मनः सङ्कल्पकं ध्यात्वा संक्षिप्यात्मनि बुद्धिमान् ।\nधारयित्वा तथाऽऽत्मानं धारणा परिकीर्तिता ॥ १६ ॥",
     "iast": "manaḥ saṅkalpakaṃ dhyātvā saṃkṣipyātmani buddhimān |\ndhārayitvā tathā''tmānaṃ dhāraṇā parikīrtitā || 16 ||"

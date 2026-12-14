@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda"
+    },
     "id": "yoga-chudamani",
     "title": "Yoga Chudamani Upanishad",
     "name": "योगचूडामण्युपनिषत्",

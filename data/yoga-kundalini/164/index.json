@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 164
+    },
     "number": 164,
     "text": "परमात्मनि लीनं तत्परं ब्रह्मैव जायते ।\nततः स्तिमितगम्भीरं न तेजो न तमस्ततम् ॥ २४॥",
     "iast": "paramātmani līnaṃ tatparaṃ brahmaiva jāyate |\ntataḥ stimitagambhīraṃ na tejo na tamastatam || 24||"

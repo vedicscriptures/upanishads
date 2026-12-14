@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "सर्वभूताधिवासं यद्भूतेषु च वसत्यपि ।\nसर्वानुग्राहकत्वेन तद्स्म्यहं वासुदेवः ॥ 22॥",
     "iast": "sarvabhūtādhivāsaṃ yadbhūteṣu ca vasatyapi |\nsarvānugrāhakatvena tadsmyahaṃ vāsudevaḥ || 22||"

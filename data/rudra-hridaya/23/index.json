@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudra-hridaya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "रुद्रो वृक्ष उमा वल्ली तस्मै तस्यै नमो नमः ।\nरुद्रो गन्ध उमा पुष्पं तस्मै तस्यै नमो नमः ॥ २२॥",
     "iast": "rudro vṛkṣa umā vallī tasmai tasyai namo namaḥ |\nrudro gandha umā puṣpaṃ tasmai tasyai namo namaḥ || 22||"

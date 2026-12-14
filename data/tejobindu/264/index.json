@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 264
+    },
     "number": 264,
     "text": "सर्वनादकलातीत एष आत्माहमव्ययः ।\nआत्मानात्मविवेकादिभेदाभेदविवर्जितः ॥ ४ ॥",
     "iast": "sarvanādakalātīta eṣa ātmāhamavyayaḥ |\nātmānātmavivekādibhedābhedavivarjitaḥ || 4 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 153
+    },
     "number": 153,
     "text": "अनित्या अल्पवीर्यास्ताः सिद्धयः साधनोद्भवाः ।\nसाधनेन विनाप्येवं जायन्ते स्वत एव हि ॥ १५३॥",
     "iast": "anityā alpavīryāstāḥ siddhayaḥ sādhanodbhavāḥ |\nsādhanena vināpyevaṃ jāyante svata eva hi || 153||"

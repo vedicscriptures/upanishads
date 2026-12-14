@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 4
+    },
     "number": 4,
     "text": "ग्रामादग्निमाहृत्य पूर्ववदग्निमाजिघ्रेत् यदग्निं न विन्देदप्सु जुहुयादापो वै सर्वा देवताः सर्वाभ्यो देवताभ्यो जुहोमि स्वाहेति हुत्वोद्धत्य प्राश्नीयात् साज्यं हविरनामयम् । मोक्षमन्त्रस्त्रय्येवं वेद तद्ब्रह्म तदुपासितव्यम् । शिखां यज्ञोपवीतं छित्त्वा संन्यस्तं मयेति त्रिवारमुच्चरेत् । एवमेवैतद्भगवन्निति वै याज्ञवल्क्यः ॥ ३ ॥",
     "iast": "grāmādagnimāhṛtya pūrvavadagnimājighret yadagniṃ na vindedapsu juhuyādāpo vai sarvā devatāḥ sarvābhyo devatābhyo juhomi svāheti hutvoddhatya prāśnīyāt sājyaṃ haviranāmayam | mokṣamantrastrayyevaṃ veda tadbrahma tadupāsitavyam | śikhāṃ yajñopavītaṃ chittvā saṃnyastaṃ mayeti trivāramuccaret | evamevaitadbhagavanniti vai yājñavalkyaḥ || 3 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "अत एव हि कालाग्निरधस्ताच्छक्तिरूर्ध्वगा ।\nयावदादहनश्चोर्ध्वमधस्तात्पावनं भवेत् ॥ ७॥",
     "iast": "ata eva hi kālāgniradhastācchaktirūrdhvagā |\nyāvadādahanaścordhvamadhastātpāvanaṃ bhavet || 7||"

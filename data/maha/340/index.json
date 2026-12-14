@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 340
+    },
     "number": 340,
     "text": "संसारवासनाजाले खगजाल इवाधुना ।\nत्रोटिते हृदयग्रन्थौ श्लथे वैराग्यरंहसा ॥ ६५॥",
     "iast": "saṃsāravāsanājāle khagajāla ivādhunā |\ntroṭite hṛdayagranthau ślathe vairāgyaraṃhasā || 65||"

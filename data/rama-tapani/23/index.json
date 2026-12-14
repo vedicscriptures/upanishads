@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "सीतारामौ तन्मयावत्र पूज्यौ जातान्याभ्यां भुवनानि द्विसप्त ।\nस्थितानि च प्रहितान्येव तेष ततो रामो मानवो माययाधात् ॥ १॥",
     "iast": "sītārāmau tanmayāvatra pūjyau jātānyābhyāṃ bhuvanāni dvisapta |\nsthitāni ca prahitānyeva teṣa tato rāmo mānavo māyayādhāt || 1||"

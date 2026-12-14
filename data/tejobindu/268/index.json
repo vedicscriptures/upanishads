@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 268
+    },
     "number": 268,
     "text": "आत्मेति शब्दहीनो य आत्मशब्दार्थवर्जितः ।\nसच्चिदानन्दहीनो य एषैवात्मा सनातनः ॥ ८ ॥",
     "iast": "ātmeti śabdahīno ya ātmaśabdārthavarjitaḥ |\nsaccidānandahīno ya eṣaivātmā sanātanaḥ || 8 ||"

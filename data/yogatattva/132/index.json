@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 132
+    },
     "number": 132,
     "text": "तदा विवेकवैराग्यं जायते योगिनो ध्रुवम् ।\nविष्णुर्नाम महायोगी महाभूतो महातपाः ॥ १३० ॥",
     "iast": "tadā vivekavairāgyaṃ jāyate yogino dhruvam |\nviṣṇurnāma mahāyogī mahābhūto mahātapāḥ || 130 ||"

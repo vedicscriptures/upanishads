@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 143
+    },
     "number": 143,
     "text": "सर्वदा ह्यजरूपोऽहं नीरागोऽस्मि निरञ्जनः ।\nअहं शुद्धोऽस्मि बुद्धोऽस्मि नित्योऽस्मि प्रभुरस्म्यहम् ॥ ४२ ॥",
     "iast": "sarvadā hyajarūpo'haṃ nīrāgo'smi nirañjanaḥ |\nahaṃ śuddho'smi buddho'smi nityo'smi prabhurasmyaham || 42 ||"

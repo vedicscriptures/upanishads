@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 164
+    },
     "number": 164,
     "text": "ब्रह्म देहत्वमापन्नं वारि बुद्बुदतामिव ।\nदशद्वार पुरं देहं दशनाडीमहापथम् ॥ १६५॥",
     "iast": "brahma dehatvamāpannaṃ vāri budbudatāmiva |\ndaśadvāra puraṃ dehaṃ daśanāḍīmahāpatham || 165||"

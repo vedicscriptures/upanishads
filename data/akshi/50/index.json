@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "अविद्यातिमिरातीतं सर्वाभासविवर्जितम् ।\nआनन्दममलं शुद्धं मनोवाचामगोचरम् ॥ 48॥",
     "iast": "avidyātimirātītaṃ sarvābhāsavivarjitam |\nānandamamalaṃ śuddhaṃ manovācāmagocaram || 48||"

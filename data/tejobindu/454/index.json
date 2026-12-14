@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 454
+    },
     "number": 454,
     "text": "स्वप्नदृष्टं च यद्वस्तु जागरे चेज्जगद्भवः ।\nनदीवेगो निश्चलश्चेत्केनापीदं भवेज्जगत् ॥ ८८ ॥",
     "iast": "svapnadṛṣṭaṃ ca yadvastu jāgare cejjagadbhavaḥ |\nnadīvego niścalaścetkenāpīdaṃ bhavejjagat || 88 ||"

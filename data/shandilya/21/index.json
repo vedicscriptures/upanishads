@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "प्रातर्मध्यन्दिने सायमर्धरात्रे तु कुम्भकान् । शनैरशीतिपर्यन्तं चतुर्वारं समभ्यसेत् ॥ १.७.२॥",
     "iast": "prātarmadhyandine sāyamardharātre tu kumbhakān | śanairaśītiparyantaṃ caturvāraṃ samabhyaset || 1.7.2||"

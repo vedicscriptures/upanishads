@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 63
+    },
     "number": 63,
     "text": "स्पृष्ट्वा तथाविधानन्यान्भस्मस्नानं समाचरेत् ।\nदेवाग्निगुरुवृद्धानां समीपेऽन्त्यजदर्शने ॥ ७॥",
     "iast": "spṛṣṭvā tathāvidhānanyānbhasmasnānaṃ samācaret |\ndevāgniguruvṛddhānāṃ samīpe'ntyajadarśane || 7||"

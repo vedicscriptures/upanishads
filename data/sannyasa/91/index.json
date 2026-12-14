@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 91
+    },
     "number": 91,
     "text": "ताम्बूलाभ्यञ्जने क्रीडा भोगाकाङ्क्षा रसायनम् ।\nकत्थनं कुत्सनं स्वस्ति ज्योतिश्च क्रयविक्रयम् ॥ ८६॥",
     "iast": "tāmbūlābhyañjane krīḍā bhogākāṅkṣā rasāyanam |\nkatthanaṃ kutsanaṃ svasti jyotiśca krayavikrayam || 86||"

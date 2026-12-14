@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "hamsa",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "अथो नादमाधाराद्ब्रह्मरन्ध्रपर्यन्तं शुद्धस्फटिकसङ्काशः । स वै ब्रह्म परमात्मेत्युच्यते ॥ १ ॥",
     "iast": "atho nādamādhārādbrahmarandhraparyantaṃ śuddhasphaṭikasaṅkāśaḥ | sa vai brahma paramātmetyucyate || 1 ||"

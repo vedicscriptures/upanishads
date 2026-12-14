@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 131
+    },
     "number": 131,
     "text": "सर्वप्रकाशरूपोऽहं परावरसुखोऽस्म्यहम् ।\nसत्तामात्रस्वरूपोऽहं शुद्धमोक्षस्वरूपवान् ॥ ३० ॥",
     "iast": "sarvaprakāśarūpo'haṃ parāvarasukho'smyaham |\nsattāmātrasvarūpo'haṃ śuddhamokṣasvarūpavān || 30 ||"

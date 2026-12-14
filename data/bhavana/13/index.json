@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "bhavana",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 13
+    },
     "number": 13,
     "text": "कामक्रोधलोभमोहमदमात्स।र्यपुण्यपापमया\nब्राह्म्याद्ययषटशक्त्तयः ॥ १२॥",
     "iast": "kāmakrodhalobhamohamadamātsa|ryapuṇyapāpamayā\nbrāhmyādyayaṣaṭaśakttayaḥ || 12||"

@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "avadhuta",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "avadhuta",
     "title": "Avadhuta Upanishad",
     "name": "अवधूतोपनिषत्",

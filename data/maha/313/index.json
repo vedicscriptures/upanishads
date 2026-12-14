@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 313
+    },
     "number": 313,
     "text": "पार्श्वस्थबोधिताः सन्तः पूर्वाचरक्रमागतम् ।\nआचारमाचरत्येव सुप्तबुद्धवदुत्थिताः ॥ ३८॥",
     "iast": "pārśvasthabodhitāḥ santaḥ pūrvācarakramāgatam |\nācāramācaratyeva suptabuddhavadutthitāḥ || 38||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "नमामि यामिनीनाथलेखालङ्कृतकुन्तलाम् ।\nभवानीं भवसन्तापनिर्वापणसुधानदीम् ॥ ६ ॥",
     "iast": "namāmi yāminīnāthalekhālaṅkṛtakuntalām |\nbhavānīṃ bhavasantāpanirvāpaṇasudhānadīm || 6 ||"

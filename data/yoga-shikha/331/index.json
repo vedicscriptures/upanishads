@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 331
+    },
     "number": 331,
     "text": "वायुना सह जीवोर्ध्वज्ञानान्मोक्षमवाप्नुयात् ।\nज्ञात्वा सुषुम्नां तद्भेदं कृत्वा पायुं च मध्यगम् ॥ १६॥",
     "iast": "vāyunā saha jīvordhvajñānānmokṣamavāpnuyāt |\njñātvā suṣumnāṃ tadbhedaṃ kṛtvā pāyuṃ ca madhyagam || 16||"

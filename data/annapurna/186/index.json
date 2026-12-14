@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 186
+    },
     "number": 186,
     "text": "पूर्वदृष्टमदृष्टं वा यदस्याः प्रतिभासते ।\nसंविदस्तत्प्रयत्नेन मार्जनीयं विजानता ॥ 55॥",
     "iast": "pūrvadṛṣṭamadṛṣṭaṃ vā yadasyāḥ pratibhāsate |\nsaṃvidastatprayatnena mārjanīyaṃ vijānatā || 55||"

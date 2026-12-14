@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 101
+    },
     "number": 101,
     "text": "समिदग्निसमुत्पन्नं धार्यं वै ब्रह्मचारिणा ।\nशूद्राणां श्रोत्रियागारपचनाग्निसमुद्भवम् ॥ ५॥",
     "iast": "samidagnisamutpannaṃ dhāryaṃ vai brahmacāriṇā |\nśūdrāṇāṃ śrotriyāgārapacanāgnisamudbhavam || 5||"

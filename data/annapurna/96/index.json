@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 96
+    },
     "number": 96,
     "text": "सर्वमेकं परं व्योम को मोक्षः कस्य बन्धता ।\nब्रह्मेदं बृंहिताकारं बृहद्बृहदवस्थितम् ॥ 37॥",
     "iast": "sarvamekaṃ paraṃ vyoma ko mokṣaḥ kasya bandhatā |\nbrahmedaṃ bṛṃhitākāraṃ bṛhadbṛhadavasthitam || 37||"

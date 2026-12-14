@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 34
+    },
     "number": 34,
     "text": "प्रसन्नवदनो जेता घृष्ट्यष्टकविभूषितः ।\nप्रकृत्या परमेश्वर्या जगद्योन्याङ्किताङ्कभृत् ॥ ८॥",
     "iast": "prasannavadano jetā ghṛṣṭyaṣṭakavibhūṣitaḥ |\nprakṛtyā parameśvaryā jagadyonyāṅkitāṅkabhṛt || 8||"

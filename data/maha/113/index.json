@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 113
+    },
     "number": 113,
     "text": "जिह्वामर्कटिकाक्रान्तवदनद्वारभीषणम् ।\nदृष्टदन्तास्थिशकलं नेष्टं देहगृहं मम ॥ ३.३०॥",
     "iast": "jihvāmarkaṭikākrāntavadanadvārabhīṣaṇam |\ndṛṣṭadantāsthiśakalaṃ neṣṭaṃ dehagṛhaṃ mama || 3.30||"

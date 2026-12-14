@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maitreyi",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "यः शृणोति सकृद्वापि ब्रह्मैव भवति स्वयमित्युपनिषत् ॥",
     "iast": "yaḥ śṛṇoti sakṛdvāpi brahmaiva bhavati svayamityupaniṣat ||"

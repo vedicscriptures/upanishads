@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 205
+    },
     "number": 205,
     "text": "पद्माक्षे स्थापितो मेरुर्निगीर्णो भृङ्गसूनुना ।\nनिदाघ विद्धि तादृक्त्वं जगतेतद्भ्रमात्मकम् ॥ ६५॥",
     "iast": "padmākṣe sthāpito merurnigīrṇo bhṛṅgasūnunā |\nnidāgha viddhi tādṛktvaṃ jagatetadbhramātmakam || 65||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 233
+    },
     "number": 233,
     "text": "ब्रह्मैव सर्वनामानि रूपाणि विविधानि च ।\nकर्माण्यपि समग्राणि बिभर्तीति विभावय ॥ ६॥",
     "iast": "brahmaiva sarvanāmāni rūpāṇi vividhāni ca |\nkarmāṇyapi samagrāṇi bibhartīti vibhāvaya || 6||"

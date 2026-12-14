@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 344
+    },
     "number": 344,
     "text": "अन्नपूर्णोपनिषदं योऽधीते गुर्वनुग्रहात् ।\nस जीवन्मुक्ततां प्राप्य ब्रह्मैव भवति स्वयम् ॥ 5.120॥",
     "iast": "annapūrṇopaniṣadaṃ yo'dhīte gurvanugrahāt |\nsa jīvanmuktatāṃ prāpya brahmaiva bhavati svayam || 5.120||"

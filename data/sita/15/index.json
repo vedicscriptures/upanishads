@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sita",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "सूर्यादिसकलभुवनप्रकाशिनी दिवा च रात्रिः कालकलानिमेषमारभ्य घटिकाष्टयाम-दिवसवाररात्रिभेदेन पक्षमासर्त्वयनसंवत्सरभेदेन मनुष्याणां शतायुःकल्पनया प्रकाशमाना चिरक्षिप्रव्यपदेशेन निमेषमारभ्य परार्धपर्यन्तं कालचक्रं जगच्चक्रमित्यादिप्रकारेण चक्रवत्परि-वर्तमानाः सर्वस्यैतस्यैव कालस्य विभागविशेषाः प्रकाशरूपाः कालरूपा भवन्ति ॥१४॥",
     "iast": "sūryādisakalabhuvanaprakāśinī divā ca rātriḥ kālakalānimeṣamārabhya ghaṭikāṣṭayāma-divasavārarātribhedena pakṣamāsartvayanasaṃvatsarabhedena manuṣyāṇāṃ śatāyuḥkalpanayā prakāśamānā cirakṣipravyapadeśena nimeṣamārabhya parārdhaparyantaṃ kālacakraṃ jagaccakramityādiprakāreṇa cakravatpari-vartamānāḥ sarvasyaitasyaiva kālasya vibhāgaviśeṣāḥ prakāśarūpāḥ kālarūpā bhavanti ||14||"

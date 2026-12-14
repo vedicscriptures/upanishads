@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 468
+    },
     "number": 468,
     "text": "शेषस्थिरो समाधानो येन त्यजसि तत्त्यज ।\nचिन्मनःकलनाकारं प्रकाशतिमिरादिकम् ॥ ६॥",
     "iast": "śeṣasthiro samādhāno yena tyajasi tattyaja |\ncinmanaḥkalanākāraṃ prakāśatimirādikam || 6||"

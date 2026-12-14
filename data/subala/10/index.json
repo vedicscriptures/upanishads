@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "subala",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 10
+    },
     "number": 10,
     "text": "अपानान्निषादा यक्षराक्षसगन्धर्वाश्चास्थिभ्यः पर्वता लोमभ्य ओषधिवनस्पतयो ललाटात्क्रोधजो रुद्रो जायते ॥ १ ॥",
     "iast": "apānānniṣādā yakṣarākṣasagandharvāścāsthibhyaḥ parvatā lomabhya oṣadhivanaspatayo lalāṭātkrodhajo rudro jāyate || 1 ||"

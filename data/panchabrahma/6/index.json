@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "अघोरं सलिलं चन्द्रं गौरी वेद द्वितीयकम् ।\nनीर्दाभं स्वरं सान्द्रं दक्षिणाग्निरुदाहृतम् ॥ ३॥",
     "iast": "aghoraṃ salilaṃ candraṃ gaurī veda dvitīyakam |\nnīrdābhaṃ svaraṃ sāndraṃ dakṣiṇāgnirudāhṛtam || 3||"

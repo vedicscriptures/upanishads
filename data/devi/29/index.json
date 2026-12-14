@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "devi",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "मन्त्राणां मातृका देवी शब्दानां ज्ञानरूपिणी ।\nज्ञानानां चिन्मयातीता शून्यानां शून्यसाक्षिणी ॥ २७ ॥",
     "iast": "mantrāṇāṃ mātṛkā devī śabdānāṃ jñānarūpiṇī |\njñānānāṃ cinmayātītā śūnyānāṃ śūnyasākṣiṇī || 27 ||"

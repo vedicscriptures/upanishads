@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "तत्साधने द्वयं मुख्यं सरस्वत्यास्तु चालनम् ।\nप्राणरोधमथाभ्यासादृज्वी कुण्डलिनी भवेत् ॥ ८॥",
     "iast": "tatsādhane dvayaṃ mukhyaṃ sarasvatyāstu cālanam |\nprāṇarodhamathābhyāsādṛjvī kuṇḍalinī bhavet || 8||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 177
+    },
     "number": 177,
     "text": "विनायकं च संस्मृत्य तथा वागीश्वरीं पुनः ।\nलिङ्गनालात्समाकृष्य वायुमप्यग्रतो मुने ॥ ४०॥",
     "iast": "vināyakaṃ ca saṃsmṛtya tathā vāgīśvarīṃ punaḥ |\nliṅganālātsamākṛṣya vāyumapyagrato mune || 40||"

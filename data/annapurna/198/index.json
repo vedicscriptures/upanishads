@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 198
+    },
     "number": 198,
     "text": "सत्तासामान्यमेवैकं भावयन्केवलं विभुः ।\nपरिपूर्णः परानन्दि तिष्ठापूरितदिग्भरः ॥ 67॥",
     "iast": "sattāsāmānyamevaikaṃ bhāvayankevalaṃ vibhuḥ |\nparipūrṇaḥ parānandi tiṣṭhāpūritadigbharaḥ || 67||"

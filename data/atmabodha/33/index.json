@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "atmabodha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 33
+    },
     "number": 33,
     "text": "कर्तृत्वमद्य मे नष्टं कर्तव्यं वापि न क्वचित् । ब्राह्मण्यं कुलगोत्रे च नामसौन्दर्यजातयः ॥ २२॥",
     "iast": "kartṛtvamadya me naṣṭaṃ kartavyaṃ vāpi na kvacit | brāhmaṇyaṃ kulagotre ca nāmasaundaryajātayaḥ || 22||"

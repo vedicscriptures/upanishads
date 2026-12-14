@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 481
+    },
     "number": 481,
     "text": "द्वयोर्मध्यगतं नित्यमस्तिनास्तीति पक्षयोः ।\nप्रकाशनं प्रकाशानामात्मानं समुपास्महे ॥ १९॥",
     "iast": "dvayormadhyagataṃ nityamastināstīti pakṣayoḥ |\nprakāśanaṃ prakāśānāmātmānaṃ samupāsmahe || 19||"

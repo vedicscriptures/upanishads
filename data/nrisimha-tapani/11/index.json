@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 11
+    },
     "number": 11,
     "text": "क्षीरोदार्णवशायिनं नृकेसरिविग्रहं योगिध्येयं परं पदं साम जानीयाद्यो जानीते सोऽमृतत्वं च गच्छति ॥ १० ॥",
     "iast": "kṣīrodārṇavaśāyinaṃ nṛkesarivigrahaṃ yogidhyeyaṃ paraṃ padaṃ sāma jānīyādyo jānīte so'mṛtatvaṃ ca gacchati || 10 ||"

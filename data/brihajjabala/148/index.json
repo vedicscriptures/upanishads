@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 148
+    },
     "number": 148,
     "text": "य एतद्बृहज्जाबालं नित्यमधीते सोऽग्निं स्तम्भयति\nस वायुं स्तम्भयति स आदित्यं स्तम्भयति स सोमं स्तम्भयति\nस उदकं स्तम्भयति स  सर्वान्देवान्स्तम्भयति स\nसर्वान्ग्रहान्स्तम्भयति स विषं स्तम्भयति स विषं\nस्तम्भयति ॥ २॥",
     "iast": "ya etadbṛhajjābālaṃ nityamadhīte so'gniṃ stambhayati\nsa vāyuṃ stambhayati sa ādityaṃ stambhayati sa somaṃ stambhayati\nsa udakaṃ stambhayati sa  sarvāndevānstambhayati sa\nsarvāngrahānstambhayati sa viṣaṃ stambhayati sa viṣaṃ\nstambhayati || 2||"

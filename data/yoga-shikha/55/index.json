@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 55
+    },
     "number": 55,
     "text": "पश्चाज्जन्मशन्तान्तरैर्योगादेव विमुच्यते ।\nन तथा भवतो योगाज्जन्ममृत्यू पुनः पुनः ॥ ५५॥",
     "iast": "paścājjanmaśantāntarairyogādeva vimucyate |\nna tathā bhavato yogājjanmamṛtyū punaḥ punaḥ || 55||"

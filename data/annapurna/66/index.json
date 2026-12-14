@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "annapurna",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 66
+    },
     "number": 66,
     "text": "असंकल्पेन सकलाश्चेष्टा नाना विजृंभिताः ।\nचिकित्सिता भवन्तीह श्रेयः संपादयन्ति हि ॥ 7॥",
     "iast": "asaṃkalpena sakalāśceṣṭā nānā vijṛṃbhitāḥ |\ncikitsitā bhavantīha śreyaḥ saṃpādayanti hi || 7||"

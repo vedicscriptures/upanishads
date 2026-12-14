@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 203
+    },
     "number": 203,
     "text": "अक्षरं परमो नादः शब्दब्रह्मेति कथ्यते ।\nमूलाधारगता शक्तिः स्वाधारा बिन्दुरूपिणी ॥ २॥",
     "iast": "akṣaraṃ paramo nādaḥ śabdabrahmeti kathyate |\nmūlādhāragatā śaktiḥ svādhārā bindurūpiṇī || 2||"

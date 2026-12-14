@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "adhyatma",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "निद्राया लोकवार्तायाः शब्दादेरात्मविस्मृतेः ।\nक्वचिन्नवसरं दत्त्वा चिन्तयात्मानमात्मनि ॥ ५ ॥",
     "iast": "nidrāyā lokavārtāyāḥ śabdāderātmavismṛteḥ |\nkvacinnavasaraṃ dattvā cintayātmānamātmani || 5 ||"

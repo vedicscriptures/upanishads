@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 514
+    },
     "number": 514,
     "text": "तामेतां सर्वभावेषु सत्स्वसत्सु च सर्वदा ।\nसंत्यज्य परमोदारं पदमेति महामनाः ॥ ५२॥",
     "iast": "tāmetāṃ sarvabhāveṣu satsvasatsu ca sarvadā |\nsaṃtyajya paramodāraṃ padameti mahāmanāḥ || 52||"

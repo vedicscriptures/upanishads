@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 82
+    },
     "number": 82,
     "text": "तस्मात्सर्वप्रयत्नेन योगमेव सदाभ्यसेत् ।\nततः परिचयावस्था जायतेऽभ्यासयोगतः ॥ ८१ ॥",
     "iast": "tasmātsarvaprayatnena yogameva sadābhyaset |\ntataḥ paricayāvasthā jāyate'bhyāsayogataḥ || 81 ||"

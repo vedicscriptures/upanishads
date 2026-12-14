@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "बिलप्रवेशतो यत्र ब्रह्मनाड्यन्तरं व्रजेत् ।\nतस्मान्नित्यं मूलबन्धः कर्तव्यो योगिभिः सदा ॥ ४६॥",
     "iast": "bilapraveśato yatra brahmanāḍyantaraṃ vrajet |\ntasmānnityaṃ mūlabandhaḥ kartavyo yogibhiḥ sadā || 46||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "प्राण आद्यो हृदिस्थाने अपानस्तु पुनर्गुदे ।\nसमानो नाभिदेशे तु उदानः कण्ठमाश्रितः ॥ ३५ ॥",
     "iast": "prāṇa ādyo hṛdisthāne apānastu punargude |\nsamāno nābhideśe tu udānaḥ kaṇṭhamāśritaḥ || 35 ||"

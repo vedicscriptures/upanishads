@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dhyanabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "आत्मानमरणिं कृत्वा प्रणवं चोत्तरारणिम् ।\nध्याननिर्मथनाभ्यासादेवं पश्येन्निगूढवत् ॥ २२ ॥",
     "iast": "ātmānamaraṇiṃ kṛtvā praṇavaṃ cottarāraṇim |\ndhyānanirmathanābhyāsādevaṃ paśyennigūḍhavat || 22 ||"

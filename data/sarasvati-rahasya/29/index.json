@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 29
+    },
     "number": 29,
     "text": "यः कवित्वं निरातङ्कं भक्तिमुक्ती च वाञ्छति ।\nसोऽभ्यैर्च्यैनां दशश्लोक्या नित्यं स्तौति सरस्वतीम् ॥ ७ ॥",
     "iast": "yaḥ kavitvaṃ nirātaṅkaṃ bhaktimuktī ca vāñchati |\nso'bhyaircyaināṃ daśaślokyā nityaṃ stauti sarasvatīm || 7 ||"

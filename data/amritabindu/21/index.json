@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritabindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 21
+    },
     "number": 21,
     "text": "ज्ञाननेत्रं समाधाय चोद्धरेद्वह्गिवत्परम् ।\nनिष्कलं निश्चलं शान्तं तद्ब्रह्माहमिति स्मृतम् ॥ 21॥",
     "iast": "jñānanetraṃ samādhāya coddharedvahgivatparam |\nniṣkalaṃ niścalaṃ śāntaṃ tadbrahmāhamiti smṛtam || 21||"

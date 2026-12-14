@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 325
+    },
     "number": 325,
     "text": "चिदाकारस्वरूपोऽसि चिन्मात्रोऽसि निरङ्कुशः ।\nआत्मन्येव स्थितोऽसि त्वं सर्वशून्योऽसि निर्गुणः ॥ ६५ ॥",
     "iast": "cidākārasvarūpo'si cinmātro'si niraṅkuśaḥ |\nātmanyeva sthito'si tvaṃ sarvaśūnyo'si nirguṇaḥ || 65 ||"

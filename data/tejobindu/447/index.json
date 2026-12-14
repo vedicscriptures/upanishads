@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 447
+    },
     "number": 447,
     "text": "गोस्तनादुद्भवं क्षीरं पुनरारोपणे जगत् ।\nभूरजोऽब्धौ समुत्पन्ने जगद्भवतु सर्वदा ॥ ८१ ॥",
     "iast": "gostanādudbhavaṃ kṣīraṃ punarāropaṇe jagat |\nbhūrajo'bdhau samutpanne jagadbhavatu sarvadā || 81 ||"

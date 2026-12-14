@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 258
+    },
     "number": 258,
     "text": "स्वमात्मनि स्वयं तृप्तः स्वमात्मानं स्वयं चर ।\nआत्मानमेव मोदस्व वैदेही मुक्तिको भवेत्युपनिषत् ॥",
     "iast": "svamātmani svayaṃ tṛptaḥ svamātmānaṃ svayaṃ cara |\nātmānameva modasva vaidehī muktiko bhavetyupaniṣat ||"

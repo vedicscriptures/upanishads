@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 349
+    },
     "number": 349,
     "text": "बद्धमुक्तो महीपालो ग्रासमात्रेण तुष्यति ।\nपरैरबद्धो नाक्रान्तो न राष्ट्रं बहु मन्यते ॥ ७४॥",
     "iast": "baddhamukto mahīpālo grāsamātreṇa tuṣyati |\nparairabaddho nākrānto na rāṣṭraṃ bahu manyate || 74||"

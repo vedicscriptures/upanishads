@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dattatreya",
+        "veda": "Atharvaveda"
+    },
     "id": "dattatreya",
     "title": "Dattatreya Upanishad",
     "name": "दत्तात्रेयोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "जगज्जीवनं जीवनाधारभूतं माते मामन्त्रयस्व सर्वसौम्येति\nकमण्डलुं परिगृह्य योगपट्टाभिषिक्तो भूत्वा यथासुखं विहरेत् ॥\nत्यज धर्ममधर्मं च उभे सत्यानृते त्यज ।\nउभे सत्यानृते त्यक्त्वा येन त्यजसि तत्त्यज ॥ १२॥",
     "iast": "jagajjīvanaṃ jīvanādhārabhūtaṃ māte māmantrayasva sarvasaumyeti\nkamaṇḍaluṃ parigṛhya yogapaṭṭābhiṣikto bhūtvā yathāsukhaṃ viharet ||\ntyaja dharmamadharmaṃ ca ubhe satyānṛte tyaja |\nubhe satyānṛte tyaktvā yena tyajasi tattyaja || 12||"

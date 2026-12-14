@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 42
+    },
     "number": 42,
     "text": "चतुर्दशमुखं चाक्षं रुद्रनेत्रसमुद्भवम् ।\nसर्वव्याधिहरं चैव सर्वदारोग्यमाप्नुयात् ॥ १६॥",
     "iast": "caturdaśamukhaṃ cākṣaṃ rudranetrasamudbhavam |\nsarvavyādhiharaṃ caiva sarvadārogyamāpnuyāt || 16||"

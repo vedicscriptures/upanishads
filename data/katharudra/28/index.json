@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "katharudra",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "असत्यस्मिन्परानन्दे स्वात्मभूतेऽखिलात्मनाम् ।\nको जीवति नरो जन्तुः को वा नित्यं विचेष्टते ॥ २४॥",
     "iast": "asatyasminparānande svātmabhūte'khilātmanām |\nko jīvati naro jantuḥ ko vā nityaṃ viceṣṭate || 24||"

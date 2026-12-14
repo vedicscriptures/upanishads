@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yajnavalkya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 7
+    },
     "number": 7,
     "text": "तत्र परमहंसा नाम संवर्तकारुणिश्वेतकेतुदूर्वासऋभुनिदाघदत्तात्रेयशुकवामदेवहारीतकप्रभृतयोऽव्यक्तलिङ्गाऽव्यक्ताचारा अनुन्मत्ता उन्मत्तवदाचरन्तः ॥ ६ ॥",
     "iast": "tatra paramahaṃsā nāma saṃvartakāruṇiśvetaketudūrvāsaṛbhunidāghadattātreyaśukavāmadevahārītakaprabhṛtayo'vyaktaliṅgā'vyaktācārā anunmattā unmattavadācarantaḥ || 6 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 3
+    },
     "number": 3,
     "text": "अथ ह सांकृतिरादित्यं पप्रच्छ भगवन्\nब्रह्मविद्यां मे ब्रूहीति । तमादित्यो होवाच ।\nसांकृते शृणु वक्ष्यामि तत्त्वज्ञानं सुदुर्लभम् ।\nयेन विज्ञातमात्रेण जीवन्मुक्तो भविष्यसि ॥1॥",
     "iast": "atha ha sāṃkṛtirādityaṃ papraccha bhagavan\nbrahmavidyāṃ me brūhīti | tamādityo hovāca |\nsāṃkṛte śṛṇu vakṣyāmi tattvajñānaṃ sudurlabham |\nyena vijñātamātreṇa jīvanmukto bhaviṣyasi ||1||"

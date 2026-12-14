@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 169
+    },
     "number": 169,
     "text": "कदम्बगोलकाकारं तुर्यातीतं परात्परम् । अनन्तमानन्दमयं चिन्मयं भास्करं विभुम् ॥ १५७॥",
     "iast": "kadambagolakākāraṃ turyātītaṃ parātparam | anantamānandamayaṃ cinmayaṃ bhāskaraṃ vibhum || 157||"

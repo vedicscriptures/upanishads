@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "स्वर्भूर्ज्योतिर्मयोऽनन्तरूपी स्वेनैव भासते ।\nजीवत्वेन समो यस्य सृष्टिस्थितिलयस्य च ॥ १॥",
     "iast": "svarbhūrjyotirmayo'nantarūpī svenaiva bhāsate |\njīvatvena samo yasya sṛṣṭisthitilayasya ca || 1||"

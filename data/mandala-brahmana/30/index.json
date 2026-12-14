@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 30
+    },
     "number": 30,
     "text": "भ्रूयुगमध्यबिले तेजस आविर्भावः ।\nएतत्पूर्वतारकम् ॥३॥",
     "iast": "bhrūyugamadhyabile tejasa āvirbhāvaḥ |\netatpūrvatārakam ||3||"

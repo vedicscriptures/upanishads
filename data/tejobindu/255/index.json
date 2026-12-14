@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 255
+    },
     "number": 255,
     "text": "ओङ्कारवाच्यहीनात्मा सर्ववाच्यविवर्जितः ।\nअवस्थात्रयहीनात्मा अक्षरात्मा चिदात्मकः ॥ ७८ ॥",
     "iast": "oṅkāravācyahīnātmā sarvavācyavivarjitaḥ |\navasthātrayahīnātmā akṣarātmā cidātmakaḥ || 78 ||"

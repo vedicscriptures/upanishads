@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nadabindu",
+        "veda": "Rigveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "नवमी महती नाम धृतिस्तु दशमी मता ।\nएकादशी भवेन्नारी ब्राह्मी तु द्वादशी परा ॥ ११ ॥",
     "iast": "navamī mahatī nāma dhṛtistu daśamī matā |\nekādaśī bhavennārī brāhmī tu dvādaśī parā || 11 ||"

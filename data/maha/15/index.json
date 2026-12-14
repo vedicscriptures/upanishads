@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "स्वयैव सूक्ष्मया बुद्ध्या सर्वं विज्ञातवाञ्छुकः ।\nस्वयं प्राप्ते परे वस्तुन्यविश्रान्तमनाः स्थितः ॥ १२॥",
     "iast": "svayaiva sūkṣmayā buddhyā sarvaṃ vijñātavāñchukaḥ |\nsvayaṃ prāpte pare vastunyaviśrāntamanāḥ sthitaḥ || 12||"

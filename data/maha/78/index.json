@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 78
+    },
     "number": 78,
     "text": "जगाम शिखरं मेरोः समाध्यर्थमखण्डितम् ॥ ७५॥",
     "iast": "jagāma śikharaṃ meroḥ samādhyarthamakhaṇḍitam || 75||"

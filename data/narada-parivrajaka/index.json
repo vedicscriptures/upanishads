@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda"
+    },
     "id": "narada-parivrajaka",
     "title": "Narada Parivrajaka Upanishad",
     "name": "नारदपरिव्राजकोपनिषत्",

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 189
+    },
     "number": 189,
     "text": "वेदान्ताभ्यासनिरतः शान्तो दान्तो जितेन्द्रियः ।\nनिर्भयो निर्ममो नित्यो निर्द्वन्द्वो निष्परिग्रहः ॥ २३॥",
     "iast": "vedāntābhyāsanirataḥ śānto dānto jitendriyaḥ |\nnirbhayo nirmamo nityo nirdvandvo niṣparigrahaḥ || 23||"

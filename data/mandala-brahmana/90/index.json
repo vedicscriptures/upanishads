@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mandala-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 90
+    },
     "number": 90,
     "text": "अनाहतस्य शब्दस्य तस्य शब्दस्य यो ध्वनिः ।\nध्वनेरन्तर्गतं ज्योतिर्ज्योतिरन्तर्गतं मनः ॥४॥",
     "iast": "anāhatasya śabdasya tasya śabdasya yo dhvaniḥ |\ndhvanerantargataṃ jyotirjyotirantargataṃ manaḥ ||4||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "gopala-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 84
+    },
     "number": 84,
     "text": "ॐअपानात्मने ॐ तत्सद्भूर्भुवः सुवस्तस्मै अपानात्मने नमोनमः ॥ ३॥",
     "iast": "oṃapānātmane oṃ tatsadbhūrbhuvaḥ suvastasmai apānātmane namonamaḥ || 3||"

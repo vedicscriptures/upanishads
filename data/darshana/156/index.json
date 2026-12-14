@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 156
+    },
     "number": 156,
     "text": "सर्वपापविनिर्मुक्तः सम्यग्ज्ञानमवाप्नुयात् ।\nमनोजवत्वमाप्नोति पलितादि च नश्यति ॥ १९॥",
     "iast": "sarvapāpavinirmuktaḥ samyagjñānamavāpnuyāt |\nmanojavatvamāpnoti palitādi ca naśyati || 19||"

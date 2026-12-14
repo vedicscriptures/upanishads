@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "dakshinamurti",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 12
+    },
     "number": 12,
     "text": "मन्त्रेण न्यासः ब्रह्मर्षिन्यासः -तारं ब्रूंनम उच्चार्य मायां वाग्भवमेव च ।\nदक्षिणापदमुच्चार्य ततः स्यान्मूर्तये पदम् ॥ ११ ॥",
     "iast": "mantreṇa nyāsaḥ brahmarṣinyāsaḥ -tāraṃ brūṃnama uccārya māyāṃ vāgbhavameva ca |\ndakṣiṇāpadamuccārya tataḥ syānmūrtaye padam || 11 ||"

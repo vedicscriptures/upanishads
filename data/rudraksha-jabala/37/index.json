@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rudraksha-jabala",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "नववक्त्रं तु रुद्राक्षं नवशक्त्यधिदैवतम् ।\nतस्य धारणमात्रेण प्रीयन्ते नवशक्तयः ॥ ११॥",
     "iast": "navavaktraṃ tu rudrākṣaṃ navaśaktyadhidaivatam |\ntasya dhāraṇamātreṇa prīyante navaśaktayaḥ || 11||"

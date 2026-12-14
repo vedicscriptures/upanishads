@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brihajjabala",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 26
+    },
     "number": 26,
     "text": "परेद्युः प्रातरुत्थाय शुचिर्भूत्वा समाहितः ।\nकृतस्नानो धौतवस्त्रः पयोर्धं च सृजेच्च गाम् ॥ ५॥",
     "iast": "paredyuḥ prātarutthāya śucirbhūtvā samāhitaḥ |\nkṛtasnāno dhautavastraḥ payordhaṃ ca sṛjecca gām || 5||"

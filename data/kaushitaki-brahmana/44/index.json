@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaushitaki-brahmana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "स होवाच बालाकिर्य एवैषोऽप्सु पुरुषस्तमेवाहमुपास इति तं होवाचाजातशत्रुर्मा मैतस्मिन्समवादयिष्ठा नाम्न्यस्यात्मेति वा अहमेतमुपास इति स यो हैतमेवमुपास्ते नाम्न्यस्यात्मा भवतीत्यधिदैवतमथाध्यात्मम् ॥ ९ ॥",
     "iast": "sa hovāca bālākirya evaiṣo'psu puruṣastamevāhamupāsa iti taṃ hovācājātaśatrurmā maitasminsamavādayiṣṭhā nāmnyasyātmeti vā ahametamupāsa iti sa yo haitamevamupāste nāmnyasyātmā bhavatītyadhidaivatamathādhyātmam || 9 ||"

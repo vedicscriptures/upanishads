@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "darshana",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 160
+    },
     "number": 160,
     "text": "सर्वरोगविनिर्मुक्तो जीवेद्वर्षशतं नरः ।\nनासाग्रधारणाद्वापि जितो भवति सुव्रत ॥ २३॥",
     "iast": "sarvarogavinirmukto jīvedvarṣaśataṃ naraḥ |\nnāsāgradhāraṇādvāpi jito bhavati suvrata || 23||"

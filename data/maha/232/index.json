@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 232
+    },
     "number": 232,
     "text": "भव भावनया मुक्तो मुक्तः परमया धिया ।\nधारयात्मानमव्यग्रो ग्रस्तचित्तं चितः पदम् ॥ ९२॥",
     "iast": "bhava bhāvanayā mukto muktaḥ paramayā dhiyā |\ndhārayātmānamavyagro grastacittaṃ citaḥ padam || 92||"

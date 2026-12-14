@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 113
+    },
     "number": 113,
     "text": "दृश्यते श्रूयते यद्यद्ब्रह्मणोऽन्यन्न तद्भवेत् ।\nनित्यशुद्ध विमुक्तैकमखण्डानन्दमद्वयम् ।\nसत्यं ज्ञानमनन्तं यत्परं ब्रह्माहमेव तत् ॥ २॥",
     "iast": "dṛśyate śrūyate yadyadbrahmaṇo'nyanna tadbhavet |\nnityaśuddha vimuktaikamakhaṇḍānandamadvayam |\nsatyaṃ jñānamanantaṃ yatparaṃ brahmāhameva tat || 2||"

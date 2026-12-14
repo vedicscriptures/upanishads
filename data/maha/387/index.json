@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 387
+    },
     "number": 387,
     "text": "न लक्ष्यते स्वभावोऽस्या वीक्ष्यमाणैव नश्यति ।\nनास्त्येषा परमार्थेनेत्येवं भावनयेद्धया ॥ ११२॥",
     "iast": "na lakṣyate svabhāvo'syā vīkṣyamāṇaiva naśyati |\nnāstyeṣā paramārthenetyevaṃ bhāvanayeddhayā || 112||"

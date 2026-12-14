@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 140
+    },
     "number": 140,
     "text": "तदेतदृचाभ्युक्तम् ॥",
     "iast": "tadetadṛcābhyuktam ||"

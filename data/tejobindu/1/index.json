@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "tejobindu",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 1
+    },
     "number": 1,
     "text": "यत्र चिन्मात्रकलना यात्यपह्नवमञ्जसा ।\nतच्चिन्मात्रमखण्डैकरसं ब्रह्म भवाम्यहम्॥",
     "iast": "yatra cinmātrakalanā yātyapahnavamañjasā |\ntaccinmātramakhaṇḍaikarasaṃ brahma bhavāmyaham||"

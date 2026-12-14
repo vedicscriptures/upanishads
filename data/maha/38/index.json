@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 38
+    },
     "number": 38,
     "text": "तत्किमेतन्महाभाग सत्यं ब्रूहि ममाचलम् ।\nत्वत्तो विश्रममाप्नोमि चेतसा भ्रमता जगत् ॥ ३५॥",
     "iast": "tatkimetanmahābhāga satyaṃ brūhi mamācalam |\ntvatto viśramamāpnomi cetasā bhramatā jagat || 35||"

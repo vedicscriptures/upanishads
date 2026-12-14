@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "nrisimha-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "अथ कस्मादुच्यतेऽहमिति । अहमस्मि प्रथमजा ऋतस्य पूर्वं देवेभ्यो अमृतस्य नाभिः । यो मा ददाति स इ देवमावाः अहमन्नमन्नमदन्तमद्मि । अहं विश्वं भुवनमभ्यभवां सुवर्णज्योतिर्य एवं वेदेति महोपनिषत् ॥ ४ ॥",
     "iast": "atha kasmāducyate'hamiti | ahamasmi prathamajā ṛtasya pūrvaṃ devebhyo amṛtasya nābhiḥ | yo mā dadāti sa i devamāvāḥ ahamannamannamadantamadmi | ahaṃ viśvaṃ bhuvanamabhyabhavāṃ suvarṇajyotirya evaṃ vedeti mahopaniṣat || 4 ||"

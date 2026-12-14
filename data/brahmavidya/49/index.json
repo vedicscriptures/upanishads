@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 49
+    },
     "number": 49,
     "text": "प्रदातव्यमिदं शास्त्रं नेतरेभ्यः प्रदापयेत्  । दातास्य नरकं याति सिद्ध्यते न कदाचन ॥ ४८ ॥",
     "iast": "pradātavyamidaṃ śāstraṃ netarebhyaḥ pradāpayet  | dātāsya narakaṃ yāti siddhyate na kadācana || 48 ||"

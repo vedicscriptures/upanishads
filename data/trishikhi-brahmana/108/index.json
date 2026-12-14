@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 108
+    },
     "number": 108,
     "text": "शनैः शनैरथ बहिः प्रत्रिपेत्पिङ्गलानिलम् । इडया वायुमापूर्य ब्रह्मन्षोडशमात्रया ॥ ९६॥",
     "iast": "śanaiḥ śanairatha bahiḥ pratripetpiṅgalānilam | iḍayā vāyumāpūrya brahmanṣoḍaśamātrayā || 96||"

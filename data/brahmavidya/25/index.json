@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 25
+    },
     "number": 25,
     "text": "जरामरणरोगादि न तस्य भुवि विद्यते । एवं दिने दिने कुर्यादणिमादिविभूतये ॥ २४ ॥",
     "iast": "jarāmaraṇarogādi na tasya bhuvi vidyate | evaṃ dine dine kuryādaṇimādivibhūtaye || 24 ||"

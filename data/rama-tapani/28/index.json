@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-tapani",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 28
+    },
     "number": 28,
     "text": "मन्त्रोयं वाचको रामो रामो वाच्यः स्याद्योगएतयोः ।\nफलतश्चैव सर्वेषां साधकानां न संशयः ॥ २॥",
     "iast": "mantroyaṃ vācako rāmo rāmo vācyaḥ syādyogaetayoḥ |\nphalataścaiva sarveṣāṃ sādhakānāṃ na saṃśayaḥ || 2||"

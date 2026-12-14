@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 209
+    },
     "number": 209,
     "text": "तमेवात्मानमित्येतद्ब्रह्मशब्देन वर्णितम् ।\nतदेकममृतमजरमनुभूय तथोमिति ॥ ४॥",
     "iast": "tamevātmānamityetadbrahmaśabdena varṇitam |\ntadekamamṛtamajaramanubhūya tathomiti || 4||"

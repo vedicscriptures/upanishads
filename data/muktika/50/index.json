@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "muktika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 50
+    },
     "number": 50,
     "text": "इदमष्टोत्तरशतं न देयं यस्य कस्यचित् ।\nनास्तिकाय कृतघ्नाय दुराचाररताय वै ॥ ४७॥",
     "iast": "idamaṣṭottaraśataṃ na deyaṃ yasya kasyacit |\nnāstikāya kṛtaghnāya durācāraratāya vai || 47||"

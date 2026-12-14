@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mantrika",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 6
+    },
     "number": 6,
     "text": "गौरनाद्यन्तवती सा जनित्री भूतभाविनी ।\nसितासिता च रक्ता च सर्वकामदुधा विभोः ॥ ५॥",
     "iast": "gauranādyantavatī sā janitrī bhūtabhāvinī |\nsitāsitā ca raktā ca sarvakāmadudhā vibhoḥ || 5||"

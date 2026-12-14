@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "trishikhi-brahmana",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 122
+    },
     "number": 122,
     "text": "सर्वरोगैर्विनिर्मुक्तो जीवेद्योगी गतक्लमः । कुक्षिरोगविनाशः स्यान्नाभिकन्देषु धारणात् ॥ २.११०॥",
     "iast": "sarvarogairvinirmukto jīvedyogī gataklamaḥ | kukṣirogavināśaḥ syānnābhikandeṣu dhāraṇāt || 2.110||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shuka-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 23
+    },
     "number": 23,
     "text": "अथ महावाक्यानि चत्वारि । यथा ।\nॐ प्रज्ञानं ब्रह्म ॥ १ ॥",
     "iast": "atha mahāvākyāni catvāri | yathā |\noṃ prajñānaṃ brahma || 1 ||"

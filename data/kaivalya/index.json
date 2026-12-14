@@ -1,4 +1,9 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "kaivalya",
+        "veda": "Krishna Yajurveda"
+    },
     "id": "kaivalya",
     "title": "Kaivalya Upanishad",
     "name": "कैवल्योपनिषद्",

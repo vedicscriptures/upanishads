@@ -1,4 +1,14 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "mundaka",
+        "veda": "Atharvaveda",
+        "unit": "mantra",
+        "passage": 47,
+        "khanda": 1,
+        "mundaka": 3,
+        "number_in_khanda": 4
+    },
     "number": 47,
     "mundaka": 3,
     "khanda": 1,

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "niralamba",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 36
+    },
     "number": 36,
     "text": "आसुरमिति च ब्रह्मविष्ण्वीशानेन्द्रादीनामैश्वर्यकामनया निरशनजपाग्निहोत्रादिष्वन्तरात्मानं संतापयति चात्युग्ररागद्वेष-विहिंसादम्भाद्यपेक्षितं तप आसुरम् ॥ ३४ ॥",
     "iast": "āsuramiti ca brahmaviṣṇvīśānendrādīnāmaiśvaryakāmanayā niraśanajapāgnihotrādiṣvantarātmānaṃ saṃtāpayati cātyugrarāgadveṣa-vihiṃsādambhādyapekṣitaṃ tapa āsuram || 34 ||"

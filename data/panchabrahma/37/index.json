@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "panchabrahma",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 37
+    },
     "number": 37,
     "text": "अत्र कारणमद्वैतं शुद्धचैतन्यमेव हि ।\nअस्मिन्ब्रह्मपुरे वेश्म दहरं यदिदं मुने ॥ ३४॥",
     "iast": "atra kāraṇamadvaitaṃ śuddhacaitanyameva hi |\nasminbrahmapure veśma daharaṃ yadidaṃ mune || 34||"

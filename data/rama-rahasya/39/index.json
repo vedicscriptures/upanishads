@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "rama-rahasya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 39
+    },
     "number": 39,
     "text": "गायत्रं छन्द इत्यस्य देवता राम एव च ।\nतारं श्रीबीजयुग्मं च बीजशक्त्यादयो मताः ॥ २८॥",
     "iast": "gāyatraṃ chanda ityasya devatā rāma eva ca |\ntāraṃ śrībījayugmaṃ ca bījaśaktyādayo matāḥ || 28||"

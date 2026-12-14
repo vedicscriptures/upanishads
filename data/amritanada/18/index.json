@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "amritanada",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 18
+    },
     "number": 18,
     "text": "आगमस्याविरोधेन ऊहनं तर्क उच्यते ।\nसमं मन्येत यं लब्ध्वा स समाधिः प्रकीर्तितः ॥ १७ ॥",
     "iast": "āgamasyāvirodhena ūhanaṃ tarka ucyate |\nsamaṃ manyeta yaṃ labdhvā sa samādhiḥ prakīrtitaḥ || 17 ||"

@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sannyasa",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 45
+    },
     "number": 45,
     "text": "योऽन्तःशीतलया बुद्ध्या रागद्वेषविमुक्तया ।\nसाक्षिवत्पश्यतीदं हि जीवितं तस्य शोभते ॥ ४०॥",
     "iast": "yo'ntaḥśītalayā buddhyā rāgadveṣavimuktayā |\nsākṣivatpaśyatīdaṃ hi jīvitaṃ tasya śobhate || 40||"

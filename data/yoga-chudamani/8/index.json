@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-chudamani",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 8
+    },
     "number": 8,
     "text": "योनिस्थानं द्वयोर्मध्ये कामरूपं निगद्यते ।\nकामाख्यं तु गुदस्थाने पङ्कजं तु चतुर्दलम् ॥ ७॥",
     "iast": "yonisthānaṃ dvayormadhye kāmarūpaṃ nigadyate |\nkāmākhyaṃ tu gudasthāne paṅkajaṃ tu caturdalam || 7||"

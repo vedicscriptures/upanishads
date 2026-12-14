@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 196
+    },
     "number": 196,
     "text": "आत्ममन्त्रसदाभ्यासात्परतत्त्वं प्रकाशते ।\nतदभिव्यक्तचिह्नानि सिद्धिद्वाराणि मे शृणु ॥ १८॥",
     "iast": "ātmamantrasadābhyāsātparatattvaṃ prakāśate |\ntadabhivyaktacihnāni siddhidvārāṇi me śṛṇu || 18||"

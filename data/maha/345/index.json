@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 345
+    },
     "number": 345,
     "text": "अयत्नोपतेष्वक्षिदृग्दृश्येषु यथा मनः ।\nनीरागमेव पतति तद्वत्कार्येषु धीरधीः ॥ ५.७०॥",
     "iast": "ayatnopateṣvakṣidṛgdṛśyeṣu yathā manaḥ |\nnīrāgameva patati tadvatkāryeṣu dhīradhīḥ || 5.70||"

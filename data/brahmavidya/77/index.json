@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "brahmavidya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 77
+    },
     "number": 77,
     "text": "ब्रह्मस्थाने तु नादः स्याच्छाकिन्यामृतवर्षिणी  । षट्चक्रमण्डलोद्धारं ज्ञानदीपं प्रकाशयेत्  ॥ ७६ ॥",
     "iast": "brahmasthāne tu nādaḥ syācchākinyāmṛtavarṣiṇī  | ṣaṭcakramaṇḍaloddhāraṃ jñānadīpaṃ prakāśayet  || 76 ||"

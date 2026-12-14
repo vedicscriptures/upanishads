@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 44
+    },
     "number": 44,
     "text": "चिन्मात्रं सर्वगं नित्यं संपूर्णं सुखमद्वयम् ।\nसाक्षाद्ब्रह्मैव नान्योऽस्तीत्येवं ब्रह्मविदां स्थितिः ॥ २१॥",
     "iast": "cinmātraṃ sarvagaṃ nityaṃ saṃpūrṇaṃ sukhamadvayam |\nsākṣādbrahmaiva nānyo'stītyevaṃ brahmavidāṃ sthitiḥ || 21||"

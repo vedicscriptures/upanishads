@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-kundalini",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 22
+    },
     "number": 22,
     "text": "प्राणरोधमथेदानीं प्रवक्ष्यामि समासतः ।\nप्राणश्च दहनो वायुरायामः कुम्भकः स्मृतः ॥ १९॥",
     "iast": "prāṇarodhamathedānīṃ pravakṣyāmi samāsataḥ |\nprāṇaśca dahano vāyurāyāmaḥ kumbhakaḥ smṛtaḥ || 19||"

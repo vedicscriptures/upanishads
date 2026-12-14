@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shatyayaniya",
+        "veda": "Shukla Yajurveda",
+        "unit": "passage",
+        "passage": 5
+    },
     "number": 5,
     "text": "मन एव मनुष्याणां कारणं बन्धमोक्षयोः ।\nबन्धाय विषयासक्तं मुक्त्यै निर्विषयं स्मृतम् ॥ १ ॥",
     "iast": "mana eva manuṣyāṇāṃ kāraṇaṃ bandhamokṣayoḥ |\nbandhāya viṣayāsaktaṃ muktyai nirviṣayaṃ smṛtam || 1 ||"

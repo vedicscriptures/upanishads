@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "narada-parivrajaka",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 160
+    },
     "number": 160,
     "text": "भैक्षाशनं च मौनित्वं तपो ध्यानं विशेषतः ।\nसम्यग्ज्ञानं च वैराग्यं धर्मोऽयं भिक्षुके मतः ॥ ३३॥",
     "iast": "bhaikṣāśanaṃ ca maunitvaṃ tapo dhyānaṃ viśeṣataḥ |\nsamyagjñānaṃ ca vairāgyaṃ dharmo'yaṃ bhikṣuke mataḥ || 33||"

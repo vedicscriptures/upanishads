@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yogatattva",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 27
+    },
     "number": 27,
     "text": "महामुद्रा महाबन्धो महावेधश्च खेचरी ।\nजालन्धरोड्डियाणश्च मूल बन्धस्तथैव च ॥ २६ ॥",
     "iast": "mahāmudrā mahābandho mahāvedhaśca khecarī |\njālandharoḍḍiyāṇaśca mūla bandhastathaiva ca || 26 ||"

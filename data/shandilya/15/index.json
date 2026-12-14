@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "shandilya",
+        "veda": "Atharvaveda",
+        "unit": "passage",
+        "passage": 15
+    },
     "number": 15,
     "text": "समुन्नतशिरःपादो दण्डवद्व्योम्नि संस्थितः । मयूरासनमेतत्तु सर्वपापप्रणाशनम् ॥ ११॥",
     "iast": "samunnataśiraḥpādo daṇḍavadvyomni saṃsthitaḥ | mayūrāsanametattu sarvapāpapraṇāśanam || 11||"

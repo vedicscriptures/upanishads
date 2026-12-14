@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "maha",
+        "veda": "Samaveda",
+        "unit": "passage",
+        "passage": 123
+    },
     "number": 123,
     "text": "त्वङ्मांसरक्तबाष्पाम्बु पृथक्कृत्वा विलोचने ।\nसमालोकय रम्यं चेत्किं मुधा परिमुह्यसि ॥ ३.४०॥",
     "iast": "tvaṅmāṃsaraktabāṣpāmbu pṛthakkṛtvā vilocane |\nsamālokaya ramyaṃ cetkiṃ mudhā parimuhyasi || 3.40||"

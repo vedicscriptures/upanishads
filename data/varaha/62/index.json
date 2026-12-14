@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 62
+    },
     "number": 62,
     "text": "उप समीपे यो वासो जीवात्मपरमात्मनोः ।\nउपवासः स विज्ञेयो न तु कायस्य शोषणम् ॥ ३९॥",
     "iast": "upa samīpe yo vāso jīvātmaparamātmanoḥ |\nupavāsaḥ sa vijñeyo na tu kāyasya śoṣaṇam || 39||"

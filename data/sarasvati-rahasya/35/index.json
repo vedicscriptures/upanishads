@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "sarasvati-rahasya",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 35
+    },
     "number": 35,
     "text": "तेन चित्प्रतिबिम्बेन त्रिविधा भाति सा पुनः ।\nप्रकृत्यवच्छिन्नतया पुरुषत्वं पुनश्च ते ॥ १३ ॥",
     "iast": "tena citpratibimbena trividhā bhāti sā punaḥ |\nprakṛtyavacchinnatayā puruṣatvaṃ punaśca te || 13 ||"

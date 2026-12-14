@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 394
+    },
     "number": 394,
     "text": "कर्णधारं गुरुं प्राप्य तद्वाक्यं प्लववदृढम् ।\nअभ्यासवासनाशक्त्या तरन्ति भवसागरम् ॥ ७९॥",
     "iast": "karṇadhāraṃ guruṃ prāpya tadvākyaṃ plavavadṛḍham |\nabhyāsavāsanāśaktyā taranti bhavasāgaram || 79||"

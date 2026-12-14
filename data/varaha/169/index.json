@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "varaha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 169
+    },
     "number": 169,
     "text": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः ।\nहर्षामर्षभयोन्मुक्तः स जीवन्मुक्त उच्यते ॥ २६॥",
     "iast": "yasmānnodvijate loko lokānnodvijate ca yaḥ |\nharṣāmarṣabhayonmuktaḥ sa jīvanmukta ucyate || 26||"

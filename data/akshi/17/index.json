@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "akshi",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 17
+    },
     "number": 17,
     "text": "असंसर्गाभिधामन्यां तृतीयां योगभूमिकाम् ।\nततः पतत्यसौ कान्तः पुष्पशय्यामिवामलाम् ॥ 15॥",
     "iast": "asaṃsargābhidhāmanyāṃ tṛtīyāṃ yogabhūmikām |\ntataḥ patatyasau kāntaḥ puṣpaśayyāmivāmalām || 15||"

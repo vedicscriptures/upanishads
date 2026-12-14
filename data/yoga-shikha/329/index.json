@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "collection": "upanishads",
+        "work": "yoga-shikha",
+        "veda": "Krishna Yajurveda",
+        "unit": "passage",
+        "passage": 329
+    },
     "number": 329,
     "text": "ऊर्ध्वमूलमधःशाखं वायुमार्गेण सर्वगम् ।\nद्विसप्ततिसहस्राणि नाड्यः स्युर्वायुगोचराः ॥ १४॥",
     "iast": "ūrdhvamūlamadhaḥśākhaṃ vāyumārgeṇa sarvagam |\ndvisaptatisahasrāṇi nāḍyaḥ syurvāyugocarāḥ || 14||"
