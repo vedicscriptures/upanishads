@@ -1,0 +1,36 @@
+{
+    "id": "nrisimha-tapani",
+    "title": "Nrisimha Tapani Upanishad",
+    "name": "नृसिंहतापन्युपनिषत्",
+    "language": "sa",
+    "veda": "Atharvaveda",
+    "mantra_count": 125,
+    "record_unit": "passage",
+    "numbering_note": "Passage numbers follow the edition in reading order. The text retains printed numbering. Unnumbered material, including prayers and colophons, can occupy a passage.",
+    "parts": [
+        {
+            "number": 1,
+            "name": "Purva",
+            "first": 1,
+            "last": 115
+        },
+        {
+            "number": 2,
+            "name": "Uttara",
+            "first": 116,
+            "last": 125
+        }
+    ],
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors",
+        "editions": [
+            {
+                "title": "नृसिंहतापनी उपनिषद्-1"
+            },
+            {
+                "title": "नृसिंहोत्तरतापनीयोपनिषद"
+            }
+        ],
+        "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    }
+}

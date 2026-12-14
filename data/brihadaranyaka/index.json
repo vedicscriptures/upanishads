@@ -1,0 +1,317 @@
+{
+    "id": "brihadaranyaka",
+    "title": "Brihadaranyaka Upanishad",
+    "name": "बृहदारण्यकोपनिषत्",
+    "language": "sa",
+    "veda": "Shukla Yajurveda",
+    "mantra_count": 442,
+    "record_unit": "passage",
+    "numbering_note": "The plain Vajasaneyi edition numbers its passages by adhyaya and brahmana. In 3.9 its printed numbers jump from 27 to 29. The API retains those numbers in the text and supplies printed_number where it differs from reading order.",
+    "adhyayas": [
+        {
+            "number": 1,
+            "name": "Adhyaya 1",
+            "mantra_count": 80,
+            "brahmanas": [
+                {
+                    "number": 1,
+                    "name": "Brahmana 1",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 2,
+                    "name": "Brahmana 2",
+                    "mantra_count": 7
+                },
+                {
+                    "number": 3,
+                    "name": "Brahmana 3",
+                    "mantra_count": 28
+                },
+                {
+                    "number": 4,
+                    "name": "Brahmana 4",
+                    "mantra_count": 17
+                },
+                {
+                    "number": 5,
+                    "name": "Brahmana 5",
+                    "mantra_count": 23
+                },
+                {
+                    "number": 6,
+                    "name": "Brahmana 6",
+                    "mantra_count": 3
+                }
+            ]
+        },
+        {
+            "number": 2,
+            "name": "Adhyaya 2",
+            "mantra_count": 66,
+            "brahmanas": [
+                {
+                    "number": 1,
+                    "name": "Brahmana 1",
+                    "mantra_count": 20
+                },
+                {
+                    "number": 2,
+                    "name": "Brahmana 2",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 3,
+                    "name": "Brahmana 3",
+                    "mantra_count": 6
+                },
+                {
+                    "number": 4,
+                    "name": "Brahmana 4",
+                    "mantra_count": 14
+                },
+                {
+                    "number": 5,
+                    "name": "Brahmana 5",
+                    "mantra_count": 19
+                },
+                {
+                    "number": 6,
+                    "name": "Brahmana 6",
+                    "mantra_count": 3
+                }
+            ]
+        },
+        {
+            "number": 3,
+            "name": "Adhyaya 3",
+            "mantra_count": 99,
+            "brahmanas": [
+                {
+                    "number": 1,
+                    "name": "Brahmana 1",
+                    "mantra_count": 10
+                },
+                {
+                    "number": 2,
+                    "name": "Brahmana 2",
+                    "mantra_count": 13
+                },
+                {
+                    "number": 3,
+                    "name": "Brahmana 3",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 4,
+                    "name": "Brahmana 4",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 5,
+                    "name": "Brahmana 5",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 6,
+                    "name": "Brahmana 6",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 7,
+                    "name": "Brahmana 7",
+                    "mantra_count": 23
+                },
+                {
+                    "number": 8,
+                    "name": "Brahmana 8",
+                    "mantra_count": 12
+                },
+                {
+                    "number": 9,
+                    "name": "Brahmana 9",
+                    "mantra_count": 35
+                }
+            ]
+        },
+        {
+            "number": 4,
+            "name": "Adhyaya 4",
+            "mantra_count": 92,
+            "brahmanas": [
+                {
+                    "number": 1,
+                    "name": "Brahmana 1",
+                    "mantra_count": 7
+                },
+                {
+                    "number": 2,
+                    "name": "Brahmana 2",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 3,
+                    "name": "Brahmana 3",
+                    "mantra_count": 38
+                },
+                {
+                    "number": 4,
+                    "name": "Brahmana 4",
+                    "mantra_count": 25
+                },
+                {
+                    "number": 5,
+                    "name": "Brahmana 5",
+                    "mantra_count": 15
+                },
+                {
+                    "number": 6,
+                    "name": "Brahmana 6",
+                    "mantra_count": 3
+                }
+            ]
+        },
+        {
+            "number": 5,
+            "name": "Adhyaya 5",
+            "mantra_count": 30,
+            "brahmanas": [
+                {
+                    "number": 1,
+                    "name": "Brahmana 1",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 2,
+                    "name": "Brahmana 2",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 3,
+                    "name": "Brahmana 3",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 4,
+                    "name": "Brahmana 4",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 5,
+                    "name": "Brahmana 5",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 6,
+                    "name": "Brahmana 6",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 7,
+                    "name": "Brahmana 7",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 8,
+                    "name": "Brahmana 8",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 9,
+                    "name": "Brahmana 9",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 10,
+                    "name": "Brahmana 10",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 11,
+                    "name": "Brahmana 11",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 12,
+                    "name": "Brahmana 12",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 13,
+                    "name": "Brahmana 13",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 14,
+                    "name": "Brahmana 14",
+                    "mantra_count": 8
+                },
+                {
+                    "number": 15,
+                    "name": "Brahmana 15",
+                    "mantra_count": 1
+                }
+            ]
+        },
+        {
+            "number": 6,
+            "name": "Adhyaya 6",
+            "mantra_count": 75,
+            "brahmanas": [
+                {
+                    "number": 1,
+                    "name": "Brahmana 1",
+                    "mantra_count": 14
+                },
+                {
+                    "number": 2,
+                    "name": "Brahmana 2",
+                    "mantra_count": 16
+                },
+                {
+                    "number": 3,
+                    "name": "Brahmana 3",
+                    "mantra_count": 13
+                },
+                {
+                    "number": 4,
+                    "name": "Brahmana 4",
+                    "mantra_count": 28
+                },
+                {
+                    "number": 5,
+                    "name": "Brahmana 5",
+                    "mantra_count": 4
+                }
+            ]
+        }
+    ],
+    "opening_invocation": "ॐ   शान्तिः  शान्तिः  शान्तिः ॥",
+    "closing_formula": "इति वाजसनेयके बृहदारण्यकोपनिषत्समाप्ता ॥",
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors",
+        "editions": [
+            {
+                "title": "बृहदारण्यक उपनिषद् 1a"
+            },
+            {
+                "title": "बृहदारण्यक उपनिषद् 2p"
+            },
+            {
+                "title": "बृहदारण्यक उपनिषद् 3p"
+            },
+            {
+                "title": "बृहदारण्यक उपनिषद् 4p"
+            },
+            {
+                "title": "बृहदारण्यक उपनिषद् 5p"
+            },
+            {
+                "title": "बृहदारण्यक उपनिषद् 6p"
+            }
+        ],
+        "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
+    },
+    "opening_invocation_iast": "oṃ   śāntiḥ  śāntiḥ  śāntiḥ ||",
+    "closing_formula_iast": "iti vājasaneyake bṛhadāraṇyakopaniṣatsamāptā ||"
+}

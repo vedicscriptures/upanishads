@@ -1,0 +1,19 @@
+{
+    "id": "bhasma-jabala",
+    "title": "Bhasma Jabala Upanishad",
+    "name": "भस्मजाबालोपनिषत्",
+    "language": "sa",
+    "veda": "Atharvaveda",
+    "mantra_count": 5,
+    "record_unit": "passage",
+    "numbering_note": "Passage numbers follow the edition in reading order. The text retains printed numbering. Unnumbered material, including prayers and colophons, can occupy a passage.",
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors",
+        "editions": [
+            {
+                "title": "भस्मजाबालोपनिषत्"
+            }
+        ],
+        "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
+    }
+}

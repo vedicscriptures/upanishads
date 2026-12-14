@@ -1,0 +1,50 @@
+{
+    "id": "aitareya",
+    "title": "Aitareya Upanishad",
+    "name": "ऐतरेयोपनिषद्",
+    "language": "sa",
+    "veda": "Rigveda",
+    "mantra_count": 33,
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors, ऐतरेयोपनिषद्",
+        "changes": "Split the numbered paragraphs into records, added continuous and chapter-local numbers, and retained the printed markers. Separated the opening invocation and final colophon. Trimmed outer paragraph whitespace and excluded navigation and further-reading links."
+    },
+    "opening_invocation": "॥ शान्तिपाठः ॥\nवाङ् मे मनसि प्रतिष्ठिता मनो मे वाचि प्रतिष्ठितमाविरावीर्म एधि ॥ वेदस्य म आणीस्थः श्रुतं मे मा प्रहासीरनेनाधीतेनाहोरात्रान् सन्दधाम्यृतं वदिष्यामि सत्यं वदिष्यामि ॥ तन्मामवतु तद्वक्तारमवत्ववतु मामवतु वक्तारमवतु वक्तारम् ॥\n॥ ॐ शान्तिः शान्तिः शान्तिः॥",
+    "closing_formula": "॥ इति ऎतरेयोपनिषत् समाप्ता ॥",
+    "adhyayas": [
+        {
+            "number": 1,
+            "name": "प्रथमाध्याये",
+            "mantra_count": 23,
+            "khandas": [
+                {
+                    "number": 1,
+                    "name": "प्रथमाध्याये प्रथमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 2,
+                    "name": "प्रथमाध्याये द्वितीयः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 3,
+                    "name": "प्रथमाध्याये तृतीयः खण्डः",
+                    "mantra_count": 14
+                }
+            ]
+        },
+        {
+            "number": 2,
+            "name": "द्वितीयोध्यायः",
+            "mantra_count": 6
+        },
+        {
+            "number": 3,
+            "name": "तृतीयोध्यायः",
+            "mantra_count": 4
+        }
+    ],
+    "opening_invocation_iast": "|| śāntipāṭhaḥ ||\nvāṅ me manasi pratiṣṭhitā mano me vāci pratiṣṭhitamāvirāvīrma edhi || vedasya ma āṇīsthaḥ śrutaṃ me mā prahāsīranenādhītenāhorātrān sandadhāmyṛtaṃ vadiṣyāmi satyaṃ vadiṣyāmi || tanmāmavatu tadvaktāramavatvavatu māmavatu vaktāramavatu vaktāram ||\n|| oṃ śāntiḥ śāntiḥ śāntiḥ||",
+    "closing_formula_iast": "|| iti ètareyopaniṣat samāptā ||"
+}

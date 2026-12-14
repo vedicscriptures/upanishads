@@ -1,0 +1,38 @@
+{
+    "id": "kena",
+    "title": "Kena Upanishad",
+    "name": "केनोपनिषद्",
+    "language": "sa",
+    "veda": "Samaveda",
+    "mantra_count": 35,
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors, केनोपनिषद्",
+        "changes": "Separated the invocations and numbered mantras, added continuous API numbering, and trimmed line-edge whitespace. Section colophons and the editorial footnote in khanda 4, mantra 4 are omitted from the mantra text."
+    },
+    "opening_invocation": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः\nश्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि ।\nसर्वं ब्रह्मौपनिषदं\nमाऽहं ब्रह्म निराकुर्यां मा मा ब्रह्म\nनिराकरोदनिराकरणमस्त्वनिराकरणं मेऽस्तु ।\nतदात्मनि निरते य\nउपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ।\n\nॐ शान्तिः शान्तिः शान्तिः ॥",
+    "closing_invocation": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः\nश्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि ।\nसर्वं ब्रह्मौपनिषदं\nमाऽहं ब्रह्म निराकुर्यां मा मा ब्रह्म\nनिराकारोदनिराकरणमस्त्वनिराकरणं मेऽस्तु ।\nतदात्मनि निरते य\nउपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ।\n\nॐ शान्तिः शान्तिः शान्तिः ॥",
+    "khandas": [
+        {
+            "number": 1,
+            "name": "प्रथमः खण्डः",
+            "mantra_count": 9
+        },
+        {
+            "number": 2,
+            "name": "द्वितीयः खण्डः",
+            "mantra_count": 5
+        },
+        {
+            "number": 3,
+            "name": "तृतीयः खण्डः",
+            "mantra_count": 12
+        },
+        {
+            "number": 4,
+            "name": "चतुर्थः खण्डः",
+            "mantra_count": 9
+        }
+    ],
+    "opening_invocation_iast": "oṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ\nśrotramatho balamindriyāṇi ca sarvāṇi |\nsarvaṃ brahmaupaniṣadaṃ\nmā'haṃ brahma nirākuryāṃ mā mā brahma\nnirākarodanirākaraṇamastvanirākaraṇaṃ me'stu |\ntadātmani nirate ya\nupaniṣatsu dharmāste mayi santu te mayi santu |\n\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+    "closing_invocation_iast": "oṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ\nśrotramatho balamindriyāṇi ca sarvāṇi |\nsarvaṃ brahmaupaniṣadaṃ\nmā'haṃ brahma nirākuryāṃ mā mā brahma\nnirākārodanirākaraṇamastvanirākaraṇaṃ me'stu |\ntadātmani nirate ya\nupaniṣatsu dharmāste mayi santu te mayi santu |\n\noṃ śāntiḥ śāntiḥ śāntiḥ ||"
+}

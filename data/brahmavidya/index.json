@@ -1,0 +1,19 @@
+{
+    "id": "brahmavidya",
+    "title": "Brahmavidya Upanishad",
+    "name": "ब्रह्मविद्योपनिषत्",
+    "language": "sa",
+    "veda": "Krishna Yajurveda",
+    "mantra_count": 112,
+    "record_unit": "passage",
+    "numbering_note": "Passage numbers follow the edition in reading order. The text retains printed numbering. Unnumbered material, including prayers and colophons, can occupy a passage.",
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors",
+        "editions": [
+            {
+                "title": "ब्रह्मविद्योपनिषत्"
+            }
+        ],
+        "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    }
+}

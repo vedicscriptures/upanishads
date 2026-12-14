@@ -13,6 +13,8 @@ from zipfile import ZipFile, BadZipFile
 from urllib.error import URLError
 from urllib.request import Request, urlopen
 
+from playground import archive_work
+
 DATASET = "ptprashanttripathi/upanishads-api-database"
 API = "https://www.kaggle.com/api/v1/datasets"
 REPO = "https://github.com/vedicscriptures/upanishads"
@@ -44,7 +46,7 @@ def notes(commit):
 
 
 def manifest(commit):
-    expected = {}
+    entries = {}
     for entry in git("ls-tree", "-rz", commit).split(b"\0"):
         if not entry:
             continue
@@ -52,10 +54,24 @@ def manifest(commit):
         mode, kind, oid = attrs.split()
         if kind != b"blob" or mode not in (b"100644", b"100755"):
             raise ValueError(f"Unsupported dataset entry {name!r}")
-        expected[name.decode()] = hashlib.sha256(
-            git("cat-file", "blob", oid.decode())
-        ).digest()
-    return expected
+        entries[name.decode()] = oid
+
+    oids = list(dict.fromkeys(entries.values()))
+    batch = subprocess.check_output(
+        ["git", "cat-file", "--batch"], input=b"\n".join(oids) + b"\n"
+    )
+    blobs = io.BytesIO(batch)
+    digests = {}
+    for oid in oids:
+        found, kind, size = blobs.readline().split()
+        if found != oid or kind != b"blob":
+            raise ValueError(f"Expected dataset blob {oid!r}")
+        length = int(size)
+        content = blobs.read(length)
+        if len(content) != length or blobs.read(1) != b"\n":
+            raise ValueError(f"Truncated Git dataset blob {oid!r}")
+        digests[oid] = hashlib.sha256(content).digest()
+    return {name: digests[oid] for name, oid in entries.items()}
 
 
 def file_differences(archive, expected):
@@ -150,10 +166,7 @@ def publish(commit, directory):
         stage = directory / "upload"
         with ZipFile(stage / "upanishads.zip") as archive:
             works = json.loads(archive.read("catalog.json"))
-            count = sum(
-                json.loads(archive.read(f"texts/{slug}.json"))["mantra_count"]
-                for slug in works
-            )
+            count = sum(archive_work(archive, slug)["mantra_count"] for slug in works)
         card["subtitle"] = (
             f"{len(works)} Muktika Upanishads and {count:,} Sanskrit passages with IAST"
         )

@@ -1,0 +1,108 @@
+{
+    "id": "darshana",
+    "title": "Darshana Upanishad",
+    "name": "दर्शनोपनिषत्",
+    "language": "sa",
+    "veda": "Samaveda",
+    "mantra_count": 243,
+    "record_unit": "passage",
+    "numbering_note": "Passage numbers follow the edition in reading order. The text retains printed numbering. Unnumbered material, including prayers and colophons, can occupy a passage.",
+    "parts": [
+        {
+            "number": 1,
+            "name": "Khanda 1",
+            "first": 1,
+            "last": 27
+        },
+        {
+            "number": 2,
+            "name": "Khanda 2",
+            "first": 28,
+            "last": 44
+        },
+        {
+            "number": 3,
+            "name": "Khanda 3",
+            "first": 45,
+            "last": 58
+        },
+        {
+            "number": 4,
+            "name": "Khanda 4",
+            "first": 59,
+            "last": 122
+        },
+        {
+            "number": 5,
+            "name": "Khanda 5",
+            "first": 123,
+            "last": 137
+        },
+        {
+            "number": 6,
+            "name": "Khanda 6",
+            "first": 138,
+            "last": 190
+        },
+        {
+            "number": 7,
+            "name": "Khanda 7",
+            "first": 191,
+            "last": 206
+        },
+        {
+            "number": 8,
+            "name": "Khanda 8",
+            "first": 207,
+            "last": 217
+        },
+        {
+            "number": 9,
+            "name": "Khanda 9",
+            "first": 218,
+            "last": 224
+        },
+        {
+            "number": 10,
+            "name": "Khanda 10",
+            "first": 225,
+            "last": 243
+        }
+    ],
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors",
+        "editions": [
+            {
+                "title": "जाबालदर्शनोपनिषत्/खण्डः १"
+            },
+            {
+                "title": "जाबालदर्शनोपनिषत्/खण्डः २"
+            },
+            {
+                "title": "जाबालदर्शनोपनिषत्/खण्डः ३"
+            },
+            {
+                "title": "जाबालदर्शनोपनिषत्/खण्डः ४"
+            },
+            {
+                "title": "जाबालदर्शनोपनिषत्/खण्डः ५"
+            },
+            {
+                "title": "जाबालदर्शनोपनिषत्/खण्डः ६"
+            },
+            {
+                "title": "जाबालदर्शनोपनिषत्/खण्डः ७"
+            },
+            {
+                "title": "जाबालदर्शनोपनिषत्/खण्डः ८"
+            },
+            {
+                "title": "जाबालदर्शनोपनिषत्/खण्डः ९"
+            },
+            {
+                "title": "जाबालदर्शनोपनिषत्/खण्डः १०"
+            }
+        ],
+        "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
+    }
+}

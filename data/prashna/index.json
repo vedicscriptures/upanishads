@@ -1,0 +1,49 @@
+{
+    "id": "prashna",
+    "title": "Prashna Upanishad",
+    "name": "प्रश्नोपनिषत्",
+    "language": "sa",
+    "veda": "Atharvaveda",
+    "mantra_count": 67,
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors, प्रश्न उपनिषद्",
+        "changes": "Separated the invocations and passages at the six question colophons, trimmed line-edge whitespace and added continuous and question-local numbers. The paragraph at 3.4 has no printed number in this edition. Applied the passage readings documented in scripts/passage_corrections.tsv."
+    },
+    "numbering_note": "Record 33 is question 3, mantra 4. Its paragraph has no printed number in this edition.",
+    "opening_invocation": "ॐ भद्रं कर्णेभिः शृणुयाम देवा\nभद्रम् पष्येमाक्षभिर्यजत्राः ।\nस्थिरैरङ्गैस्तुष्तुवाँसस्तनूभिर्व्यशेम देवहितं यदायुः ॥\nस्वस्ति न इन्द्रो वृद्धश्रवाः\nस्वस्ति नः पूषा विश्ववेदाः ।\nस्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः\nस्वस्ति नो बृहस्पतिर्दधातु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
+    "closing_invocation": "ॐ भद्रं कर्णेभिः शृणुयाम देवा\nभद्रं पष्येमाक्षभिर्यजत्राः ।\nस्थिरैरङ्गैस्तुष्तुवाँसस्तनूभिर्व्यशेम देवहितं यदायुः ॥\nस्वस्ति न इन्द्रो वृद्धश्रवाः\nस्वस्ति नः पूषा विश्ववेदाः ।\nस्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः\nस्वस्ति नो बृहस्पतिर्दधातु ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
+    "prashnas": [
+        {
+            "number": 1,
+            "name": "प्रथमः प्रश्नः",
+            "mantra_count": 16
+        },
+        {
+            "number": 2,
+            "name": "द्वितीयः प्रश्नः",
+            "mantra_count": 13
+        },
+        {
+            "number": 3,
+            "name": "तृतीयः प्रश्नः",
+            "mantra_count": 12
+        },
+        {
+            "number": 4,
+            "name": "चतुर्थः प्रश्नः",
+            "mantra_count": 11
+        },
+        {
+            "number": 5,
+            "name": "पञ्चमः प्रश्नः",
+            "mantra_count": 7
+        },
+        {
+            "number": 6,
+            "name": "षष्ठः प्रश्नः",
+            "mantra_count": 8
+        }
+    ],
+    "opening_invocation_iast": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devā\nbhadram paṣyemākṣabhiryajatrāḥ |\nsthirairaṅgaistuṣtuvām̐sastanūbhirvyaśema devahitaṃ yadāyuḥ ||\nsvasti na indro vṛddhaśravāḥ\nsvasti naḥ pūṣā viśvavedāḥ |\nsvasti nastārkṣyo ariṣṭanemiḥ\nsvasti no bṛhaspatirdadhātu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+    "closing_invocation_iast": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devā\nbhadraṃ paṣyemākṣabhiryajatrāḥ |\nsthirairaṅgaistuṣtuvām̐sastanūbhirvyaśema devahitaṃ yadāyuḥ ||\nsvasti na indro vṛddhaśravāḥ\nsvasti naḥ pūṣā viśvavedāḥ |\nsvasti nastārkṣyo ariṣṭanemiḥ\nsvasti no bṛhaspatirdadhātu ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||"
+}

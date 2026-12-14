@@ -8,17 +8,39 @@ from zipfile import ZipFile
 
 def public(data):
     if isinstance(data, dict):
-        return {k: public(v) for k, v in data.items() if k not in ("source", "sources")}
+        return {
+            k: public(v)
+            for k, v in data.items()
+            if k not in ("source", "sources", "revision_id")
+        }
     if isinstance(data, list):
         return [public(v) for v in data]
     return data
 
 
+def archive_work(archive, slug):
+    try:
+        return json.loads(archive.read(f"data/{slug}/index.json"))
+    except KeyError:
+        return json.loads(archive.read(f"texts/{slug}.json"))
+
+
 def endpoints(archive):
     result, catalog = {}, []
     for slug in json.loads(archive.read("catalog.json")):
-        work = json.loads(archive.read(f"texts/{slug}.json"))
-        records = work.pop("mantras")
+        work = archive_work(archive, slug)
+        records = work.pop("mantras", None)
+        if records is None:
+            records = [
+                json.loads(archive.read(f"data/{slug}/{number}/index.json"))
+                for number in range(1, work["mantra_count"] + 1)
+            ]
+        if [row["number"] for row in records] != list(
+            range(1, work["mantra_count"] + 1)
+        ):
+            raise ValueError(
+                f"Passage numbering does not match the metadata for {slug}"
+            )
         catalog.append(
             {
                 key: work[key]

@@ -1,0 +1,873 @@
+{
+    "id": "chandogya",
+    "title": "Chandogya Upanishad",
+    "name": "छान्दोग्योपनिषद्",
+    "language": "sa",
+    "veda": "Samaveda",
+    "mantra_count": 631,
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors, छान्दोग्योपनिषद्",
+        "chapters": [
+            {
+                "adhyaya": 1
+            },
+            {
+                "adhyaya": 2
+            },
+            {
+                "adhyaya": 3
+            },
+            {
+                "adhyaya": 4
+            },
+            {
+                "adhyaya": 5
+            },
+            {
+                "adhyaya": 6
+            },
+            {
+                "adhyaya": 7
+            },
+            {
+                "adhyaya": 8
+            }
+        ],
+        "changes": "Split the text at printed passage numbers. Added continuous and local reading-order numbers. Retained the Sanskrit link labels and printed punctuation, separated the invocations and colophon, and omitted navigation, media and editorial notes."
+    },
+    "numbering_note": "Numbers follow reading order. At 2.3.1 and 6.6.5 the text prints 4 and 6 respectively. These records also include printed_number.",
+    "opening_invocation": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षुः श्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि सर्वं ब्रह्मोपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोदनिराकरणमस्त्वनिराकरणं मेऽस्तु तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥\n\n॥ॐ शान्तिः शान्तिः शान्तिः ॥",
+    "closing_invocation": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्च्क्षुः श्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि । सर्वं ब्रह्मौपनिषदं माहं ब्रह्म निराकुर्यां मा मा ब्रह्म निराकरोदनिकारणमस्त्वनिकारणं मेऽस्तु ।\nतदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
+    "closing_formula": "॥ इति छान्दोग्योऽपनिषत्समाप्ता ॥",
+    "adhyayas": [
+        {
+            "number": 1,
+            "name": "प्रथमोऽध्यायः",
+            "mantra_count": 104,
+            "khandas": [
+                {
+                    "number": 1,
+                    "name": "प्रथमः खण्डः",
+                    "mantra_count": 10
+                },
+                {
+                    "number": 2,
+                    "name": "द्वितीयः खण्डः",
+                    "mantra_count": 14
+                },
+                {
+                    "number": 3,
+                    "name": "तृतीयः खण्डः",
+                    "mantra_count": 12
+                },
+                {
+                    "number": 4,
+                    "name": "चतुर्थः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 5,
+                    "name": "पञ्चमः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 6,
+                    "name": "षष्ठः खण्डः",
+                    "mantra_count": 8
+                },
+                {
+                    "number": 7,
+                    "name": "सप्तमः खण्डः",
+                    "mantra_count": 9
+                },
+                {
+                    "number": 8,
+                    "name": "अष्टमः खण्डः",
+                    "mantra_count": 8
+                },
+                {
+                    "number": 9,
+                    "name": "नवमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 10,
+                    "name": "दशमः खण्डः",
+                    "mantra_count": 11
+                },
+                {
+                    "number": 11,
+                    "name": "एकादशः खण्डः",
+                    "mantra_count": 9
+                },
+                {
+                    "number": 12,
+                    "name": "द्वादशः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 13,
+                    "name": "त्रयोदशः खण्डः",
+                    "mantra_count": 4
+                }
+            ]
+        },
+        {
+            "number": 2,
+            "name": "द्वितीयॊऽध्यायः",
+            "mantra_count": 82,
+            "khandas": [
+                {
+                    "number": 1,
+                    "name": "प्रथमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 2,
+                    "name": "द्वितीयः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 3,
+                    "name": "तृतीयः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 4,
+                    "name": "चतुर्थः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 5,
+                    "name": "पञ्चमः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 6,
+                    "name": "षष्ठः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 7,
+                    "name": "सप्तमः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 8,
+                    "name": "अष्टमः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 9,
+                    "name": "नवमः खण्डः",
+                    "mantra_count": 8
+                },
+                {
+                    "number": 10,
+                    "name": "दशमः खण्डः",
+                    "mantra_count": 6
+                },
+                {
+                    "number": 11,
+                    "name": "एकादशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 12,
+                    "name": "द्वादशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 13,
+                    "name": "त्रयोदशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 14,
+                    "name": "चतुर्दशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 15,
+                    "name": "पञ्चदशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 16,
+                    "name": "षोडशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 17,
+                    "name": "सप्तदशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 18,
+                    "name": "अष्टादशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 19,
+                    "name": "एकोनविंशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 20,
+                    "name": "विंशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 21,
+                    "name": "एकविंशः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 22,
+                    "name": "द्वाविंशः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 23,
+                    "name": "त्रयोविंशः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 24,
+                    "name": "चतुर्विंशः खण्डः",
+                    "mantra_count": 16
+                }
+            ]
+        },
+        {
+            "number": 3,
+            "name": "तृतीयॊऽध्यायः",
+            "mantra_count": 95,
+            "khandas": [
+                {
+                    "number": 1,
+                    "name": "प्रथमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 2,
+                    "name": "द्वितीयः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 3,
+                    "name": "तृतीयः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 4,
+                    "name": "चतुर्थः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 5,
+                    "name": "पञ्चमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 6,
+                    "name": "षष्ठः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 7,
+                    "name": "सप्तमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 8,
+                    "name": "अष्टमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 9,
+                    "name": "नवमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 10,
+                    "name": "दशमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 11,
+                    "name": "एकादशः खण्डः",
+                    "mantra_count": 6
+                },
+                {
+                    "number": 12,
+                    "name": "द्वादशः खण्डः",
+                    "mantra_count": 9
+                },
+                {
+                    "number": 13,
+                    "name": "त्रयोदशः खण्डः",
+                    "mantra_count": 8
+                },
+                {
+                    "number": 14,
+                    "name": "चतुर्दशः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 15,
+                    "name": "पञ्चदशः खण्डः",
+                    "mantra_count": 7
+                },
+                {
+                    "number": 16,
+                    "name": "षोडशः खण्डः",
+                    "mantra_count": 7
+                },
+                {
+                    "number": 17,
+                    "name": "सप्तदशः खण्डः",
+                    "mantra_count": 7
+                },
+                {
+                    "number": 18,
+                    "name": "अष्टादशः खण्डः",
+                    "mantra_count": 6
+                },
+                {
+                    "number": 19,
+                    "name": "एकोनविंशः खण्डः",
+                    "mantra_count": 4
+                }
+            ]
+        },
+        {
+            "number": 4,
+            "name": "चतुर्थोऽध्यायः",
+            "mantra_count": 79,
+            "khandas": [
+                {
+                    "number": 1,
+                    "name": "प्रथमः खण्डः",
+                    "mantra_count": 8
+                },
+                {
+                    "number": 2,
+                    "name": "द्वितीयः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 3,
+                    "name": "तृतीयः खण्डः",
+                    "mantra_count": 8
+                },
+                {
+                    "number": 4,
+                    "name": "चतुर्थः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 5,
+                    "name": "पञ्चमः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 6,
+                    "name": "षष्ठः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 7,
+                    "name": "सप्तमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 8,
+                    "name": "अष्टमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 9,
+                    "name": "नवमः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 10,
+                    "name": "दशमः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 11,
+                    "name": "एकादशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 12,
+                    "name": "द्वादशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 13,
+                    "name": "त्रयोदशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 14,
+                    "name": "चतुर्दशः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 15,
+                    "name": "पञ्चदशः खण्डः",
+                    "mantra_count": 6
+                },
+                {
+                    "number": 16,
+                    "name": "षोडशः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 17,
+                    "name": "सप्तदशः खण्डः",
+                    "mantra_count": 10
+                }
+            ]
+        },
+        {
+            "number": 5,
+            "name": "पञ्चमोऽध्यायः",
+            "mantra_count": 89,
+            "khandas": [
+                {
+                    "number": 1,
+                    "name": "प्रथमः खण्डः",
+                    "mantra_count": 15
+                },
+                {
+                    "number": 2,
+                    "name": "द्वितियः खण्डः",
+                    "mantra_count": 9
+                },
+                {
+                    "number": 3,
+                    "name": "तृतीयः खण्डः",
+                    "mantra_count": 7
+                },
+                {
+                    "number": 4,
+                    "name": "चतुर्थः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 5,
+                    "name": "पञ्चमः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 6,
+                    "name": "षष्ठः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 7,
+                    "name": "सप्तमः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 8,
+                    "name": "अष्टमः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 9,
+                    "name": "नवमः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 10,
+                    "name": "दशमः खण्डः",
+                    "mantra_count": 10
+                },
+                {
+                    "number": 11,
+                    "name": "एकादशः खण्डः",
+                    "mantra_count": 7
+                },
+                {
+                    "number": 12,
+                    "name": "द्वादशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 13,
+                    "name": "त्रयोदशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 14,
+                    "name": "चतुर्दशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 15,
+                    "name": "पञ्चदशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 16,
+                    "name": "षोडशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 17,
+                    "name": "सप्तदशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 18,
+                    "name": "अष्टादशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 19,
+                    "name": "एकोनविंशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 20,
+                    "name": "विंशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 21,
+                    "name": "एकविंशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 22,
+                    "name": "द्वाविंशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 23,
+                    "name": "त्रयोविंशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 24,
+                    "name": "चतुर्विंशः खण्डः",
+                    "mantra_count": 5
+                }
+            ]
+        },
+        {
+            "number": 6,
+            "name": "षष्ठोऽध्यायः",
+            "mantra_count": 69,
+            "khandas": [
+                {
+                    "number": 1,
+                    "name": "प्रथमः खण्डः",
+                    "mantra_count": 7
+                },
+                {
+                    "number": 2,
+                    "name": "द्वितीयः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 3,
+                    "name": "तृतीयः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 4,
+                    "name": "चतुर्थः खण्डः",
+                    "mantra_count": 7
+                },
+                {
+                    "number": 5,
+                    "name": "पञ्चमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 6,
+                    "name": "षष्ठः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 7,
+                    "name": "सप्तमः खण्डः",
+                    "mantra_count": 6
+                },
+                {
+                    "number": 8,
+                    "name": "अष्टमः खण्डः",
+                    "mantra_count": 7
+                },
+                {
+                    "number": 9,
+                    "name": "नवमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 10,
+                    "name": "दशमः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 11,
+                    "name": "एकादशः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 12,
+                    "name": "द्वादशः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 13,
+                    "name": "त्रयोदशः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 14,
+                    "name": "चतुर्दशः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 15,
+                    "name": "पञ्चदशः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 16,
+                    "name": "षोडशः खण्डः",
+                    "mantra_count": 3
+                }
+            ]
+        },
+        {
+            "number": 7,
+            "name": "सप्तमोऽध्यायः",
+            "mantra_count": 51,
+            "khandas": [
+                {
+                    "number": 1,
+                    "name": "प्रथमः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 2,
+                    "name": "द्वितीयः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 3,
+                    "name": "तृतीयः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 4,
+                    "name": "चतुर्थः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 5,
+                    "name": "पञ्चमः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 6,
+                    "name": "षष्ठः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 7,
+                    "name": "सप्तमः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 8,
+                    "name": "अष्टमः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 9,
+                    "name": "नवमः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 10,
+                    "name": "दशमः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 11,
+                    "name": "एकादशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 12,
+                    "name": "द्वादशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 13,
+                    "name": "त्रयोदशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 14,
+                    "name": "चतुर्दशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 15,
+                    "name": "पञ्चदशः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 16,
+                    "name": "षोडशः खण्डः",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 17,
+                    "name": "सप्तदशः खण्डः",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 18,
+                    "name": "अष्टादशः खण्डः",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 19,
+                    "name": "एकोनविंशतितमः खण्डः",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 20,
+                    "name": "विंशतितमः खण्डः",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 21,
+                    "name": "एकविंशः खण्डः",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 22,
+                    "name": "द्वाविंशः खण्डः",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 23,
+                    "name": "त्रयोविंशः खण्डः",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 24,
+                    "name": "चतुर्विंशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 25,
+                    "name": "पञ्चविंशः खण्डः",
+                    "mantra_count": 2
+                },
+                {
+                    "number": 26,
+                    "name": "षड्विंशः खण्डः",
+                    "mantra_count": 2
+                }
+            ]
+        },
+        {
+            "number": 8,
+            "name": "अष्टमोऽध्यायः",
+            "mantra_count": 62,
+            "khandas": [
+                {
+                    "number": 1,
+                    "name": "प्रथमः खण्डः",
+                    "mantra_count": 6
+                },
+                {
+                    "number": 2,
+                    "name": "द्वितीयः खण्डः",
+                    "mantra_count": 10
+                },
+                {
+                    "number": 3,
+                    "name": "तृतीयः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 4,
+                    "name": "चतुर्थः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 5,
+                    "name": "पञ्चमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 6,
+                    "name": "षष्ठः खण्डः",
+                    "mantra_count": 6
+                },
+                {
+                    "number": 7,
+                    "name": "सप्तमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 8,
+                    "name": "अष्टमः खण्डः",
+                    "mantra_count": 5
+                },
+                {
+                    "number": 9,
+                    "name": "नवमः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 10,
+                    "name": "दशमः खण्डः",
+                    "mantra_count": 4
+                },
+                {
+                    "number": 11,
+                    "name": "एकादशः खण्डः",
+                    "mantra_count": 3
+                },
+                {
+                    "number": 12,
+                    "name": "द्वादशः खण्डः",
+                    "mantra_count": 6
+                },
+                {
+                    "number": 13,
+                    "name": "त्रयोदशः खण्डः",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 14,
+                    "name": "चतुर्दशः खण्डः",
+                    "mantra_count": 1
+                },
+                {
+                    "number": 15,
+                    "name": "पञ्चदशः खण्डः",
+                    "mantra_count": 1
+                }
+            ]
+        }
+    ],
+    "opening_invocation_iast": "oṃ āpyāyantu mamāṅgāni vākprāṇaścakṣuḥ śrotramatho balamindriyāṇi ca sarvāṇi sarvaṃ brahmopaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma nirākarodanirākaraṇamastvanirākaraṇaṃ me'stu tadātmani nirate ya upaniṣatsu dharmāste mayi santu te mayi santu ||\n\n||oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+    "closing_invocation_iast": "oṃ āpyāyantu mamāṅgāni vākprāṇaśckṣuḥ śrotramatho balamindriyāṇi ca sarvāṇi | sarvaṃ brahmaupaniṣadaṃ māhaṃ brahma nirākuryāṃ mā mā brahma nirākarodanikāraṇamastvanikāraṇaṃ me'stu |\ntadātmani nirate ya upaniṣatsu dharmāste mayi santu te mayi santu || oṃ śāntiḥ śāntiḥ śāntiḥ ||",
+    "closing_formula_iast": "|| iti chāndogyo'paniṣatsamāptā ||"
+}

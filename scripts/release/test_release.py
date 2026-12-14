@@ -70,7 +70,7 @@ class DownloadGate(TestCase):
                 release.verify(sha, 13, 0)
 
 
-def scripture(rows, language="sa"):
+def scripture(rows, language="sa", split=False):
     work = {
         "id": "test",
         "title": "Test",
@@ -80,16 +80,27 @@ def scripture(rows, language="sa"):
         "mantra_count": len(rows),
         "mantras": rows,
     }
-    return ZipFile(
-        io.BytesIO(
-            zip_bytes(
-                [("catalog.json", '["test"]'), ("texts/test.json", json.dumps(work))]
-            )
+    files = [("catalog.json", '["test"]')]
+    if split:
+        work.pop("mantras")
+        files.append(("data/test/index.json", json.dumps(work)))
+        files.extend(
+            (f"data/test/{row['number']}/index.json", json.dumps(row)) for row in rows
         )
-    )
+    else:
+        files.append(("texts/test.json", json.dumps(work)))
+    return ZipFile(io.BytesIO(zip_bytes(files)))
 
 
 class PlaygroundPlan(TestCase):
+    def test_split_layout_preserves_release_passages(self):
+        rows = [{"number": n, "text": str(n)} for n in (1, 2)]
+        with scripture(rows) as old, scripture(rows, split=True) as new:
+            self.assertEqual(set(plan(old, new)["changed"]), {"test/1"})
+            self.assertEqual(plan(old, new)["removed"], [])
+        with scripture(rows, split=True) as old, scripture(rows[:1], split=True) as new:
+            self.assertEqual(plan(old, new)["removed"], ["test/2"])
+
     def test_edits_additions_removals_and_metadata(self):
         rows = [{"number": n, "text": str(n)} for n in (1, 2, 3)]
         with (

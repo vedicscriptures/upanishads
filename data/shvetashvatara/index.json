@@ -1,0 +1,72 @@
+{
+    "id": "shvetashvatara",
+    "title": "Shvetashvatara Upanishad",
+    "name": "श्वेताश्वतरोपनिषत्",
+    "language": "sa",
+    "veda": "Krishna Yajurveda",
+    "mantra_count": 113,
+    "record_unit": "mantra",
+    "numbering_note": "Mantras are numbered continuously and within each of the six adhyayas.",
+    "adhyayas": [
+        {
+            "number": 1,
+            "name": "Adhyaya 1",
+            "mantra_count": 16
+        },
+        {
+            "number": 2,
+            "name": "Adhyaya 2",
+            "mantra_count": 17
+        },
+        {
+            "number": 3,
+            "name": "Adhyaya 3",
+            "mantra_count": 21
+        },
+        {
+            "number": 4,
+            "name": "Adhyaya 4",
+            "mantra_count": 22
+        },
+        {
+            "number": 5,
+            "name": "Adhyaya 5",
+            "mantra_count": 14
+        },
+        {
+            "number": 6,
+            "name": "Adhyaya 6",
+            "mantra_count": 23
+        }
+    ],
+    "opening_invocation": "ॐ सहनाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै । तेजस्वि नावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
+    "closing_invocation": "ॐ सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै । तेजस्वि नावधीतमस्तु मा विद्विषावहै ॥\nॐ शान्तिः शान्तिः शान्तिः ॥",
+    "closing_formula": "॥ इति श्वेताश्वतरोपनिषत्समाप्ता ॥",
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors",
+        "editions": [
+            {
+                "title": "श्वेताश्वतरोपनिषत्/प्रथमः अध्यायः"
+            },
+            {
+                "title": "श्वेताश्वतरोपनिषत्/द्वितीयः अध्यायः"
+            },
+            {
+                "title": "श्वेताश्वतरोपनिषत्/तृतीयः अध्यायः"
+            },
+            {
+                "title": "श्वेताश्वतरोपनिषत्/चतुर्थः अध्यायः"
+            },
+            {
+                "title": "श्वेताश्वतरोपनिषत्/पञ्चमः अध्यायः"
+            },
+            {
+                "title": "श्वेताश्वतरोपनिषत्/षष्ठः अध्यायः"
+            }
+        ],
+        "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    },
+    "opening_invocation_iast": "oṃ sahanāvavatu | saha nau bhunaktu | saha vīryaṃ karavāvahai | tejasvi nāvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+    "closing_invocation_iast": "oṃ saha nāvavatu | saha nau bhunaktu | saha vīryaṃ karavāvahai | tejasvi nāvadhītamastu mā vidviṣāvahai ||\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
+    "closing_formula_iast": "|| iti śvetāśvataropaniṣatsamāptā ||"
+}

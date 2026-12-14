@@ -1,0 +1,19 @@
+{
+    "id": "shatyayaniya",
+    "title": "Shatyayaniya Upanishad",
+    "name": "शाट्यायनीयोपनिषत्",
+    "language": "sa",
+    "veda": "Shukla Yajurveda",
+    "mantra_count": 45,
+    "record_unit": "passage",
+    "numbering_note": "Passage numbers follow the edition in reading order. The text retains printed numbering. Unnumbered material, including prayers and colophons, can occupy a passage.",
+    "source": {
+        "attribution": "Sanskrit Wikisource contributors",
+        "editions": [
+            {
+                "title": "शाट्यायनीयोपनिषत्"
+            }
+        ],
+        "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers."
+    }
+}
