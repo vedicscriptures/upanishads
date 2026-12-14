@@ -8,20 +8,11 @@
     "record_unit": "passage",
     "numbering_note": "Passage numbers follow the edition in reading order. The text retains printed numbering. Unnumbered material, including prayers and colophons, can occupy a passage.",
     "source": {
-        "attribution": "Sanskrit Wikisource contributors",
         "editions": [
             {
-                "title": "ईशादिविंशोत्तरशतोपनिषदः/उपनिषद‌-५१-६०"
-            },
-            {
                 "title": "ईशादिविंशोत्तरशतोपनिषदः",
-                "editor": "Narayana Ram Acharya",
-                "publisher": "Nirnaya Sagar Press, Bombay",
-                "edition": 5,
-                "year": 1948,
-                "printed_pages": [384, 386]
+                "editor": "Narayana Ram Acharya"
             }
-        ],
-        "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Proofread against the printed pages, joined words split at line endings and normalized spacing."
+        ]
     }
 }

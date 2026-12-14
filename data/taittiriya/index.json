@@ -28,21 +28,6 @@
     "opening_invocation": "ॐ श्री गुरुभ्यो नमः । हरिः ॐ ।\n\n॥ शान्तिपाठः ॥\nॐ शं नो  मित्रः शं वरुणः । शं नो भवत्वर्यमा । शं न इन्द्रो बृहस्पतिः । शं नो विष्णुरुरुक्रमः ।\nनमो ब्रह्मणे । नमस्ते वायो । त्वमेव प्रत्यक्षं ब्रह्मासि । त्वमेव प्रत्यक्षं ब्रह्म वदिष्यामि । ऋतं वदिष्यामि ।\nसत्यं वदिष्यामि । तन्मामवतु । तद्वक्तारमवतु । अवतु माम् । अवतु वक्तारम् ।\nॐ शान्तिः शान्तिः शान्तिः ॥",
     "closing_invocation": "ॐ सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै । तेजस्वि नावधीतमस्तु मा विद्विषावहै ।\n॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
     "closing_formula": "॥ इति तैत्तिरीयॊपनिषत्समाप्ता ॥",
-    "source": {
-        "attribution": "Sanskrit Wikisource contributors",
-        "vallis": [
-            {
-                "title": "तैत्तिरीयोपनिषदत्/शिक्षावल्ली"
-            },
-            {
-                "title": "तैत्तिरीयोपनिषदत्/ब्रह्मानन्दवल्ली"
-            },
-            {
-                "title": "तैत्तिरीयोपनिषदत्/भृगुवल्ली"
-            }
-        ],
-        "changes": "Split the text at the anuvaka headings and assigned continuous API numbers. Preserved printed subdivisions within each anuvaka. Removed wiki markup, trimmed line-edge whitespace and stored the prefatory and closing material separately."
-    },
     "opening_invocation_iast": "oṃ śrī gurubhyo namaḥ | hariḥ oṃ |\n\n|| śāntipāṭhaḥ ||\noṃ śaṃ no  mitraḥ śaṃ varuṇaḥ | śaṃ no bhavatvaryamā | śaṃ na indro bṛhaspatiḥ | śaṃ no viṣṇururukramaḥ |\nnamo brahmaṇe | namaste vāyo | tvameva pratyakṣaṃ brahmāsi | tvameva pratyakṣaṃ brahma vadiṣyāmi | ṛtaṃ vadiṣyāmi |\nsatyaṃ vadiṣyāmi | tanmāmavatu | tadvaktāramavatu | avatu mām | avatu vaktāram |\noṃ śāntiḥ śāntiḥ śāntiḥ ||",
     "closing_invocation_iast": "oṃ saha nāvavatu | saha nau bhunaktu | saha vīryaṃ karavāvahai | tejasvi nāvadhītamastu mā vidviṣāvahai |\n|| oṃ śāntiḥ śāntiḥ śāntiḥ ||",
     "closing_formula_iast": "|| iti taittirīyòpaniṣatsamāptā ||"

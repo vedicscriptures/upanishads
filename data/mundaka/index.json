@@ -5,10 +5,6 @@
     "language": "sa",
     "veda": "Atharvaveda",
     "mantra_count": 64,
-    "source": {
-        "attribution": "Sanskrit Wikisource contributors, मुण्डकोपनिषद्",
-        "changes": "Added continuous API numbers and retained the printed three-part markers. Trimmed line-edge whitespace in mantras. Separated the invocations and final colophon from the numbered text and used the headings to identify the six khandas."
-    },
     "opening_invocation": "ॐ भद्रं कर्णेभिः श्रुणुयाम देवा भद्रं पश्येमाक्षभिर्यजत्राः ।\nस्थिरैरङ्गैस्तुष्टुवाँसस्तनूभिर्व्यशेम देवहितं यदायुः ।\nस्वस्ति न इन्द्रो वृद्धश्रवाः स्वस्ति नः पूषा विश्ववेदाः ।\nस्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः स्वस्ति नो बृहस्पतिर्दधातु ।\n\n॥ ॐ शान्तिः शान्तिः शान्तिः ॥\n\n॥ ॐ ब्रह्मणे नमः ॥",
     "closing_formula": "॥ इत्यथर्ववेदीय मुण्डकोपनिषत्समाप्ता ॥",
     "closing_invocation": "ॐ भद्रं कर्णेभिः ॥\nशान्तिः ॥\n\n॥ ॐ शान्तिः शान्तिः शान्तिः ॥",

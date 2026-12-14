@@ -288,30 +288,6 @@
     ],
     "opening_invocation": "ॐ   शान्तिः  शान्तिः  शान्तिः ॥",
     "closing_formula": "इति वाजसनेयके बृहदारण्यकोपनिषत्समाप्ता ॥",
-    "source": {
-        "attribution": "Sanskrit Wikisource contributors",
-        "editions": [
-            {
-                "title": "बृहदारण्यक उपनिषद् 1a"
-            },
-            {
-                "title": "बृहदारण्यक उपनिषद् 2p"
-            },
-            {
-                "title": "बृहदारण्यक उपनिषद् 3p"
-            },
-            {
-                "title": "बृहदारण्यक उपनिषद् 4p"
-            },
-            {
-                "title": "बृहदारण्यक उपनिषद् 5p"
-            },
-            {
-                "title": "बृहदारण्यक उपनिषद् 6p"
-            }
-        ],
-        "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
-    },
     "opening_invocation_iast": "oṃ   śāntiḥ  śāntiḥ  śāntiḥ ||",
     "closing_formula_iast": "iti vājasaneyake bṛhadāraṇyakopaniṣatsamāptā ||"
 }

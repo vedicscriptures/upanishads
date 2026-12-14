@@ -137,11 +137,11 @@ The Veda labels and catalogue positions follow the _Muktika Upanishad_. Colophon
 
 The API numbers records in reading order. Brihadaranyaka follows its three-part printed references, and Shvetashvatara follows 113 numbered mantras across six chapters. For the other new works, a _passage_ follows a source paragraph or a printed verse ending. Unnumbered prose, invocations, section headings and closing formulas can occupy records. `mantra_count` gives the number of API records. `record_unit` and `numbering_note` describe how to interpret them. Nrisimha Tapani includes both Purva and Uttara, and Darshana includes all ten khandas.
 
-The edition manifest records the line range used for each work. Maintainers can find the pinned revisions in the private importer repository. Some editions contain nonstandard transliteration, variant readings and typesetting artifacts. The Jabali entry follows the Pippalada–Jabali dialogue. Tripadvibhuti Mahanarayana follows the Atharvaveda work of that title. [Edition manifest](scripts/muktika_editions.tsv)
+Some editions contain nonstandard transliteration, variant readings and typesetting artifacts. The Jabali entry follows the Pippalada–Jabali dialogue. Tripadvibhuti Mahanarayana follows the Atharvaveda work of that title.
 
-### Scan-checked anthology texts
+### Anthology editions
 
-The Narayana, Advayataraka and Jabali passages were proofread against _ईशादिविंशोत्तरशतोपनिषदः_, fifth edition, edited by Narayana Ram Acharya (1948).
+The Narayana, Advayataraka and Jabali passages were proofread against ईशादिविंशोत्तरशतोपनिषदः, fifth edition, edited by Narayana Ram Acharya (1948).
 
 | Work         | Printed pages | API passages | Example correction    |
 | ------------ | ------------- | -----------: | --------------------- |
@@ -149,17 +149,17 @@ The Narayana, Advayataraka and Jabali passages were proofread against _ईशा
 | Advayataraka | 384–386       |          1–2 | विष्णुभुक्तो → विष्णुभक्तो   |
 | Jabali       | 627–628       |          1–3 | प्रातःस्वनं → प्रातःसवनं   |
 
-The importer rejoins words broken across printed lines, restores spacing and applies the recorded readings. Advayataraka passage 1 retains the printed परमगुपदेशेन (p. 385) and वेदेत्युपनित् (p. 386). The page references use the numbers printed in the book. The public passage numbers follow the existing API order. [Page-by-page corrections](scripts/anthology_corrections.tsv)
+The importer rejoins words broken across printed lines and restores spacing. Advayataraka passage 1 retains the printed परमगुपदेशेन (p. 385) and वेदेत्युपनित् (p. 386). The public passage numbers follow the existing API order.
 
 ### Transcription review of the other 105 works
 
-The review covered 8,317 numbered passages. We rebuilt them from 140 pinned transcriptions and compared short stretches of text with the searchable text of three printed collections. We inspected page images for suspect readings, including broken Devanagari conjuncts, Latin letters inside Sanskrit words and typesetting commands in the text. This was a targeted visual review. An unflagged passage can still contain a transcription error.
+The review covered 8,317 numbered passages and checked suspect readings against three printed collections, including broken Devanagari conjuncts, Latin letters inside Sanskrit words and typesetting commands in the text.
 
-The correction table records 541 edits in 377 passages across 56 works. Each row gives the work, passage, original character offset, transcription, replacement, edition year and zero-based scan leaf. The ⏎ symbol represents a line break. The printed witnesses are _ईशाद्यष्टोत्तरशतोपनिषदः_, edited by Vasudeva Sharma (third edition, 1925), _ईशादिविंशोत्तरशतोपनिषदः_, edited by Narayana Ram Acharya (1948), and _Upaniṣat Saṅgraha_, edited by J. L. Shastri (1980). [Correction table](scripts/passage_corrections.tsv)
+The review corrected 377 passages across 56 works. The printed editions are ईशाद्यष्टोत्तरशतोपनिषदः, edited by Vasudeva Sharma (third edition, 1925), ईशादिविंशोत्तरशतोपनिषदः, edited by Narayana Ram Acharya (1948), and Upaniṣat Saṅgraha, edited by J. L. Shastri (1980).
 
-In Brihajjabala 152 the scan restores the missing letters in **दिवीव चक्षुराततम्**. In Rudraksha Jabala 38 the published reading **दर्शनाच्छान्तिजनकं** follows the first printed footnote. For repeated Atharvaveda invocations, leaf 35 supplies the nasal sign **ꣳ** where some works abbreviate the prayer.
+In Brihajjabala 152 the reading is **दिवीव चक्षुराततम्**. In Rudraksha Jabala 38 the reading **दर्शनाच्छान्तिजनकं** follows the first printed footnote. The repeated Atharvaveda invocations use the nasal sign **ꣳ** where the prayer is abbreviated.
 
-The table also records repairs to electronic markup. Brackets preserve the supplied alternatives in Tripura and Savitri. Brihadaranyaka 206’s malformed electronic note is transcribed in the table. Maitrayani 78 and Krishna 39 retain the longer wording of their pinned transcriptions. The cited print reads a shorter phrase in each case, so only the evident encoding error was corrected.
+Brackets preserve the supplied alternatives in Tripura and Savitri. Maitrayani 78 and Krishna 39 retain their longer readings with encoding corrections.
 
 | No. | Upanishad                                                      | Veda              | API records |
 | --: | -------------------------------------------------------------- | ----------------- | ----------: |
@@ -280,7 +280,7 @@ Releases queue in GitHub Actions. Rerun a failed run from its Actions page. A re
 
 ## Source and license
 
-[Dataset license](LICENSE)
+[Dataset license](LICENSE) · [Transcription notice](NOTICE.md)
 
 **Isha.** The JSON splits the transcription into individual mantras and separates the two invocations.
 
@@ -288,7 +288,7 @@ Releases queue in GitHub Actions. Rerun a failed run from its Actions page. A re
 
 **Katha.** The JSON retains Sanskrit link labels and the numbered peace invocation and omits the first verse's commentary and the section colophons.
 
-**Prashna.** The JSON incorporates the [documented scan corrections](scripts/passage_corrections.tsv), trims line-edge whitespace, separates both invocations and uses the six Sanskrit colophons to identify question boundaries. The paragraph between 3.3 and 3.5 has no printed number. The API assigns it [record 33](https://vedicscriptures.github.io/upanishads/prashna/33/) and local number 4, following the numbering in _Praśnopaniṣadbhāṣyam_. Its text retains the original ending.
+**Prashna.** The JSON trims line-edge whitespace, separates both invocations and uses the six Sanskrit colophons to identify question boundaries. The paragraph between 3.3 and 3.5 has no printed number. The API assigns it [record 33](https://vedicscriptures.github.io/upanishads/prashna/33/) and local number 4, following the numbering in Praśnopaniṣadbhāṣyam. Its text retains the original ending.
 
 **Mundaka.** The JSON keeps the printed three-part numbers, spelling and punctuation, trims line-edge whitespace and separates the surrounding invocations and final colophon. Both stanzas printed under 2.2.7 appear together in [record 39](https://vedicscriptures.github.io/upanishads/mundaka/39/). The opening invocation includes its salutation, and the closing invocation follows the abbreviated form in this edition.
 
@@ -302,7 +302,7 @@ Releases queue in GitHub Actions. Rerun a failed run from its Actions page. A re
 
 The [edition table](#editions-for-catalogue-positions-10108) describes catalogue positions 10–108. Maintainers can regenerate these 99 works from this checkout with `python3 ../scaraper/scripts/import_muktika.py` and a sibling checkout of the private `scaraper` repository.
 
-For positions 1–9, run the corresponding work’s importer from the same private checkout, for example `python3 ../scaraper/scripts/import_isha.py`. Each importer uses the edition records and corrections maintained with the dataset. The website and tag-release workflow use the checked-in JSON.
+For positions 1–9, run the corresponding work’s importer from the same private checkout, for example `python3 ../scaraper/scripts/import_isha.py`. The website and tag-release workflow use the checked-in JSON.
 
 ## Regenerating IAST
 

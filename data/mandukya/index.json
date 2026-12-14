@@ -5,10 +5,6 @@
     "language": "sa",
     "veda": "Atharvaveda",
     "mantra_count": 12,
-    "source": {
-        "attribution": "Sanskrit Wikisource contributors, माण्डुक्योपनिषत्",
-        "changes": "Separated the opening invocation and closing colophon from the twelve numbered paragraphs. Retained the source line breaks and printed numbers."
-    },
     "opening_invocation": "ॐ भद्रं कर्णेभिः श‍ृणुयाम देवा भद्रं पश्येमाक्षभिर्यजत्राः ।\nस्थिरैरङ्गैस्तुष्टुवांसस्तनूभिर्व्यशेम देवहितं यदायुः ॥\n\nॐ शान्तिः शान्तिः शान्तिः ।",
     "closing_formula": "॥ इति माण्डूक्योपनिषत् समाप्ता ॥",
     "opening_invocation_iast": "oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devā bhadraṃ paśyemākṣabhiryajatrāḥ |\nsthirairaṅgaistuṣṭuvāṃsastanūbhirvyaśema devahitaṃ yadāyuḥ ||\n\noṃ śāntiḥ śāntiḥ śāntiḥ |",

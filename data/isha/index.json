@@ -5,10 +5,6 @@
     "language": "sa",
     "veda": "Shukla Yajurveda",
     "mantra_count": 18,
-    "source": {
-        "attribution": "Sanskrit Wikisource contributors, ईशोपनिषत्",
-        "changes": "Transcription segmented into numbered JSON records. Opening and closing invocations are stored separately."
-    },
     "opening_invocation": "ॐ पूर्णमदः पूर्णमिदं पूर्णात् पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥\n\nॐ शांतिः शांतिः शांतिः ॥",
     "closing_invocation": "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥\n\nॐ शांतिः शांतिः शांतिः ॥",
     "opening_invocation_iast": "oṃ pūrṇamadaḥ pūrṇamidaṃ pūrṇāt pūrṇamudacyate |\npūrṇasya pūrṇamādāya pūrṇamevāvaśiṣyate ||\n\noṃ śāṃtiḥ śāṃtiḥ śāṃtiḥ ||",

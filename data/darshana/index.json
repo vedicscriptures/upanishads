@@ -68,41 +68,5 @@
             "first": 225,
             "last": 243
         }
-    ],
-    "source": {
-        "attribution": "Sanskrit Wikisource contributors",
-        "editions": [
-            {
-                "title": "जाबालदर्शनोपनिषत्/खण्डः १"
-            },
-            {
-                "title": "जाबालदर्शनोपनिषत्/खण्डः २"
-            },
-            {
-                "title": "जाबालदर्शनोपनिषत्/खण्डः ३"
-            },
-            {
-                "title": "जाबालदर्शनोपनिषत्/खण्डः ४"
-            },
-            {
-                "title": "जाबालदर्शनोपनिषत्/खण्डः ५"
-            },
-            {
-                "title": "जाबालदर्शनोपनिषत्/खण्डः ६"
-            },
-            {
-                "title": "जाबालदर्शनोपनिषत्/खण्डः ७"
-            },
-            {
-                "title": "जाबालदर्शनोपनिषत्/खण्डः ८"
-            },
-            {
-                "title": "जाबालदर्शनोपनिषत्/खण्डः ९"
-            },
-            {
-                "title": "जाबालदर्शनोपनिषत्/खण्डः १०"
-            }
-        ],
-        "changes": "Selected the Sanskrit text, removed wiki markup, navigation, media, editorial apparatus and page furniture, and assigned continuous passage numbers. Applied the passage readings documented in scripts/passage_corrections.tsv."
-    }
+    ]
 }
